@@ -86,6 +86,8 @@ def slug(s):
 
 
 def place(area, uid, xy=None):
+    if area not in GAZ and xy and xy[0] is None:
+        return None, None, xy[2]
     if area not in GAZ and xy:
         return round(float(xy[0]), 1), round(float(xy[1]), 1), xy[2]
     if area not in GAZ:
@@ -137,6 +139,8 @@ if research.exists():
             if area not in GAZ:
                 if isinstance(p.get("x"), (int, float)) and isinstance(p.get("y"), (int, float)) and p.get("region") in {r["id"] for r in REGIONS}:
                     xy = (p["x"], p["y"], p["region"])
+                elif p.get("region") in {r["id"] for r in REGIONS}:
+                    xy = (None, None, p["region"]); skipped.append(area + " (listed, no pin)")
                 else:
                     skipped.append(area); continue
             add(p.get("cat", "landmark"), p.get("name", "?"), area, p.get("chapter", 0), p.get("loot", ""), p.get("details", ""),

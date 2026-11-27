@@ -24,6 +24,7 @@
   function poiKey(p) { return "poi:" + p.id; }
   function poiFound(p) { return !!state.checks[poiKey(p)]; }
   function poiPasses(p) {
+    if (p.x == null) return false;
     if (!mapState.on[p.cat]) return false;
     if (mapState.hideFound && poiFound(p)) return false;
     if (!mapState.showLocked && poiLocked(p)) return false;
@@ -127,7 +128,7 @@
   function refreshMap() {
     $$("#map-regions button").forEach(function (b) { b.classList.toggle("on", b.dataset.r === mapState.region); });
     var counts = {};
-    W.pois.forEach(function (p) { if (!mapState.showLocked && poiLocked(p)) return; counts[p.cat] = (counts[p.cat] || 0) + 1; });
+    W.pois.forEach(function (p) { if (p.x == null || (!mapState.showLocked && poiLocked(p))) return; counts[p.cat] = (counts[p.cat] || 0) + 1; });
     $("#map-cats").innerHTML = CATS.map(function (c) {
       return '<button type="button" class="mc' + (mapState.on[c.id] ? " on" : "") + '" data-c="' + c.id + '" style="--c:' + c.color + '"><i>' + c.glyph + "</i>" + esc(c.label) + "<b>" + (counts[c.id] || 0) + "</b></button>";
     }).join("");
