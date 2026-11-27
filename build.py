@@ -16,7 +16,7 @@ def read(p):
     return (SRC / p).read_text(encoding="utf-8")
 
 data = "\n".join(p.read_text(encoding="utf-8") for p in sorted((SRC / "data").glob("*.js")))
-app = read("app.js").replace("  /*@@MODULES@@*/\n", read("app-nav.js") + read("app-map.js") + read("app-companion.js"))
+app = read("app.js").replace("  /*@@MODULES@@*/\n", read("app-nav.js") + read("app-map.js") + read("app-companion.js") + read("app-ask.js"))
 vendor_css = (ROOT / "vendor" / "leaflet.css").read_text(encoding="utf-8") + "\n" + (ROOT / "vendor" / "MarkerCluster.css").read_text(encoding="utf-8")
 css = read("styles.css")
 for name, chunk in (("data", data), ("app", app)):

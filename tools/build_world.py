@@ -85,7 +85,9 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
 
 
-def place(area, uid):
+def place(area, uid, xy=None):
+    if area not in GAZ and xy:
+        return round(float(xy[0]), 1), round(float(xy[1]), 1), xy[2]
     if area not in GAZ:
         raise SystemExit(f"Unknown area '{area}' (add it to GAZ)")
     x, y, region, _ = GAZ[area]
@@ -98,12 +100,12 @@ def place(area, uid):
 pois, seen = [], set()
 
 
-def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, link="", source=""):
+def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, link="", source="", xy=None):
     pid = slug(cat + "-" + name + "-" + area)
     if pid in seen:
         return
     seen.add(pid)
-    x, y, region = place(area, pid)
+    x, y, region = place(area, pid, xy)
     pois.append({"id": pid, "cat": cat, "name": name, "area": area, "region": region, "x": x, "y": y,
                  "chapter": int(chapter or 0), "spoiler": int(spoiler or 0), "secret": bool(secret),
                  "loot": loot, "details": details, **({"link": link} if link else {}), **({"source": source} if source else {})})
@@ -130,11 +132,15 @@ if research.exists():
             for key in ("loot", "robberies", "explore", "cars"):
                 buckets += ch.get(key, [])
         for p in buckets:
-            area = p.get("area", "")
+            area = p.get("area", "") or ""
+            xy = None
             if area not in GAZ:
-                skipped.append(area); continue
+                if isinstance(p.get("x"), (int, float)) and isinstance(p.get("y"), (int, float)) and p.get("region") in {r["id"] for r in REGIONS}:
+                    xy = (p["x"], p["y"], p["region"])
+                else:
+                    skipped.append(area); continue
             add(p.get("cat", "landmark"), p.get("name", "?"), area, p.get("chapter", 0), p.get("loot", ""), p.get("details", ""),
-                p.get("secret", False), p.get("spoiler", 0), LINKS.get(p.get("cat", ""), ""), p.get("source", ""))
+                p.get("secret", False), p.get("spoiler", 0), LINKS.get(p.get("cat", ""), ""), p.get("source", ""), xy)
 
 # Companion missions: base from the story tables, overridden by detailed research when present
 js = subprocess.run(["node", "-e", """
