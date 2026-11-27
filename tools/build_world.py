@@ -39,9 +39,9 @@ GAZ = {
     "Balsero": (690, 690, "leonard", "town"), "Griffin Shooting Range": (625, 760, "leonard", ""),
     # Grassrivers (south-west swamps)
     "Watson Bay": (250, 520, "grassrivers", "town"), "Pelican Valley": (300, 650, "grassrivers", "town"),
-    "Sunrise RV Park": (390, 720, "grassrivers", ""), "Mill Station": (360, 800, "grassrivers", ""),
-    "Wetman Bay": (300, 880, "grassrivers", "town"), "Big Pine": (440, 905, "grassrivers", ""),
-    "Gullet Marsh": (330, 1000, "grassrivers", "town"), "Hamlet": (555, 975, "grassrivers", "town"),
+    "Sunrise RV Park": (465, 1005, "grassrivers", ""), "Mill Station": (360, 800, "grassrivers", ""),
+    "Wetman Bay": (300, 990, "grassrivers", "town"), "Big Pine": (440, 905, "grassrivers", ""),
+    "Gullet Marsh": (380, 1045, "grassrivers", "town"), "Hamlet": (555, 975, "grassrivers", "town"),
     "Boone Speedway": (590, 1025, "grassrivers", "poi"), "All Grade Scrapyard": (612, 1012, "grassrivers", ""),
     "North Mariana": (430, 1045, "grassrivers", ""), "South Vice-Dale": (600, 1065, "grassrivers", ""),
     # Vice City (south-east)
@@ -50,7 +50,7 @@ GAZ = {
     "Crosstown": (690, 965, "vice-city", ""), "Southside": (720, 1010, "vice-city", ""),
     "Tequesta": (650, 1005, "vice-city", "town"), "Port Vice City": (765, 1000, "vice-city", ""),
     "VCIA": (620, 820, "vice-city", "town"), "VCIA South-East": (655, 845, "vice-city", ""),
-    "Nova Auto Junkyard": (610, 880, "vice-city", ""), "San4San Studio": (700, 860, "vice-city", ""),
+    "Nova Auto Junkyard": (565, 985, "grassrivers", ""), "San4San Studio": (700, 860, "vice-city", ""),
     "Peacock Estates": (745, 770, "vice-city", ""),
     "Washington Beach": (895, 830, "vice-city", ""), "Washington Island": (905, 845, "vice-city", ""),
     "Crimsonpalms Condominiums": (885, 860, "vice-city", ""), "Ocean Beach": (875, 890, "vice-city", "town"),
@@ -64,6 +64,11 @@ GAZ = {
     "Belpoint": (520, 1240, "keys", "town"), "Permit Keys": (380, 1290, "keys", "town"),
     "Bobcat Key": (250, 1300, "keys", "town"), "Bobcat Blight": (205, 1330, "keys", ""),
     "Mile Zero Air Station": (150, 1345, "keys", "town"),
+    "Corsair Key": (805, 1125, "keys", ""), "Three Sheets Liquor": (622, 1198, "keys", ""),
+    "Delights": (160, 215, "port-gellhorn", ""), "Emerald Springs": (560, 470, "ambrosia", ""),
+    "Stockyard": (745, 805, "vice-city", ""), "Hathaway Apartments": (870, 900, "vice-city", ""),
+    "Sweetbay Inn": (778, 1095, "vice-city", ""), "Tallaloko Resort": (370, 200, "kalaga", ""),
+    "Manatee Motel": (520, 1010, "grassrivers", ""), "Cottonmouth Lake": (470, 1030, "grassrivers", "town"),
 }
 REGIONS = [
     {"id": "kalaga", "name": "Mount Kalaga", "x1": 230, "y1": 0, "x2": 780, "y2": 300, "lx": 470, "ly": 80},
@@ -153,7 +158,10 @@ if research.exists():
             idx = {m["name"].lower(): m for m in cur["missions"]}
             for m in ch.get("missions", []):
                 k = m["name"].lower()
-                if k in idx: idx[k].update({kk: vv for kk, vv in m.items() if vv})
+                if k in idx:
+                    old_tips = idx[k].get("tips", [])
+                    idx[k].update({kk: vv for kk, vv in m.items() if vv and kk != "tips"})
+                    idx[k]["tips"] = list(dict.fromkeys((m.get("tips") or []) + old_tips))
                 else: cur["missions"].append(m)
 
 labels = [{"t": r["name"], "x": r["lx"], "y": r["ly"], "k": "region"} for r in REGIONS]

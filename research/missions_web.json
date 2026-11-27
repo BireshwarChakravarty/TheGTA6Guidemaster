@@ -1,0 +1,800 @@
+{
+ "_sources": "Compiled 27 Nov 2026 from GamesRadar, Beebom, gta6wiki.io, allthings.how, ofzenandcomputing, gamingpromax, gta.guide, metaforge, buffbuff, OutputLag, PowerPyx, gtaviceguides, grandleonida, playbychapter, iggm, gamertagmythras, zero1gaming, theclick.gg, insider-gaming, finalboss.io, leonipedia. Where guides conflicted, both versions are noted.",
+ "chapters": [
+  {
+   "chapter": 1,
+   "summary": "Jason scrapes by in the Leonida Keys doing jobs for Brian Heder while Lucia finishes her sentence. Low money, lots of side work, and a point of no return at the end.",
+   "missions": [
+    {
+     "name": "Prologue",
+     "steps": [
+      "As Lucia, talk to your cellmate",
+      "Follow the guard to the counsellor's office to discuss early release",
+      "Play through the bank-robbery flashback",
+      "Fight off the person who tackles you",
+      "Escape the police across the rooftops"
+     ]
+    },
+    {
+     "name": "Gone Fishing",
+     "steps": [
+      "As Jason, take the boat out and follow the plane",
+      "Collect the packages it drops in the water",
+      "Rescue Donnie from the Kingfishers",
+      "Return to Brian's marina"
+     ],
+     "tips": [
+      "Afterwards check Jason's mailbox for $20 (Donnie) and $120 (Brian)."
+     ],
+     "trophy": "Just Like Paradise"
+    },
+    {
+     "name": "Gear Up",
+     "steps": [
+      "Drive to Chuck's Tackle & Shot",
+      "Buy a long gun",
+      "Deal with the gang encounter some players report on the way back"
+     ]
+    },
+    {
+     "name": "Just a Scratch",
+     "steps": [
+      "Take the Vapid '70 Ganado to Joey's shop (Coastal Auto Care)",
+      "Repair the engine and repaint it"
+     ],
+     "rewards": "Free respray; restoring the stock engine costs $100 (reports vary)"
+    },
+    {
+     "name": "Lab Fees",
+     "steps": [
+      "Go to the Moonstone Boutique to collect Brian's rent",
+      "Search the hidden lab and its shelves",
+      "Make the delivery to Brian's lockup (code 7700)"
+     ],
+     "tips": [
+      "The boutique till has $12; the lab shelves took Jason from $17 to about $600 in one run.",
+      "Guides disagree on the payout: $39 now plus a delayed payment, or $600 by mail."
+     ]
+    },
+    {
+     "name": "Unwanted Attention",
+     "steps": [
+      "Get into the yard via the scissor lift on the right side, or climb a wall and a container",
+      "Open the gate from the booth",
+      "Find the red Imponte Phoenix on the tow truck, lower the hook and hotwire it",
+      "Escape and lose the police",
+      "Respray it at a Pay 'n' Spray",
+      "Deliver it to Brian's garage and change clothes"
+     ],
+     "rewards": "Police-scanner app + $150 (some guides say $350)",
+     "tips": [
+      "Keep damage low or the mission fails.",
+      "Take off your hat and glasses on the item wheel to shed the heat."
+     ]
+    },
+    {
+     "name": "Pipework",
+     "steps": [
+      "Collect Mandy's rent",
+      "Choose to provoke or defuse (no lasting effect)"
+     ]
+    },
+    {
+     "name": "Hey Arnold!",
+     "steps": [
+      "Meet Brian",
+      "Pick up Cal",
+      "Chase Arnold's vehicle while fighting off bikers",
+      "Confront Arnold on foot",
+      "Choose whether to shoot or spare him"
+     ],
+     "choices": [
+      "Shoot Arnold: Jason's profile moves to Hardened (a $20,000 payout is reported)",
+      "Spare him: keeps your profile clean; Brian later texts a $10,000 patch-up. PowerPyx says both lead to the same story result."
+     ]
+    },
+    {
+     "name": "Island Dreams",
+     "steps": [
+      "Take Kenton's bachelor-party clients out to the wreck",
+      "Dive to the wreck",
+      "Find three treasures with the metal detector",
+      "Use the harpoon gun on the shark to save Dobbs"
+     ],
+     "tips": [
+      "Unlocks Kenton's dive sites (Search the Dive Sites)."
+     ]
+    },
+    {
+     "name": "Feng Shui",
+     "steps": [
+      "Meet Cal at Jason's house",
+      "Place the furniture in order: TV, coffee table, couch, chair"
+     ],
+     "tips": [
+      "Starts only once you've bought the long gun, done the house repairs and fixed the Ganado.",
+      "If it stalls during the console game, pause and choose Exit Game.",
+      "Unlocks Cal's fishing bet."
+     ]
+    },
+    {
+     "name": "Coming Home",
+     "steps": [
+      "Drive to Hamlet Correctional",
+      "Meet Lucia after her release",
+      "Take her to a bar",
+      "Buy her a necklace when prompted"
+     ],
+     "tips": [
+      "Keep her clothes bag in the Ganado. Carrying it into a shop or getting arrested loses it."
+     ]
+    },
+    {
+     "name": "Clean Up After Donnie",
+     "steps": [
+      "Collect Donnie's package in the swamps",
+      "Take it to the fence"
+     ],
+     "rewards": "$600 (reported)"
+    },
+    {
+     "name": "Buck Me",
+     "steps": [
+      "Lucia sets you up with the BuckMe app",
+      "Open the account (Fleeca branch)",
+      "Deposit cash at an ATM"
+     ],
+     "rewards": "$100 welcome bonus; unlocks ATM deposits and Family Savings",
+     "tips": [
+      "Can be done before or after Clean Up After Donnie; Down to Earth needs both."
+     ]
+    },
+    {
+     "name": "Down to Earth",
+     "steps": [
+      "Wash Brian's boat",
+      "Make Brian's drops",
+      "Meditate with Lucia"
+     ],
+     "missable": "The next morning, follow Lucia to the balcony and accept the meditation. Jason's house meditation spot is gone after Chapter 1."
+    },
+    {
+     "name": "Clear Skies",
+     "steps": [
+      "Join Donnie",
+      "Escort his plane"
+     ]
+    },
+    {
+     "name": "Day Release",
+     "steps": [
+      "Meet Mattia and Kat",
+      "Enjoy the club",
+      "Ride the jet ski together and hold hands for the balcony jump",
+      "Escape the cops"
+     ],
+     "tips": [
+      "The jet ski ride and holding hands both raise the relationship meter."
+     ]
+    },
+    {
+     "name": "Swamped",
+     "steps": [
+      "Head to the Kingfishers' camp",
+      "Deal with the camp"
+     ],
+     "choices": [
+      "Tell Lucia what you learned. Keeping quiet hurts the relationship when she finds out."
+     ],
+     "tips": [
+      "Unlocks only after Day Release, Clear Skies and Building a Life."
+     ]
+    },
+    {
+     "name": "Don Gone",
+     "steps": [
+      "Clear Donnie's trailer",
+      "Find Donnie's lost drugs",
+      "Search Donnie's car trunk before destroying it"
+     ],
+     "missable": "Grab Donnie's H&L .38 revolver and the $1,200 stash bag from the trunk.",
+     "tips": [
+      "Make a manual save before starting."
+     ]
+    },
+    {
+     "name": "Recalibration",
+     "steps": [
+      "Talk to Lucia",
+      "Spend time with Cal and Lucia"
+     ],
+     "tips": [
+      "If Lucia won't follow or freezes, fail on purpose and retry from the checkpoint."
+     ]
+    },
+    {
+     "name": "Tourist Trap",
+     "steps": [
+      "Take up Mattia's offer"
+     ],
+     "missable": "Point of no return: you lose Jason's Key Lento house and every Chapter 1 side mission disappears. Finish Shirley, Kenton, Cal, Kirk and your stash first."
+    },
+    {
+     "name": "Discharge Time",
+     "steps": [
+      "Get to the Vice City hospital",
+      "Survive the wheelchair shootout",
+      "Escape in an ambulance"
+     ],
+     "trophy": "Paradise Lost"
+    },
+    {
+     "name": "Get Shirley's Rum",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Find Shirley's rum for her"
+     ],
+     "rewards": "About $1,300 is hidden in a white wall vent by a yellow generator",
+     "missable": "Chapter 1 only: gone after Tourist Trap"
+    },
+    {
+     "name": "Steal the Scooter",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Steal the scooter Shirley wants"
+     ],
+     "rewards": "",
+     "missable": "Chapter 1 only: gone after Tourist Trap"
+    },
+    {
+     "name": "Search the Dive Sites (Kenton)",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Visit the green KR icon in Key Lento",
+      "Dive at the purple chest icons and use the metal detector"
+     ],
+     "rewards": "Treasure and gold doubloons to sell at pawn shops",
+     "missable": ""
+    },
+    {
+     "name": "Catch a Bigger Fish (Cal)",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Meet Cal west of Key Lento",
+      "Catch a stoplight parrotfish over 2 lb"
+     ],
+     "rewards": "Baited My Tackle trophy; Focus training",
+     "missable": ""
+    },
+    {
+     "name": "Search for the Skunk Ape (Kirk)",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Read a Skunk Ape flyer to get Kirk's number",
+      "Meet Kirk at night",
+      "Search Gullet Marsh and Pelican Valley"
+     ],
+     "rewards": "Strangers & Freaks strand",
+     "missable": ""
+    },
+    {
+     "name": "Groceries, Flowers, Necklace, Get the Chop, Clock Out",
+     "type": "optional",
+     "character": "Jason",
+     "steps": [
+      "Small errands for Lucia and the house"
+     ],
+     "rewards": "Relationship boosts and small cash",
+     "missable": ""
+    },
+    {
+     "name": "Find the Lost Drugs / Donnie's Lost Drugs",
+     "type": "optional",
+     "character": "Jason",
+     "steps": [
+      "Track down Donnie's missing drugs",
+      "Sell them to Brian or Donnie"
+     ],
+     "rewards": "Cash",
+     "missable": ""
+    },
+    {
+     "name": "Save for the Future",
+     "type": "optional",
+     "character": "Jason",
+     "steps": [
+      "Deposit cash into BuckMe",
+      "Start Family Savings"
+     ],
+     "rewards": "Interest; it matters for the ending",
+     "missable": ""
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "summary": "Lucia takes the lead in Port Gellhorn and Kelly County while Jason recovers. You meet Vicki, Moses and Dunk, start stealing cars to order, and need $15,000 saved before the finale.",
+   "missions": [
+    {
+     "name": "Girls' Trip",
+     "steps": [
+      "Meet Vicki",
+      "Look for painkillers for Jason",
+      "Get directed to Moses"
+     ]
+    },
+    {
+     "name": "Ambulance Chaser",
+     "steps": [
+      "Find the barn",
+      "Confront the thieves",
+      "Chase the ambulance on a quad bike (ATV)",
+      "Destroy the ambulance and burn it so it can't be traced"
+     ]
+    },
+    {
+     "name": "Moses",
+     "steps": [
+      "Pick a car without a tracker",
+      "Drive it to Moses' garage (Watkins Auto Parts)"
+     ],
+     "rewards": "Unlocks vehicle registration, car sales, the Slim Jim and the Scooter Bros app"
+    },
+    {
+     "name": "Slam Dunk",
+     "steps": [
+      "Team up with Dunk",
+      "Follow his plan for stronger painkillers",
+      "Deal with the Kolts gang"
+     ],
+     "tips": [
+      "If the painkiller objective stalls, phone Dunk yourself or reload a manual save."
+     ]
+    },
+    {
+     "name": "Breakfast Run",
+     "steps": [
+      "A few in-game hours later Jason calls Lucia home",
+      "Hit Hank's Waffles, two liquor stores, a thrift store, a convenience store and a Food Mart"
+     ],
+     "rewards": "$82–$2,214 across the spree",
+     "trophy": "Trust"
+    },
+    {
+     "name": "Afternoon Delight",
+     "steps": [
+      "Plan Vicki's robbery at Delights",
+      "Pull the job"
+     ],
+     "choices": [
+      "A dialogue choice changes how violent the job gets, which matters for your Criminal Profile."
+     ],
+     "rewards": "$10,000 via BuckMe the next in-game day"
+    },
+    {
+     "name": "Checking Out",
+     "steps": [
+      "Finish the other Chapter 2 story missions",
+      "Have at least $15,000 saved",
+      "Play the finale"
+     ],
+     "tips": [
+      "If it won't start after Afternoon Delight, sleep or advance a day and reload."
+     ],
+     "trophy": "T**s Ass Drug Money"
+    },
+    {
+     "name": "Hit Kingpin Bowling",
+     "type": "optional",
+     "character": "Both",
+     "steps": [
+      "Rob the Kolt & Associates bowling alley",
+      "Empty the yard and office safe, then the lanes",
+      "Sell the stash bag to Dunk"
+     ],
+     "rewards": "About $2,500 + a $2,340 stash bag + Crowex Octane Orca watch",
+     "missable": ""
+    },
+    {
+     "name": "Hit Avery Pawn",
+     "type": "optional",
+     "character": "Both",
+     "steps": [
+      "Smash the glass cases",
+      "Grab the jewellery and escape"
+     ],
+     "rewards": "Jewellery to fence",
+     "missable": ""
+    },
+    {
+     "name": "Thrillbillies / Twist Wrist, Smash, Grab (Billy)",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Race at the Thrillbilly Mud Club",
+      "Do Billy's armoured-van smash and grab"
+     ],
+     "rewards": "$2,000 + a dirt bike",
+     "missable": ""
+    },
+    {
+     "name": "Check Out McKittrick Farm (Kyle)",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Visit Kyle's farm",
+      "Collect chemicals for Kyle"
+     ],
+     "rewards": "Strangers & Freaks strand (counts)",
+     "missable": ""
+    },
+    {
+     "name": "Veteran Hunted (Bret Vogel)",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Meet Bret in Lummox County",
+      "Complete the first hunt"
+     ],
+     "rewards": "Killtelligence SM-69 sniper; unlocks 15 Target Decks",
+     "missable": ""
+    },
+    {
+     "name": "Steal Vehicles for Moses",
+     "type": "side",
+     "character": "Lucia",
+     "steps": [
+      "Steal six untracked cars one at a time",
+      "Deliver them to Watkins Auto Parts"
+     ],
+     "rewards": "Cash into BuckMe",
+     "missable": ""
+    },
+    {
+     "name": "Daily Driver",
+     "type": "main",
+     "character": "Lucia",
+     "steps": [
+      "Steal the Canis Crawler for Moses"
+     ],
+     "rewards": "Unlocks buying garages in the Vice City Real Estate app",
+     "missable": ""
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "summary": "Vice City opens. Jason and Lucia work for Dre'Quan, Boobie and Raul, and the real money arrives: jewellery jobs, bank jobs, Randy's supercars and the Cartel Heist.",
+   "missions": [
+    {
+     "name": "Dealer's Choice",
+     "steps": [
+      "Meet Dre'Quan at the studio",
+      "Drive to the pickup",
+      "Choose which product to bring",
+      "Make the deal and handle the confrontation",
+      "Take Dre'Quan to Southside"
+     ]
+    },
+    {
+     "name": "Boobie Time",
+     "steps": [
+      "Drive Boobie to his collection points",
+      "When someone steals the cash bag, chase the suspect",
+      "Recover the bag (it ends in a raid for Boobie)"
+     ],
+     "rewards": "$3,500 with the bag"
+    },
+    {
+     "name": "Tyrone",
+     "steps": [
+      "Short cutscene meeting at Tyrone's place",
+      "Leads straight into Here, Kitty Kitty"
+     ]
+    },
+    {
+     "name": "Credit Check",
+     "steps": [
+      "Complete the job to receive the dye-pack jammer"
+     ],
+     "rewards": "The jammer, needed before bank or payday-loan cash is worth anything. Unlocks bank jobs and payday-loan robberies; Raul can then ask you to scope Sinfrontera National Bank."
+    },
+    {
+     "name": "Sinfrontera National Bank",
+     "steps": [
+      "Scout Sinfrontera National Bank",
+      "Find and grab Nicole Park"
+     ]
+    },
+    {
+     "name": "Safe Word",
+     "steps": [
+      "Heist set-up: scout, find Nicole and practise the safe"
+     ],
+     "choices": [
+      "Say no to the director. Saying yes costs relationship points."
+     ]
+    },
+    {
+     "name": "The Cartel Heist",
+     "steps": [
+      "Opens once every other main mission is done",
+      "Plan and pull the heist"
+     ],
+     "rewards": "Reported take of at least $120,000",
+     "trophy": "Break the Bank",
+     "missable": "Point of no return for the chapter. Do time-limited side jobs (Race Against Yago) first."
+    },
+    {
+     "name": "Yasmani's Jewelry Jobs",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Rob three jewellery stores and a safe for Yasmani"
+     ],
+     "rewards": "$10,000–$25,000 per store; Richardson safe code 6815",
+     "missable": ""
+    },
+    {
+     "name": "ATM / Payday Loan / Bank Jobs (Yasmani)",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Rip ATMs out with a tow truck",
+      "Rob payday-loan shops in Southside and Rockridge",
+      "Hit small banks with the dye-pack jammer"
+     ],
+     "rewards": "Marked bills to launder",
+     "missable": ""
+    },
+    {
+     "name": "Randy's Wish List",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Clone keys for keyless supercars",
+      "Lose trackers and deliver them to Randy undamaged"
+     ],
+     "rewards": "About $30,000+ per perfect delivery; free Tempesta at the end",
+     "missable": ""
+    },
+    {
+     "name": "Join a Street Race / Race Against Yago",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Meet Yago in Little Cuba",
+      "Race his crew"
+     ],
+     "rewards": "Strangers & Freaks strand (counts)",
+     "missable": "Race Against Yago is time-limited"
+    },
+    {
+     "name": "Take Out Kitty Litter (Tyrone)",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Shut down every Kitty Litter lab in Vice City"
+     ],
+     "rewards": "Spin On This! trophy",
+     "missable": ""
+    },
+    {
+     "name": "The Unknown Stuntman (Papa Audacity)",
+     "type": "side",
+     "character": "Both",
+     "steps": [
+      "Meet Papa Audacity in Ocean Beach",
+      "Complete his stunt challenges"
+     ],
+     "rewards": "Strangers & Freaks strand (counts)",
+     "missable": ""
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "summary": "Ocean Beach high life: a hotel suite, a lawyer, new cars, and a long run of jobs that build to the VCIA Takedown. Vault robberies open near the end.",
+   "missions": [
+    {
+     "name": "Ocean Beach",
+     "steps": [
+      "Move into the Y Hotel room Valentina booked (room 701)"
+     ],
+     "trophy": "In The Beginning… (hidden) involves a cocktail with a view on Ocean Beach"
+    },
+    {
+     "name": "Another Life",
+     "steps": [
+      "Short Lucia flashback, no combat"
+     ]
+    },
+    {
+     "name": "Company Cars",
+     "steps": [
+      "Speak to Santino, the hotel concierge",
+      "Choose cars at the dealership"
+     ],
+     "tips": [
+      "Pick the Pfister Comet S2 for Jason, the fastest sports car, for free."
+     ]
+    },
+    {
+     "name": "Lawyer Up",
+     "steps": [
+      "Meet attorney Abe Gonzalez at his downtown office (Valentina's recommendation)"
+     ]
+    },
+    {
+     "name": "Photo/Shoot",
+     "steps": [
+      "Shoot the promo",
+      "Find Dre'Quan"
+     ],
+     "tips": [
+      "Unlocks Randy's Advanced Tracker Removal after the Mamba GT delivery. Known bug: Raul sometimes doesn't call afterwards."
+     ]
+    },
+    {
+     "name": "Making Gainz",
+     "steps": [
+      "As Lucia, train at the gym with Nate"
+     ]
+    },
+    {
+     "name": "Child's Play",
+     "steps": [
+      "Rescue Rafa, the son of Andrés and Petra, from his kidnappers"
+     ],
+     "trophy": "Family Matters"
+    },
+    {
+     "name": "VCIA Takedown",
+     "steps": [
+      "Complete the prep jobs (Too Much Baggage, Watch It, Amateur Hour, Cash Injections and others)",
+      "Pull the airport heist"
+     ],
+     "trophy": "Hi-Jacked"
+    },
+    {
+     "name": "Starting From Zero",
+     "steps": [
+      "Recover the bag",
+      "Leads into Chapter 5"
+     ]
+    },
+    {
+     "name": "That's Where The Money Is…",
+     "type": "optional",
+     "character": "Both",
+     "steps": [
+      "Meet Yasmani at the café",
+      "Track the security van or pay $10,000 for a tip",
+      "Rob the vault and escape a 4-star response"
+     ],
+     "rewards": "Unlocks repeatable vault robberies ($65,000–$205,000)",
+     "missable": ""
+    },
+    {
+     "name": "It's A Date!",
+     "type": "optional",
+     "character": "Both",
+     "steps": [
+      "Take your partner on a date"
+     ],
+     "rewards": "Relationship boost",
+     "missable": ""
+    },
+    {
+     "name": "Bad Driver! (Andrea)",
+     "type": "optional",
+     "character": "Lucia",
+     "steps": [
+      "Track down Felipe"
+     ],
+     "rewards": "",
+     "missable": ""
+    },
+    {
+     "name": "This is a Free Call From… (Shayna)",
+     "type": "optional",
+     "character": "Lucia",
+     "steps": [
+      "Answer the prison call and pick up Shayna"
+     ],
+     "rewards": "",
+     "missable": "Time-limited and missable"
+    },
+    {
+     "name": "The Last Mile (Pilot Pete)",
+     "type": "side",
+     "character": "Jason",
+     "steps": [
+      "Fly airdrop runs from Wild Hog Airfield"
+     ],
+     "rewards": "Strangers & Freaks strand (counts)",
+     "missable": ""
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "summary": "The endgame. Every choice about your relationship, your Criminal Profile and Family Savings now pays off. Save before each mission.",
+   "missions": [
+    {
+     "name": "Bird in the Hand",
+     "steps": [
+      "Scout the Coast Guard HQ",
+      "Take the helicopter (another guide: steal the vehicle the next operation needs)"
+     ]
+    },
+    {
+     "name": "Taking Liberties",
+     "steps": [
+      "Gallo sits you down about the hard drive and a lost shipment"
+     ]
+    },
+    {
+     "name": "Doggie Bag",
+     "steps": [
+      "Board the ship during a Coast Guard search",
+      "Grab Rocco the sniffer dog with Vinny's help"
+     ],
+     "tips": [
+      "Doggie Bag and VC Baby unlock together; do them in either order."
+     ]
+    },
+    {
+     "name": "VC Baby",
+     "steps": [
+      "Talk to Mattia",
+      "Decide whether to help Kat"
+     ],
+     "choices": [
+      "Help or refuse Kat."
+     ]
+    },
+    {
+     "name": "Operation Savage Glory",
+     "steps": [
+      "Follow the dog to the cargo",
+      "Plant explosives",
+      "Defend the cargo",
+      "Detonate the explosives",
+      "Escape by helicopter"
+     ],
+     "rewards": "$50,000",
+     "trophy": "Snow Storm"
+    },
+    {
+     "name": "Honest Abe",
+     "steps": [
+      "Negotiate the deal with Abe",
+      "Move money into Family Savings"
+     ]
+    },
+    {
+     "name": "Protective Custody",
+     "steps": [
+      "Meet Abe",
+      "Get to the warehouse"
+     ],
+     "missable": "Manual save before this mission: with a low relationship the couple can split here."
+    },
+    {
+     "name": "The End of the Road",
+     "steps": [
+      "The final mission; the ending comes down to your choices and meters"
+     ],
+     "missable": "Save first. After the credits the game returns you to before the finale.",
+     "trophy": "You Gotta Know When to Get Off"
+    }
+   ]
+  }
+ ]
+}

@@ -686,6 +686,22 @@
         if (c.id === "story") TOTAL_MISSIONS += $$("table.missions tbody tr", host).length;
       });
     });
+    // Story companions (detailed missions) and map pins
+    var addDoc = function (c, sid, secTitle, text, lvl, secretFlag) {
+      var tk = tokens(text + " " + secTitle + " " + c.title), tf = {};
+      tk.forEach(function (t) { tf[t] = (tf[t] || 0) + 1; });
+      INDEX.push({ c: c, s: null, sid: sid, secTitle: secTitle, text: text, lvl: lvl, secret: !!secretFlag, tf: tf, len: tk.length, titleTok: tokens(secTitle + " " + c.title) });
+    };
+    [1, 2, 3, 4, 5].forEach(function (n) {
+      var pc = { id: "story-" + n, num: "S" + n, title: "Story Ch " + n + " companion", img: COMP_IMG[n] };
+      (compData(n).missions || []).forEach(function (m) {
+        addDoc(pc, "comp-" + n + "-" + (m.type === "main" ? "missions" : "side"), m.name, [m.name, (m.steps || []).join(". "), (m.tips || []).join(" "), (m.choices || []).join(" "), m.rewards || "", m.missable || ""].join(" · "), n, false);
+      });
+    });
+    var mapC = { id: "map", num: "MAP", title: "Leonida map", img: "world" };
+    (W.pois || []).forEach(function (p) {
+      addDoc(mapC, "poi:" + p.id, (CAT[p.cat] || {}).label || "Map", p.name + " · " + (p.area || "") + " · " + (p.loot || "") + " · " + (p.details || ""), Math.max(p.chapter || 0, p.spoiler || 0), p.secret);
+    });
     var total = 0;
     INDEX.forEach(function (d) { total += d.len; Object.keys(d.tf).forEach(function (t) { DF[t] = (DF[t] || 0) + 1; }); });
     AVGLEN = total / Math.max(1, INDEX.length);
@@ -767,7 +783,7 @@
     if (groups.length) {
       html += '<div class="hits-head"><h2>From the guide, by chapter</h2><span>' + hits.length + " passages · " + groups.length + " chapters</span></div>";
       groups.forEach(function (g, gi) {
-        html += '<section class="hg" style="animation-delay:' + (gi * 60) + 'ms"><a class="side" href="#' + g.c.id + '">' + thumb(g.c.id) + "<small>CHAPTER " + pad2(g.c.num) + "</small><b>" + esc(g.c.title) + "</b></a><div>";
+        html += '<section class="hg" style="animation-delay:' + (gi * 60) + 'ms"><a class="side" href="#' + g.c.id + '">' + thumb(g.c.img || g.c.id) + "<small>" + (typeof g.c.num === "number" ? "CHAPTER " + pad2(g.c.num) : esc(g.c.title).toUpperCase()) + "</small><b>" + esc(g.c.title) + "</b></a><div>";
         g.hits.forEach(function (h) {
           var d = h.d;
           if (hitVisible(d)) html += '<a class="hit" href="#' + d.c.id + '" data-sec="' + d.sid + '"><div class="where">' + esc(d.secTitle) + '</div><div class="snip">' + highlight(d.text, q) + "</div></a>";
@@ -779,7 +795,9 @@
       html += '<div class="empty">Nothing in the guide matches that yet. Try different words, like "money", "fastest car" or "ending".</div>';
     }
     out.innerHTML = html;
-    $$("[data-sec]", out).forEach(function (a) { a.addEventListener("click", function () { pendingSection = a.dataset.sec; if (location.hash === a.getAttribute("href")) route(false); }); });
+    $$("[data-sec]", out).forEach(function (a) { a.addEventListener("click", function (e) {
+      if (a.dataset.sec.indexOf("poi:") === 0) { e.preventDefault(); showOnMap(a.dataset.sec.slice(4)); return; }
+      pendingSection = a.dataset.sec; if (location.hash === a.getAttribute("href")) route(false); }); });
     renderHistory();
     if (claudeSample) askClaude(q, hits);
   }
@@ -792,7 +810,7 @@
     var passages = allowed.map(function (h) {
       var d = h.d; return "[" + (d.secret ? "SECRET · " : "") + "Ch " + d.c.num + " " + d.c.title + " › " + d.secTitle + "] " + d.text;
     }).join("\n");
-    var titles = CH.map(function (c) { return c.num + ". " + c.title; }).join("; ");
+    var titles = CH.map(function (c) { return c.num + ". " + c.title; }).concat(["Story Ch 1 companion", "Story Ch 2 companion", "Story Ch 3 companion", "Story Ch 4 companion", "Story Ch 5 companion", "Leonida map"]).join("; ");
     var prompt = "You are the Guidemaster, the assistant inside an unofficial GTA VI fan guide website. The player uses " + (state.console === "xbox" ? "an Xbox Series X|S: always write Xbox button names (A, B, X, Y, LB, RB, LT, RT, LS, RS, View, Menu) instead of PlayStation ones" : "a PS5: use PlayStation button names (✕, ○, □, △, L1, R1, L2, R2, L3, R3, Touchpad, Options)") + ".\n" +
       "Answer the player's question using ONLY the guide passages below. Do not use outside knowledge about GTA VI.\n\n" +
       "SPOILER RULES: The player is on " + (state.progress >= 6 ? "the end of the story (finished it)" : "story Chapter " + state.progress + " of 5") + ". The passages are already filtered to what they may see. Never speculate about later story events, characters, missions or endings.\n" +
