@@ -1,4 +1,11 @@
-"""Download exported Canva slides and produce web-ready images: assets/img/<name>.webp (1600w) and <name>-sm.webp (720w)."""
+"""Turn artwork into the web-ready images the site uses.
+
+Usage (from the repo root):  python3 tools_img.py pairs.json
+  pairs.json = [["vehicles", "https://.../export.jpg"], ["hero", ""], ...]
+Each image is downloaded to assets/raw/<name>.jpg (skipped if already there; assets/raw is git-ignored)
+and written as assets/img/<name>.webp (1600w) and assets/img/<name>-sm.webp (720w).
+<name> must match a chapter id in src/data/*.js, or one of: hero, login, ask.
+"""
 import sys, json, urllib.request, pathlib
 from PIL import Image
 raw = pathlib.Path("assets/raw"); out = pathlib.Path("assets/img"); raw.mkdir(parents=True, exist_ok=True); out.mkdir(parents=True, exist_ok=True)

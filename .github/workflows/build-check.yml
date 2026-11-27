@@ -1,0 +1,19 @@
+name: Build check
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild site from src/
+        run: python3 build.py
+      - name: Check content scripts parse
+        run: node -e "global.window={}; const fs=require('fs'); for (const f of fs.readdirSync('src/data').sort()) eval(fs.readFileSync('src/data/'+f,'utf8')); new Function(fs.readFileSync('src/app.js','utf8')); console.log(window.GUIDE.chapters.length+' chapters OK')"
+      - name: Built files are up to date
+        run: git diff --exit-code -- index.html dist/guidemaster.html || (echo "::error::Run python3 build.py and commit index.html and dist/" && exit 1)
