@@ -69,7 +69,7 @@
           '<button type="button" class="map-handle" id="map-handle" aria-expanded="false"><span></span>Filters &amp; list</button>' +
           '<div class="map-panel-in">' +
             '<span class="eyebrow" style="color:var(--sun-2)">Interactive map</span><h1>Leonida</h1>' +
-            '<p class="map-note">Original stylised map. Pins are placed by area, not to the exact metre. Your Spoiler Shield hides anything past ' + esc(LEVELS[state.progress - 1].label) + ".</p>" +
+            '<p class="map-note">Satellite-style map of Leonida. Pins are placed by area from community guides, not traced from Rockstar’s map. Your Spoiler Shield hides anything past ' + esc(LEVELS[state.progress - 1].label) + ".</p>" +
             '<label class="sr" for="map-q">Search the map</label><input id="map-q" class="map-q" placeholder="Search places, loot, cars…" autocomplete="off">' +
             '<div class="map-toggles"><label><span class="tick"><input type="checkbox" id="mt-found"><span class="tick-box">' + TICK_SVG + '</span></span>Hide found</label><label><span class="tick"><input type="checkbox" id="mt-locked"><span class="tick-box">' + TICK_SVG + "</span></span>Show locked pins</label></div>" +
             '<div class="map-regions" id="map-regions"></div>' +
@@ -95,19 +95,26 @@
     refreshMap();
     if (pendingFocus) { var id = pendingFocus; pendingFocus = null; setTimeout(function () { focusPoi(id); }, 350); }
   }
-  function toLL(x, y) { return L.latLng(1200 - y, x); }
+  var FH = W.frameH || 1414;
+  function toLL(x, y) { return L.latLng(FH - y, x); }
   var cluster = null;
   function initLeaflet() {
     if (leafletMap) { leafletMap.remove(); leafletMap = null; }
-    var map = leafletMap = L.map("map-canvas", { crs: L.CRS.Simple, minZoom: -1.2, maxZoom: 3, zoomSnap: 0.25, zoomDelta: 0.5, attributionControl: false, zoomControl: false, maxBoundsViscosity: 0.8 });
+    var crs = L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(0.25, 0, -0.25, 0) });
+    var map = leafletMap = L.map("map-canvas", { crs: crs, minZoom: 0, maxZoom: 5, zoomSnap: 1, zoomDelta: 1, wheelPxPerZoomLevel: 90, attributionControl: false, zoomControl: false, maxBoundsViscosity: 0.8 });
     L.control.zoom({ position: "bottomright" }).addTo(map);
-    var bounds = L.latLngBounds([[0, 0], [1200, 1000]]);
-    var tmp = document.createElement("div"); tmp.innerHTML = window.LEONIDA_SVG || "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1200'></svg>";
-    var svgEl = tmp.firstChild; svgEl.setAttribute("class", "basemap");
-    L.svgOverlay(svgEl, bounds, { interactive: false }).addTo(map);
+    var bounds = L.latLngBounds([[0, 0], [FH, 1000]]);
+    var lo = L.imageOverlay(imgSrc("leonida-map", true), bounds, { interactive: false, className: "basemap" }).addTo(map);
+    var hi = L.imageOverlay(imgSrc("leonida-map"), bounds, { interactive: false, className: "basemap basemap-hi", opacity: 0 }).addTo(map);
+    hi.on("load", function () { hi.setOpacity(1); setTimeout(function () { map.removeLayer(lo); }, 600); });
+    (W.labels || []).forEach(function (lb) {
+      L.marker(toLL(lb.x, lb.y), { interactive: false, keyboard: false, icon: L.divIcon({ className: "", html: '<span class="mlabel ml-' + lb.k + '">' + esc(lb.t) + "</span>", iconSize: [0, 0] }) }).addTo(map);
+    });
+    var zoomCls = function () { var z = map.getZoom(), el = map.getContainer(); el.classList.toggle("z-far", z < 2); el.classList.toggle("z-near", z >= 3); };
+    map.on("zoomend", zoomCls);
     map.setMaxBounds(bounds.pad(0.15));
-    map.fitBounds(bounds, { padding: [20, 20] });
-    cluster = L.markerClusterGroup ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 38, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 1.5,
+    map.fitBounds(bounds, { padding: [20, 20] }); zoomCls();
+    cluster = L.markerClusterGroup ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 38, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 4,
       iconCreateFunction: function (cl) { return L.divIcon({ html: '<div class="clus"><span>' + cl.getChildCount() + "</span></div>", className: "", iconSize: [40, 40] }); } }) : L.layerGroup();
     cluster.addTo(map);
     map.on("popupopen", function (e) {
@@ -161,13 +168,13 @@
     var qi = $("#map-q"); if (qi) qi.value = "";
     refreshMap();
     var m = markerById[id]; if (!m) return;
-    leafletMap.flyTo(toLL(p.x, p.y), 2, { duration: reduceMotion ? 0 : 0.8 });
+    leafletMap.flyTo(toLL(p.x, p.y), 4, { duration: reduceMotion ? 0 : 0.8 });
     setTimeout(function () { if (cluster.zoomToShowLayer) cluster.zoomToShowLayer(m, function () { m.openPopup(); }); else m.openPopup(); }, reduceMotion ? 0 : 850);
   }
   function flyRegion(r) {
     if (!leafletMap) return;
     var box = (W.regions || []).filter(function (x) { return x.id === r; })[0];
-    if (!box) { leafletMap.flyToBounds(L.latLngBounds([[0, 0], [1200, 1000]]), { duration: reduceMotion ? 0 : 0.8 }); return; }
+    if (!box) { leafletMap.flyToBounds(L.latLngBounds([[0, 0], [FH, 1000]]), { duration: reduceMotion ? 0 : 0.8 }); return; }
     leafletMap.flyToBounds(L.latLngBounds(toLL(box.x1, box.y2), toLL(box.x2, box.y1)), { duration: reduceMotion ? 0 : 0.8, padding: [30, 30] });
   }
   function showOnMap(id) { pendingFocus = id; go("map"); }

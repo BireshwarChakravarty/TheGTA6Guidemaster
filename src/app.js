@@ -40,7 +40,7 @@
   function thumb(name, alt) { return '<img src="' + imgSrc(name, true) + '" alt="' + esc(alt || "") + '" loading="lazy" decoding="async">'; }
   var TICK_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>';
   /* ------------------------------------------------------------------ State & storage */
-  var DEFAULTS = { v: 1, progress: 1, autoSecrets: false, checks: {}, read: {}, asked: [] };
+  var DEFAULTS = { v: 1, progress: 1, autoSecrets: false, console: "", checks: {}, read: {}, asked: [] };
   var state = clone(DEFAULTS);
   var session = { mode: "guest", name: "Guest", id: null, avatar: null };
   var store = null;
@@ -50,6 +50,7 @@
     if (s && typeof s === "object") {
       var p = Number(s.progress); if (p >= 1 && p <= 6) o.progress = Math.round(p);
       o.autoSecrets = !!s.autoSecrets;
+      if (s.console === "ps5" || s.console === "xbox") o.console = s.console;
       if (s.checks && typeof s.checks === "object") Object.keys(s.checks).forEach(function (k) { if (s.checks[k] === true) o.checks[String(k).slice(0, 120)] = true; });
       if (s.read && typeof s.read === "object") Object.keys(s.read).forEach(function (k) { if (byId[k]) o.read[k] = true; });
       if (Array.isArray(s.asked)) o.asked = s.asked.filter(function (a) { return a && typeof a.q === "string"; }).slice(0, 20).map(function (a) { return { q: a.q.slice(0, 300), t: Number(a.t) || 0 }; });
@@ -139,12 +140,19 @@
         '<div class="gate-card"><div class="wordmark">Guide<b>master</b></div>' +
           '<h1>Your all-in-one GTA VI field guide.</h1>' +
           '<p class="lede">Settings, every mission, secrets, cheats and trophies, with a spoiler shield that keeps the story yours.</p>' +
+          '<div class="consoles" role="radiogroup" aria-label="Which console do you play on?"><span class="eyebrow">I play on</span>' +
+            '<button type="button" role="radio" data-c="ps5"><span class="cg">' + CONSOLE_ICON.ps5 + '</span><b>PlayStation 5</b><small>✕ ○ □ △ · L1 R1</small></button>' +
+            '<button type="button" role="radio" data-c="xbox"><span class="cg">' + CONSOLE_ICON.xbox + '</span><b>Xbox Series X|S</b><small>A B X Y · LB RB</small></button></div>' +
           '<div id="gate-body"><p class="msg">Checking for your account…</p></div>' +
           '<p class="fine">Unofficial fan guide. Not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.</p>' +
         "</div>" +
       "</div>" +
       '<div class="loadbar"><span class="pct" id="gate-pct">00%</span><p class="tip" id="gate-tip"></p><div class="track"><i></i></div></div>';
     document.body.appendChild(gate);
+    pickedConsole = lsGet("gm:console") === "xbox" ? "xbox" : "ps5";
+    var syncPick = function () { $$(".consoles button", gate).forEach(function (b) { b.setAttribute("aria-checked", b.dataset.c === pickedConsole); }); };
+    $$(".consoles button", gate).forEach(function (b) { b.onclick = function () { pickedConsole = b.dataset.c; lsSet("gm:console", pickedConsole); syncPick(); }; });
+    syncPick();
     var ti = Math.floor(Math.random() * TIPS.length), tipEl = $("#gate-tip", gate);
     function nextTip() { tipEl.innerHTML = "<b>TIP</b>" + esc(TIPS[ti++ % TIPS.length]); tipEl.style.animation = "none"; void tipEl.offsetWidth; tipEl.style.animation = ""; }
     nextTip();
@@ -256,6 +264,8 @@
   }
   function leaveGate(gate) {
     gate._cleanup && gate._cleanup();
+    state.console = pickedConsole; persist();
+    setConsole(state.console);
     buildApp();
     requestAnimationFrame(function () { gate.classList.add("leaving"); });
     setTimeout(function () { gate.remove(); }, 900);
@@ -283,6 +293,13 @@
     document.body.appendChild(bar);
     var main = document.createElement("main"); main.id = "main"; main.tabIndex = -1;
     document.body.appendChild(main);
+    var extras = document.createElement("div");
+    extras.innerHTML = '<div class="scrollbar" id="scrollbar" aria-hidden="true"><i></i></div><div class="routebar" id="routebar" aria-hidden="true"></div>' +
+      '<button type="button" class="fab" id="fab" aria-label="Back to top"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="19" class="fab-bg"/><circle cx="22" cy="22" r="19" class="fab-fg" id="fab-ring"/></svg><span>↑</span></button>' +
+      '<nav class="tabbar" aria-label="Quick navigation"><a href="#home" data-r="home">' + TAB_ICON.home + '<span>Home</span></a><a href="#map" data-r="map">' + TAB_ICON.map + '<span>Map</span></a><a href="#story" data-r="story">' + TAB_ICON.story + '<span>Story</span></a><a href="#ask" data-r="ask">' + TAB_ICON.ask + '<span>Ask</span></a><button type="button" id="tab-more">' + TAB_ICON.grid + "<span>Guide</span></button></nav>";
+    Array.prototype.slice.call(extras.children).forEach(function (el) { document.body.appendChild(el); });
+    $("#fab").onclick = function () { window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" }); };
+    $("#tab-more").onclick = toggleMega;
 
     var av = $("#av-btn");
     if (session.avatar) { var img = document.createElement("img"); img.alt = ""; img.src = session.avatar; av.appendChild(img); }
@@ -296,18 +313,28 @@
       refreshMasks(document);
       toast("Spoiler Shield: " + LEVELS[state.progress - 1].label + ". Anything later stays masked.");
     };
-    $("#cmdk").onclick = function () { go("ask"); };
+    $("#cmdk").onclick = function () { openPalette(); };
     $("#guide-btn").onclick = toggleMega;
     $("#grid-btn").onclick = toggleMega;
     document.addEventListener("keydown", function (e) {
       var t = e.target, typing = t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT");
-      if ((e.key === "/" && !typing) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
-        e.preventDefault();
-        if ((location.hash || "") === "#ask") { var i = $("#ask-q"); if (i) i.focus(); } else go("ask");
+      if ((e.key === "/" && !typing) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) { e.preventDefault(); openPalette(); }
+      if (!typing && !e.metaKey && !e.ctrlKey && !e.altKey && !$("#palette")) {
+        if (e.key === "]" || e.key === "[") { var nb = $(e.key === "]" ? ".pn a.next" : ".pn a:not(.next)"); if (nb) { e.preventDefault(); nb.click(); } }
+        if (e.key === "m") go("map");
+        if (e.key === "h") go("home");
+        if (e.key === "?") openPalette("?");
       }
-      if (e.key === "Escape") { closeMega(); closeUserMenu(); }
+      if (e.key === "Escape") { closeMega(); closeUserMenu(); closePalette(); }
     });
-    var onScroll = function () { bar.classList.toggle("solid", window.scrollY > 40 || !!$("#mega")); };
+    var ringLen = 2 * Math.PI * 19;
+    var onScroll = function () {
+      bar.classList.toggle("solid", window.scrollY > 40 || !!$("#mega"));
+      var max = document.documentElement.scrollHeight - window.innerHeight, f = max > 0 ? Math.min(1, window.scrollY / max) : 0;
+      $("#scrollbar i").style.transform = "scaleX(" + f.toFixed(4) + ")";
+      $("#fab").classList.toggle("show", window.scrollY > 700);
+      $("#fab-ring").style.strokeDasharray = ringLen.toFixed(1); $("#fab-ring").style.strokeDashoffset = (ringLen * (1 - f)).toFixed(1);
+    };
     window.addEventListener("scroll", onScroll, { passive: true }); onScroll();
     window.addEventListener("hashchange", function () { closeMega(); route(true); });
     bindPointerFx();
@@ -342,6 +369,7 @@
     var m = document.createElement("div"); m.className = "menu-pop"; m.id = "user-menu";
     var where = session.mode === "account" ? "Signed in with Claude. Progress syncs to your account." : session.mode === "local" ? "Local profile. Progress is saved in this browser." : "Guest. Progress is saved in this browser.";
     m.innerHTML = '<div class="who"></div><div class="where">' + esc(where) + "</div>" +
+      '<div class="row"><span>Console</span><span class="seg mini' + (state.console === "xbox" ? " right" : "") + '"><span class="knob" aria-hidden="true"></span><button type="button" data-c="ps5" aria-selected="' + (state.console !== "xbox") + '">PS5</button><button type="button" data-c="xbox" aria-selected="' + (state.console === "xbox") + '">Xbox</button></span></div>' +
       '<label class="row" for="opt-secrets">Auto-reveal secrets &amp; Easter eggs <span class="tick"><input type="checkbox" id="opt-secrets"' + (state.autoSecrets ? " checked" : "") + '><span class="tick-box">' + TICK_SVG + "</span></span></label>" +
       '<div class="row"><span>Trophies tracked</span><b class="eyebrow" style="color:var(--text)">' + countChecks("trophy:") + " / 54</b></div>" +
       '<button class="btn btn-sm" id="opt-reset">Reset my progress</button>' +
@@ -349,6 +377,7 @@
     $(".who", m).textContent = session.name;
     $(".topbar").appendChild(m);
     $("#av-btn").setAttribute("aria-expanded", "true");
+    $$(".seg.mini button", m).forEach(function (b) { b.onclick = function () { state.console = b.dataset.c; lsSet("gm:console", state.console); persist(); setConsole(state.console); closeUserMenu(); route(false); toast((state.console === "xbox" ? "Xbox" : "PS5") + " buttons on. Every prompt in the guide now matches your controller."); }; });
     $("#opt-secrets", m).onchange = function () { state.autoSecrets = this.checked; persist(); refreshMasks(document); };
     var armed = false;
     $("#opt-reset", m).onclick = function () {
@@ -395,6 +424,8 @@
       else if (r === "map") renderMap(main);
       else if (comp) renderCompanion(main, Number(comp[1]));
       else renderChapter(main, byId[r]);
+      var rb = $("#routebar"); if (rb) { rb.classList.toggle("go", false); void rb.offsetWidth; rb.classList.toggle("go", true); }
+      $$(".tabbar [data-r]").forEach(function (a) { if (a.dataset.r === r || (comp && a.dataset.r === "story")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
       $$(".nav [data-r]").forEach(function (a) { if (a.dataset.r === r || (comp && a.dataset.r === "story")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
       main.firstElementChild && main.firstElementChild.classList.add("view-in");
       if (pendingSection) {
@@ -429,7 +460,7 @@
     var circ = 2 * Math.PI * 58;
     main.innerHTML =
       '<section class="hero grain"><div class="bg" aria-hidden="true">' + picture("hero", "", true) + "</div>" +
-        '<div class="hero-inner"><span class="pill-eyebrow eyebrow"><i></i>PS5 · Patch 01.002.002 · Updated ' + esc(G.updated) + "</span>" +
+        '<div class="hero-inner"><span class="pill-eyebrow eyebrow"><i></i>' + (state.console === "xbox" ? "Xbox Series X|S · Update 1.0.2.2" : "PS5 · Patch 01.002.002") + ' · Updated ' + esc(G.updated) + "</span>" +
         '<h1 class="display"><span class="ln"><span>' + (first ? "Welcome back," : "Welcome to") + '</span></span><span class="ln"><span class="grad-text">' + (first ? esc(first) + "." : "Leonida.") + "</span></span></h1>" +
         '<p class="tag"><span class="serif">Everything, in one place.</span> Best PS5 settings, the story chapter by chapter, money, secrets, cheats and all 55 trophies. Spoilers stay masked until you choose to look.</p>' +
         '<div class="ctas"><a class="btn btn-primary" href="#' + resume.id + '">' + (state.read[resume.id] ? "Resume: " + esc(resume.title) : "Start the guide") + ' <span class="arr">→</span></a><a class="btn" href="#ask">Ask the Guide</a></div></div>' +
@@ -483,7 +514,7 @@
     var html = '<section class="ch-hero grain"><div class="bg" aria-hidden="true">' + picture(c.id, "", true) + "</div>" +
       '<div class="wrap"><div class="crumbs"><a href="#home">Home</a><span>/</span><a href="#" id="crumb-guide">Guide</a><span>/</span><span>' + pad2(c.num) + "</span></div>" +
       '<span class="eyebrow" style="color:var(--sun-2)">Chapter ' + pad2(c.num) + " · " + esc(c.kicker) + "</span>" +
-      '<h1 class="ch-title">' + titleLines(c.title) + '</h1><p class="ch-intro">' + c.intro + "</p>" +
+      '<h1 class="ch-title">' + titleLines(chTitle(c)) + '</h1><p class="ch-intro">' + c.intro + "</p>" +
       '<div class="chips"><span class="chip"><i></i>' + c.sections.length + " sections</span>" + (spoilerSecs ? '<span class="chip"><i style="background:var(--sun-4)"></i>' + spoilerSecs + " spoiler-gated</span>" : "") + '<span class="chip"><i style="background:var(--sun-2)"></i>Shield: ' + esc(LEVELS[state.progress - 1].label) + "</span></div></div></section>" +
       '<div class="wrap"><div class="ch-body"><aside class="spy" aria-label="In this chapter"><span class="eyebrow">In this chapter</span><nav><span class="ind" aria-hidden="true"></span>' +
         c.sections.map(function (s) { return '<a href="#' + c.id + '" data-sec="' + sectionId(c, s) + '">' + plain(s.title) + "</a>"; }).join("") + "</nav></aside>" +
@@ -762,7 +793,7 @@
       var d = h.d; return "[" + (d.secret ? "SECRET · " : "") + "Ch " + d.c.num + " " + d.c.title + " › " + d.secTitle + "] " + d.text;
     }).join("\n");
     var titles = CH.map(function (c) { return c.num + ". " + c.title; }).join("; ");
-    var prompt = "You are the Guidemaster, the assistant inside an unofficial GTA VI (PS5) fan guide website.\n" +
+    var prompt = "You are the Guidemaster, the assistant inside an unofficial GTA VI fan guide website. The player uses " + (state.console === "xbox" ? "an Xbox Series X|S: always write Xbox button names (A, B, X, Y, LB, RB, LT, RT, LS, RS, View, Menu) instead of PlayStation ones" : "a PS5: use PlayStation button names (✕, ○, □, △, L1, R1, L2, R2, L3, R3, Touchpad, Options)") + ".\n" +
       "Answer the player's question using ONLY the guide passages below. Do not use outside knowledge about GTA VI.\n\n" +
       "SPOILER RULES: The player is on " + (state.progress >= 6 ? "the end of the story (finished it)" : "story Chapter " + state.progress + " of 5") + ". The passages are already filtered to what they may see. Never speculate about later story events, characters, missions or endings.\n" +
       "Any detail that comes from a passage tagged SECRET must be wrapped in double pipes like ||this|| so the site can hide it behind a reveal button. Keep the location/name outside the pipes and the how-to/reward inside.\n\n" +

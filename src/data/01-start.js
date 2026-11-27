@@ -42,7 +42,7 @@ chapter({
         ["Internal resolution", "About 1440p", "About 1440p"],
         ["Upscaling", "Rockstar TAA to 4K output", "PSSR, close to native 4K"],
         ["Ray tracing", "Reflections and global illumination", "Adds ray-traced shadows"]
-      ]) + "<p>Pro enhancements switch on automatically, with no menu toggle. Figures are from Digital Foundry analysis as cited by Gamehood, OutputLag and Red Bull.</p>"
+      ]) + xbOnly('<p class="note note-conflict"><b>Xbox</b> Series X and S also target 30 fps with no graphics modes. Series X is broadly comparable to the base PS5; Series S runs at a noticeably lower resolution with more frame-time dips (launch reviews).</p>') + "<p>Pro enhancements switch on automatically, with no menu toggle. Figures are from Digital Foundry analysis as cited by Gamehood, OutputLag and Red Bull.</p>"
     },
     { id: "reception", title: "Reviews and launch numbers", body:
       ul([
@@ -57,7 +57,7 @@ chapter({
       table(["Version", "Date", "What changed"], [
         ["1.002.001 (PS5)", "16 Nov 2026", "Pre-launch day-one update"],
         ["01.002.002 (PS5 and Pro, about 604 MB)", "23 Nov 2026 (staged rollout)", "Fixed several crashes; weather getting stuck; autosave failing; story and unlock phone calls not triggering; being unable to lose a Wanted Level; the gym deadlift bar; partners not handing over bags, so fences buy again"]
-      ]) + "<p>To force the update on PS5, highlight GTA VI on the home screen, press " + btn("Options") + ", then choose <i>Check for Update</i>.</p>" +
+      ]) + psOnly("<p>To force the update on PS5, highlight GTA VI on the home screen, press " + btn("Options") + ", then choose <i>Check for Update</i>.</p>") + xbOnly("<p>On Xbox (update 1.0.2.2, about 1.6 GB): open <i>My games &amp; apps</i>, highlight GTA VI, press " + btn("Options") + ", then <i>Manage game and add-ons › Updates</i>.</p>") +
       warn("Some story softlocks are still open after 01.002.002, in Chapters 3 and 4. Details (with spoiler masks) and workarounds are in <a href=\"#buzz\">Social Buzz &amp; Fixes</a>.")
     }
   ]

@@ -32,3 +32,8 @@ function sp(ch, html) { return '<span class="spoil" data-ch="' + ch + '">' + htm
 function spb(ch, html, label) { return '<div class="spoil spoil-block" data-ch="' + ch + '"' + (label ? ' data-label="' + label + '"' : "") + ">" + html + "</div>"; }
 function secret(html, label) { return '<div class="spoil spoil-block" data-kind="secret"' + (label ? ' data-label="' + label + '"' : "") + ">" + html + "</div>"; }
 function ssec(html) { return '<span class="spoil" data-kind="secret">' + html + "</span>"; }
+/* Console-specific content: shown only for the console picked at login */
+function psOnly(html) { return '<div class="only-ps">' + html + "</div>"; }
+function xbOnly(html) { return '<div class="only-xb">' + html + "</div>"; }
+function psIn(html) { return '<span class="only-ps">' + html + "</span>"; }
+function xbIn(html) { return '<span class="only-xb">' + html + "</span>"; }

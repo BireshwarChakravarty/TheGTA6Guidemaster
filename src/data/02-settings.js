@@ -1,5 +1,5 @@
 chapter({
-  id: "best-settings", num: 2, title: "Best PS5 Settings", short: "Settings",
+  id: "best-settings", num: 2, title: "Best PS5 Settings", titleXbox: "Best Xbox Settings", short: "Settings",
   kicker: "Change these before your first mission",
   intro: "GTA VI has no graphics menu, so the real gains come from your PS5 and TV setup, the camera, and aim. The menu tabs are Control Scheme, Controller, Gameplay, Display, UI, Camera, Audio and Account. Values are starting points; guides disagree on a few, and those spots are flagged.",
   sections: [
@@ -19,14 +19,20 @@ chapter({
         "<b>Audio</b>: keep Dialogue high and drop Music/SFX to 7–8. Turn Tinnitus Reduction <b>On</b>."
       ])
     },
-    { id: "system-tv", title: "PS5 system and TV setup", body:
-      ul([
+    { id: "system-tv", title: "Console and TV setup", body:
+      xbOnly("<h4>Xbox Series X|S</h4>" + ul([
+        "<b>Settings › General › TV &amp; display options</b>: Resolution 4K UHD (Series X) and Refresh rate 120 Hz if your TV supports it. GTA VI still runs at 30 fps.",
+        "<b>Video modes</b>: tick <i>Allow auto-low-latency mode</i>, <i>Allow variable refresh rate</i>, <i>Allow 4K</i> and <i>Allow HDR10</i>. Leave Dolby Vision for gaming off unless your TV is calibrated for it.",
+        "Run <b>Calibrate HDR for games</b> (the Xbox HDR Game Calibration app) before the in-game HDR sliders.",
+        "<b>Series S</b> renders at a lower resolution with more frame-time dips than Series X and PS5 (launch reviews). Lowering motion blur matters even more there.",
+        "<b>TV Game Mode</b> on and motion smoothing off for combat. The same TV advice as PS5 applies."
+      ])) + psOnly("<h4>PS5 and PS5 Pro</h4>" + ul([
         "<b>HDR</b>: On. Run <i>PS5 Settings › Screen and Video › Adjust HDR</i> first, then the in-game calibration (Max Brightness, Black Levels, Paper White).",
         "<b>Resolution</b>: Automatic. <b>120 Hz output</b>: Automatic. Harmless, but the game is still 30 fps.",
         "<b>VRR</b>: On. PS5 VRR only works above 48 fps, so it does nothing at 30 fps, but it does no harm.",
         "<b>TV Game Mode</b>: On. Use it for shootouts and driving to keep input lag low.",
         "<b>Motion smoothing</b> (TruMotion, Auto Motion Plus, Motionflow): Off for action. OutputLag notes that turning ALLM off and enabling smoothing makes 30 fps look smoother for sightseeing, at the cost of noticeable lag."
-      ]) + conflict("OutputLag suggests disabling ALLM so you can use motion smoothing. Red Bull and Gamehood both say keep Game Mode on and smoothing off. For combat-heavy play, Game Mode wins.")
+      ])) + conflict("OutputLag suggests disabling ALLM so you can use motion smoothing. Red Bull and Gamehood both say keep Game Mode on and smoothing off. For combat-heavy play, Game Mode wins.")
     },
     { id: "display", title: "Display tab", body:
       table(["Setting", "Default", "Recommended"], [
@@ -62,10 +68,15 @@ chapter({
         ["Touchpad", "Map", "Map"],
         ["Accessible Combat / Reduced Vehicle Damage", "Off", "Leave off for your first run. Both change the balance a lot."]
       ]) + conflict("OutputLag puts sensitivity at 9–10; Red Bull keeps look at 7 and drops aim to 5–6. Start in the middle and adjust after the first shootout.") +
-      "<h4>DualSense</h4>" + ul([
+      xbOnly("<h4>Xbox Wireless Controller</h4>" + ul([
+        "There are no adaptive triggers or DualSense haptics on Xbox. The Controller tab offers vibration strength instead; impulse-trigger rumble follows it.",
+        "The touchpad map shortcut maps to " + btn("Touchpad") + ". Phone, radio and partner commands stay on the D-pad.",
+        "Elite / Elite Series 2 owners: map paddles to " + btn("✕") + " (sprint) and " + btn("○") + " (duck/hide) so you never leave the right stick.",
+        "Controller speaker and cop-scanner options are PS5-only."
+      ])) + psOnly("<h4>DualSense</h4>" + ul([
         "Controller tab: vibration/haptic strength, adaptive trigger resistance and vibration. No guide recommends values; leave triggers at default for weapon feel and lower them for long sessions.",
         "<b>Controller Speaker</b> is on by default. Turn on <b>Controller Cop Scanner</b> to hear police radio chatter from the pad, which is a nice immersion touch."
-      ])
+      ]))
     },
     { id: "gameplay-ui-audio", title: "Gameplay, UI, Audio and Accessibility", body:
       "<h4>Gameplay</h4>" + ul([

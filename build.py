@@ -16,11 +16,9 @@ def read(p):
     return (SRC / p).read_text(encoding="utf-8")
 
 data = "\n".join(p.read_text(encoding="utf-8") for p in sorted((SRC / "data").glob("*.js")))
-app = read("app.js").replace("  /*@@MODULES@@*/\n", read("app-map.js") + read("app-companion.js"))
-basemap = (SRC / "map" / "basemap.js").read_text(encoding="utf-8")
+app = read("app.js").replace("  /*@@MODULES@@*/\n", read("app-nav.js") + read("app-map.js") + read("app-companion.js"))
 vendor_css = (ROOT / "vendor" / "leaflet.css").read_text(encoding="utf-8") + "\n" + (ROOT / "vendor" / "MarkerCluster.css").read_text(encoding="utf-8")
 css = read("styles.css")
-data = data + "\n" + basemap
 for name, chunk in (("data", data), ("app", app)):
     if re.search(r"</script", chunk, re.I):
         raise SystemExit(f"{name} contains </script> which would break inlining")
