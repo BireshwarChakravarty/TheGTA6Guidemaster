@@ -1,0 +1,174 @@
+  /* ================================================================== Interactive Leonida map */
+  var W = G.world || { pois: [], places: {}, regions: [] };
+  var CATS = [
+    { id: "robbery", label: "Robberies & heists", color: "#ff5470", glyph: "$" },
+    { id: "gang-op", label: "Gang hideouts", color: "#ff6f7d", glyph: "☠" },
+    { id: "stash", label: "Loot & stashes", color: "#f4c65a", glyph: "◆" },
+    { id: "weapon", label: "Legendary weapons", color: "#c9cfd8", glyph: "✛" },
+    { id: "vehicle", label: "Cars & vehicles", color: "#2fd3c7", glyph: "⚑" },
+    { id: "secret", label: "Secrets & Easter eggs", color: "#9b5cf6", glyph: "?" },
+    { id: "collectible", label: "Collectibles", color: "#f2459a", glyph: "★" },
+    { id: "activity", label: "Activities & fun", color: "#5be49b", glyph: "●" },
+    { id: "stranger", label: "Strangers & side missions", color: "#ffb36b", glyph: "!" },
+    { id: "mission-start", label: "Story missions", color: "#ffe3a3", glyph: "M" },
+    { id: "landmark", label: "Landmarks & explore", color: "#b8d8f2", glyph: "▲" },
+    { id: "shop", label: "Shops & services", color: "#8a7fa8", glyph: "■" }
+  ];
+  var CAT = {}; CATS.forEach(function (c) { CAT[c.id] = c; });
+  var REGION_NAMES = { "vice-city": "Vice City", keys: "Leonida Keys", grassrivers: "Grassrivers", "port-gellhorn": "Port Gellhorn", ambrosia: "Ambrosia", kalaga: "Mount Kalaga", leonard: "Leonard County" };
+  var mapState = { on: {}, hideFound: false, showLocked: false, q: "", region: "" };
+  CATS.forEach(function (c) { mapState.on[c.id] = c.id !== "mission-start" && c.id !== "shop"; });
+  var pendingFocus = null, leafletMap = null, markerById = {};
+
+  function poiLocked(p) { return (p.spoiler || 0) > state.progress || (p.chapter || 0) > state.progress; }
+  function poiKey(p) { return "poi:" + p.id; }
+  function poiFound(p) { return !!state.checks[poiKey(p)]; }
+  function poiPasses(p) {
+    if (!mapState.on[p.cat]) return false;
+    if (mapState.hideFound && poiFound(p)) return false;
+    if (!mapState.showLocked && poiLocked(p)) return false;
+    if (mapState.region && p.region !== mapState.region) return false;
+    if (mapState.q) {
+      var hay = (p.name + " " + (p.area || "") + " " + (p.loot || "") + " " + (p.details || "")).toLowerCase();
+      if (poiLocked(p) || (p.secret && !state.autoSecrets)) hay = ((p.area || "") + " " + (REGION_NAMES[p.region] || "")).toLowerCase();
+      if (hay.indexOf(mapState.q) < 0) return false;
+    }
+    return true;
+  }
+  function poiTitle(p) {
+    if (poiLocked(p)) return "Spoiler · Chapter " + Math.max(p.spoiler || 0, p.chapter || 0);
+    if (p.secret && !state.autoSecrets) return "Secret · " + (p.area || REGION_NAMES[p.region] || "");
+    return p.name;
+  }
+  function pinHtml(p) {
+    var c = CAT[p.cat] || CAT.landmark, locked = poiLocked(p);
+    return '<div class="pin' + (poiFound(p) ? " found" : "") + (locked ? " locked" : "") + '" style="--c:' + c.color + '"><span>' + (locked ? "?" : c.glyph) + "</span></div>";
+  }
+  function popupHtml(p) {
+    var c = CAT[p.cat] || CAT.landmark, locked = poiLocked(p), hide = p.secret && !state.autoSecrets;
+    var where = esc((p.area ? p.area + " · " : "") + (REGION_NAMES[p.region] || ""));
+    var h = '<div class="pop"><span class="pop-cat" style="--c:' + c.color + '">' + esc(c.label) + (p.chapter ? " · from Ch " + p.chapter : "") + "</span>";
+    if (locked) {
+      return h + "<h4>Spoiler · Chapter " + Math.max(p.spoiler || 0, p.chapter || 0) + '</h4><p class="pop-where">' + where + '</p><p class="pop-d">This spot belongs to a later part of the story. Move your Spoiler Shield forward to unlock it.</p></div>';
+    }
+    h += "<h4>" + (hide ? "Secret" : esc(p.name)) + '</h4><p class="pop-where">' + where + "</p>";
+    var body = "";
+    if (p.loot) body += '<p class="pop-loot"><b>Loot</b> ' + esc(p.loot) + "</p>";
+    if (p.details) body += '<p class="pop-d">' + esc(p.details) + "</p>";
+    if (hide) body = '<span class="spoil" data-kind="secret">' + (esc(p.name) + ". " + body.replace(/<[^>]+>/g, " ")) + "</span>";
+    h += body;
+    h += '<div class="pop-foot"><label class="tick"><input type="checkbox" class="track" data-key="' + esc(poiKey(p)) + '"' + (poiFound(p) ? " checked" : "") + '><span class="tick-box">' + TICK_SVG + "</span></label><span>Found</span>" +
+      (p.link ? '<a href="#' + esc(p.link) + '">Guide →</a>' : "") + "</div></div>";
+    return h;
+  }
+
+  function renderMap(main) {
+    main.innerHTML =
+      '<section class="map-shell">' +
+        '<aside class="map-panel" id="map-panel" aria-label="Map filters">' +
+          '<button type="button" class="map-handle" id="map-handle" aria-expanded="false"><span></span>Filters &amp; list</button>' +
+          '<div class="map-panel-in">' +
+            '<span class="eyebrow" style="color:var(--sun-2)">Interactive map</span><h1>Leonida</h1>' +
+            '<p class="map-note">Original stylised map. Pins are placed by area, not to the exact metre. Your Spoiler Shield hides anything past ' + esc(LEVELS[state.progress - 1].label) + ".</p>" +
+            '<label class="sr" for="map-q">Search the map</label><input id="map-q" class="map-q" placeholder="Search places, loot, cars…" autocomplete="off">' +
+            '<div class="map-toggles"><label><span class="tick"><input type="checkbox" id="mt-found"><span class="tick-box">' + TICK_SVG + '</span></span>Hide found</label><label><span class="tick"><input type="checkbox" id="mt-locked"><span class="tick-box">' + TICK_SVG + "</span></span>Show locked pins</label></div>" +
+            '<div class="map-regions" id="map-regions"></div>' +
+            '<div class="map-cats" id="map-cats"></div>' +
+            '<div class="map-list" id="map-list"></div>' +
+          "</div>" +
+        "</aside>" +
+        '<div class="map-canvas" id="map-canvas" role="application" aria-label="Map of Leonida"></div>' +
+      "</section>";
+    document.body.classList.add("on-map");
+    $("#map-handle").onclick = function () { var pnl = $("#map-panel"); var open = pnl.classList.toggle("open"); this.setAttribute("aria-expanded", open); };
+    $("#mt-found").checked = mapState.hideFound; $("#mt-locked").checked = mapState.showLocked;
+    $("#mt-found").onchange = function () { mapState.hideFound = this.checked; refreshMap(); };
+    $("#mt-locked").onchange = function () { mapState.showLocked = this.checked; refreshMap(); };
+    var qi = $("#map-q"); qi.value = mapState.q; qi.oninput = function () { mapState.q = qi.value.trim().toLowerCase(); refreshMap(); };
+    $("#map-regions").innerHTML = '<button type="button" data-r="">All</button>' + Object.keys(REGION_NAMES).map(function (r) { return '<button type="button" data-r="' + r + '">' + esc(REGION_NAMES[r]) + "</button>"; }).join("");
+    $$("#map-regions button").forEach(function (b) { b.onclick = function () { mapState.region = b.dataset.r; refreshMap(); flyRegion(b.dataset.r); }; });
+    if (!window.L) {
+      $("#map-canvas").innerHTML = '<div class="empty" style="margin:40px">The map library could not load. Check your connection and reload. The lists on the left still work.</div>';
+      refreshMap(); return;
+    }
+    initLeaflet();
+    refreshMap();
+    if (pendingFocus) { var id = pendingFocus; pendingFocus = null; setTimeout(function () { focusPoi(id); }, 350); }
+  }
+  function toLL(x, y) { return L.latLng(1200 - y, x); }
+  var cluster = null;
+  function initLeaflet() {
+    if (leafletMap) { leafletMap.remove(); leafletMap = null; }
+    var map = leafletMap = L.map("map-canvas", { crs: L.CRS.Simple, minZoom: -1.2, maxZoom: 3, zoomSnap: 0.25, zoomDelta: 0.5, attributionControl: false, zoomControl: false, maxBoundsViscosity: 0.8 });
+    L.control.zoom({ position: "bottomright" }).addTo(map);
+    var bounds = L.latLngBounds([[0, 0], [1200, 1000]]);
+    var tmp = document.createElement("div"); tmp.innerHTML = window.LEONIDA_SVG || "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 1200'></svg>";
+    var svgEl = tmp.firstChild; svgEl.setAttribute("class", "basemap");
+    L.svgOverlay(svgEl, bounds, { interactive: false }).addTo(map);
+    map.setMaxBounds(bounds.pad(0.15));
+    map.fitBounds(bounds, { padding: [20, 20] });
+    cluster = L.markerClusterGroup ? L.markerClusterGroup({ showCoverageOnHover: false, maxClusterRadius: 38, spiderfyOnMaxZoom: true, disableClusteringAtZoom: 1.5,
+      iconCreateFunction: function (cl) { return L.divIcon({ html: '<div class="clus"><span>' + cl.getChildCount() + "</span></div>", className: "", iconSize: [40, 40] }); } }) : L.layerGroup();
+    cluster.addTo(map);
+    map.on("popupopen", function (e) {
+      var el = e.popup.getElement(); if (!el) return;
+      applySpoilers(el, "pop-" + Date.now()); bindChecks(el);
+      $$("input.track", el).forEach(function (inp) { inp.addEventListener("change", function () { var m = markerById[inp.dataset.key.slice(4)]; if (m) m.setIcon(iconFor(m._poi)); renderMapList(); }); });
+    });
+  }
+  function iconFor(p) { return L.divIcon({ html: pinHtml(p), className: "", iconSize: [30, 30], iconAnchor: [15, 15], popupAnchor: [0, -14] }); }
+  function refreshMap() {
+    $$("#map-regions button").forEach(function (b) { b.classList.toggle("on", b.dataset.r === mapState.region); });
+    var counts = {};
+    W.pois.forEach(function (p) { if (!mapState.showLocked && poiLocked(p)) return; counts[p.cat] = (counts[p.cat] || 0) + 1; });
+    $("#map-cats").innerHTML = CATS.map(function (c) {
+      return '<button type="button" class="mc' + (mapState.on[c.id] ? " on" : "") + '" data-c="' + c.id + '" style="--c:' + c.color + '"><i>' + c.glyph + "</i>" + esc(c.label) + "<b>" + (counts[c.id] || 0) + "</b></button>";
+    }).join("");
+    $$("#map-cats .mc").forEach(function (b) { b.onclick = function () { mapState.on[b.dataset.c] = !mapState.on[b.dataset.c]; refreshMap(); }; });
+    if (leafletMap && cluster) {
+      cluster.clearLayers(); markerById = {};
+      var ms = [];
+      W.pois.forEach(function (p) {
+        if (!poiPasses(p)) return;
+        var m = L.marker(toLL(p.x, p.y), { icon: iconFor(p), title: poiTitle(p), keyboard: true });
+        m._poi = p; m.bindPopup(function () { return popupHtml(p); }, { maxWidth: 320, className: "gm-pop" });
+        markerById[p.id] = m; ms.push(m);
+      });
+      if (cluster.addLayers) cluster.addLayers(ms); else ms.forEach(function (m) { cluster.addLayer(m); });
+    }
+    renderMapList();
+  }
+  function renderMapList() {
+    var list = $("#map-list"); if (!list) return;
+    var items = W.pois.filter(poiPasses);
+    var groups = {};
+    items.forEach(function (p) { var k = (REGION_NAMES[p.region] || "Leonida") + "|" + (p.area || "Around the region"); (groups[k] = groups[k] || []).push(p); });
+    var keys = Object.keys(groups).sort();
+    list.innerHTML = '<div class="ml-head"><span class="eyebrow">' + items.length + " places</span></div>" + (keys.length ? keys.map(function (k) {
+      var parts = k.split("|");
+      return '<div class="ml-group"><div class="ml-area"><b>' + esc(parts[1]) + "</b><span>" + esc(parts[0]) + "</span></div>" + groups[k].map(function (p) {
+        var c = CAT[p.cat] || CAT.landmark;
+        return '<button type="button" class="ml-item' + (poiFound(p) ? " found" : "") + '" data-id="' + esc(p.id) + '" style="--c:' + c.color + '"><i>' + (poiLocked(p) ? "?" : c.glyph) + "</i><span>" + esc(poiTitle(p)) + "</span></button>";
+      }).join("") + "</div>";
+    }).join("") : '<p class="map-note">Nothing matches these filters.</p>');
+    $$(".ml-item", list).forEach(function (b) { b.onclick = function () { focusPoi(b.dataset.id); var pnl = $("#map-panel"); if (pnl && window.innerWidth < 860) pnl.classList.remove("open"); }; });
+  }
+  function focusPoi(id) {
+    var p = W.pois.filter(function (x) { return x.id === id; })[0]; if (!p || !leafletMap) return;
+    if (!mapState.on[p.cat]) { mapState.on[p.cat] = true; }
+    if (poiLocked(p)) mapState.showLocked = true;
+    mapState.region = ""; mapState.q = "";
+    var qi = $("#map-q"); if (qi) qi.value = "";
+    refreshMap();
+    var m = markerById[id]; if (!m) return;
+    leafletMap.flyTo(toLL(p.x, p.y), 2, { duration: reduceMotion ? 0 : 0.8 });
+    setTimeout(function () { if (cluster.zoomToShowLayer) cluster.zoomToShowLayer(m, function () { m.openPopup(); }); else m.openPopup(); }, reduceMotion ? 0 : 850);
+  }
+  function flyRegion(r) {
+    if (!leafletMap) return;
+    var box = (W.regions || []).filter(function (x) { return x.id === r; })[0];
+    if (!box) { leafletMap.flyToBounds(L.latLngBounds([[0, 0], [1200, 1000]]), { duration: reduceMotion ? 0 : 0.8 }); return; }
+    leafletMap.flyToBounds(L.latLngBounds(toLL(box.x1, box.y2), toLL(box.x2, box.y1)), { duration: reduceMotion ? 0 : 0.8, padding: [30, 30] });
+  }
+  function showOnMap(id) { pendingFocus = id; go("map"); }
+

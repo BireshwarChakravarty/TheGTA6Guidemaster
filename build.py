@@ -16,8 +16,11 @@ def read(p):
     return (SRC / p).read_text(encoding="utf-8")
 
 data = "\n".join(p.read_text(encoding="utf-8") for p in sorted((SRC / "data").glob("*.js")))
-app = read("app.js")
+app = read("app.js").replace("  /*@@MODULES@@*/\n", read("app-map.js") + read("app-companion.js"))
+basemap = (SRC / "map" / "basemap.js").read_text(encoding="utf-8")
+vendor_css = (ROOT / "vendor" / "leaflet.css").read_text(encoding="utf-8") + "\n" + (ROOT / "vendor" / "MarkerCluster.css").read_text(encoding="utf-8")
 css = read("styles.css")
+data = data + "\n" + basemap
 for name, chunk in (("data", data), ("app", app)):
     if re.search(r"</script", chunk, re.I):
         raise SystemExit(f"{name} contains </script> which would break inlining")
@@ -32,10 +35,12 @@ HEAD = """<title>GTA VI Guidemaster</title>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@1&family=Unbounded:wght@700;800;900&display=swap">
 <style>
-""" + css + """
+""" + vendor_css + "\n" + css + """
 </style>"""
 
-BODY = """<noscript><p style="padding:24px;color:#fff;background:#0c0a15">The GTA VI Guidemaster needs JavaScript to run.</p></noscript>
+BODY = """<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+<noscript><p style="padding:24px;color:#fff;background:#0c0a15">The GTA VI Guidemaster needs JavaScript to run.</p></noscript>
 <script>
 """ + data + """
 </script>

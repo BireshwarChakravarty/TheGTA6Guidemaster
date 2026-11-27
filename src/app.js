@@ -273,7 +273,7 @@
     bar.className = "topbar";
     bar.innerHTML =
       '<a class="wordmark" href="#home" aria-label="Guidemaster home">Guide<b>master</b></a>' +
-      '<nav class="nav" aria-label="Main"><a href="#home" data-r="home">Home</a><button type="button" id="guide-btn" aria-expanded="false">Guide ' + ICON.chev + '</button><a href="#ask" data-r="ask">Ask</a><a href="#story" data-r="story">Story</a><a href="#trophies" data-r="trophies">Trophies</a></nav>' +
+      '<nav class="nav" aria-label="Main"><a href="#home" data-r="home">Home</a><button type="button" id="guide-btn" aria-expanded="false">Guide ' + ICON.chev + '</button><a href="#map" data-r="map">Map</a><a href="#story" data-r="story">Story</a><a href="#ask" data-r="ask">Ask</a><a href="#trophies" data-r="trophies">Trophies</a></nav>' +
       '<span class="spacer"></span>' +
       '<button type="button" class="cmdk" id="cmdk" aria-label="Ask the guide">' + ICON.search + '<span>Ask anything</span><kbd>⌘K</kbd></button>' +
       '<div class="shield" title="Spoiler Shield: story content past this point stays masked">' + ICON.shield +
@@ -319,7 +319,7 @@
   function toggleMega() { if ($("#mega")) closeMega(); else openMega(); }
   function openMega() {
     var m = document.createElement("div"); m.className = "mega"; m.id = "mega";
-    m.innerHTML = '<div class="mega-grid"><a href="#ask" style="animation-delay:0ms">' + thumb("ask") + '<span class="n">?</span><b>Ask the Guide</b></a><a href="#home">' + thumb("hero") + '<span class="n">★</span><b>Home</b></a>' + CH.map(function (c, i) {
+    m.innerHTML = '<div class="mega-grid"><a href="#ask" style="animation-delay:0ms">' + thumb("ask") + '<span class="n">?</span><b>Ask the Guide</b></a><a href="#map">' + thumb("world") + '<span class="n">MAP</span><b>Interactive map</b></a>' + [1, 2, 3, 4, 5].map(function (k) { return '<a href="#story-' + k + '">' + thumb(COMP_IMG[k]) + '<span class="n">STORY CH ' + k + "</span><b>Chapter " + k + " companion</b></a>"; }).join("") + CH.map(function (c, i) {
       return '<a href="#' + c.id + '" style="animation-delay:' + (i * 18) + 'ms">' + thumb(c.id) + '<span class="n">' + pad2(c.num) + "</span><b>" + esc(c.title) + "</b></a>";
     }).join("") + "</div>";
     m.addEventListener("click", function (e) { if (e.target === m) closeMega(); });
@@ -384,14 +384,18 @@
   }, true);
   function route(animated) {
     var r = (location.hash || "#home").slice(1);
-    if (r !== "home" && r !== "ask" && !byId[r]) r = "home";
+    var comp = /^story-([1-5])$/.exec(r);
+    if (r !== "home" && r !== "ask" && r !== "map" && !comp && !byId[r]) r = "home";
     var run = function () {
       if (morphFrom) morphFrom.style.viewTransitionName = "";
       var main = $("#main");
+      if (r !== "map") { document.body.classList.remove("on-map"); if (leafletMap) { leafletMap.remove(); leafletMap = null; } }
       if (r === "home") renderHome(main);
       else if (r === "ask") renderAsk(main);
+      else if (r === "map") renderMap(main);
+      else if (comp) renderCompanion(main, Number(comp[1]));
       else renderChapter(main, byId[r]);
-      $$(".nav [data-r]").forEach(function (a) { if (a.dataset.r === r) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+      $$(".nav [data-r]").forEach(function (a) { if (a.dataset.r === r || (comp && a.dataset.r === "story")) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
       main.firstElementChild && main.firstElementChild.classList.add("view-in");
       if (pendingSection) {
         var target = document.getElementById(pendingSection); pendingSection = null;
@@ -436,6 +440,9 @@
           '<div class="dash"><div class="ring-card"><div class="ring"><svg viewBox="0 0 136 136" aria-hidden="true"><defs><linearGradient id="gradRing" x1="0" x2="1"><stop offset="0" stop-color="#ffe3a3"/><stop offset=".5" stop-color="#ff6f7d"/><stop offset="1" stop-color="#9b5cf6"/></linearGradient></defs><circle class="bgc" cx="68" cy="68" r="58"/><circle class="fg" id="ring-fg" cx="68" cy="68" r="58" stroke="url(#gradRing)" stroke-dasharray="' + circ.toFixed(1) + '" stroke-dashoffset="' + circ.toFixed(1) + '"/></svg><div class="val"><b id="ring-num">0%</b><small>OVERALL</small></div></div>' +
             "<div><h3>Spoiler Shield: " + esc(LEVELS[state.progress - 1].label) + "</h3><p>Anything from later in the story stays blurred until you reveal it or move the shield.</p><a class=\"btn btn-sm\" href=\"#story\">Open the story <span class=\"arr\">→</span></a></div></div>" +
             '<div class="tiles">' + tile("Missions", missions, TOTAL_MISSIONS || "—", TOTAL_MISSIONS ? missions / TOTAL_MISSIONS : 0) + tile("Trophies", trophies, 54, trophies / 54) + tile("Chapters read", read, CH.length, read / CH.length) + "</div></div></section>" +
+        '<section class="block"><div class="block-head reveal"><div><span class="eyebrow">Play along</span><h2>Chapter <span class="serif">companions</span></h2></div><p>Every mission step by step, plus the robberies, loot, cars, secrets and fun that open up as you play. Later chapters stay masked.</p></div>' +
+          '<div class="comp-row">' + [1, 2, 3, 4, 5].map(function (k) { var cc = compCounts(k), lk = k > state.progress; return '<a class="card reveal" href="#story-' + k + '"><div class="img">' + thumb(COMP_IMG[k]) + '</div><span class="num" aria-hidden="true">' + pad2(k) + '</span><span class="k">Story chapter ' + k + "</span><h3>" + (lk ? "Locked by shield" : "Companion") + "</h3><p>" + (lk ? "Tap to reveal" : cc.done + " / " + cc.total + " missions done") + '</p><div class="meter"><i style="width:' + (cc.total ? Math.round(cc.done / cc.total * 100) : 0) + '%"></i></div></a>'; }).join("") + "</div></section>" +
+        '<section class="block"><a class="map-cta reveal" href="#map"><div class="img">' + picture("world", "") + '</div><div class="map-cta-in"><span class="eyebrow" style="color:var(--sun-2)">Interactive map</span><h2>Explore <span class="serif">Leonida</span></h2><p>' + (W.pois || []).length + ' pins: robberies, gang hideouts, loot, legendary weapons, cars, secrets and activities. Filter by category and mark what you\'ve found.</p><span class="btn btn-primary">Open the map <span class="arr">→</span></span></div></a></section>' +
         '<section class="block"><div class="block-head reveal"><div><span class="eyebrow">The guide · ' + CH.length + ' chapters</span><h2>Pick a <span class="serif">chapter</span></h2></div><p>Each one is a deep dive. Open the grid from the top bar anytime.</p></div>' +
           '<div class="bento">' + CH.map(function (c, i) {
             var pct = Math.round(chapterDone(c) * 100);
@@ -826,5 +833,6 @@
     if (byId[id] || id === "home" || id === "ask") closeUserMenu();
   });
 
+  /*@@MODULES@@*/
   showGate();
 })();
