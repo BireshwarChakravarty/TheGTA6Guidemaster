@@ -1,0 +1,96 @@
+function wtable(rows) { return table(["Weapon", "Where / how"], rows.map(function (r) { return ["<b>" + r[0] + "</b>", r[1]]; })); }
+chapter({
+  id: "weapons", num: 11, title: "Weapons", short: "Weapons",
+  kicker: "Loadout rules, best picks, and 100+ legendary locations",
+  intro: "GTA VI has about 207 weapons, including more than 120 <b>unique (legendary) variants</b>. They have gold names and a yellow icon, can't be modded, unlock for both characters, and stay yours after death. About 70 sit at fixed world locations. The rest come from clearing Illegal Operations. Locations are from Beebom, Game8, KeenGamer and Insider Gaming.",
+  sections: [
+    { id: "rules", title: "Loadout rules", body: ul([
+      "Carry <b>2 concealed handguns + 2 visible long guns</b>, plus slots for melee, explosives and equipment. Open the wheel with " + btn("L1") + ". It has Weapons and Items tabs.",
+      "Store extras in your vehicle trunk. Retrieve owned guns at any Ammu-Nation locker.",
+      "There's no dual-wielding. You can shoot while swimming. Passengers can do drive-bys with assault rifles.",
+      "Ammo types: Pistol, Shotgun, Heavy, Spear and Rockets.",
+      "Useful equipment: suppressors (delay the police), Slim Jim, Lock Pick, Immobilizer Bypass, Tracker Jammer, Cut-off Tool, Zipties, Taser, Binoculars, Body Armor and Loot Bag."
+    ]) },
+    { id: "best", title: "Best early picks", body: table(["Pick", "Why", "Where"], [
+      ["Swamp Bait Akulus (revolver) + Cruel Huntsman's SM-69 (sniper)", "Big damage, available in Chapter 1", "Ruined hunter's cabin, Pelican Valley / marsh SW of Hamlet"],
+      ["Unpacked Comshot 12 (shotgun)", "Close-quarters monster", "NW coast of Key Lento: upstairs bathroom, behind the door"],
+      ["Gun Nut SMS-01 (sniper)", "Early precision rifle", "The Gun Nut house on the Keys beach, opposite a poolside bar"],
+      ["Assassin Nipper .38", "Quiet sidearm", "Hatch in a derelict spy boat at the SE tip of Permit Keys"],
+      ["Kingpin Heathen (AR)", "Very accurate, great handling", "Wall mount in the Vespucci Island Illegal Operation mansion"],
+      ["Vice City Heathen (AR)", "Buyable top-tier AR", "<b>$5,150</b> at Prestige Firearms, north of Ocean Beach"],
+      ["La Polilla Negra KZ-59", "Gold AK", "Clear the Palmer Fishing Warehouse operation, Watson Bay"]
+    ]) + tip("Bret Vogel's first hunting job (Chapter 2) hands Jason the Killtelligence SM-69 sniper.") },
+    { id: "mariana", title: "Legendaries: Mariana County (Keys & Grassrivers)", body: wtable([
+      ["Drug Mule KZ-59", "Underwater: sunken speedboat off the north coast of Riquezas Keys (scuba)"],
+      ["Smuggler Gorse 425", "Small island in Permit Keys east of Mile Zero Air Station, beside the abandoned smuggling boat"],
+      ["Assassin Nipper .38", "Vessel at the SE tip of Permit Keys, through the floor hatch"],
+      ["Gun Nut SMS-01", "Gun Nut house, Leonida Keys beach"],
+      ["Unpacked Comshot 12", "NW coast of Key Lento, upstairs bathroom behind the door"],
+      ["Donnie's H&amp;L .38", sp(1, "Trunk of Donnie's car during <i>Don Gone</i>") + " <b>(missable)</b>"],
+      ["Kingfishers W-22", "Fishing Shacks operation, Wetman Bay: the lit shack by the water"],
+      ["Kingfishers Akulus", "Sunrise RV Park operation, north of Cottonmouth Lake"],
+      ["Crabshack VF5", "Abandoned research outpost, Pelican Valley. Solve the computer and safe puzzle, then enter the shack with code <b>0212</b>."],
+      ["Swamp Bait Akulus", "Marsh floor SW of Hamlet, by the abandoned hunting cabin"],
+      ["Kingfisher's Laird 350", "Manatee Motel operation, Gullet Marsh: the motel room with the open door (watch for a tiger)"],
+      ["La Polilla Negra KZ-59", "Palmer Fishing Warehouse operation, Watson Bay"],
+      ["Hostile Super400", "Mill Station Radar Base operation, Grassrivers"],
+      ["Double Cross Vatra", "Underwater wreck west of Bobcat Key"],
+      ["Soldier's Combat Knife", "Beach between Bobcat Key and Bobcat Blight, by a submerged tank"],
+      ["Donnie's Knife", "Grassrivers, SW of the Big Pine hunting spot"],
+      ["Cold War 556", "Big Pine bunker questline; second bunker code <b>085355</b>"],
+      ["Chronic Vatra", "Industrial Weed Grow operation, North Mariana"],
+      ["Turnt Nipper .38", "Shoot the ropes of a crashed paraglider in a tree near Bobcat Blight"]
+    ]) },
+    { id: "vicedale", title: "Legendaries: Vice-Dale County (Vice City)", body: wtable([
+      ["Marabunta Grande Hobo", "Weapon case in an industrial building south of Hamlet near the highway"],
+      ["Marabunta Grande KZ-59", "Nova Auto Junkyard operation"],
+      ["PTT Youngin$ K17 / Eris Fresh DSG", "Kamar Devon Community Center and Illegal Goods Store operations, SE of VCI airport"],
+      ["Cockroach Xtreme 556", "Sunrise Motel courtyard garage, Tequesta, behind the toilet-paper stack"],
+      ["Cargo H&amp;L .38 / Mercenary LMG 6", "Scoop shipping containers, Port Vice City"],
+      ["Little Friend W-10", "Sunlite Motel 2nd floor, Shore Drive, Ocean Beach"],
+      ["Quarter Mile ES9", "Charfield Storage &amp; Logistics operation, Waxman Island"],
+      ["Zodiac Nipper .38", "Ocean Beach Lab operation"],
+      ["Vice City Heathen", "Buy: $5,150 at Prestige Firearms"],
+      ["FIB SM-69 / Internal Affairs FF-SR", "Skyscraper rooftops north of Vice Beach (one beside the Crimson Palms base jump)"],
+      ["IAA SMS-01", "Roof of Aichi Condominiums, Northside Ave, Washington Beach"],
+      ["Kingpin Heathen", "Vespucci Island operation, wall mount"],
+      ["San4San K17 / San4San KZ-59", "Janjak's Garage operation, La Perle"],
+      ["Chromium W-10", "La Perle Trap House operation"],
+      ["Guardia Brothers FRA / VF5", "Casas Guardia operation, Little Cuba"],
+      ["San4San Gorse 425", "Safe Parlor Apartments operation, SW of Rockridge"],
+      ["Spangled Vatra", "Buy: $2,520 at Jackson Firearms, SE of Balsero"],
+      ["GRX 556", "Leonida Carrier Warehouse operation, Balsero"]
+    ]) },
+    { id: "kelly", title: "Legendaries: Kelly County (Port Gellhorn & Ambrosia)", body: wtable([
+      ["Convict Kalinga .50", "North of Hoop 48, opposite the Boiled Peanuts shack"],
+      ["Explorer's Knife", "NW of the Redfin Pickerel fishing spot, near the meteorite fragments"],
+      ["Buntosaurus Bat", "By the highway opposite Dino Golf"],
+      ["Hellspawn Comshot 12", "Reward from a secret encounter north of Port Gellhorn " + ssec("(Defeat Satan: see Secrets)")],
+      ["Gun Nut SMS-01", "Gun Nut house south of the spaceship house, Ambrosia"],
+      ["Final Chapter KVGA-12 / Shortstraw", "Irons Building Supply operation; roof hatch opposite Hog Stars Garage, Ambrosia"],
+      ["Stoner K17 MCD", "Nightstand, Room 115, Big Day Motel (US-35, Lake Leonida)"],
+      ["Kolt &amp; Associates 556 / Vatra", "Stash House operation, Port Gellhorn"],
+      ["Clunker 556", "Upstairs office south of Brooks Boatworks operation"],
+      ["Darknite Drifter", "Buy: $2,420, gun store NW of Port Gellhorn"],
+      ["Scrapper VF5C", "La Cascara Motel operation, upper floor"],
+      ["Couch Potato Mustang .357", "Shoot the ropes of a couch hanging from a tree, Tanglewood Lane"],
+      ["Basher Gorse 425", "Buy at Pawn &amp; Gun, Port Gellhorn"],
+      ["Gutterball Moreland 850", "Kingpin Bowling operation, the pool table in the NW corner"]
+    ]) },
+    { id: "north", title: "Legendaries: Leonard & Lummox Counties", body: wtable([
+      ["Conspiracist Type 9", "Underground armoury beneath a mobile home SW of Griffin Shooting Range, Balsero"],
+      ["Black Eagle Import Kalinga", "Black Eagle warehouse, Balsero (keypad weapon storage)"],
+      ["Throttler Verro", "Roof hatch of the Farm Fix Meth Lab operation"],
+      ["Ride Free H&amp;L .38", "Biker Hideout operation"],
+      ["President Russo's Pistol", "Isolated beach NE of Waning Sands"],
+      ["The Patriarch DRX", "Submerged car, SW Kalaga Reservoir"],
+      ["Twin's Laird 350", "Under a hunting platform east of Kalaga Reservoir"],
+      ["Tallaloko Knife", "Evergreen cabin 2nd floor, east shore of Lake Tallaloko"],
+      ["Redneck W-22", "Abandoned yellow railway carriage, Moreau"],
+      ["Deadringer 1922 Pistols", "Mobile home on the south bank of the Moreau River"],
+      ["Martha's 1922 Pistol", "Inside the fireplace of an abandoned cabin, Moreau"],
+      ["Lyle's H&amp;L .38 / Dirty Drifter", "Car trunk in an old barn; blue car caught in a mudslide (both Bonanza)"],
+      ["Shark Knife", "Bottom of an underwater ravine at the far north, by a shark cage"]
+    ]) }
+  ]
+});
