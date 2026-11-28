@@ -7,7 +7,7 @@
   "src/data/15-cheats.js",
   "src/data/17-world.js"
  ],
- "checked": 249,
+ "checked": 305,
  "entries": [
   {
    "file": "src/data/15-cheats.js",
@@ -2799,6 +2799,607 @@
    "sources": [
     "https://www.redbull.com/int-en/gta-6-easter-eggs"
    ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "intro",
+   "claim": "Map ~1.7–2x GTA V",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.ibtimes.co.uk/gta-6-update-rockstar-confirms-map-twice-size-gta-5-1829061",
+    "https://www.dexerto.com/wikis/gta-6/leonida-map-size/"
+   ],
+   "before": "Estimates put it at about 1.7–2× GTA V's map.",
+   "after": "Rockstar describes it as roughly twice the size of GTA V's map; no measured figure exists yet."
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Six regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, Mount Kalaga National Park",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/VI",
+    "research/gtabase_markers.json (city-town/landmark)"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Vice City = Miami, Vice Beach = Miami Beach",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "https://www.rockstargames.com/VI"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Leonida Keys = Florida Keys; Key Lento ~ Key Largo/Islamorada",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "https://www.rockstargames.com/VI"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Grassrivers = Everglades; Hamlet ~ Homestead",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "https://www.rockstargames.com/VI"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Port Gellhorn inspiration 'Gulf Coast / Panhandle towns'",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "https://www.rockstargames.com/VI"
+   ],
+   "before": "Gulf Coast / Panhandle towns",
+   "after": "Panama City on the Gulf Coast (60 gtadb matches)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Ambrosia inspiration 'Sugar country / industrial'",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "https://www.rockstargames.com/VI"
+   ],
+   "before": "Sugar country / industrial",
+   "after": "Clewiston, Florida's sugar town (26 gtadb matches)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Mount Kalaga inspiration 'North Florida forests'",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)"
+   ],
+   "before": "North Florida forests",
+   "after": "North Georgia / Blue Ridge mountains (gtadb matches Blue Ridge, Tallulah Falls GA; Bat Cave NC)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Port Gellhorn contents: Watkins Auto Parts",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Watkins Auto Parts",
+   "after": "replaced with Brooks Boatworks, Gellhorn International Raceway"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Ambrosia: train tunnel north of town -> Allied Crystal refinery, Ambrosia Raceway Park, Emerald Springs",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json",
+    "research/gtadb_landmarks.json (gtadb.org)"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Counties: Leonard County includes Balsero",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "research/AREAS.md"
+   ],
+   "before": "Leonard County (Belville, Waning Sands, Balsero)",
+   "after": "Balsero is a Vice City district; Leonard = Belville, Waning Sands"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Counties Vice-Dale, Mariana, Kelly, Leonard, Lummox and their towns",
+   "verdict": "added",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)",
+    "research/gtabase_markers.json",
+    "research/weapons.json notes (PowerPyx lists Woodhatch/Capri under Mariana)"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "regions",
+   "claim": "Real-world matches for Capri (Sebring/Naples), Watson Bay (Cedar Key), Belville (Ocala), Waning Sands (Pembroke Pines)",
+   "verdict": "added",
+   "sources": [
+    "research/gtadb_landmarks.json (gtadb.org)"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "leads",
+   "claim": "Jason Duval played by Dylan Rourke; background grifters/Army/Keys drug runners",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast",
+    "https://www.rockstargames.com/VI"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "leads",
+   "claim": "Lucia Caminos played by Manni L. Perez; father taught her to fight; Leonida Penitentiary; mother's dream",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast",
+    "https://www.rockstargames.com/VI"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Cal Hampton - Bobby Moynihan",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Brian Heder - Stephen Root",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Mattia Tauro - Massi Pregoni",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Vicki - Taryn Manning; Moses - Aaron Morton",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Boobie Ike - Mike Forbs",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Dre'Quan Priest - Naiqui Macabroad",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Real Dimez voices",
+   "verdict": "added",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ],
+   "before": "—",
+   "after": "Hood Brat (Bae-Luxe), Krissy Celess (Roxy)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Raul Bautista voice 'Unconfirmed'",
+   "verdict": "corrected",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ],
+   "before": "Unconfirmed",
+   "after": "Manny Perez"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Yasmani - Hiram Delgado",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Valentina - Josephine Phoenix; Kordell - Michael Jai White; Abe - Nick Pupo (added)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Wyman - David Stishan",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Mia Caminos - Roselyn Sanchez",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-voice-actors-cast/",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "cast",
+   "claim": "Cameos Niko Bellic, Macca the Gator, Camillo; ~200 voice actors",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://gta6info.com/wiki/Voice_Cast"
+   ],
+   "before": "Cameos reported: Niko Bellic, Macca the Gator (Goodtime State TV) and a streamer called Camillo. Full credits list about 200 voice actors.",
+   "after": "Official credits list full cast; Kodak Black as himself; other cameos unconfirmed"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Station count 21–24, 800+ tracks",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ],
+   "before": "Sources count 21–24 stations and 800+ tracks.",
+   "after": "22 on the wheel (20 music + 2 talk) + 2 secret playlists; track lists partial"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Score credited to Justice",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.rockstargames.com/VI/music",
+    "https://djmag.com/news/justice-compose-gta-6-original-score",
+    "https://gamingbolt.com/grand-theft-auto-6s-original-score-is-composed-by-justice-rockstar-confirms"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Added hosts for every station",
+   "verdict": "added",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs",
+    "https://gta6radiolist.com/stations"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Added WKTT and The Wipe talk stations",
+   "verdict": "added",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs",
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "V-Rock genre 'Hard rock / metal'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ],
+   "before": "Hard rock / metal",
+   "after": "Classic rock"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Stockyard FM genre 'Alt pop / electronic'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ],
+   "before": "Alt pop / electronic",
+   "after": "Indie dance / house"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Kaleidoscope FM genre 'Euro dance / new wave'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ],
+   "before": "Euro dance / new wave",
+   "after": "International pop"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Flash FM tracks (Good Ones, Electric Feel, Break Free, good 4 u, Crazy For You)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Vice City FM tracks Everybody Have Fun Tonight, Flesh For Fantasy, People Are People",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ],
+   "before": "Wang Chung, Billy Idol, Depeche Mode tracks",
+   "after": "replaced with Loverboy, Miss Me Blind (Vice list); Wild Heart kept"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "V-Rock tracks Pour Some Sugar on Me, Money for Nothing, Sin City",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Pour Some Sugar on Me, Money for Nothing, Sin City",
+   "after": "replaced with Runaway, Rock the Casbah, Wildflowers; Panama kept"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Emotion 98.3 All Out of Love",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "All Out of Love (Air Supply)",
+   "after": "(removed)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Chamber tracks",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Dirty South Big Pimpin'",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Big Pimpin'",
+   "after": "replaced with Still Ballin' (2Pac ft. Trick Daddy)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "VCRR tracks",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Cocoteo Candy (Rosalía)",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/",
+    "https://mubert.com/blog/gta-6-radio-stations-hosts-songs"
+   ],
+   "before": "Candy (Rosalía)",
+   "after": "replaced with EoO (Bad Bunny)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "La Ola tracks",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "AfroBank Giza, Fantastic Man",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Giza (Burna Boy), Fantastic Man (William Onyeabor)",
+   "after": "No Discrimination (Tony Allen), Wadibusa (Uncle Waffles)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Back Country tracks",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "CircoLoco Bootlicker",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Bootlicker (Seth Troxler)",
+   "after": "Rhythm of the Night (Michael Bibi)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Stockyard Good Lies",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Good Lies (Overmono)",
+   "after": "Paradise (ANOTR)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Worldwide Del Oro",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Del Oro (Floating Points)",
+   "after": "Star Chasers (4hero)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Leonida Jazz Birdland, Mystery",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Birdland (Weather Report), Mystery (Miles Davis)",
+   "after": "Night Crawlers, Time Limit, Sorceress"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Gloriana Blues Smokestack Lightnin', Got My Mojo Working",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "Howlin' Wolf / Muddy Waters",
+   "after": "Trouble in Mind (Ella Fitzgerald), Boogie Chillen (John Lee Hooker)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Radio On-U Skylarking; Kaleidoscope Herz Aus Glas; Honey Lady",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Symphony FM La valse",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ],
+   "before": "La valse (Ravel)",
+   "after": "Les Préludes (Liszt)"
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "The Vault Radio: poster at The Vault nightclub (Downtown), DJ Pretzel",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (playlist/nightclub)",
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Sniper of La Perle: four posters (Aunt Zola's, TWA Ponya, Drip Drops, Jack of Hearts studio)",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (playlist, 4 pins incl. Jack of Hearts)",
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://www.vice.com/en/article/every-radio-station-in-gta-6-and-every-song-you-can-hear-on-them/"
+   ]
+  },
+  {
+   "file": "src/data/17-world.js",
+   "section": "radio",
+   "claim": "Sniper of La Perle 'Kodak Black & Michael Brun'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.sweetyhigh.com/read/gta-6-radio-hosts",
+    "https://gta6info.com/wiki/Voice_Cast"
+   ],
+   "before": "Kodak Black & Michael Brun",
+   "after": "tied to Michaël Brun; Kodak Black appears"
   }
  ]
 }

@@ -69,7 +69,7 @@ def geocode(names, report=None):
         g_desc = [(m["x"], m["y"]) for m in MARKERS if rx.search((m.get("description") or "").lower())]
         cands = []
         if g_exact or l_exact: cands.append(("exact", g_exact + l_exact))
-        if len(l_area) >= 2: cands.append(("gtadb-area", l_area))
+        if l_area: cands.append(("gtadb-area", l_area))       # an in-game address naming the area beats a name match
         if g_named: cands.append(("gtabase-name", g_named))
         if len(g_desc) >= 3: cands.append(("gtabase-desc", g_desc))
         if not cands: continue

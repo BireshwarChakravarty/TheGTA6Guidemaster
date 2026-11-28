@@ -9,6 +9,7 @@ verified = fixed by the location research pass; est = estimated, needs a source.
 ## Mount Kalaga
 - Bonanza (-4051, 8310) · gtabase-name
 - Grayson (-5660, 6806) · gtadb-area
+- Hyde Island (-2756, 8831) · gtadb-area
 - Kalaga Reservoir (-2902, 6721) · exact
 - Lake Tallaloko (-1718, 7122) · exact
 - Lummox Hunting Grounds (-3831, 7867) · verified
@@ -34,7 +35,6 @@ verified = fixed by the location research pass; est = estimated, needs a source.
 - Big Day Motel (-2806, 4511) · verified
 - Dino Golf (-4512, 3829) · exact
 - Emerald Springs (-4076, 2590) · exact
-- Hyde Island (-1765, 4925) · gtabase-name
 - Lake Leonida (-1975, 4732) · exact
 - McKittrick Farm (-3985, 4024) · exact
 - Thrillbilly Mud Club (-4096, 4634) · exact
