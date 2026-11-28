@@ -432,6 +432,335 @@
    "matched": "GTABase landmark-006 \"Leonida Penitentiary\"",
    "evidence": "GTABase landmark 'Leonida Penitentiary'.",
    "confidence": "high"
+  },
+  "secret-demon-ritual-warehouse-tortoise-lake": {
+   "x": -6615,
+   "y": 508,
+   "matched": "GTABase random-event-074 \"The Ritual of Sacrifice\"",
+   "evidence": "GTABase 'The Ritual of Sacrifice': inside the building, bring a human corpse to the icon. Same quest as the pin (lay a body down). The marker is in north Capri (-6615, 508), near Tortoise Lake (meowdb lists Tortoise Lake in Capri).",
+   "confidence": "medium"
+  },
+  "activity-dino-golf-king-gator-frontier-mini-golf-dino-golf": {
+   "x": -4511.5,
+   "y": 3828.9,
+   "matched": "GTABase waink-curiosity-013 \"Dino Golf\"",
+   "evidence": "Pinned at Dino Golf (GTABase waink-curiosity-013) because the pin's area is Dino Golf. The other courses are separate: Frontier Adventure Golf mini-golf-002 (-271, 3737) and King Gator mini-golf-003 (-3878, 708).",
+   "confidence": "medium"
+  },
+  "activity-cal-s-fishing-bet-key-lento": {
+   "x": -2981.0,
+   "y": -6666.8,
+   "matched": "gtadb L848 \"Cal's House, Key Lento\"",
+   "evidence": "gtadb L848 'Cal's House, Key Lento' (-2981, -6667), west of central Key Lento, as the pin says. Cal's quest marker is assumed to be at his house.",
+   "confidence": "medium"
+  },
+  "collectible-jason-s-house-magazines-5-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "GTABase Jason's House safehouse (= gtadb L266).",
+   "confidence": "high"
+  },
+  "stash-jason-s-bedroom-floorboard-stash-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "The floorboard is in Jason's House (GTABase safehouse-001). hidden-package-124 'Jason's Rainy Day Funds' is at the same spot (-2349, -5532).",
+   "confidence": "high"
+  },
+  "collectible-peewees-billboard-vice-dale-south-vice-dale": {
+   "x": -2870,
+   "y": 977,
+   "matched": "GTABase waink-curiosity-062 \"Peewees Billboard: Vice-Dale\"",
+   "evidence": "GTABase 'Peewees Billboard: Vice-Dale' (Balsero, by the highway ramp).",
+   "confidence": "high"
+  },
+  "collectible-sniper-of-la-perle-posters-la-perle": {
+   "x": -677.4,
+   "y": 1200.3,
+   "matched": "GTABase playlist-004 \"The Sniper of La Perle 1\"",
+   "evidence": "GTABase marks the four 'The Sniper of La Perle' poster scans (playlist-001..004). #1 is at the Jack of Hearts (-677, 1200) and #4 at Drip Drops (-1004, 1493, next to the Drip Drops sneaker op). Pinned at #1.",
+   "confidence": "medium"
+  },
+  "stash-three-sheets-liquor-parrot-stash-key-lento": {
+   "x": -2476.8,
+   "y": -5973.8,
+   "matched": "GTABase liquor-store-002 \"Three Sheets Liquor\"",
+   "evidence": "GTABase 'Three Sheets Liquor', pirate-themed liquor store in Key Lento.",
+   "confidence": "high"
+  },
+  "robbery-liquor-store-with-talking-parrots-key-lento": {
+   "x": -2476.8,
+   "y": -5973.8,
+   "matched": "GTABase liquor-store-002 \"Three Sheets Liquor\"",
+   "evidence": "The parrot / 'generator' stash is the Three Sheets Liquor parrot stash (same guide data). Three Sheets is the pirate-themed Key Lento liquor store on GTABase.",
+   "confidence": "medium"
+  },
+  "secret-talking-parrots-key-lento": {
+   "x": -2476.8,
+   "y": -5973.8,
+   "matched": "GTABase liquor-store-002 \"Three Sheets Liquor\"",
+   "evidence": "Same parrot event as the Three Sheets Liquor parrot stash (Keys liquor store brawl).",
+   "confidence": "medium"
+  },
+  "shop-salon-perez-vice-dale-county-exact-spot-unconfirmed": {
+   "x": -1052,
+   "y": 151,
+   "matched": "GTABase haircut-008 \"Salon Pérez\"",
+   "evidence": "GTABase haircut 'Salon Pérez' (Little Cuba).",
+   "confidence": "high"
+  },
+  "shop-yard-sale-genuine-cowboy-hat-port-gellhorn": {
+   "x": -6505,
+   "y": 2951,
+   "matched": "GTABase random-event-028 \"Yard Sale (Arthur Morgan hat)\"",
+   "evidence": "GTABase 'Yard Sale (Arthur Morgan hat)' in southern Port Gellhorn (-6505, 2951).",
+   "confidence": "high"
+  },
+  "collectible-genuine-cowboy-hat-arthur-morgan-rdr2-nod-port-g": {
+   "x": -6505,
+   "y": 2951,
+   "matched": "GTABase random-event-028 \"Yard Sale (Arthur Morgan hat)\"",
+   "evidence": "GTABase 'Yard Sale (Arthur Morgan hat)' in southern Port Gellhorn.",
+   "confidence": "high"
+  },
+  "shop-thrillbilly-mud-club-merch-stand-thrillbilly-mud-club": {
+   "x": -4185,
+   "y": 4511,
+   "matched": "GTABase landmark-022 \"Thrillbilly Mud Club\"",
+   "evidence": "The stand is at the Thrillbilly Mud Club (GTABase landmark-022). Its exact stall is unmarked.",
+   "confidence": "medium"
+  },
+  "collectible-tommy-vercetti-hawaiian-shirt-motorcycle-vice-ci": {
+   "x": -2621,
+   "y": -6020,
+   "matched": "GTABase easter-egg-081 \"Vice City Portal: Step 1\"",
+   "evidence": "The pin starts at the Badger R&D radio tower in Key Lento. GTABase 'Vice City Portal: Step 1' (-2621, -6020) is the power switch there, next to waink-landmark-028 Badger R&D Tower (-2645, -6035).",
+   "confidence": "high"
+  },
+  "secret-vice-city-2002-portal-12-lpl-substations-leonard-farm": {
+   "x": -1570,
+   "y": -3631,
+   "matched": "GTABase easter-egg-085 \"Vice City Portal: Final Step\"",
+   "evidence": "The portal opens at GTABase 'Vice City Portal: Final Step' (-1570, -3631, at T.H. Power Station landmark-048) after all steps. The 12 substations are spread across the map.",
+   "confidence": "medium"
+  },
+  "collectible-mario-luigi-j-and-l-caps-lawton-co-paper-mill-ru": {
+   "x": -4082,
+   "y": 7391,
+   "matched": "GTABase easter-egg-044 \"Super Mario Block\"",
+   "evidence": "GTABase 'Super Mario Block' (unlocks Mario and Luigi hats) at the Lawton Co. Paper Mill ruins (-4082, 7391), by the Water Wheel meditation spot.",
+   "confidence": "high"
+  },
+  "collectible-luchador-mask-backyard-wrestler-the-gentrifier-b": {
+   "x": -2829,
+   "y": -3331,
+   "matched": "GTABase hidden-package-085 \"Gentrificator Mask\"",
+   "evidence": "GTABase 'Gentrificator Mask': after the caravan fight go inside to find the mask (-2829, -3331), 260 m east of Boone Speedway. magazine-051 'Backyard Wrestling Belt & Luchadora' is 20 m away.",
+   "confidence": "high"
+  },
+  "collectible-rusty-anchor-cap-white-rusty-anchor-t-shirt-key-": {
+   "x": -2254,
+   "y": -5273.1,
+   "matched": "GTABase food-and-drink-002 \"The Rusty Anchor\"",
+   "evidence": "GTABase 'The Rusty Anchor' bar in Key Lento (= gtadb L325).",
+   "confidence": "high"
+  },
+  "collectible-king-gator-cap-king-gator-adventure-golf-kelly-c": {
+   "x": -3830.2,
+   "y": 722.3,
+   "matched": "gtadb L3785 \"King Gator Adventure Golf, Buckskin\"",
+   "evidence": "gtadb L3785 'King Gator Adventure Golf, Buckskin'; GTABase mini-golf-003 is 50 m away. It is in Buckskin, not Kelly County. GTABase golf-002 at (-81, -3) looks misplaced.",
+   "confidence": "high"
+  },
+  "collectible-stock-305-fit-hoxxoh-ski-mask-ultimate-edition-s": {
+   "x": -337.5,
+   "y": 1766.5,
+   "matched": "GTABase clothing-001 \"Stock 305\"",
+   "evidence": "GTABase 'Stock 305' Ultimate Edition store in Stockyard (= gtadb L1488).",
+   "confidence": "high"
+  },
+  "collectible-vice-city-merch-ultimate-edition-key-lento": {
+   "x": -2936,
+   "y": -6420,
+   "matched": "GTABase landmark-027 \"Wonder Whale\"",
+   "evidence": "Sold at the Wonder Whale (GTABase landmark-027, gtadb L332).",
+   "confidence": "high"
+  },
+  "collectible-discovered-style-the-tower-the-high-priestess-ta": {
+   "x": -4424,
+   "y": 5357,
+   "matched": "GTABase magazine-086 \"Tattoos - Tarot card\"",
+   "evidence": "GTABase 'Tattoos - Tarot card': WAiNK scan on the mattress inside Hoffman Observatory (waink-landmark-008 at (-4424, 5360)).",
+   "confidence": "high"
+  },
+  "collectible-discovered-style-glide-or-die-hovercraft-tattoo-": {
+   "x": -9083,
+   "y": 1818,
+   "matched": "GTABase magazine-044 \"Tattoo Magazine: Hovercraft\"",
+   "evidence": "GTABase 'Tattoo Magazine: Hovercraft: in the camp next to the hovercraft crash' (-9083, 1818), on the Sandbars off the west coast north of Belpoint.",
+   "confidence": "high"
+  },
+  "collectible-crowex-octane-midas-balsero": {
+   "x": -2343,
+   "y": 692,
+   "matched": "GTABase gang-operation-028 \"Leonida Carrier Warehouse\"",
+   "evidence": "The pin says Leonida Carrier Warehouse south of Balsero. GTABase gang-operation-028 'Leonida Carrier Warehouse' (-2343, 692). The watch is in a room inside.",
+   "confidence": "high"
+  },
+  "collectible-crowex-octane-kaleidoscope-vespucci-island": {
+   "x": 800,
+   "y": 1411,
+   "matched": "GTABase luxury-watch-010 \"Kaleidoscope\"",
+   "evidence": "GTABase 'Kaleidoscope' watch, on a table in an upstairs bedroom (800, 1411), north Casanova Island (cf. wyman-car-012 'North Casanova Island' (840, 1383)).",
+   "confidence": "high"
+  },
+  "collectible-crowex-octane-pluto-vcia": {
+   "x": -1637,
+   "y": -582,
+   "matched": "GTABase luxury-watch-033 \"Luxury Watch: Crowex Octane Pluto\"",
+   "evidence": "GTABase 'Crowex Octane Pluto': third floor of the purple house with the note on the fridge. Same description.",
+   "confidence": "high"
+  },
+  "collectible-novak-laurent-little-cuba-little-cuba": {
+   "x": -1212,
+   "y": -43,
+   "matched": "GTABase luxury-watch-020 \"Luxury Watch: Novak\"",
+   "evidence": "GTABase 'Luxury Watch: Novak': 'In the room next to the bathroom with the cart'. Identical text, in Little Cuba (-1212, -43).",
+   "confidence": "high"
+  },
+  "collectible-b-g-ark-royal-ambrosia-vr-house-ambrosia": {
+   "x": -2585,
+   "y": 4100,
+   "matched": "GTABase luxury-watch-028 \"Luxury Watch: B&G Ark Royal\"",
+   "evidence": "GTABase 'B&G Ark Royal: in the safe of the house where the man uses VR' (Ambrosia, (-2585, 4100)). random-event-358 'Man with VR Glasses' is nearby (-2579, 4095).",
+   "confidence": "high"
+  },
+  "gang-op-stash-house-illegal-operation-north-port-gellhorn": {
+   "x": -6362.5,
+   "y": 4324.5,
+   "matched": "GTABase gang-operation-008 \"Robbery Opportunity - Kolts & Associates\"",
+   "evidence": "GTABase 'Robbery Opportunity - Kolt & Associates' (-6362, 4325), next to 'Safe - Stash House' (safe-005). The Kolt & Associates 556 reward is 'looted during the Stash House Illegal Operation' at (-6361, 4316).",
+   "confidence": "high"
+  },
+  "gang-op-m7-compound-nova-auto-junkyard-illegal-operation-nov": {
+   "x": -2476,
+   "y": -3409,
+   "matched": "GTABase gang-operation-009 \"M7: Nova Auto Junkyard\"",
+   "evidence": "GTABase 'M7: Nova Auto Junkyard'; safe-036 code 7777 matches the pin.",
+   "confidence": "high"
+  },
+  "gang-op-weed-grow-illegal-operation-lake-tallaloko": {
+   "x": -1356.7,
+   "y": 7114.1,
+   "matched": "GTABase gang-operation-010 \"Robbery Opportunity - M7\"",
+   "evidence": "GTABase 'Robbery Opportunity - M7: drug operation in this compound', next to 'Safe - Weed Grow' (safe-003). unique-weapon-023 'Weed Grow Illegal Operation, NE shore of Lake Tallaloko'.",
+   "confidence": "high"
+  },
+  "gang-op-biker-hideout-illegal-operation-ambrosia": {
+   "x": -2018,
+   "y": 3917,
+   "matched": "GTABase safe-011 \"Safe - Biker Hideout\"",
+   "evidence": "GTABase 'Safe - Biker Hideout', code 1982 (matches the pin), at gang-operation-013 (Final Chapter op) (-2014, 3916).",
+   "confidence": "high"
+  },
+  "gang-op-illegal-sneaker-trade-illegal-operation-la-perle": {
+   "x": -995,
+   "y": 1486,
+   "matched": "GTABase safe-018 \"Safe - Illegal Sneaker Trade\"",
+   "evidence": "GTABase 'Safe - Illegal Sneaker Trade', code 4124 (matches); gang-operation-017 'a man slipped into the back room of this store' (-996, 1490).",
+   "confidence": "high"
+  },
+  "gang-op-parlor-apartments-illegal-operation-rockridge": {
+   "x": -1335.3,
+   "y": 696.8,
+   "matched": "GTABase safe-024 \"Safe - Parlor Apartments\"",
+   "evidence": "GTABase 'Safe - Parlor Apartments' (-1335, 697); gang-operation-019 San4San apartment building (-1333, 701); unique-weapon-026 'Parlor Apartments Illegal Operation, in Rockridge'.",
+   "confidence": "high"
+  },
+  "gang-op-saber-shipping-yard-illegal-operation-little-cuba": {
+   "x": -1432,
+   "y": 178,
+   "matched": "GTABase safe-029 \"Office Safe - Saber Shipping Facility\"",
+   "evidence": "Pin safe code 8046 = GTABase 'Office Safe - Saber Shipping Facility' (member code 8046) (-1432, 178), next to gang-operation-022 Guardia Brothers (-1419, 181).",
+   "confidence": "high"
+  },
+  "gang-op-saber-shipping-facility-illegal-operation-balsero": {
+   "x": -1558,
+   "y": 595,
+   "matched": "GTABase safe-026 \"Safe - Saber Shipping Facility\"",
+   "evidence": "Pin safe 1122 = GTABase 'Safe - Saber Shipping Facility' (member code 1122) (-1558, 595), next to gang-operation-024 (Guardia shipping facility) (-1538, 579).",
+   "confidence": "high"
+  },
+  "gang-op-ocean-beach-lab-illegal-operation-ocean-beach": {
+   "x": 1816.8,
+   "y": 602.3,
+   "matched": "GTABase gang-operation-037 \"Criminals: Ocean Beach Lab\"",
+   "evidence": "GTABase 'Criminals: Ocean Beach Lab' (with safe-025), north of Fleeca Ocean Beach, as the pin says.",
+   "confidence": "high"
+  },
+  "robbery-white-sands-jewelry-pawn-pawn-shop-vice-beach": {
+   "x": -1157.8,
+   "y": 1107.7,
+   "matched": "GTABase smash-n-grab-018 \"White Sand Jewelry Pawn\"",
+   "evidence": "GTABase 'White Sand Jewelry Pawn', same take ($4,500-$12,000). It is in Rockridge, not Vice Beach.",
+   "confidence": "high"
+  },
+  "robbery-royal-jewelry-jewelry-store-downtown-vice-city": {
+   "x": -327,
+   "y": 2257,
+   "matched": "GTABase smash-n-grab-023 \"Roval Jewelry\"",
+   "evidence": "GTABase spells it 'Roval Jewelry' (Decor District), security medium. The pin notes PowerPyx's different spelling. No other similarly named store.",
+   "confidence": "medium"
+  },
+  "robbery-akoya-jewelers-jewelry-store-downtown-vice-city": {
+   "x": 1669,
+   "y": 1344,
+   "matched": "GTABase smash-n-grab-025 \"Ayoka Jewelers\"",
+   "evidence": "Only similar name: GTABase 'Ayoka Jewelers' (Ocean Beach, large high-end). 'Akoya' is a likely transposition. Not Downtown.",
+   "confidence": "medium"
+  },
+  "robbery-la-medusa-bar-stick-up-key-lento": {
+   "x": -3308.2,
+   "y": -6594.8,
+   "matched": "GTABase bar-017 \"La Medusa\"",
+   "evidence": "GTABase bar 'La Medusa' in Key Lento (waterfront).",
+   "confidence": "high"
+  },
+  "robbery-righto-cash-carry-hamlet-stick-up-hamlet": {
+   "x": -2756,
+   "y": -3375,
+   "matched": "GTABase safe-143 \"Safe (Righto Cash & Carry, Hamlet)\"",
+   "evidence": "GTABase 'Safe (Righto Cash & Carry, Hamlet)' in the store's back office.",
+   "confidence": "high"
+  },
+  "robbery-pearl-house-hair-salon-front-till-stick-up-port-gell": {
+   "x": -6325.7,
+   "y": 3289.5,
+   "matched": "GTABase haircut-017 \"Pearl House Hair Salon\"",
+   "evidence": "GTABase 'Pearl House Hair Salon' in Port Gellhorn; gang-operation-031 'Backroom Weed Front' (salon front) is 15 m away.",
+   "confidence": "high"
+  },
+  "robbery-breakfast-run-stores-waffle-house-liquor-stores-thri": {
+   "x": -6185.9,
+   "y": 4522.6,
+   "matched": "GTABase food-and-drink-001 \"Hank's Waffles\"",
+   "evidence": "Pinned at the first store, Hank's Waffles in Port Gellhorn (GTABase food-and-drink-001, the diner robbed in Rockstar's gameplay reveal; gtadb L310). The other stores of the spree are not individually identified.",
+   "confidence": "medium"
+  },
+  "stash-marbelle-hotel-safe-crosstown": {
+   "x": -648,
+   "y": 677,
+   "matched": "GTABase easter-egg-010 \"Easter Egg: Haunted Marbelle Hotel\"",
+   "evidence": "The safe is inside the Marbelle Hotel. GTABase 'Easter Egg: Haunted Marbelle Hotel' (-648, 677) marks the building.",
+   "confidence": "medium"
+  },
+  "collectible-crowex-ambassador-breakfast-crosstown": {
+   "x": -648,
+   "y": 677,
+   "matched": "GTABase easter-egg-010 \"Easter Egg: Haunted Marbelle Hotel\"",
+   "evidence": "The pin says the watch is upstairs in the abandoned Marbelle Hotel during the horror event. GTABase marks the Haunted Marbelle Hotel at (-648, 677).",
+   "confidence": "medium"
   }
  }
 }
