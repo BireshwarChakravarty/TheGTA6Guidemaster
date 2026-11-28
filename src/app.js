@@ -371,7 +371,7 @@
     m.innerHTML = '<div class="who"></div><div class="where">' + esc(where) + "</div>" +
       '<div class="row"><span>Console</span><span class="seg mini' + (state.console === "xbox" ? " right" : "") + '"><span class="knob" aria-hidden="true"></span><button type="button" data-c="ps5" aria-selected="' + (state.console !== "xbox") + '">PS5</button><button type="button" data-c="xbox" aria-selected="' + (state.console === "xbox") + '">Xbox</button></span></div>' +
       '<label class="row" for="opt-secrets">Auto-reveal secrets &amp; Easter eggs <span class="tick"><input type="checkbox" id="opt-secrets"' + (state.autoSecrets ? " checked" : "") + '><span class="tick-box">' + TICK_SVG + "</span></span></label>" +
-      '<div class="row"><span>Trophies tracked</span><b class="eyebrow" style="color:var(--text)">' + countChecks("trophy:") + " / 54</b></div>" +
+      '<div class="row"><span>Trophies tracked</span><b class="eyebrow" style="color:var(--text)">' + countChecks("trophy:") + " / " + (G.trophyTotal || 54) + "</b></div>" +
       '<button class="btn btn-sm" id="opt-reset">Reset my progress</button>' +
       '<button class="btn btn-sm" id="opt-out">' + (session.mode === "account" ? "Use a local profile instead" : "Sign out") + "</button>";
     $(".who", m).textContent = session.name;
@@ -449,7 +449,7 @@
   var BENTO = ["w6 h2", "w6", "w3", "w3", "w4", "w4", "w4", "w3 h2", "w6", "w3 h2", "w6", "w4", "w4", "w4", "w6", "w6", "w4", "w4", "w4"];
   function chapterDone(c) {
     if (c.id === "story") return TOTAL_MISSIONS ? countChecks("mission:") / TOTAL_MISSIONS : 0;
-    if (c.id === "trophies") return countChecks("trophy:") / 54;
+    if (c.id === "trophies") return countChecks("trophy:") / (G.trophyTotal || 54);
     return state.read[c.id] ? 1 : 0;
   }
   function renderHome(main) {

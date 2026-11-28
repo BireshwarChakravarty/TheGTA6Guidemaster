@@ -1,0 +1,3806 @@
+{
+ "chapters": {
+  "strangers": [
+   {
+    "id": "sf-trophy-counting",
+    "title": "Which strands count for the Strangers & Freaks trophy",
+    "chapter": 0,
+    "intro": "The silver Strangers & Freaks trophy needs 8 completed strands. Guides don't agree on exactly which strands qualify, so finish more than 8 to be safe.",
+    "table": {
+     "head": [
+      "Strand",
+      "GTABase",
+      "PowerPyx",
+      "Opens"
+     ],
+     "rows": [
+      [
+       "Kirk (Skunk Ape)",
+       "Counts",
+       "Counts",
+       "Ch 1"
+      ],
+      [
+       "Dr. Merle (The Final Flush)",
+       "Counts",
+       "Counts",
+       "Ch 1 (hidden)"
+      ],
+      [
+       "Freddie (prepper bunker)",
+       "Counts",
+       "Counts",
+       "Ch 1 (hidden)"
+      ],
+      [
+       "Kyle (McKittrick Farm)",
+       "Counts",
+       "Counts",
+       "Ch 2"
+      ],
+      [
+       "Alvan West (Missing Tourists)",
+       "Counts",
+       "Counts",
+       "Ch 2"
+      ],
+      [
+       "Yago (street racing)",
+       "Counts",
+       "Counts",
+       "Ch 3"
+      ],
+      [
+       "Papa Audacity (stunts)",
+       "Counts",
+       "Counts",
+       "Ch 3"
+      ],
+      [
+       "Pilot Pete (air drops)",
+       "Counts",
+       "Counts",
+       "Ch 4"
+      ],
+      [
+       "Dodos Rising (4 missions)",
+       "Not listed",
+       "Counts",
+       "Ch 3 (sometimes earlier)"
+      ],
+      [
+       "Scarlet Sun (aura reading)",
+       "Not listed",
+       "Counts",
+       "Any"
+      ],
+      [
+       "Shirley, Cal, Kenton, Moses, Billy, Andy, Yasmani, Randy, Tyrone, Eddie, Shayna, Bret",
+       "Don't count",
+       "Don't count",
+       "-"
+      ]
+     ]
+    },
+    "bullets": [
+     "Sources disagree: Fextralife's wiki gives a different list (it includes Cal, Bret, Moses, Yasmani and Eddie). GTABase and PowerPyx agree on the core 8, so treat those as the safe route.",
+     "Missable quests (Shirley, Race Against Yago, Shayna, Ring the Bell!) don't count toward trophies and aren't needed for 100%. Yago's strand still counts if you miss the race, per GTABase.",
+     "Strands can take several in-game days, and sometimes a whole chapter, to send the next part. Sleeping skips time."
+    ],
+    "tips": [
+     "Fastest 8: Dr. Merle and Freddie (both short, available from Chapter 1), Kirk, Kyle, Alvan, Yago, Papa Audacity and Pilot Pete."
+    ]
+   },
+   {
+    "id": "sf-separate-trophies",
+    "title": "Strand trophies",
+    "chapter": 0,
+    "intro": "Several strands that don't count toward Strangers & Freaks have their own bronze trophy.",
+    "table": {
+     "head": [
+      "Trophy",
+      "How"
+     ],
+     "rows": [
+      [
+       "Baited My Tackle",
+       "Cal: Catch a Bigger Fish"
+      ],
+      [
+       "This Was No Boat Accident",
+       "Kenton: Maritime Dispute"
+      ],
+      [
+       "Fair Game",
+       "Bret: hunt a unique animal for him (sources disagree on which deck)"
+      ],
+      [
+       "The Lone Rider",
+       "Billy: Hometown Heroes"
+      ],
+      [
+       "Road to Rehabilitation",
+       "Andy: Puff Puff Pass"
+      ],
+      [
+       "Supply & Demand",
+       "Randy: Delivery Day"
+      ],
+      [
+       "Capital Offense",
+       "Randy: drive the Bravado Banshee through the Sunrise Premium Autos window (Wish List)"
+      ],
+      [
+       "Spin On This!",
+       "Tyrone: Spin On This"
+      ],
+      [
+       "The Truth Is Out There",
+       "UFO Abduction (secret)"
+      ],
+      [
+       "A Classic Blitz Play",
+       "Rob an armoured truck and escape (Yasmani's van jobs or a random event)"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "sf-overview-ch1",
+    "title": "Side characters by chapter: Chapter 1",
+    "chapter": 1,
+    "intro": "Everything here can be found while Jason lives in Key Lento. Shirley and Ring the Bell! disappear for good at Tourist Trap.",
+    "table": {
+     "head": [
+      "Contact",
+      "Start",
+      "Who",
+      "Payoff"
+     ],
+     "rows": [
+      [
+       "Kirk",
+       "Skunk Ape flyer, Skeeter's bar (Hamlet); swamps at night",
+       "Either",
+       "$11,000 max + tranquilizer rifle"
+      ],
+      [
+       "Kenton",
+       "After Island Dreams, Key Lento shop",
+       "Jason",
+       "Treasure sales, 7 dive sites"
+      ],
+      [
+       "Cal",
+       "Text after Feng Shui / Day Release",
+       "Jason",
+       "Focus boost, trophy, clothing"
+      ],
+      [
+       "Shirley (missable)",
+       "Next door to Jason",
+       "Jason",
+       "Focus + Professional rating"
+      ],
+      [
+       "Dr. Merle (hidden)",
+       "No Flushers QR poster in a restroom",
+       "Either",
+       "Max Stamina"
+      ],
+      [
+       "Freddie (hidden)",
+       "Fenced bunker north of Lake Leonida",
+       "Either",
+       "$5,000; hurricanes unlocked"
+      ],
+      [
+       "Mushroom Trip (hidden)",
+       "Orange container, Lake Tallaloko",
+       "Either",
+       "Max Stamina + tattoo"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "sf-overview-ch2",
+    "title": "Side characters by chapter: Chapter 2",
+    "chapter": 2,
+    "intro": "Kelly County opens up. Several secret missions also become possible here.",
+    "table": {
+     "head": [
+      "Contact",
+      "Start",
+      "Who",
+      "Payoff"
+     ],
+     "rows": [
+      [
+       "Kyle",
+       "Flyer outside Starlet Motel reception",
+       "Either",
+       "$6,400 max + Stamina"
+      ],
+      [
+       "Alvan West",
+       "Missing Persons poster (Starlet Motel office)",
+       "Either",
+       "Relationship boost"
+      ],
+      [
+       "Moses",
+       "After Daily Driver",
+       "Either",
+       "$18,610+ and Moses' Sultan"
+      ],
+      [
+       "Bret Vogel",
+       "Text after Coffee Break",
+       "Jason alone",
+       "SM-69 rifle, 15 hunting decks"
+      ],
+      [
+       "Billy",
+       "Wyman after Coffee Break",
+       "Either",
+       "~$26,500, dirt bike, trophy (parts 3-5 in Ch 3)"
+      ],
+      [
+       "Manhunt (secret)",
+       "Hyde Island, or the couch lady in Vice City",
+       "Either",
+       "Island Poacher FF-50 + ~$15,000"
+      ],
+      [
+       "UFO Abduction (secret)",
+       "Glitching car on Kelly County roads after 10 PM",
+       "Either",
+       "Health/Stamina/Focus + trophy"
+      ],
+      [
+       "Defeat Satan (secret)",
+       "Hellhole house, north Port Gellhorn, 10 PM-1 AM",
+       "Either",
+       "Health + Hellspawn Comshot 12"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "sf-overview-ch3",
+    "title": "Side characters by chapter: Chapter 3",
+    "chapter": 3,
+    "intro": "Vice City has the most side content. Race Against Yago is the only timed one; do it before The Cartel Heist.",
+    "table": {
+     "head": [
+      "Contact",
+      "Start",
+      "Who",
+      "Payoff"
+     ],
+     "rows": [
+      [
+       "Yago",
+       "Manuel's chat after Dealer's Choice",
+       "Jason (race 1 either)",
+       "~$7,300 + Yago's Elegy"
+      ],
+      [
+       "Papa Audacity",
+       "Poster in the Bayside Apartment lobby",
+       "Same character throughout",
+       "~$25,000 + Sandking"
+      ],
+      [
+       "Andy / Cellerica",
+       "Call to Lucia",
+       "Lucia",
+       "$11,800 net + trophy"
+      ],
+      [
+       "Yasmani",
+       "Smoke shop, Little Cuba",
+       "Either",
+       "Snap Gun, ATM/payday/vault money"
+      ],
+      [
+       "Randy",
+       "After Clonin' Keys, Makin' Gs",
+       "Either",
+       "~$265,000, Tempesta, garage"
+      ],
+      [
+       "Tyrone",
+       "After Here, Kitty Kitty",
+       "Either",
+       "$2,000-2,500 per lab + $10,000"
+      ],
+      [
+       "Dunk",
+       "Map tips after Slam Dunk",
+       "Either",
+       "Free drugs to fence"
+      ],
+      [
+       "Kenton (part 3)",
+       "Kenton calls",
+       "Jason",
+       "Trophy + last 2 dive sites"
+      ],
+      [
+       "Kyle (Buddy?)",
+       "Kyle's text",
+       "Either",
+       "$5,000 (police ending)"
+      ],
+      [
+       "Dodos Rising",
+       "Protests at the Oceanarium and south VCIA",
+       "Either; finale Lucia",
+       "$5,000"
+      ],
+      [
+       "Jose Bermudez (secret)",
+       "Friends of Freedom memorial, Downtown",
+       "Either",
+       "Ridgway tank, 2 pistols, Cold War 556, Focus"
+      ],
+      [
+       "Capri Cops (secret)",
+       "Get arrested at Beacon Circle, Capri",
+       "Either",
+       "CPD Moreland 850"
+      ],
+      [
+       "No Paws Clause (secret)",
+       "Fox furry cornered by police, Crosstown, night",
+       "Either",
+       "Furry DW-9 or $15,000 + armory"
+      ],
+      [
+       "Shayna (missable)",
+       "Drive near Hamlet as Lucia (Ch 3 or 4)",
+       "Lucia",
+       "Up to ~$6,500"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "sf-overview-ch4",
+    "title": "Side characters by chapter: Chapter 4",
+    "chapter": 4,
+    "intro": "Late side content, mostly tied to the Y Hotel stretch of the story.",
+    "table": {
+     "head": [
+      "Contact",
+      "Start",
+      "Who",
+      "Payoff"
+     ],
+     "rows": [
+      [
+       "Pilot Pete",
+       "Call after Pool Day; Sundown Private Airfield",
+       "Jason",
+       "$92,000 + KZ-59"
+      ],
+      [
+       "Eddie Acosta",
+       "Met at Pool Day",
+       "Either, solo",
+       "Nothing (don't pay him)"
+      ],
+      [
+       "Andrea: Bad Driver! (missable)",
+       "After Party Hard; gone at Power Play",
+       "Either",
+       "$20,000 or a gift vehicle"
+      ],
+      [
+       "Yasmani: That's Where the Money Is...",
+       "After VCIA Takedown",
+       "Either",
+       "~$80,000, then repeatable vaults"
+      ],
+      [
+       "Dre'Quan's Gift",
+       "Days after Photo/Shoot; alley behind La Perle Pay 'n' Spray",
+       "Either",
+       "KD's SFB 1000 bike"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "sf-secret-missions",
+    "title": "Secret missions with no map marker",
+    "chapter": 0,
+    "intro": "These count as Strangers & Freaks missions on GTABase but never appear on the map until triggered. Most give permanent stat boosts, so they're worth doing early.",
+    "table": {
+     "head": [
+      "Mission",
+      "Trigger",
+      "Earliest",
+      "Reward"
+     ],
+     "rows": [
+      [
+       "The Final Flush",
+       "Scan a 'Stop, Don't Flush!' QR poster with WAiNK, reply TRUTH, code 00-00-02, Frank's Waffles at night",
+       "Ch 1",
+       "Max Stamina"
+      ],
+      [
+       "Retest Freddie's Defenses",
+       "Break into the bunker north of Lake Leonida once",
+       "Ch 1",
+       "$5,000, hurricanes"
+      ],
+      [
+       "Mushroom Trip",
+       "Eat the package in the orange container, Lake Tallaloko",
+       "Ch 1",
+       "Max Stamina, tattoo"
+      ],
+      [
+       "UFO Abduction",
+       "Glitching car after 10 PM in Kelly County",
+       "Ch 2",
+       "Health, Stamina, Focus; trophy"
+      ],
+      [
+       "Defeat Satan",
+       "Hellhole house garage, north Port Gellhorn, 10 PM-1 AM",
+       "Ch 2",
+       "Max Health, shotgun, top, tattoo"
+      ],
+      [
+       "Manhunt (Hyde Island)",
+       "Walk on Hyde Island or help the couch lady",
+       "Ch 2",
+       "FF-50 sniper, ~$15,000"
+      ],
+      [
+       "President Russo's Bunkers / Project Rumba",
+       "Talk to Jose at the Downtown memorial",
+       "Ch 3",
+       "Ridgway tank, 3 unique guns, max Focus, tattoo"
+      ],
+      [
+       "Capri Cops",
+       "Surrender to Capri police at Beacon Circle",
+       "Ch 3",
+       "CPD Moreland 850"
+      ],
+      [
+       "No Paws Clause",
+       "Offer the fox furry a ride (Crosstown, night)",
+       "Ch 3",
+       "Furry DW-9 or $15,000"
+      ]
+     ]
+    },
+    "tips": [
+     "Stat boosts apply only to the character who plays the mission. Split them: e.g. Final Flush and Mushroom Trip on Lucia, Satan on Jason.",
+     "Codes in this section come from GTABase's walkthroughs; the UFO keypad varies (2314 for IGN, 2431 for another guide), so read the line groups in your own game."
+    ]
+   },
+   {
+    "id": "sf-choices",
+    "title": "Choices inside side strands",
+    "chapter": 1,
+    "intro": "Most choices only change the payout or who survives. None change the main story.",
+    "table": {
+     "head": [
+      "Mission",
+      "Choice",
+      "Result"
+     ],
+     "rows": [
+      [
+       "Help Kirk Find Mr. Mangrove",
+       "Shoot Mr. Mangrove / Kirk / nobody",
+       "$10,000 only if you shoot Mr. Mangrove"
+      ],
+      [
+       "Retest Freddie's Defenses",
+       "Stay or leave",
+       "Leave: see the first hurricane. Stay: partner annoyed (relationship hit)"
+      ],
+      [
+       "Collect Chemicals for Kyle",
+       "Pay ($5,000, haggle to $3,000) or steal",
+       "Stealing = 2 stars and a gang chase"
+      ],
+      [
+       "Buddy?",
+       "Let Kyle win or help police",
+       "Police: $5,000. Kyle wins: he later wrecks the chemical warehouse, leaving loot"
+      ],
+      [
+       "Missing Persons",
+       "Go alone or together",
+       "Together ends the mission early with no relationship boost"
+      ],
+      [
+       "Brother to Brother",
+       "Save Yago or walk away",
+       "He dies either way; walking away = Ruthless mark"
+      ],
+      [
+       "Twin Flames",
+       "Carry Steve or follow Tyler",
+       "Decides which of them survives"
+      ],
+      [
+       "The Audacity",
+       "When to sell DacityCoin",
+       "Top of the ramp ~$25,250; elevator ~$3,000 less; never = $0"
+      ],
+      [
+       "No Paws Clause",
+       "Gun or cash",
+       "Furry DW-9 (unique) or $15,000"
+      ],
+      [
+       "Bad Driver!",
+       "Kill or spare Felipe",
+       "$20,000 or a gift vehicle"
+      ],
+      [
+       "Attend Eddie Acosta's Party",
+       "Pay or refuse",
+       "Paying loses $50,000 for a worthless NFT"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "random-events",
+    "title": "Random events: categories",
+    "chapter": 0,
+    "intro": "GTABase's map tracks 512 random-event spots (447 distinct encounters). Most are one-off scenes on the road; some pay out cash, loot or unique items. Many only run at night.",
+    "table": {
+     "head": [
+      "Category",
+      "Examples",
+      "What you get"
+     ],
+     "rows": [
+      [
+       "Crimes in progress",
+       "Armored Truck Robbery / Attack, Van Robbery, Liquor Van Robbery, Gang Trade, Hijack a Robbery",
+       "Loot bags: $10,800-$15,000 for armoured trucks, ~$1,000-1,500 for vans and gang trades"
+      ],
+      [
+       "Crashes and drops",
+       "Car Crash with Stash Bag, Smuggler Boat Explosion, Plane Crash: Cocaine and Map, Drug Boat Crash",
+       "Stash bags (~$1,200-1,800) and weapons"
+      ],
+      [
+       "Police scenes",
+       "Police Raid ($3,500 in a vent), Stash Bust ($1,200 product), Kitty Drug Bust, Corrupt Cops",
+       "Cash if you search after or rob the cops (raises heat)"
+      ],
+      [
+       "Help / rescue",
+       "Helping Hunters / Hunting Accident, Revenge on Kolt Associates, Final Chapter Beating, Cop Tied to a Chair",
+       "Hunter's Laird 350 rifle; a unique classic car; the Hog Stars Garage operation; a Focus boost"
+      ],
+      [
+       "Challenges and bets",
+       "Gym Bro Choke Challenge ($1,000), Iguana/Shooting Contest ($250), ATV Rally ($500), Street Race Challenges",
+       "Small cash; races unlock more races"
+      ],
+      [
+       "Scams and traps",
+       "ATM Scam, Robbed at the ATM, Mistaken Identity ($2,000), Couch Trap, Armed Carjacker at the Lights",
+       "Usually costs you money unless you refuse or fight"
+      ],
+      [
+       "Paranormal and cryptids",
+       "Bud the alien hunter (several meetings), UFO Van Abduction, Ghost Road, Ghost Ship, Skunk Ape sightings, Tree man, Merman",
+       "Story beats; some feed the UFO and Skunk Ape strands"
+      ],
+      [
+       "Characters and gossip",
+       "Fortune Teller, Dumpster Lawyer (15 spots), Linda's Coupon Meltdown, Bayside Apartments Gossip, Matching Tattoos",
+       "Flavour; Matching Tattoos gives a relationship bonus"
+      ],
+      [
+       "Animals",
+       "Bear attacks, Loose Pet Tiger, Van Stuck in the Mud (tiger), Jumbo the Gator, Festive Poodle (unique animal)",
+       "Study entries for the animal list; danger"
+      ]
+     ]
+    },
+    "tips": [
+     "Random events marked with $ amounts are from GTABase map submissions by players, so payouts vary between runs.",
+     "Taking loot from police scenes or robbers adds a wanted level; clear it before selling."
+    ]
+   },
+   {
+    "id": "random-events-notable",
+    "title": "Notable random events worth seeking out",
+    "chapter": 1,
+    "intro": "Encounters that give something permanent or a big payout. GTABase map marker ids are in brackets.",
+    "table": {
+     "head": [
+      "Event",
+      "Where / when",
+      "Reward"
+     ],
+     "rows": [
+      [
+       "Armored Truck Robbery (random-event-328)",
+       "Thieves hit a truck; take their bag",
+       "$15,000 bag"
+      ],
+      [
+       "Armored Truck Attack (random-event-350)",
+       "Kill the robbers",
+       "$10,800 bag"
+      ],
+      [
+       "Revenge on Kolt Associates (random-event-462)",
+       "Help a wounded man, arm him, clear Kingpin Bowling with him, drive him home",
+       "Unique customised classic car"
+      ],
+      [
+       "Hunting Accident / Helping Hunters (random-event-468, -231)",
+       "Drive the shot 'deer costume' hunter to the ER (4-door car)",
+       "Hunter's Laird 350 rifle"
+      ],
+      [
+       "Final Chapter Beating (random-event-474)",
+       "~10 PM; kill the two bikers",
+       "Marks the Hog Stars Garage illegal operation"
+      ],
+      [
+       "Cop Tied to a Chair (random-event-353)",
+       "Untie him",
+       "Focus boost"
+      ],
+      [
+       "Police Raid (random-event-173)",
+       "Search the raided apartment after",
+       "$3,500 in the vent"
+      ],
+      [
+       "Tow Truck Scuffle (random-event-424)",
+       "Stop the beating",
+       "A pink Tempesta (Randy wants one)"
+      ],
+      [
+       "Kyle Returns (random-event-420)",
+       "After Kyle wins in Buddy?",
+       "Easy loot at the wrecked warehouse"
+      ],
+      [
+       "Let Me Hold It (random-event-448)",
+       "Rob a store at night; hand the cashier your gun",
+       "Cash with no police call"
+      ],
+      [
+       "Matching Tattoos (random-event-440)",
+       "Drive past the tattoo salon with your partner",
+       "Extra cutscene + relationship bonus"
+      ]
+     ]
+    }
+   }
+  ],
+  "wanted": [
+   {
+    "id": "heat-basics",
+    "title": "How police get involved",
+    "chapter": 0,
+    "intro": "Cops only come when a crime is reported: a witness phones it in, an alarm goes off, or a stolen car with an advanced tracker reports itself. No witness, no stars.",
+    "bullets": [
+     "A reported crime puts a search radius on the map around the report location. It can stay on the map after you leave.",
+     "Cops are not shown on the minimap. Use Focus (L3 + R3) to see where they are.",
+     "Cal installs a police scanner app on Jason's phone in Chapter 1 (Unwanted Attention); Lucia gets it later. During chases the characters comment when police have reported their car or clothes.",
+     "Witnesses on phones are the usual trigger. Threatening or knocking out a witness before they finish the call can stop the report (stores and banks also have alarms and CCTV).",
+     "Patch 01.002.002 (23 Nov 2026) fixed a bug where some players could never lose their wanted level. Update if your stars never clear."
+    ]
+   },
+   {
+    "id": "star-states",
+    "title": "What the stars mean",
+    "chapter": 0,
+    "intro": "The look of the stars shows what the police know right now. Sources word the colours slightly differently; this table follows GTABase and the GTA Wiki.",
+    "table": {
+     "head": [
+      "Stars look like",
+      "State",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "Solid grey",
+       "Cops Responding: crime reported, units on the way with a description",
+       "Leave now. This is the easiest moment to avoid a chase."
+      ],
+      [
+       "Hollow (black with white outline)",
+       "Suspect Unknown: they know a crime happened, not who did it",
+       "Walk away calmly; you can pass police without a full wanted level"
+      ],
+      [
+       "Solid white",
+       "In Pursuit: they can see you and know who you are",
+       "Break line of sight"
+      ],
+      [
+       "Flashing",
+       "Visual Lost: still hunting your last known spot. A single flashing star can also mean a cop saw a minor offence and hasn't called backup",
+       "Hide or leave the search radius unseen"
+      ],
+      [
+       "Red",
+       "Heat: you lost them but the area is hot and they have your description",
+       "Clear heat icons, leave the zone or lie low"
+      ],
+      [
+       "Black with red outline",
+       "Heat & Suspect Unknown: area on alert but no description of you",
+       "Don't commit another crime there"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "star-levels",
+    "title": "Police response at each star level",
+    "chapter": 0,
+    "intro": "GTA VI has 6 stars. The detail below is from the community GTA Wiki and matches most guides, but outlets disagree on exactly when helicopters and roadblocks start.",
+    "table": {
+     "head": [
+      "Stars",
+      "Typical triggers",
+      "Response"
+     ],
+     "rows": [
+      [
+       "1",
+       "Fights, crashing into cars, stealing a car with an alarm or in sight of police, brandishing a gun, robbing a store without shooting",
+       "1-2 patrol cars try to arrest you; officers don't draw guns at 1 star"
+      ],
+      [
+       "2",
+       "Resisting arrest, shooting where police can see, running people over, attacking police",
+       "Tasers, PIT manoeuvres and boxing in; more units; some fire back if you shoot"
+      ],
+      [
+       "3",
+       "Killing an officer, any robbery, continued resisting",
+       "Lethal force; armed helicopter; armoured officers with carbines; heavier SUVs and interceptors; roadblocks, some with spike strips; police boats on water; K9 units if you run on foot"
+      ],
+      [
+       "4",
+       "Robbing a bank vault (instant), trespassing in VCIA or the state prison, hurting hostages",
+       "SWAT in unmarked SUVs and armoured trucks, rappelling from two helicopters; SWAT roadblocks; jets if you are flying"
+      ],
+      [
+       "5",
+       "Continued killing, stealing a vehicle at Mile Zero Air Station",
+       "NOOSE units with heavy armour, rooftop snipers in built-up areas. The game warns you before 6 stars."
+      ],
+      [
+       "6",
+       "Continued killing and destruction",
+       "State-wide search; armed NOOSE vehicles, APCs, tanks and Valkyrie helicopters; the army at Mile Zero Air Station"
+      ]
+     ]
+    },
+    "bullets": [
+     "Sources disagree: Engadget says helicopters and armoured cars start at 4 stars, the GTA Wiki says 3; one guide puts roadblocks at 2 stars.",
+     "Six stars: GameSpot, PC Gamer and the GTA Wiki say the heat zone never shrinks, so in practice it ends with Wasted or Busted. The GTA Wiki mentions underground bunkers as a possible exception; Not yet documented by a major outlet.",
+     "Vault robberies (Yasmani's security-van jobs) always start at 4 stars."
+    ]
+   },
+   {
+    "id": "heat-icons",
+    "title": "Heat icons and how to clear each one",
+    "chapter": 0,
+    "intro": "Red icons under the stars list what the police can use to recognise you. Clear as many as you can before re-entering the heat zone.",
+    "table": {
+     "head": [
+      "Icon",
+      "Meaning",
+      "How to clear"
+     ],
+     "rows": [
+      [
+       "Face / silhouette",
+       "Appearance recognised",
+       "Put on or take off accessories (L1 loadout), change hair at a barber, or wear a mask during the crime and remove it out of sight"
+      ],
+      [
+       "Clothes hanger",
+       "Outfit recognised",
+       "Change clothes: a spare outfit in your personal car's trunk, a clothing store changing room, your safehouse wardrobe, or clothes stolen from a shop while wanted"
+      ],
+      [
+       "Car",
+       "Vehicle recognised",
+       "Respray at a Pay 'n' Spray (or Moses), dump it out of sight, or swap vehicles unseen"
+      ],
+      [
+       "Gun",
+       "Visible weapon",
+       "Holster with L1. Long guns can't be hidden: drop them or put them in a trunk"
+      ],
+      [
+       "Two people",
+       "Partner recognised",
+       "Split Jason and Lucia up; the GTA Wiki says this can also drop one star"
+      ],
+      [
+       "Camera",
+       "Recorded by CCTV",
+       "Destroy the footage on site (the recorder or 'Destroy Footage' terminal)"
+      ],
+      [
+       "Cloud camera",
+       "Recorded by cloud CCTV",
+       "Can't be removed; the alarm goes off eventually, so clear the rest and leave"
+      ]
+     ]
+    },
+    "bullets": [
+     "Not shown as icons but still counted: bloodstains and exploded dye-pack ink. Shower at a safehouse.",
+     "Outfits are not in the trunk by default: save one to the car from the safehouse wardrobe menu first (VGC). Any clothing store with a changing room can also manage trunk outfits (Kotaku).",
+     "A hat taken from a bystander or enemy isn't saved until you visit a safehouse (VGC).",
+     "Being on foot or on a motorcycle shows your body; an enclosed car hides your outfit better (GameSpot)."
+    ]
+   },
+   {
+    "id": "trackers-pns",
+    "title": "Car trackers, Pay 'n' Spray and impound",
+    "chapter": 0,
+    "intro": "Stolen cars can report themselves. Scan a car with the WAiNK app (hold d-pad Up) before taking it.",
+    "bullets": [
+     "Yellow tracker: police trace the car if you stop for a few seconds. Red (advanced) tracker: pings your location whenever you slow below a threshold. Bail out of red-tracker cars quickly (Kotaku, GameSpot).",
+     "Pay 'n' Spray (19 on GTABase's map) resprays and repairs. Some cars are refused depending on the tracker; advanced-tracker cars can only be registered/sold after Randy's Dale Mamba job (Chapter 3).",
+     "Sources disagree on whether a respray clears stars or only the vehicle icon. Most guides say it only removes the vehicle icon, and the garage stays shut while you're in active pursuit.",
+     "Prices: Sources disagree. A $100 respray and $125 repair at Moses was recorded by one guide, a $355 repair at the Stockyard Pay 'n' Spray by another, $200 by a third. Registering a car cost $2,950 in one test.",
+     "Busted or fleeing on foot can get your registered car impounded. Break into the police lot (1-2 stars) or pay for delivery in the Scooter Bros app (about $700-$900 in Chapter 3's Get Your Wheels)."
+    ]
+   },
+   {
+    "id": "busted-wasted",
+    "title": "Busted vs Wasted: what you lose",
+    "chapter": 0,
+    "intro": "There is no jail time and no hospital bill. You lose what you were carrying, plus a small BuckMe fee.",
+    "table": {
+     "head": [
+      "Item",
+      "Wasted",
+      "Busted"
+     ],
+     "rows": [
+      [
+       "Pocket cash (max $20,000)",
+       "All lost",
+       "All lost (GameSpot says 'a bit'; most sources say all)"
+      ],
+      [
+       "BuckMe Checking",
+       "Small maintenance fee",
+       "Small maintenance fee (reportedly from Chapter 2)"
+      ],
+      [
+       "Family Savings",
+       "Safe",
+       "Safe"
+      ],
+      [
+       "Bought and unique weapons",
+       "Kept (re-equip from your trunk or an Ammu-Nation locker)",
+       "Kept"
+      ],
+      [
+       "Picked-up weapons",
+       "Lost",
+       "Lost"
+      ],
+      [
+       "Stash bags you carry",
+       "Lost",
+       "Confiscated (sources disagree on bags left in a car)"
+      ],
+      [
+       "Vehicle",
+       "Unowned vehicle lost",
+       "The car you drove is impounded or despawns if stolen"
+      ],
+      [
+       "Criminal Profile",
+       "No change",
+       "No change, even if you surrender"
+      ]
+     ]
+    },
+    "bullets": [
+     "BuckMe fee: no fixed amount. Players have recorded $25, $65 and $78 (Vice City Hustle).",
+     "Respawn location: Sources disagree. GameSpot says your last safehouse; GameRant says in or near a safehouse; other outlets say a nearby location, hospital or police station. Launch footage shows Jason respawning on his house balcony after Busted.",
+     "If either Jason or Lucia is arrested, the Busted screen appears even if the other is still escaping.",
+     "In story missions, Busted or Wasted just fails the mission (Retry Checkpoint / Restart / Quit) with no penalties.",
+     "Dying on Hyde Island (Manhunt) costs a chunk of cash and you wake near a safehouse (GTABase)."
+    ]
+   },
+   {
+    "id": "surrender-talk",
+    "title": "Surrendering, talking down, bribes and lawyers",
+    "chapter": 0,
+    "intro": "You can give up or, at one star, sometimes talk your way out. There is no confirmed bribe or lawyer mechanic.",
+    "bullets": [
+     "Surrender: holster your weapon, walk toward officers until the SURRENDER prompt appears, hold R1 and stand still. It stops the stars rising and doesn't touch your Criminal Profile, but all Busted penalties apply.",
+     "Breaking free: if an officer grabs you, mash the prompt. If you escape you keep everything, but you gain a star.",
+     "Surrender isn't available at the Psycho or Irredeemable profile, and police shoot sooner.",
+     "One-star talk-down (Kotaku only): gun holstered, hold L2 on the cop and choose Defuse.",
+     "Bribes: Not yet documented. No outlet reports paying police to drop a wanted level.",
+     "Lawyers: the Dumpster Lawyer random event (15 spots) only gives 'legal advice' for pills; Abe Gonzalez is a story lawyer, not a wanted-level service."
+    ]
+   },
+   {
+    "id": "escape-tactics",
+    "title": "Best escape tactics",
+    "chapter": 0,
+    "intro": "Break line of sight, leave the search radius, then strip your heat icons. Speed alone rarely works.",
+    "bullets": [
+     "Flee while the stars are grey (Cops Responding). You can often avoid the chase entirely.",
+     "Hide: duck in any parked car (hold Circle, works even if you jump into one on foot), bushes and woods in the countryside, rooftops via ladders, unlocked doors. Your map arrow changes colour when you are hidden.",
+     "Rail tunnels: police don't follow along the tracks. The tunnel north of Ambrosia is the known example (GTABase, The Impaler). Thin grey lines on the map are rail.",
+     "Parking garages: break sight, swap to a clean car and change clothes (the vault-robbery strategy GTABase recommends).",
+     "Water: Ocean Beach vault robbers use a fast boat from nearby docks to skip bridge roadblocks (GTABase).",
+     "Vault getaway kit: a fast motorcycle for Downtown traffic, a clean car in a covered garage, hat + glasses in your loadout.",
+     "Don't kill cops: it raises the response and pushes your profile toward Violent. Shoot tyres, shoot at helicopters to make them back off, use suppressing fire or wound instead. Fire from vehicles with R1.",
+     "K9 units: keep moving; dogs track you if you stop.",
+     "Vault into and slide over car hoods with X at the right moment to keep momentum on foot. Some gates and door controls open when shot.",
+     "Once the stars go red, don't commit another crime inside the zone or everything comes back."
+    ]
+   },
+   {
+    "id": "jason-vs-lucia",
+    "title": "Jason vs Lucia differences",
+    "chapter": 0,
+    "intro": "The police system is the same for both, but a few things are tracked per character.",
+    "bullets": [
+     "Separate Criminal Profiles (Professional, Hardened, Violent, Psycho, Irredeemable). Rampaging as one can influence the other when they're together.",
+     "Partner recognised icon: as a pair you're easier to spot; split up to clear it.",
+     "Each carries up to $20,000 cash; BuckMe is shared, so banked money is safe whoever gets caught.",
+     "Police scanner: Jason gets it in Chapter 1; Lucia later (Kotaku).",
+     "Some side content is character-locked (e.g. Bret and Pilot Pete are Jason-only), but no wanted-level perk is tied to either character. Not yet documented otherwise."
+    ]
+   },
+   {
+    "id": "criminal-profile",
+    "title": "Criminal Profile and the police",
+    "chapter": 0,
+    "intro": "Your profile tracks how you commit crimes, not whether you commit them. It affects Focus refills, surrender and the ending.",
+    "table": {
+     "head": [
+      "Profile",
+      "What gets you there",
+      "Effect"
+     ],
+     "rows": [
+      [
+       "Professional",
+       "Clean, undetected jobs; threats only",
+       "Focus refills from thoughtful actions and non-lethal takedowns"
+      ],
+      [
+       "Hardened",
+       "Killing enemies even if detected",
+       "Same Focus rules as Professional"
+      ],
+      [
+       "Violent",
+       "Killing cops, attacking fleeing civilians",
+       "Focus refills from headshots"
+      ],
+      [
+       "Psycho",
+       "Murdering defenceless civilians, many cops, domestic animals",
+       "Headshots refill Focus; no surrender"
+      ],
+      [
+       "Irredeemable",
+       "Staying Psycho too long (the Psycho icon cracks first as a warning)",
+       "Permanent; lasting impact on the characters"
+      ]
+     ]
+    },
+    "tips": [
+     "Threats and self-defence never count against you. Rob stores with a gun pointed but nobody hurt to stay Professional."
+    ]
+   },
+   {
+    "id": "special-police",
+    "title": "Special police encounters",
+    "chapter": 3,
+    "intro": "A few places and events change how arrests work.",
+    "bullets": [
+     "Capri Cops: surrender to the crooked Capri police at Beacon Circle with 1-2 stars and you're taken to their private cage instead of the Busted screen (secret mission By Invitation Only, reward CPD Moreland 850).",
+     "No Paws Clause: driving the fox furry into his friends' parking garage clears a 3-star level instantly.",
+     "Corrupt-cop random events (Corrupt Cops Rob a Dealer, Dirty Cops, Uncoordinated Cops) can be ambushed for loot, but attacking police adds stars."
+    ]
+   },
+   {
+    "id": "wanted-trophies-cheats",
+    "title": "Wanted-related trophies and cheats",
+    "chapter": 0,
+    "intro": "Trophies and cheat unlocks tied to escaping the police.",
+    "bullets": [
+     "Hot Together: lose a 4-star wanted level with your partner.",
+     "Retail Therapy: rob 3 shops back-to-back with your partner without losing your wanted level.",
+     "Maximum Withdrawal (silver): rob 5 bank vaults and escape. A Classic Blitz Play: rob an armoured truck and escape.",
+     "Cheat unlocks reported in the existing guide: Raise Heat Level (lose 3 stars 25 times), Raise Wanted Level (50 times); the Migraine filter needs 6 minutes surviving at 6 stars."
+    ]
+   }
+  ],
+  "money": [
+   {
+    "id": "money-systems",
+    "title": "How money works",
+    "chapter": 0,
+    "intro": "There are three kinds of money: pocket cash, BuckMe (bank) and stash-bag loot. Only banked money is safe.",
+    "bullets": [
+     "Pocket cash: up to $20,000 per character. All of it is lost if you're Wasted or Busted.",
+     "BuckMe: opened in Chapter 1 (Buck Me mission, $100 welcome bonus). Deposit at any ATM (not through the phone). Shared by Jason and Lucia.",
+     "Shops take pocket cash only up to $999; anything dearer comes out of BuckMe automatically.",
+     "Checking has a limit. Once it's full, new pay is held back until you spend or move money to Family Savings.",
+     "Stash bags: drugs, jewellery and marked bills are worth $0 until a fence buys them. Carry two per character; car trunks hold more (4 in standard cars per one guide, 6 in a Sandking bed).",
+     "Marked bills from banks, payday loans, ATMs and vaults need the Dye Pack Jammer (Credit Check, Chapter 3) before any fence takes them.",
+     "Story money gates exist: e.g. raise $15,000 between you before Checking Out (end of Chapter 2)."
+    ]
+   },
+   {
+    "id": "family-savings",
+    "title": "Family Savings goals",
+    "chapter": 0,
+    "intro": "Money in Family Savings can never be withdrawn or lost. Each goal raises your checking limit and most add a discount.",
+    "table": {
+     "head": [
+      "Goal",
+      "Saved",
+      "Checking limit",
+      "Perk"
+     ],
+     "rows": [
+      [
+       "Buckin' Broke",
+       "$5,000",
+       "$15,000",
+       "None"
+      ],
+      [
+       "BuckeDry",
+       "$10,000",
+       "$100,000",
+       "20% off RydeMe"
+      ],
+      [
+       "BuckMe Gold",
+       "$100,000",
+       "$500,000",
+       "20% off garages"
+      ],
+      [
+       "BuckMe Premium",
+       "$500,000",
+       "$2,000,000",
+       "10% off liveries (granted automatically at the start of Chapter 4)"
+      ],
+      [
+       "Rich as Buck",
+       "$1,000,000",
+       "$2,000,000",
+       "None"
+      ],
+      [
+       "Cap",
+       "$2,000,000",
+       "-",
+       "Part of the best ending and 100%"
+      ]
+     ]
+    },
+    "tips": [
+     "Save to $100,000 before buying garages: BuckMe Gold's 20% off cuts the $200,000 total to $160,000."
+    ]
+   },
+   {
+    "id": "chapter1-wipe",
+    "title": "The Chapter 1 money wipe",
+    "chapter": 1,
+    "intro": "Tourist Trap is Chapter 1's point of no return. By the end of the chapter you lose almost all money.",
+    "bullets": [
+     "Lost: pocket cash, BuckMe checking, the cash in Jason's floorboard stash, the Key Lento house and your personal vehicles.",
+     "Kept: Family Savings up to $5,000, the relationship level and unique weapons.",
+     "Before starting Tourist Trap (and before Recalibration, where pocket cash is also lost): put $5,000 into Family Savings, then spend the rest on guns or clothes. Make a manual save.",
+     "So don't grind in Chapter 1. Do the easy one-off scores (below) and move on."
+    ]
+   },
+   {
+    "id": "money-ch1",
+    "title": "Best money: Chapter 1",
+    "chapter": 1,
+    "intro": "Low payouts, low fences (Brian and Donnie pay Very Low/Low). Aim for the $5,000 savings cap and stop.",
+    "table": {
+     "head": [
+      "Rank",
+      "Method",
+      "Payout",
+      "Risk",
+      "Unlock"
+     ],
+     "rows": [
+      [
+       "1",
+       "Apollo Aggregates warehouse aftermath (South Vice-Dale, red building NE of Hamlet)",
+       "~$13,000 one-off: guns, marked-bill bag, cocaine in two teddy-bear vans, safe, a card worth ~$6,000 at a pawn shop",
+       "Low (no enemies)",
+       "Free roam"
+      ],
+      [
+       "2",
+       "Gang operations (Exotic Animals Front behind Three Sheets Liquor, Kingfishers fishing shacks)",
+       "~$2,300 (Exotic Animals) to $2,400-$4,400 (shacks)",
+       "Medium-High",
+       "Shirley's rum / Donnie's tip"
+      ],
+      [
+       "3",
+       "Kirk's Skunk Ape strand",
+       "$1,000 now, $10,000 in Chapter 2",
+       "Low",
+       "Flyer at Skeeter's bar"
+      ],
+      [
+       "4",
+       "Don Gone trunk stash bag / Donnie's Lost Drugs",
+       "$1,200 each",
+       "Low",
+       "Story"
+      ],
+      [
+       "5",
+       "Store stick-ups",
+       "$500-$3,000 (sources disagree; registers often far less)",
+       "Low-Medium",
+       "From the start"
+      ],
+      [
+       "-",
+       "Kenton dive treasures",
+       "Per item; Kenton's shop",
+       "Low",
+       "Island Dreams"
+      ]
+     ]
+    },
+    "tips": [
+     "Hourly rates: Not yet documented for Chapter 1; it's not worth farming because of the wipe."
+    ]
+   },
+   {
+    "id": "money-ch2",
+    "title": "Best money: Chapter 2",
+    "chapter": 2,
+    "intro": "Moses turns stolen cars into steady cash. Dunk is the only goods fence and pays Low.",
+    "table": {
+     "head": [
+      "Rank",
+      "Method",
+      "Payout",
+      "Time / rate",
+      "Risk",
+      "Unlock"
+     ],
+     "rows": [
+      [
+       "1",
+       "Afternoon Delight (story)",
+       "$10,000 via BuckMe",
+       "One-off",
+       "Medium",
+       "Story"
+      ],
+      [
+       "2",
+       "Moses: steal untracked cars",
+       "~$1,000-$5,000 per car; Moses' 6-car list pays $18,610 + bonuses",
+       "3-5 min per car; ~2 min cooldown between sales. One guide estimates ~$12,000/hr for ~$4,000 cars",
+       "Low",
+       "Moses mission (after Girls' Trip)"
+      ],
+      [
+       "3",
+       "Kirk finale (shoot Mr. Mangrove)",
+       "$10,000",
+       "One-off",
+       "Low",
+       "Kirk part 3"
+      ],
+      [
+       "4",
+       "Gang ops: Kingpin Bowling, La Cascara Motel",
+       "Kingpin ~$2,500 + $2,340 bag (one run); La Cascara $5,000+",
+       "~10 min",
+       "High (2-4 stars)",
+       "Dunk/story tips"
+      ],
+      [
+       "5",
+       "Robbing other criminals (random events)",
+       "$1,000-$15,000 (armoured truck bags $10,800-$15,000)",
+       "~5 min when found",
+       "Medium",
+       "Free roam"
+      ],
+      [
+       "6",
+       "Bret's hunting decks",
+       "$500-$2,500 per animal; deck 5 ~$7,250",
+       "~5 min per animal",
+       "Low",
+       "Veteran Hunted (Jason)"
+      ],
+      [
+       "7",
+       "Billy's jobs / Thrillbilly races",
+       "$2,500 race win, $2,000 van job",
+       "One-off",
+       "Medium",
+       "Coffee Break"
+      ],
+      [
+       "8",
+       "Pawn-shop smash 'n' grabs (Avery Pawn etc.)",
+       "$1,000-$10,000",
+       "Short",
+       "Medium (2 stars)",
+       "Coffee Break"
+      ]
+     ]
+    },
+    "bullets": [
+     "Sell collectible cards from safes at pawn shops; rare ones fetch thousands (one is worth ~$6,000).",
+     "Moses refuses tracked cars and cars stolen too close to his shop. Hover his shop on the map to see current value. Damage cuts the price."
+    ]
+   },
+   {
+    "id": "money-ch3",
+    "title": "Best money: Chapter 3",
+    "chapter": 3,
+    "intro": "The economy opens up: Randy, Yasmani and Tyrone arrive, plus small banks and payday loans after Credit Check.",
+    "table": {
+     "head": [
+      "Rank",
+      "Method",
+      "Payout",
+      "Time / rate",
+      "Risk",
+      "Unlock"
+     ],
+     "rows": [
+      [
+       "1",
+       "Randy's Wish List + follow-ups",
+       "~$3,150-$20,200 per car (~$196,555 for 15) + $12,110 + $31,510 + $25,000",
+       "One-off list; car near the showroom is fastest",
+       "Medium (advanced trackers)",
+       "Clonin' Keys, Makin' Gs"
+      ],
+      [
+       "2",
+       "The Cartel Heist (story)",
+       "$120,000 (PowerPyx)",
+       "One-off",
+       "High",
+       "Story"
+      ],
+      [
+       "3",
+       "Jewellery stores (smash 'n' grab)",
+       "$10,000-$25,000 per store",
+       "A few minutes each; stores restock slowly",
+       "Medium-High",
+       "Yasmani's Jewelry Jobs"
+      ],
+      [
+       "4",
+       "Yasmani's jobs",
+       "Jewelry Jobs $20,000; ATM tip $30,000-$40,000; payday safes ~$12,000 each; Gold Blammer $15,000",
+       "One-off tips",
+       "Medium",
+       "Boobie Time / Credit Check"
+      ],
+      [
+       "5",
+       "Payday loans (7) and small banks (14)",
+       "Payday $2,000-$25,000 (Little Cuba highest); small banks $5,000-$30,000 (one guide up to $45,000)",
+       "Short; counter AND safe needed",
+       "High (alarms, marked bills)",
+       "Credit Check"
+      ],
+      [
+       "6",
+       "Papa Audacity: sell DacityCoin",
+       "~$25,000",
+       "One-off",
+       "Low",
+       "Bayside lobby poster"
+      ],
+      [
+       "7",
+       "No Paws Clause cash option / Manhunt",
+       "$15,000 / ~$15,000",
+       "One-off",
+       "Medium",
+       "Secret"
+      ],
+      [
+       "8",
+       "Tyrone's Kitty Litter labs",
+       "$2,000-$2,500 per lab + $10,000 finale",
+       "Short",
+       "Medium",
+       "Here, Kitty Kitty"
+      ],
+      [
+       "9",
+       "Demolition Derby, Ambrosia Raceway",
+       "$3,800-$6,300 per win",
+       "5-6 min, repeatable",
+       "None",
+       "Not yet documented"
+      ]
+     ]
+    },
+    "bullets": [
+     "Pay 'n' Spray buys Standard-Tracker cars Moses won't take (~$4,000+ per one guide) from Chapter 3 (Welcome to Vice City).",
+     "Garage drop-off fencing (pick the buyer from your garage) opens once Yasmani is a fence."
+    ]
+   },
+   {
+    "id": "money-ch4",
+    "title": "Best money: Chapter 4",
+    "chapter": 4,
+    "intro": "Pilot Pete and the first vault job. Abe's fee costs $75,000 in this chapter, so keep a buffer.",
+    "table": {
+     "head": [
+      "Rank",
+      "Method",
+      "Payout",
+      "Risk",
+      "Unlock"
+     ],
+     "rows": [
+      [
+       "1",
+       "That's Where the Money Is... (first vault)",
+       "~$80,000 if you take every bill",
+       "Very high (instant 4 stars)",
+       "After VCIA Takedown"
+      ],
+      [
+       "2",
+       "Pilot Pete's drops",
+       "$12,000 + 4 x $20,000 = $92,000",
+       "Medium (Coast Guard zones)",
+       "Call after Pool Day (Jason)"
+      ],
+      [
+       "3",
+       "Bad Driver! (kill Felipe)",
+       "$20,000 (missable)",
+       "Low",
+       "After Party Hard, before Power Play"
+      ],
+      [
+       "4",
+       "Leftover Chapter 3 sources",
+       "Randy, jewellery stores, banks",
+       "-",
+       "-"
+      ]
+     ]
+    },
+    "bullets": [
+     "Pay Abe's Fee (Chapter 4) costs $75,000 via BuckMe. Don't pay Eddie Acosta's $50,000 'investment'."
+    ]
+   },
+   {
+    "id": "money-ch5-post",
+    "title": "Best money: Chapter 5 and after the story",
+    "chapter": 5,
+    "intro": "Repeatable bank vaults are the endgame money machine. Abe's Chapter 5 fee is $150,000.",
+    "table": {
+     "head": [
+      "Rank",
+      "Method",
+      "Payout",
+      "Rate",
+      "Risk"
+     ],
+     "rows": [
+      [
+       "1",
+       "Bank vaults via Yasmani's $10,000 security-van tips",
+       "~$100,000 typical; up to ~$205,000 at big Lombank branches",
+       "Sources disagree: ~$170,000/hr (one guide) vs ~$2,000,000/hr at ~5 min per run (Digitaloft). Escapes usually take far longer than the robbery",
+       "Very high (4 stars)"
+      ],
+      [
+       "2",
+       "Armoured security vans (fallback)",
+       "$9,000-$22,000; a few thousand if the tail fails",
+       "Short",
+       "High"
+      ],
+      [
+       "3",
+       "Respawned gang operations",
+       "Cash and drugs restock after a long cooldown",
+       "Varies",
+       "High"
+      ],
+      [
+       "4",
+       "Operation Savage Glory (story)",
+       "$50,000",
+       "One-off",
+       "High"
+      ],
+      [
+       "5",
+       "$250,000 money cheat",
+       "$250,000 per use",
+       "Instant",
+       "Unlocks after the story; disables saving"
+      ]
+     ]
+    },
+    "bullets": [
+     "Unfinished Business / Pay Abe's Fee (Chapter 5): $150,000. Cash held when the ending starts is lost; Family Savings is reportedly returned after the story (PowerPyx).",
+     "After the credits you return to before Protective Custody; vaults and banks stay repeatable."
+    ]
+   },
+   {
+    "id": "robbery-economics",
+    "title": "Robbery types and takes",
+    "chapter": 2,
+    "intro": "Map > Robberies lists every target with security level and estimated take. Takes rise in later chapters.",
+    "table": {
+     "head": [
+      "Type",
+      "Count",
+      "Typical take",
+      "Opens",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Stick-ups (stores)",
+       "91 (50 for 100%)",
+       "Up to a couple of thousand",
+       "Start",
+       "Threaten clerk, rob register, or take a hostage to the back safe. Wipe footage to avoid a description."
+      ],
+      [
+       "Smash 'n' Grab (jewellers + pawn shops)",
+       "35 (34 for 100%)",
+       "Pawn $1,000-$10,000; jewellers $10,000-$25,000",
+       "Pawn: Coffee Break (Ch 2); jewellers: Yasmani (Ch 3)",
+       "Cases $140-$450 each + back safe"
+      ],
+      [
+       "Payday loans",
+       "7",
+       "$2,000-$10,000 (Cash Flow) to $15,000-$25,000 (Little Cuba)",
+       "Credit Check (Ch 3)",
+       "Counter + safe; keypad doors need explosives"
+      ],
+      [
+       "Small banks (teller)",
+       "14",
+       "$5,000-$30,000",
+       "Credit Check (Ch 3)",
+       "Teller drawer + back safe both needed"
+      ],
+      [
+       "Bank vaults",
+       "8",
+       "$65,000-$205,000",
+       "That's Where the Money Is... (late Ch 4)",
+       "Only open while a guard delivers cash; 4 stars"
+      ],
+      [
+       "Towable ATMs",
+       "127 on GTABase's map",
+       "~$1,200 per wall ATM (Yasmani's tip ATMs much more)",
+       "Credit Check (Ch 3)",
+       "Winch/tow vehicle; marked bills"
+      ],
+      [
+       "Illegal operations (gang hideouts)",
+       "39 for 100%",
+       "$1,900 to ~$18,000 per run",
+       "Ch 1 onward",
+       "Unique guns, watches and cars are one-time; cash/drugs respawn"
+      ],
+      [
+       "Armoured vans",
+       "Roaming",
+       "$9,000-$22,000",
+       "Ch 3",
+       "Cut the rear doors; trophy A Classic Blitz Play"
+      ]
+     ]
+    },
+    "bullets": [
+     "Vault takes (GTABase map): Lombank Downtown and Lombank Ocean Beach A $135,000-$205,000; Fleeca VCIA and Fleeca Downtown $100,000-$150,000; Shorefront Ocean Beach $95,000-$140,000; Fleeca Ocean Beach and Lombank Ocean Beach B $75,000-$135,000; Fleeca Tequesta $65,000-$110,000.",
+     "The map's take is the loot value, not what you receive after the fence's cut (and any tip you paid).",
+     "Robbing 5 vaults and escaping = Maximum Withdrawal (silver); all 8 and $250,000 of marked bills fenced are 100% goals."
+    ]
+   },
+   {
+    "id": "fences",
+    "title": "Fences: who pays what",
+    "chapter": 1,
+    "intro": "Each fence pays a rate per loot type (Very Low to High). Hover a fence on the map to see its current rates. No daily fencing cap has been documented.",
+    "table": {
+     "head": [
+      "Fence",
+      "Where",
+      "Opens",
+      "Narcotics",
+      "Jewellery",
+      "Marked bills"
+     ],
+     "rows": [
+      [
+       "Brian's Lockup (drop box)",
+       "South Key Lento",
+       "Lab Fees (Ch 1), gone after Ch 1",
+       "Very low",
+       "Very low",
+       "Very low"
+      ],
+      [
+       "Donnie's Trailer (drop box)",
+       "North Key Lento",
+       "Clean Up After Donnie (Ch 1), gone after Swamped",
+       "Low",
+       "Very low",
+       "Very low"
+      ],
+      [
+       "Dunk's Trailer (drop box)",
+       "South Port Gellhorn",
+       "Slam Dunk (Ch 2)",
+       "Low",
+       "Low",
+       "Very low"
+      ],
+      [
+       "Tyrone",
+       "La Perle",
+       "Here, Kitty Kitty (Ch 3)",
+       "High",
+       "Medium",
+       "Medium"
+      ],
+      [
+       "Yasmani",
+       "Little Cuba",
+       "Boobie Time (Ch 3)",
+       "Medium",
+       "High",
+       "High"
+      ],
+      [
+       "Moses (cars)",
+       "Port Gellhorn",
+       "Moses (Ch 2)",
+       "-",
+       "-",
+       "Untracked cars; repairs, resprays, registration"
+      ],
+      [
+       "Randy (cars)",
+       "Balsero",
+       "Clonin' Keys, Makin' Gs (Ch 3)",
+       "-",
+       "-",
+       "Wish List / high-end cars"
+      ],
+      [
+       "Pay 'n' Spray",
+       "19 shops",
+       "Ch 3",
+       "-",
+       "-",
+       "Standard-tracker cars"
+      ],
+      [
+       "Kenton / pawn shops",
+       "Key Lento / Hamlet, Crosstown, La Perle, Salton",
+       "Ch 1 / Ch 2",
+       "-",
+       "-",
+       "Treasure / collectible cards"
+      ]
+     ]
+    },
+    "bullets": [
+     "Drop-box fences pay later (Chapter 1 pay lands in Jason's mailbox); Tyrone and Yasmani pay on the spot.",
+     "With the bag in your personal car's trunk and both characters together, you can tell your partner 'Fence Goods'. Patch 01.002.002 fixed partners not handing over bags.",
+     "Best rule: drugs to Tyrone, jewellery and marked bills to Yasmani."
+    ]
+   },
+   {
+    "id": "properties",
+    "title": "Properties: garages only",
+    "chapter": 2,
+    "intro": "Garages are the only property you can buy, through the Vice City Real Estate app (installed shortly after Daily Driver). Safehouses come with the story. No passive-income businesses and no stock market have been found.",
+    "table": {
+     "head": [
+      "Garage",
+      "Location",
+      "Price"
+     ],
+     "rows": [
+      [
+       "Mitchell Auto Center",
+       "Historic Route 628, Kelly County",
+       "$5,000"
+      ],
+      [
+       "Persistence Road Garage",
+       "Belville",
+       "$9,500"
+      ],
+      [
+       "7th Avenue Garage",
+       "Salton, Vice City",
+       "$15,000"
+      ],
+      [
+       "Store n' Bolt",
+       "Ambrosia",
+       "$16,800"
+      ],
+      [
+       "Wyatt Motors",
+       "Allied Crystal, Ambrosia",
+       "$27,000"
+      ],
+      [
+       "Vela Rota Driver Garage",
+       "Capri",
+       "$30,000"
+      ],
+      [
+       "Bonita Court Garage",
+       "Vice Beach",
+       "$42,500"
+      ],
+      [
+       "Atlantic Court Garage",
+       "Ocean Beach",
+       "$50,000"
+      ]
+     ]
+    },
+    "bullets": [
+     "All 8 cost $200,000 ($160,000 with BuckMe Gold) and give the Little Boxes trophy. Each garage spot registers one car.",
+     "Free garages: Port Gellhorn Station (Daily Driver), Thompson Court (Company Cars, Ch 4), NE 15th Street and Pegassi Residences (Operation Savage Glory, Ch 5), Domestic Timbers (Randy), Southside Storage (all 5 1010 murals), Del Rio Boulevard (code 92665 from Vanessa's laptop, Ch 3).",
+     "Sources disagree on prices: Mobalytics lists Bonita Court at $34,000 and Atlantic Court at $40,000; GTABase lists $42,500 and $50,000.",
+     "Stock market: none in the game. A few sites describe a BAWSAQ market or businesses; those come from pre-release speculation and no launch guide confirms them."
+    ]
+   },
+   {
+    "id": "spend-first",
+    "title": "What to spend money on first",
+    "chapter": 0,
+    "intro": "Priorities in order. Money is tight until Chapter 3, so spend on things that make you earn faster or lose less.",
+    "bullets": [
+     "1. Family Savings $5,000 before Tourist Trap (Chapter 1).",
+     "2. Body armour, a long gun and sticky bombs (Ammu-Nation); a mask/bandana for robberies.",
+     "3. Register one fast, untracked car or motorcycle as a getaway vehicle and save a spare outfit to its trunk.",
+     "4. Reach $100,000 savings (BuckMe Gold) before buying garages, for 20% off.",
+     "5. Keep $75,000 for Pay Abe's Fee (Chapter 4) and $150,000 for the Chapter 5 fee.",
+     "6. Then garages ($200,000 for Little Boxes) and the $2,000,000 savings cap for the best ending."
+    ]
+   },
+   {
+    "id": "money-glitches",
+    "title": "Money glitches (exploits)",
+    "chapter": 1,
+    "intro": "These are GLITCHES, not intended features. As of patch 01.002.002 (23 Nov 2026) none were patched. Back up your save first; single-player exploits can break saves or disappear in a later patch.",
+    "table": {
+     "head": [
+      "Glitch",
+      "How it works (short)",
+      "Reported take",
+      "Status"
+     ],
+     "rows": [
+      [
+       "Apollo Aggregates / 'red barn' / Teddy Bear Van reload",
+       "Load the warehouse's cocaine and cash into up to 4 trunk bags, save, reload: you wake at home with the cargo and the vans restock",
+       "$8,000-$10,000 per run; $100,000-$230,000+ per haul with bigger trunks",
+       "GLITCH. Still working after 01.002.002 (Notebookcheck, ComicBook)"
+      ],
+      [
+       "Stash-bag duplication",
+       "Drop two bags from the loadout (L1 > Items > hold Circle), don't touch the left stick, pick them up by turning the camera and pressing Triangle; repeat",
+       "Bags cap around $310,000-$330,000 each; ~$630,000 in 3 minutes with two bags",
+       "GLITCH. Working as of 27 Nov 2026 (Sportskeeda)"
+      ],
+      [
+       "Advanced Tracker Removal (Randy cars)",
+       "Jason 'Wait In' the stolen car without driving, Lucia drives off in another car, then 'Follow Me': Jason delivers the car with no police chase",
+       "Undamaged deliveries for the $30k perfect bonus",
+       "GLITCH. Reported 26 Nov 2026"
+      ],
+      [
+       "Moses Bandito respawn",
+       "Park the stolen Bandito, do the nearby Meditation Spot; a second Bandito spawns",
+       "~$3,185 extra",
+       "GLITCH (GTABase). Not patched"
+      ]
+     ]
+    },
+    "tips": [
+     "None of these are needed: legit vault runs in the endgame fill Family Savings fast.",
+     "The Chapter 1 wipe still applies: farming the warehouse before Tourist Trap only helps up to the $5,000 savings cap."
+    ]
+   }
+  ],
+  "buzz": [
+   {
+    "id": "buzz-launch-numbers",
+    "title": "Launch by the numbers",
+    "chapter": 0,
+    "intro": "GTA VI launched on PS5 and Xbox Series X|S on 19 November 2026. These are the figures outlets reported in the first week.",
+    "bullets": [
+     "Sales: $3.79 billion on launch day and 32.5 million copies through pre-orders alone (Rockstar, via Yahoo). Estimates of 45-47 million by the end of launch weekend are unconfirmed.",
+     "Streaming: nearly 8 million concurrent viewers at peak (Axios via Yahoo); IShowSpeed led 125M+ hours watched in 24 hours across Twitch, YouTube and Kick (TikFuel, used in the existing guide).",
+     "Install size: 212 GB on PS5/Xbox (Yahoo).",
+     "Story length: Rob Nelson said his playthrough took about 80 hours; PowerPyx puts a first run at 60-80 hours; reviewers took roughly 42-115 hours.",
+     "Up to 15 manual save slots, and no mission replay, so keep saves before big missions (BGR, PowerPyx)."
+    ]
+   },
+   {
+    "id": "buzz-viral",
+    "title": "What went viral",
+    "chapter": 0,
+    "intro": "The clips that dominated TikTok, X, Reddit and YouTube in launch week, as summarised by news outlets.",
+    "table": {
+     "head": [
+      "Moment",
+      "Where",
+      "Why it spread",
+      "Spoils"
+     ],
+     "rows": [
+      [
+       "\"GTA 6 Airports Are Insane\" (@aaronrheins)",
+       "TikTok",
+       "12.9M views; surprise-moment clips did best",
+       "0"
+      ],
+      [
+       "Polar-bear activists mauled by the bear they freed",
+       "X",
+       "Close to 6 million views on one clip; the Dodos Rising satire",
+       "0 (random event)"
+      ],
+      [
+       "Furries get shot by police",
+       "X / Reddit",
+       "Police open fire on people in animal costumes; 'furries are outlawed in Leonida'",
+       "0"
+      ],
+      [
+       "Mandy (Pipework)",
+       "TikTok / X",
+       "A side character missing from all marketing became a launch-day star; her actor was identified from a social post",
+       "1"
+      ],
+      [
+       "Pennywise elevator scare",
+       "YouTube / TikTok",
+       "Haymarket Building, West Ocean Beach, 10 PM-2 AM; reward is a Carnival Ticket",
+       "0"
+      ],
+      [
+       "Paul Walker's Eclipse tribute",
+       "X / news",
+       "An in-game version of his Fast & Furious Mitsubishi Eclipse",
+       "0"
+      ],
+      [
+       "Collateral-style hostage ride",
+       "Twitch",
+       "A streamer was taken hostage by a Vincent lookalike (Armed Carjacker at the Lights random event)",
+       "0"
+      ],
+      [
+       "Bouncing planes",
+       "X",
+       "Turned out to be the Reduced Vehicle Damage setting, not broken physics",
+       "0"
+      ],
+      [
+       "Scooter theft gone wrong (Andrew M)",
+       "TikTok",
+       "613K likes, 190K shares (TikFuel)",
+       "0"
+      ],
+      [
+       "Nixstah's hidden movie-car guide",
+       "TikTok",
+       "2.3M views, 161K saves (TikFuel)",
+       "0"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "buzz-secrets-spoilerfree",
+    "title": "Top secrets anyone can find",
+    "chapter": 0,
+    "intro": "Community finds that don't spoil the story. GTABase map marker ids are in brackets.",
+    "table": {
+     "head": [
+      "Secret",
+      "How to see it",
+      "Reward"
+     ],
+     "rows": [
+      [
+       "Vice City Portal (easter-egg-081 to -085)",
+       "Three purple-button steps (one in the downtown Vice City power station), then visit the final spot 7 PM-6 AM",
+       "Trip to old Vice City; Tommy Vercetti's shirt and motorcycle"
+      ],
+      [
+       "Cool Dog / Hidden Dog Island (easter-egg-072, -096)",
+       "Swim far out (west) and wait at night; follow the jet-ski dog",
+       "Dog island with fetch, a $1,218 wallet and dog-style sunglasses"
+      ],
+      [
+       "Literal Easter egg (hidden-package-076)",
+       "Climb the tall mast/tower to the bird's nest",
+       "Throw the egg onto a passing car (cutscene)"
+      ],
+      [
+       "Super Mario block (easter-egg-044)",
+       "Hit the translucent block from below (Lennox County per The Loadout)",
+       "Mario and Luigi hats"
+      ],
+      [
+       "Pennywise elevator",
+       "Haymarket Building, West Ocean Beach, 10 PM-2 AM; Out of Order sign + red balloon",
+       "Carnival Ticket (coupon)"
+      ],
+      [
+       "Ninja Turtles (easter-egg-095)",
+       "Lake Tallaloko at dusk",
+       "Turtles, Splinter and pizza"
+      ],
+      [
+       "Lighthouse ghosts and Ghost Ship (easter-egg-073 to -075)",
+       "St. Lucia lighthouse after 10 PM, then the journal, then sail east with the Cursed Knife",
+       "Ghost ship encounter"
+      ],
+      [
+       "Invincible Stalker (easter-egg-050)",
+       "Stare at a person from the top of the tower",
+       "They chase you, can't be shot, and kill you"
+      ],
+      [
+       "Fountain of Youth (hidden-package-129)",
+       "Drink at the gazebo fountain",
+       "Health, stamina and Focus topped up"
+      ],
+      [
+       "Michael's lost yacht (easter-egg-030)",
+       "The boat from GTA V's Father/Son",
+       "Lore"
+      ],
+      [
+       "Piano with old GTA themes (easter-egg-065)",
+       "Break into the garage and play it",
+       "Vice City (2002) and GTA IV themes"
+      ],
+      [
+       "Arthur Morgan nods (random-event-028)",
+       "Yard sale hat; a toy Arthur at the mini golf",
+       "Arthur's hat"
+      ],
+      [
+       "Mutated giant crab lab (hidden-package-128, easter-egg-036)",
+       "Power and code puzzle in the Pelican Valley swamp lab",
+       "Cash (one player looted ~$18,000)"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "buzz-secrets-ch1",
+    "title": "Secrets tied to early side quests",
+    "chapter": 1,
+    "intro": "These are part of hidden Strangers & Freaks chains; full steps are in the Strangers chapter.",
+    "bullets": [
+     "No Flushers: QR posters in restrooms lead to The Final Flush; the trail continues with manhole tags in Vice Beach (PIN 8554013 at the HQ, waink-curiosity-059) and the Cloned Bodies Bunker (easter-egg-068) where your own body turns up. Fans think it hints the leads are clones (The Loadout).",
+     "Satan fight: players reached hell via the Port Gellhorn metalhead party and won a unique shotgun.",
+     "Saw trap: helping a woman lift a sofa into a pickup ends in the Hyde Island Manhunt.",
+     "UFO abduction: a three-part chain with a dream puzzle and a real alien; gives the hidden trophy The Truth Is Out There.",
+     "Skunk Ape: also seen eating a deer on a Cottonmouth Lake dirt road (random-event-409); following it knocks you out."
+    ]
+   },
+   {
+    "id": "buzz-myths",
+    "title": "Myths: busted and confirmed",
+    "chapter": 0,
+    "intro": "What players tested in the first week. Caylus's YouTube series ('Busting 33 MYTHS In GTA 6!') is the biggest myth-testing channel so far.",
+    "table": {
+     "head": [
+      "Claim",
+      "Verdict",
+      "Detail"
+     ],
+     "rows": [
+      [
+       "Planes bounce off buildings",
+       "Busted",
+       "Only with Reduced Vehicle Damage on; normally they explode (Polygon)"
+      ],
+      [
+       "You can't steal cars",
+       "Busted",
+       "Only some cars (around Jason's street, NPC car lots) are locked; supercars need the Key Cloner (Ch 3)"
+      ],
+      [
+       "There's no autosave",
+       "Busted",
+       "Autosave exists after major missions; a launch bug broke it until patch 01.002.002"
+      ],
+      [
+       "You can't shoot in a gay club",
+       "Busted",
+       "Shooting is blocked inside all such venues, not one club"
+      ],
+      [
+       "Lucia is cheating on Jason",
+       "Busted",
+       "The secret texts are to a friend from prison (Polygon)"
+      ],
+      [
+       "GTA V cheat codes work",
+       "Busted",
+       "GTA VI's 61 cheats only unlock after the story"
+      ],
+      [
+       "Rockstar apologised and promised a 25 Nov patch",
+       "Busted",
+       "Fake (The Stash Daily)"
+      ],
+      [
+       "Viral cheat-code list",
+       "Busted",
+       "Fake (The Stash Daily)"
+      ],
+      [
+       "Six-star wanted level",
+       "Confirmed",
+       "Leaked in August, in the game"
+      ],
+      [
+       "Five counties / leaked map",
+       "Confirmed",
+       "Rockstar's map matches"
+      ],
+      [
+       "No mission replay",
+       "Confirmed",
+       "Use manual saves (15 slots)"
+      ],
+      [
+       "60 fps mode",
+       "Busted",
+       "Locked 30 fps on consoles (community FAQ; Notebookcheck reports accusations Rockstar holds performance at 30 fps)"
+      ],
+      [
+       "First-person mode",
+       "Sources disagree",
+       "The community FAQ says no; SpawnPoiint's 'GTA 6: 40 Tips You NEED to Know!' lists a first-person mode"
+      ],
+      [
+       "Bigfoot is real",
+       "Confirmed",
+       "The Skunk Ape (Mr. Mangrove) has a full side strand"
+      ],
+      [
+       "Hurricanes",
+       "Confirmed",
+       "Unlocked by Retest Freddie's Defenses"
+      ],
+      [
+       "Australia/NZ version cuts content",
+       "Not yet documented",
+       "A sub-1 MB file chunk is missing; contents unknown"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "buzz-speedrun",
+    "title": "Speedrun facts",
+    "chapter": 0,
+    "intro": "Speedrunning is barely started: no verified record exists yet.",
+    "bullets": [
+     "speedrun.com board opened 9 Nov 2026 with two categories, Any% and Chapters; no verified runs as of 28 Nov (GTA6Direct).",
+     "Rules: real-time timing (loads count), video required, moderator-checked; PS5, PS5 Pro, Series X and Series S are listed separately.",
+     "First known finish: BrycexD, 39:38:22 in one sitting after 50+ hours awake (GamesRadar). Not a verified speedrun.",
+     "N3on's claimed ~7-hour finish is widely doubted (Sources disagree).",
+     "No mission replay means runners can't practise single missions from a menu; manual saves are the workaround."
+    ]
+   },
+   {
+    "id": "buzz-creators",
+    "title": "Guide creators and videos worth watching",
+    "chapter": 0,
+    "intro": "Popular launch-window videos (titles exactly as uploaded). Check the newest comments: some money methods are glitches that may be patched.",
+    "table": {
+     "head": [
+      "Video",
+      "Channel",
+      "Topic"
+     ],
+     "rows": [
+      [
+       "GTA 6 - 100 HUGE Tips You NEED to Know (Don't Make These Mistakes)",
+       "BennyCentral",
+       "Beginner tips"
+      ],
+      [
+       "GTA 6 - 63 HUGE Tips You NEED to Know (Free Weapons & Fast Money)",
+       "BennyCentral",
+       "Weapon variants, early money, treasure"
+      ],
+      [
+       "GTA 6 ULTIMATE Beginner's Guide! 25+ Tips & Tricks You NEED to Know",
+       "Arekkz Gaming",
+       "Beginner tips"
+      ],
+      [
+       "GTA 6: 40 Tips You NEED to Know!",
+       "SpawnPoiint",
+       "Settings, fast travel, free cars"
+      ],
+      [
+       "GTA 6 Tips, Tricks & WARNINGS I Wish I Knew SOONER!",
+       "TheGigaDad",
+       "Mistakes to avoid"
+      ],
+      [
+       "Pro Tips To Get MORE Out Of Grand Theft Auto 6",
+       "Boomstick Gaming",
+       "Advanced mechanics"
+      ],
+      [
+       "The Best Ways To Make EASY Money Early In Grand Theft Auto 6!",
+       "MrBossFTW",
+       "Early money"
+      ],
+      [
+       "How To Get RICH Fast in GTA 6 ($0 to $1,000,000 Money Guide)",
+       "Minhaj Plays",
+       "Money, incl. the Apollo warehouse trick"
+      ],
+      [
+       "GTA 6: Make $500,000 Per Hour (Fastest Money Method at Any Chapter)",
+       "Caspahz",
+       "Warehouse farm (glitch-based)"
+      ],
+      [
+       "30 GTA 6 Easter Eggs & Secrets You Missed (No Spoilers)",
+       "The Leonida Report",
+       "Spoiler-free secrets"
+      ],
+      [
+       "4 NEW GTA 6 Easter Eggs and Secrets! (Clown , Tommy Vercetti , SAW Survival and More!) [Full Guides]",
+       "CodeNamePizza",
+       "Step-by-step secrets"
+      ],
+      [
+       "50 GTA 6 Secrets Rockstar Didn't Want You to Find...",
+       "FlubbyDubzz",
+       "Secrets list"
+      ],
+      [
+       "The Fastest Way to Lose Your Wanted Level in GTA 6",
+       "ChazPlaysGames",
+       "Wanted level"
+      ],
+      [
+       "How To Ditch The Cops In GTA 6",
+       "GameSpot",
+       "Wanted level"
+      ],
+      [
+       "Busting 33 MYTHS In GTA 6!",
+       "Caylus",
+       "Myth testing"
+      ]
+     ]
+    },
+    "tips": [
+     "Written guides most cited by players: GTABase (map and walkthroughs), PowerPyx (trophies and 100%), and the GTA6BUGS tracker for bugs."
+    ]
+   },
+   {
+    "id": "buzz-patches",
+    "title": "Patch notes",
+    "chapter": 0,
+    "intro": "Rockstar has released one post-launch patch. No next update has been announced as of 28 Nov 2026.",
+    "table": {
+     "head": [
+      "Version",
+      "Date",
+      "Size",
+      "Changes"
+     ],
+     "rows": [
+      [
+       "01.002.000",
+       "13 Nov 2026",
+       "~1 GB",
+       "Pre-launch update after pre-load; no official notes"
+      ],
+      [
+       "01.002.001",
+       "16 Nov 2026",
+       "602 MB PS5",
+       "Second day-one patch; no official notes"
+      ],
+      [
+       "01.002.002 (1.0.2.2 on Xbox)",
+       "23 Nov 2026",
+       "603.8 MB PS5 / ~1.6 GB Xbox",
+       "Fixed several crashes; weather stuck for long periods; autosave not working; missing phone calls that progress the story or unlock missions; unable to lose wanted level; gym deadlift bar unusable; partners not handing over bags to sell to fences"
+      ]
+     ]
+    },
+    "bullets": [
+     "Not fixed in 01.002.002: the Chapter 3 Jason softlock, the Fully Catered crash, PS5 error CE-108255-1, and every money glitch.",
+     "Some players report low-res textures/freezing and a 'graphics downgrade' after 01.002.002 (Notebookcheck, GTA6BUGS); unconfirmed by Rockstar."
+    ]
+   },
+   {
+    "id": "buzz-bugs",
+    "title": "Known bugs and fixes",
+    "chapter": 0,
+    "intro": "From the community GTA6BUGS tracker (28 Nov 2026). Story bugs are masked by chapter in the site's own table; the chapter column here says what each spoils.",
+    "table": {
+     "head": [
+      "Bug",
+      "Spoils",
+      "Status",
+      "Workaround"
+     ],
+     "rows": [
+      [
+       "Jason greyed out, can't switch (after Missing Persons)",
+       "3",
+       "Open, 333 affected; not fixed by 01.002.002",
+       "Load a manual save from before it; 331 of 347 players found no fix"
+      ],
+      [
+       "Crash at the Fully Catered delivery cutscene",
+       "4",
+       "Open, 201 affected",
+       "Reload a save ~3 missions back, do missions in a different order, grab the truck immediately"
+      ],
+      [
+       "Raul doesn't call after Photo/Shoot or Heavy Lifting",
+       "4",
+       "Open (70 and 37 affected)",
+       "Sleep/advance days; 01.002.002 fixed some missing calls"
+      ],
+      [
+       "Checking Out won't start after Afternoon Delight",
+       "2",
+       "Open",
+       "Sleep or advance a day, then reload"
+      ],
+      [
+       "Coming Home: pool break with Mattia never registers (Xbox Series S)",
+       "1",
+       "Open, critical",
+       "No reliable fix reported"
+      ],
+      [
+       "Caught Slipping: partner won't follow into Big House Storage",
+       "3",
+       "Player fix",
+       "Leave the mission radius and walk down the street until your partner calls"
+      ],
+      [
+       "Jason won't stop sweating after the nightclub mission",
+       "3",
+       "Player fix",
+       "Do a full strength workout at a gym as Jason"
+      ],
+      [
+       "Yasmani says a job is still running after the first paid tip",
+       "3",
+       "Open",
+       "Not yet documented"
+      ],
+      [
+       "Lucia stuck at Strength 5 (too muscular) after Making Gainz",
+       "4",
+       "Open",
+       "Sleeping only helped one player after VCIA Takedown"
+      ],
+      [
+       "Donnie's drug money never arrives",
+       "1",
+       "Working as designed",
+       "He pays to Jason's mailbox a day later; unpaid money is lost when Swamped starts"
+      ],
+      [
+       "Clothes bought in Chapter 1 missing in Chapter 2",
+       "1",
+       "Open",
+       "Not yet documented"
+      ],
+      [
+       "Stash bag vanishes after a car or cutscene",
+       "0",
+       "Open",
+       "Sell or deposit bags quickly"
+      ],
+      [
+       "Characters keep saying 'tracker'",
+       "0",
+       "Unconfirmed",
+       "Not yet documented"
+      ],
+      [
+       "Can't buy a new body-armour colour (all show Owned, Xbox)",
+       "0",
+       "Unconfirmed",
+       "Not yet documented"
+      ],
+      [
+       "Gym deadlift bar won't fill / weather stuck sunny / can't lose wanted level",
+       "0",
+       "Fixed in 01.002.002",
+       "Update"
+      ],
+      [
+       "PS5 crash CE-108255-1",
+       "0",
+       "Open",
+       "Update system software (14.23 needed to launch), rebuild database, save often"
+      ],
+      [
+       "Bought garages missing from map",
+       "0",
+       "Workaround",
+       "Real Estate app > view on map"
+      ]
+     ]
+    },
+    "tips": [
+     "Report bugs at support.rockstargames.com; the live community tracker is gta6bugs.com."
+    ]
+   },
+   {
+    "id": "buzz-glitches-exploits",
+    "title": "Exploits the community is using",
+    "chapter": 1,
+    "intro": "Popular glitches spread on YouTube and X. None were patched by 01.002.002. Full steps are in the Money chapter.",
+    "bullets": [
+     "Apollo Aggregates 'red barn' / Teddy Bear Van save-reload farm: ~$8,000-$10,000 per run (GLITCH).",
+     "Stash-bag drop/pick-up duplication shared by @Mistcool0 on X: ~$630,000 in 3 minutes with two bags, capped near $310,000-$330,000 per bag (GLITCH, Sportskeeda 27 Nov).",
+     "Dante's Basement out-of-bounds (easter-egg-046): park against the front door, climb the car and drop into the gap (GLITCH).",
+     "Back up your save before trying any of these."
+    ]
+   },
+   {
+    "id": "buzz-consensus",
+    "title": "Community consensus so far",
+    "chapter": 0,
+    "intro": "What Reddit threads and YouTube comments keep repeating.",
+    "bullets": [
+     "Loved: world density, the Jason and Lucia dynamic, the heat-based police system, the radio, and the depth of secrets.",
+     "Complaints: locked 30 fps, slow early economy (and the Chapter 1 money wipe), no mission replay, a long middle stretch, Series S performance.",
+     "Review bombing: very high critic scores against a much lower user score driven by zero-score bombs (existing guide).",
+     "Account scares: some Xbox players say auto-uploaded clips got them suspended (unconfirmed, The Stash Daily). Rockstar takes down posts of the ending and big reveals.",
+     "PC: there is no PC version. Fake 'PC download' sites spread malware; fan ports from leaked Xbox files don't run the game (The Stash Daily)."
+    ]
+   }
+  ]
+ },
+ "strangers_list": [
+  {
+   "name": "Kirk (Skunk Ape / Mr. Mangrove)",
+   "giver": "Kirk",
+   "area": "Pelican Valley",
+   "region": "grassrivers",
+   "gtabase": "random-event-017",
+   "chapter": 1,
+   "character": "Either (night only)",
+   "counts": true,
+   "parts": [
+    {
+     "name": "Skunk Apeology 101 (Search for the Skunk Ape)",
+     "steps": [
+      "Read a Skunk Ape flyer (one is at Skeeter's bar in Hamlet; map marker easter-egg-047) to add Kirk to your contacts, then call him.",
+      "Go to the marker in the Mariana County swamps near Pelican River at night (sleep to skip time if needed).",
+      "Follow Kirk and his drone through the woods; equip the flashlight.",
+      "In the circular search area, inspect the feeding site in the middle and the claw marks on a tree just east of it.",
+      "Chase Mr. Mangrove (you cannot catch him) and inspect the carved effigy at the edge of the woods.",
+      "Run back to Kirk's truck when the boar appears; it always rams you and Kirk scares it off."
+     ],
+     "reward": "$1,000"
+    },
+    {
+     "name": "Search for Tree Effigies",
+     "steps": [
+      "Wait for Kirk's text (can take a while).",
+      "Inspect any 3 carved tree effigies inside the Pelican Valley search area; it completes on the third. More effigies exist than you need (11 are marked on GTABase's map)."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Help Kirk Find Mr. Mangrove",
+     "steps": [
+      "Wait a few days for Kirk's text; night only. GTABase says either character; PowerPyx says Lucia only.",
+      "Board Kirk's helicopter at Cottonmouth Lake; he hands you the Mister Mangrove Laird 350 tranquilizer rifle. Hitting the creature does not matter.",
+      "Land, enter the shack on the right and pick up Mr. Mangrove; the spores knock you out.",
+      "As a frog, eat the flies over the dead boar, under the lantern on the way to the docks and by the boar carcass below the docks.",
+      "As a fly, head east and land on Kirk's helicopter to overhear who Mr. Mangrove really was.",
+      "Choose: shoot Mr. Mangrove, shoot Kirk, or shoot nobody. Every ending completes the strand."
+     ],
+     "reward": "Mister Mangrove Laird 350 (any ending); +$10,000 via BuckMe only if you shoot Mr. Mangrove"
+    }
+   ],
+   "rewards": "$1,000 + $10,000 (one ending) + Mister Mangrove Laird 350 tranquilizer rifle",
+   "choices": [
+    "Finale: shoot Mr. Mangrove ($10,000, the helicopter later crashes), shoot Kirk, or shoot nobody (no cash)."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+    "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+    "https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove"
+   ]
+  },
+  {
+   "name": "Kenton Rees (dive sites)",
+   "giver": "Kenton Rees",
+   "area": "Key Lento",
+   "region": "keys",
+   "gtabase": "fence-014",
+   "chapter": 1,
+   "character": "Jason",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Search the Dive Sites",
+     "steps": [
+      "Unlocks after the story mission Island Dreams. Kenton marks the first 2 of 7 dive sites (purple chest icons).",
+      "Take a boat that carries scuba gear, dive to the wreck, and scan with the yellow metal detector (hold aim/fire).",
+      "Dig up each treasure where the small yellow chest icon appears; some are inside chests you pry out first.",
+      "Sell the finds to Kenton at his Key Lento shop. Progress shows under Progress > Contacts > Kenton Rees."
+     ],
+     "reward": "Cash for each treasure (41 in total)"
+    },
+    {
+     "name": "Check in with Kenton",
+     "steps": [
+      "After clearing sites and selling, Kenton calls you to his shop for a short scene (his rival Todd turns up).",
+      "He then marks 3 more sites."
+     ],
+     "reward": "Next 3 dive sites"
+    },
+    {
+     "name": "Maritime Dispute(s)",
+     "steps": [
+      "Needs 3+ dive sites cleared and Check in with Kenton seen; Kenton calls in Chapter 3 (some players get it late Chapter 2).",
+      "At the shop Todd waits instead of Kenton. Take Kenton's boat towards Gambit Bay; Todd takes the wheel and you spot the cargo ship with binoculars.",
+      "Board, put on scuba gear, dive south of the marker into the underwater valley and follow the aircraft debris with the metal detector to the sunken plane.",
+      "Attach lift balloons to each crate. When the gang turns on you, take a speargun, kill the two divers and climb back in through the hull.",
+      "Grab the rifle by the stairs, fight through to cargo bay D (the big painted D), rescue Kenton and swim out before the ship sinks."
+     ],
+     "reward": "Bronze trophy This Was No Boat Accident; last 2 dive sites (Bobcat Dive Site, Belpoint Strait)"
+    }
+   ],
+   "rewards": "Treasure sales for 41 items across 7 sites; This Was No Boat Accident (Bronze)",
+   "missable": "No. Kenton vanishes after Tourist Trap but returns in Chapter 3; the sites can be finished after the story.",
+   "source": "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+    "https://www.gtabase.com/gta-6/strangers/maritime-disputes"
+   ]
+  },
+  {
+   "name": "Cal Hampton",
+   "giver": "Cal Hampton",
+   "area": "Gambit Bay",
+   "region": "keys",
+   "chapter": 1,
+   "character": "Jason",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Catch a Bigger Fish",
+     "steps": [
+      "Text from Cal after Feng Shui.",
+      "Take any boat (Jason's own boat in Chapter 1, or the fishing boats by the Rusty Anchor) to the Gambit Bay spot.",
+      "Open the vehicle menu and choose Anchor, equip the rod with the Small Saltwater Lure, and land a stoplight parrotfish heavier than 2 lb.",
+      "Send the catch to Cal."
+     ],
+     "reward": "Focus increase; Bronze trophy Baited My Tackle"
+    },
+    {
+     "name": "Ring the Bell!",
+     "steps": [
+      "Cal texts after Day Release while Jason drives to meet Brian in Swamped. Go to the Rusty Anchor BEFORE meeting Brian.",
+      "Drinking the shots is optional (it makes Jason tipsy and the drive harder).",
+      "Agree to drive Cal home (Give Ride Home), help him to the car, drive to his house and help him up the stairs."
+     ],
+     "reward": "Unlocks the White Rusty Anchor T-Shirt and Rusty Anchor Cap for purchase at the bar"
+    }
+   ],
+   "rewards": "Focus increase, Baited My Tackle (Bronze), two Rusty Anchor clothing items",
+   "missable": "Ring the Bell! is Chapter 1 only (skip it and the shirt and cap can never be bought). Catch a Bigger Fish stays available after Chapter 1.",
+   "source": "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+    "https://www.gtabase.com/gta-6/missions/ring-the-bell"
+   ]
+  },
+  {
+   "name": "Shirley (neighbour)",
+   "giver": "Shirley",
+   "area": "Key Lento",
+   "region": "keys",
+   "gtabase": "random-event-075",
+   "chapter": 1,
+   "character": "Jason",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Get Shirley's Rum",
+     "steps": [
+      "After Gear Up, Lab Fees, Just a Scratch and Unwanted Attention, Shirley calls out to Jason near her house.",
+      "Ask the clerk at Three Sheets Liquor for Shirley's rum. Optionally ask about the bird noises to mark the Exotic Animals Front robbery behind the shop.",
+      "Bring the rum back."
+     ],
+     "reward": "Focus increase; Professional criminal-rating increase"
+    },
+    {
+     "name": "Steal the Scooter",
+     "steps": [
+      "About a day later Shirley asks you to take neighbour Peggy's mobility scooter.",
+      "Swim or drive to Peggy's house across the water, take the scooter from the driveway (lie to Peggy or ignore her).",
+      "Ride it back and drive it in through Shirley's porch door."
+     ],
+     "reward": "None"
+    }
+   ],
+   "rewards": "Focus increase, Professional rating bump",
+   "missable": "Yes: both vanish once you start Tourist Trap (Chapter 1). Not needed for trophies or 100%.",
+   "source": "https://www.gtabase.com/gta-6/missions/get-shirleys-rum",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/get-shirleys-rum",
+    "https://www.gtabase.com/gta-6/missions/steal-the-scooter"
+   ]
+  },
+  {
+   "name": "Dr. Merle O'Shaughnessy (No Flushers)",
+   "giver": "Dr. Merle",
+   "area": "Tequesta",
+   "region": "vice-city",
+   "gtabase": "random-event-122",
+   "chapter": 1,
+   "character": "Either (the one who plays it gets the boost)",
+   "counts": true,
+   "parts": [
+    {
+     "name": "The Final Flush",
+     "steps": [
+      "Hidden: find a 'Stop, Don't Flush!' poster in a public restroom (e.g. the bathroom block on Corsair Key, the Watson Bay campground restrooms, the Nine1Nine club ladies' room in Salton; GTABase marks more, e.g. random-event-137, easter-egg-037).",
+      "Scan its QR code with the WAiNK app, reply TRUTH, and note the code in the reply (00-00-02).",
+      "Go to Frank's Waffles in Tequesta at NIGHT (padlocked by day). Talk to the muttering man in the booth near the restrooms and give the code.",
+      "Drive his van following his spoken directions (south, then east, then the highway) to the sewage plant on Gloriana Key.",
+      "Warn him when a van approaches the gate (hold L2 + press Square); pick Defuse if questioned. Lie to the two workers ('electricians') and use the small side door.",
+      "On the upper walkway panel, press the buttons beside the red lights until all three are green, then pull the lever; follow Merle down the hidden stairs.",
+      "Press the red button to 'flush' him, ignore the toxic-waste warning (1-star wanted) and step into the chamber yourself."
+     ],
+     "reward": "Permanent max Stamina increase"
+    }
+   ],
+   "rewards": "Permanent max Stamina increase (one character only)",
+   "tips": [
+    "Lucia is the better pick: several later story missions make her sprint."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/the-final-flush",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/the-final-flush"
+   ]
+  },
+  {
+   "name": "Freddie (doomsday prepper)",
+   "giver": "Freddie",
+   "area": "Lake Leonida",
+   "region": "ambrosia",
+   "gtabase": "random-event-110",
+   "chapter": 1,
+   "character": "Either",
+   "counts": true,
+   "parts": [
+    {
+     "name": "First break-in (not a mission)",
+     "steps": [
+      "Drive to the green-fenced compound in North Leonard County, just north of Lake Leonida.",
+      "On the east side, use the loader to push the orange container off the hidden staircase and take the tunnel inside the fence.",
+      "Spot the proximity mines with Focus (L3 + R3) and avoid or shoot them; shoot down the two explosive drones.",
+      "Walk up to the bunker; Freddie promises to call once his defences improve."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Retest Freddie's Defenses",
+     "steps": [
+      "Wait a few in-game days for Freddie's text. Bring an automatic weapon.",
+      "The tunnel is sealed: climb the first level of the water tower at the north-east corner and drop onto the roof of the building inside.",
+      "Clear the mines and shoot two waves of drones (2, then 3), then use the bunker door.",
+      "Take the tour; when the hurricane warning appears, choose Leave (Stay hurts your relationship because your partner can't reach you)."
+     ],
+     "reward": "$5,000 from Freddie; hurricanes added to the weather"
+    }
+   ],
+   "rewards": "$5,000; unlocks hurricane weather",
+   "choices": [
+    "Stay in the bunker or leave. Leave shows the first hurricane right away; staying costs relationship."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses"
+   ]
+  },
+  {
+   "name": "Kyle McKittrick",
+   "giver": "Kyle",
+   "area": "McKittrick Farm",
+   "region": "ambrosia",
+   "gtabase": "random-event-105",
+   "chapter": 2,
+   "character": "Either",
+   "counts": true,
+   "parts": [
+    {
+     "name": "Check Out McKittrick Farm",
+     "steps": [
+      "Read Kyle's flyer outside the Starlet Motel reception.",
+      "Meet Kyle at the airstrip east of the motel and accept the job.",
+      "Take off, equip Spray Chemicals (left side of the weapon wheel) and hold the button over each field he drives to.",
+      "Land and park the plane where you found it."
+     ],
+     "reward": "$400"
+    },
+    {
+     "name": "Collect Chemicals for Kyle",
+     "steps": [
+      "About a day later, go to the Final Chapter compound in Leonard County; the woman at the gate lets you in.",
+      "At the white van they ask $5,000 (you can haggle to $3,000) or refuse and fight.",
+      "If the gate stays shut, step out of the van and block the gate with another vehicle.",
+      "Park the van in Kyle's barn and EAT the strawberry he offers."
+     ],
+     "reward": "$1,000; permanent max Stamina increase from the strawberry"
+    },
+    {
+     "name": "Buddy? (Check on Kyle)",
+     "steps": [
+      "Long wait: the text can come as late as mid Chapter 3.",
+      "Police have sealed the farm. Either hide and let mutated Kyle kill the officers (optional hug costs some health), or tell police 'Kyle's Friend' then 'I'm fine', put on a hazmat suit and kill Kyle before he kills them.",
+      "Don't pick up Kyle's body: it crushes you."
+     ],
+     "reward": "$5,000 via BuckMe if you side with police; nothing if Kyle wins"
+    }
+   ],
+   "rewards": "$400 + $1,000 + $5,000 (police ending) + Stamina boost",
+   "choices": [
+    "Pay $5,000 / $3,000 for the chemicals or steal the van (2-star chase).",
+    "Buddy?: let Kyle win (later he wrecks the chemical warehouse, leaving its loot incl. a unique bike and shotgun) or side with police ($5,000)."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm",
+    "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle",
+    "https://www.gtabase.com/gta-6/strangers/buddy"
+   ]
+  },
+  {
+   "name": "Alvan West (Kelly County Tip Line)",
+   "giver": "Alvan West",
+   "area": "Port Gellhorn",
+   "region": "port-gellhorn",
+   "gtabase": "random-event-027",
+   "chapter": 2,
+   "character": "Either",
+   "counts": true,
+   "parts": [
+    {
+     "name": "Gellhorn's Missing Tourists",
+     "steps": [
+      "Inspect a Missing Persons poster (Linda's office at the Starlet Motel, or outside the 24/7 south of Delights).",
+      "Enter the overgrown warehouse opposite Moses' shop through the crawlspace at the back between two red barrels.",
+      "Use Focus in the dark trophy room and inspect the three photos.",
+      "Junkyard behind the Port Gellhorn Pay 'n' Spray: open the trunk of the pink car (plate PRTYGRL) and report the body.",
+      "Abandoned trailer park by the north water tower: body under the floorboards of the blue trailer.",
+      "C-shaped pond on the south-west edge of town: sunken car by the leaning tree."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Missing Persons (Return to the Trophy Room)",
+     "steps": [
+      "Go back ALONE (if both characters arrive together the mission ends at once).",
+      "After the twist in the trophy room, control switches to the other character: drive to the abandoned mine at Kalaga Reservoir.",
+      "With the flashlight, follow the tunnel, free your partner from the buried coffin, then hunt the kidnapper through the forks and shoot him."
+     ],
+     "reward": "Relationship boost (solo only)"
+    }
+   ],
+   "rewards": "Relationship boost; no cash (the tip-line reward never arrives)",
+   "source": "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists",
+    "https://www.gtabase.com/gta-6/strangers/missing-person"
+   ]
+  },
+  {
+   "name": "Moses Watkins",
+   "giver": "Moses",
+   "area": "Port Gellhorn",
+   "region": "port-gellhorn",
+   "gtabase": "fence-007",
+   "chapter": 2,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Steal Vehicles for Moses (6 cars, fixed order)",
+     "steps": [
+      "Unlocks after the story mission Daily Driver. Moses sends one car at a time; his photo is in the Gallery app and WAiNK confirms the model.",
+      "Declasse Yosemite 1500 ($1,850): on a tow truck in a driveway on Bastion St.; knock out the driver and lower it.",
+      "Karin Futo '85 ($1,500): lockup at the west end of the postal building, Draper Island Docks; use the button by the garage door.",
+      "Annis Hellion '95 ($1,400): driveway on Orchard Avenue; calm the dog, the owner runs out with a shotgun.",
+      "BF Bandito '77 ($3,350): silver one-seater among off-roaders at Buckskin Swamp; send your partner away first.",
+      "Declasse Vamos '74 ($4,200): shed by a homestead north-east of Grayson; keypad code 2727 (signs in the trailer); a collectible card is in the shed toolbox.",
+      "Western Nightblade ($6,310): orange bike in the Final Chapter compound in Ambrosia; clear guards first, the bike has an alarm. Loot the Final Chapter KVGA-12 shotgun there."
+     ],
+     "reward": "$18,610 total plus condition bonuses"
+    },
+    {
+     "name": "Collect Moses' Gift",
+     "steps": [
+      "A couple of days after the last car, open the small garage next to Moses' shop."
+     ],
+     "reward": "Moses' Sultan (unique street racer)"
+    }
+   ],
+   "rewards": "$18,610+ and Moses' Sultan",
+   "tips": [
+    "Bandito duplicate: park the stolen Bandito, do the nearby Meditation Spot, and a second one spawns; Moses buys it too (about $3,185). Reported on GTABase."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+    "https://www.gtabase.com/gta-6/strangers/collect-moses-gift"
+   ]
+  },
+  {
+   "name": "Bret Vogel (Killtelligence)",
+   "giver": "Bret Vogel",
+   "area": "Mount Kalaga Summit",
+   "region": "kalaga",
+   "gtabase": "fence-010",
+   "chapter": 2,
+   "character": "Jason (alone)",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Veteran Hunted",
+     "steps": [
+      "Text to Jason some time after Coffee Break; go without Lucia to the Killtelligence Provisions cabin in far north Lummox County.",
+      "Ride in Bret's truck; follow the white scent trail with Focus until it turns yellow, study the deer, and shoot it once in the head or heart.",
+      "Load it into the truck, drive back and carry it into the processing area."
+     ],
+     "reward": "$500 via BuckMe; Killtelligence SM-69 rifle (re-claimable from Ammu-Nation lockers)"
+    },
+    {
+     "name": "Bret's Target Decks (15 contracts)",
+     "steps": [
+      "Active deck: Map > Activities > Target Deck (purple search areas) and Progress > Contacts > Bret Vogel.",
+      "Only Pristine or Good carcasses count. Use the SM-69 for deer/boar/big game and the Wortham W-22 for small animals; bring an open-bed pickup for small carcasses (Bret's team collects big ones).",
+      "Deck 1: whitetail buck + doe (Mount Kalaga National Park).",
+      "Deck 2: Leonida Wild White Tom, Eastern Spotted Skunk (night), Wild Boar.",
+      "Deck 3: Cane Toad, Nutria, Nile Monitor (Buckskin Swamps, Pelican Valley).",
+      "Deck 4: Golden Fox, Eastern Diamondback Rattlesnake, Nine-Banded Armadillo (about $3,100 + Camo Hunting Outfit).",
+      "Deck 5: Northern Black Coyote, Black Fox, Leonida Black Panther (about $7,250).",
+      "Deck 6: American Crocodile (photo it for pickup), Leonida Cottonmouth, Marsh Rabbit (about $1,100).",
+      "Decks 7-15: Not yet documented animal by animal."
+     ],
+     "reward": "Cash per deck; Camo Hunting Outfit (deck 4); Bronze trophy Fair Game for a unique animal"
+    }
+   ],
+   "rewards": "SM-69 rifle, deck payouts, Camo Hunting Outfit, Fair Game (Bronze). All 15 decks are needed for in-game 100%.",
+   "missable": "No; decks continue after the story.",
+   "source": "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+    "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks"
+   ]
+  },
+  {
+   "name": "Billy (Thrillbillies)",
+   "giver": "Billy",
+   "area": "Thrillbilly Mud Club",
+   "region": "port-gellhorn",
+   "chapter": 2,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Thrillbillies",
+     "steps": [
+      "After Coffee Break, Wyman points you to the club. Buy clothes for both at the souvenir shop.",
+      "Rent a Sanchez (faster) or Manchez, then race 13 riders; just don't finish last."
+     ],
+     "reward": "Up to $2,500 (1st); about $625 for 3rd"
+    },
+    {
+     "name": "Twist Wrist, Smash, Grab",
+     "steps": [
+      "A few hours later sit on the marked Port Gellhorn bench.",
+      "Chase the armoured truck on the Highwayman Sanchez until it crashes (no shooting needed), blow the rear doors, grab the bag and follow Billy up the mountain."
+     ],
+     "reward": "$2,000; Highwayman Sanchez"
+    },
+    {
+     "name": "Mall Rats (Chapter 3)",
+     "steps": [
+      "Solo only. Meet behind the Malibu in Ocean Beach; ride through the parking garage into the mall.",
+      "Smash cases and open the back safe (explosive, or wait for the code; 4207 in one run).",
+      "Escape on the bike and ride up into the van."
+     ],
+     "reward": "$12,000"
+    },
+    {
+     "name": "The Impaler (Chapter 3)",
+     "steps": [
+      "Reply to Wyman's text. Hop the fence of the Ambrosia police impound.",
+      "Take the only black-and-white cruiser (two officers beside it), open the gate with the button left of it (3 stars).",
+      "Lose the cops in the rail tunnel north of Ambrosia and park the car inside the tunnel at the drop-off."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Hometown Heroes (Chapter 3)",
+     "steps": [
+      "Both characters take part. Ram racers at the track in the modified police car.",
+      "As Lucia, loot the open safe in the track office, then fight off the Final Chapter ambush and cover Billy.",
+      "As Jason, storm the sugar factory to reach Lucia and escape in any vehicle."
+     ],
+     "reward": "$10,000; Bronze trophy The Lone Rider"
+    }
+   ],
+   "rewards": "About $26,500 total, Highwayman Sanchez, The Lone Rider (Bronze)",
+   "source": "https://www.gtabase.com/gta-6/missions/thrillbillies",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/thrillbillies",
+    "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab",
+    "https://www.gtabase.com/gta-6/strangers/mall-rats",
+    "https://www.gtabase.com/gta-6/strangers/the-impaler",
+    "https://www.gtabase.com/gta-6/strangers/hometown-heroes"
+   ]
+  },
+  {
+   "name": "Dunk",
+   "giver": "Dunk",
+   "area": "Port Gellhorn",
+   "region": "port-gellhorn",
+   "gtabase": "fence-008",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Dunk's Robbery Tips",
+     "steps": [
+      "Tips appear on the map with hints; hover to read them.",
+      "Scattered Pines trailer court (crystal), Lost Vista trailer park (pills), 247 Gas Station near the Leonard County line (crystal).",
+      "Sell to Dunk's Trailer (narcotics/jewellery low, marked bills very low)."
+     ],
+     "reward": "Drug value only (first two stashes were worth $2,160 in GTABase's run)"
+    }
+   ],
+   "rewards": "Free drugs to fence",
+   "source": "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips"
+   ]
+  },
+  {
+   "name": "Yago",
+   "giver": "Yago (via Manuel)",
+   "area": "Little Cuba",
+   "region": "vice-city",
+   "chapter": 3,
+   "character": "Jason (part 1 either)",
+   "counts": true,
+   "parts": [
+    {
+     "name": "Join a Street Race",
+     "steps": [
+      "Minutes after Dealer's Choice, Manuel's group chat marks a race in Salton.",
+      "Rent one of three cars ($600-$900; the dearest wins easily) and finish."
+     ],
+     "reward": "Up to $3,000"
+    },
+    {
+     "name": "Bumper to Bumper",
+     "steps": [
+      "Wait a few days; if the icon is padlocked, sleep and try in the afternoon/evening.",
+      "At the mod shop (Yago pays) pick Pro Builds > Full Kits > Custom Street Racing Build, then Performance > Boost > Nitrous Boost.",
+      "Race (no prize), lose the police, meet in north Vice City."
+     ],
+     "reward": "$500"
+    },
+    {
+     "name": "Race Against Yago",
+     "steps": [
+      "Hourglass mission: do it as soon as it appears.",
+      "Talk to Santiago at the Salton meet, choose the second race, Freeway Run."
+     ],
+     "reward": "Up to $3,800"
+    },
+    {
+     "name": "Brother to Brother",
+     "steps": [
+      "Start at the back door of El Rincon Notorio. Drive to the west Vice City deal and park by the race car.",
+      "After the shooting, grab the bag, fight back to the car protecting Yago, then chase his car to the wreck.",
+      "Pull the door or walk away: Yago dies either way; walking away adds a Ruthless mark."
+     ],
+     "reward": "Yago's Elegy (car); bag to fence"
+    }
+   ],
+   "rewards": "About $7,300 + Yago's Elegy",
+   "missable": "Race Against Yago is time-limited and missable (finish before The Cartel Heist); the strand still counts per GTABase.",
+   "choices": [
+    "Brother to Brother: try to save Yago or leave (only your Criminal Profile changes)."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/join-a-street-race",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/join-a-street-race",
+    "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper",
+    "https://www.gtabase.com/gta-6/missions/race-against-yago",
+    "https://www.gtabase.com/gta-6/strangers/brother-to-brother"
+   ]
+  },
+  {
+   "name": "Andy (Cellerica)",
+   "giver": "Andy / Cecilia",
+   "area": "Belville",
+   "region": "leonard",
+   "chapter": 3,
+   "character": "Lucia",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Climbing the Cellerichain (3 parts)",
+     "steps": [
+      "Andy calls Lucia (usually after Mami Knows Best and Car Service).",
+      "1: take the welcome kit (cap + Manifestick), leave a package on a Waning Sands backyard table.",
+      "2: photograph Andy, drop a package at the Cellerica stall in North Vice City market.",
+      "3: take the package from her garage (collectible magazine beside it) to an Ambrosia house; refuse the junkie and leave it in the garage."
+     ],
+     "reward": "Pure Manifestick, Cellerica Cap"
+    },
+    {
+     "name": "Pay the Cellerica Fee",
+     "steps": [
+      "Send Andy $5,000 in BuckMe."
+     ],
+     "reward": "None (refunded later)"
+    },
+    {
+     "name": "Peach!",
+     "steps": [
+      "Use the bench at the Belville campus, tour, change in the box off the yoga room and do the initiation.",
+      "Ride the golf cart to Cecilia's mansion and sit on the lobby sofa for her video call."
+     ],
+     "reward": "Cloud Manifestick (given to Andy)"
+    },
+    {
+     "name": "Read the Label",
+     "steps": [
+      "Knock out the two junkies by the van in North Vice City, drive it to the Belville warehouse's yellow bay."
+     ],
+     "reward": "$1,800"
+    },
+    {
+     "name": "Puff Puff Pass",
+     "steps": [
+      "Follow Felix through the Paper Boys warehouse, refuse to kill Andy, clear the cultists.",
+      "Drive to Cecilia's mansion, right lobby door, upstairs to the end room, shoot Cecilia."
+     ],
+     "reward": "$10,000 + $5,000 fee back; Bronze trophy Road to Rehabilitation"
+    }
+   ],
+   "rewards": "$11,800 net, Road to Rehabilitation (Bronze)",
+   "source": "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+    "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee",
+    "https://www.gtabase.com/gta-6/strangers/peach",
+    "https://www.gtabase.com/gta-6/strangers/read-the-label",
+    "https://www.gtabase.com/gta-6/strangers/puff-puff-pass"
+   ]
+  },
+  {
+   "name": "Yasmani",
+   "giver": "Yasmani",
+   "area": "Little Cuba",
+   "region": "vice-city",
+   "gtabase": "fence-013",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Yasmani's Jewelry Jobs",
+     "steps": [
+      "Casa de Empeno: buffalo skull chain in the back-office safe (code 1680 in one run), wipe the footage box beside it.",
+      "Hand in the chain early to get the Snap Gun.",
+      "Richardson Jewelry & Diamonds: Snap Gun the back door, disarm the panel, wipe footage; ring in the north-east safe (6815 in one run).",
+      "Donovan Banks & Co.: Snap Gun the back door; necklace in the back-hallway safe (0104 in one run). Codes may be randomised."
+     ],
+     "reward": "$20,000 for the items + Snap Gun"
+    },
+    {
+     "name": "Yasmani's ATM Jobs",
+     "steps": [
+      "After Jewelry Jobs + Credit Check. First tip is free and lasts one in-game day: Megamart, Casino, Xero Gas ATMs.",
+      "Use Yasmani's '86 Rancher with winch (behind the shop), a tow truck, or a truck with a winch bumper; reverse, hook, rip out, drag until 4 trays drop.",
+      "Casino ATM: sticky-bomb it instead. Shoot or punch the trays and take the marked bills."
+     ],
+     "reward": "$30,000-$40,000 in marked bills (skippable)"
+    },
+    {
+     "name": "Yasmani's Payday Loans Jobs",
+     "steps": [
+      "Buy the $1,000 tip (Buying Info). Two stores, usually Southside and Rockridge.",
+      "Rob the counter AND the back safe at each (bright green icon = complete). Snap Gun back doors where possible; keypad doors need explosives (instant alarm)."
+     ],
+     "reward": "About $12,000 per safe in marked bills"
+    },
+    {
+     "name": "Steal the Gold Blammer",
+     "steps": [
+      "Ask for a new tip after a payday job. Search Vice City Gun & Pawn, Dorado Pawn, Emilio's Auto Center, La Madre Cafeteria (often the Gun & Pawn back-office case)."
+     ],
+     "reward": "$15,000 (skippable)"
+    },
+    {
+     "name": "That's Where the Money Is... (Chapter 4)",
+     "steps": [
+      "After VCIA Takedown. Wait at Cafe Orquidea, tail the van at a distance, follow the guard inside, disguise up, blow the back doorway, take the cart's bills (pass bags to your partner).",
+      "Instant 4 stars, no back exit."
+     ],
+     "reward": "About $80,000; Yasmani starts selling $10,000 security-van tips"
+    },
+    {
+     "name": "Tail the Security Van (repeatable)",
+     "steps": [
+      "Pay $10,000 for a tip (time-limited). Follow the purple-marked van without overtaking; enter while the guard has the vault open."
+     ],
+     "reward": "About $100,000 per vault, up to about $205,000 at big Lombank branches"
+    }
+   ],
+   "rewards": "Snap Gun; the game's main repeatable money source (vaults)",
+   "missable": "ATM Jobs and Gold Blammer can be skipped/expire without affecting completion.",
+   "source": "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs",
+    "https://www.gtabase.com/gta-6/strangers/yasmanis-payday-loans-jobs",
+    "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer",
+    "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is",
+    "https://www.gtabase.com/gta-6/strangers/tail-the-security-van",
+    "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   ]
+  },
+  {
+   "name": "Randy (Leonida Auto World)",
+   "giver": "Randy",
+   "area": "Balsero",
+   "region": "leonard",
+   "gtabase": "fence-009",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Randy's Wish List (15 cars)",
+     "steps": [
+      "Opens after Clonin' Keys, Makin' Gs (you get the Key Cloner). Track it under Map > Robberies > Randy's Wish List.",
+      "Tip cars (ask Randy at each drop-off): Pegassi Vitello (~$17,150), Pegassi Infernus '96 (~$15,600; impound garage 7th floor, stair code 5270), Ascot Paragon (~$14,755), Piccia Furia (~$20,200), Pegassi Tempesta (~$16,300), Bravado Gauntlet Hellfire (~$9,200), Bravado Banshee (~$3,150; smash it through the showroom window for Capital Offense).",
+      "Find-yourself cars: Grotti Itali RSX (~$16,600), Buckingham Windsor Drop (~$7,100), Pegassi Toros (~$13,250), Ocelot Jugular (~$9,650), Pfister Growler (~$12,100), Gallivanter Baller ST-D (~$20,200), Benefactor Dubsta (~$5,650), Buckingham Jubilee (~$15,650).",
+      "Most have Advanced Trackers: drive straight to Balsero; repair at the gas station just north of the showroom before delivering."
+     ],
+     "reward": "About $196,555 for all 15 before condition bonuses"
+    },
+    {
+     "name": "Dale Mamba",
+     "steps": [
+      "After ~5 deliveries. Leaf Links mansion: key is in the red tray behind the living-room couch (Key Cloner won't work). Sneak past armed security."
+     ],
+     "reward": "$12,110 + condition bonus; unlocks registering/selling Advanced Tracker cars"
+    },
+    {
+     "name": "Mansion Thrax",
+     "steps": [
+      "After all 15 + Dale Mamba. Reach Dalton Island by ferry/boat/heli, call Randy, steal the Thrax by the SPA SPLENDIDO arch, drive onto the north ferry."
+     ],
+     "reward": "$31,510"
+    },
+    {
+     "name": "Delivery Day",
+     "steps": [
+      "Drive the Mamba or Thrax behind Randy (just hold accelerate); as your partner, shoot attackers with the SMG."
+     ],
+     "reward": "$25,000; Bronze trophy Supply & Demand"
+    },
+    {
+     "name": "Collect the Tempesta",
+     "steps": [
+      "Pick up the gift in the marked Balsero garage."
+     ],
+     "reward": "Raul's Tempesta (register ~$11,600 or sell ~$27,150) + Domestic Timbers garage (1 space)"
+    }
+   ],
+   "rewards": "About $265,000 total, Raul's Tempesta, a garage, Supply & Demand and Capital Offense (Bronze)",
+   "source": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+    "https://www.gtabase.com/gta-6/strangers/dale-mamba",
+    "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+    "https://www.gtabase.com/gta-6/strangers/delivery-day",
+    "https://www.gtabase.com/gta-6/strangers/collect-the-tempesta"
+   ]
+  },
+  {
+   "name": "Tyrone (Kitty Litter)",
+   "giver": "Tyrone / Dook",
+   "area": "La Perle",
+   "region": "vice-city",
+   "gtabase": "fence-012",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Take Out Kitty Litter",
+     "steps": [
+      "Starts after Here, Kitty Kitty. Look for pink smoke and laundry vans in each purple search area.",
+      "Destroy each lab by shooting propane/gas cans or throwing a Molotov in. Question cooks for more leads.",
+      "Labs: story trailer, Balsero x3 (one keypad 1999), Central Rockridge, Crosstown x3, Decor District, Little Cuba, Salton, Tequesta, Vice-Dale (GTABase map lists 20 lab markers)."
+     ],
+     "reward": "$2,000 or $2,500 per lab via BuckMe"
+    },
+    {
+     "name": "Spin On This",
+     "steps": [
+      "Wear armour and bring a long gun before approaching the diner outside Grayson.",
+      "At the motel, quietly take the green-door guard, inspect the trapdoor, take the key from the clerk, clear the lab and plant charges on two vats.",
+      "Drop into the pipe Tyrone opens, then shoot Rocky outside."
+     ],
+     "reward": "$10,000; Bronze trophy Spin On This!"
+    }
+   ],
+   "rewards": "About $30,000+ total, Spin On This! (Bronze)",
+   "source": "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter",
+    "https://www.gtabase.com/gta-6/strangers/spin-on-this"
+   ]
+  },
+  {
+   "name": "Papa Audacity (AudaCity)",
+   "giver": "Papa Audacity",
+   "area": "Ocean Beach",
+   "region": "vice-city",
+   "gtabase": "random-event-091",
+   "chapter": 3,
+   "character": "Either, but the same character for the whole chain (part 3 needs both together)",
+   "counts": true,
+   "parts": [
+    {
+     "name": "The Unknown Stuntman",
+     "steps": [
+      "Read the stunt poster in the Bayside Apartment lobby; go to the park at the south end of Ocean Beach.",
+      "Fix the gas canister at the far end of the ramp, light the bike fuse, then 'Give Details' to the engineer."
+     ],
+     "reward": "None (you receive 5,000 DacityCoin for the finale)"
+    },
+    {
+     "name": "Trial by Tire",
+     "steps": [
+      "La Perle parking garage: dirt-bike course (avoid pink boxes), then build x50 on the roof jumps in about a minute (big middle jumps first), then jump the corner ramp into the water."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Quit Your Job, Sell Your House",
+     "steps": [
+      "Bring both characters to Peacock Bay Condominiums roof, steal the helicopter, fly high over Catalan Key, skydive after Papa into the stadium.",
+      "Carry injured Papa to the AudaCity Sandking and drive him to the medical centre."
+     ],
+     "reward": "AudaCity Sandking (keep or sell for 10K+)"
+    },
+    {
+     "name": "AudaCity Stunts (7)",
+     "steps": [
+      "Use the AudaCity bikes: Dalton Island statue, Leonida Power and Light river jump, Ocean Beach parking roof, St. Vitus Medical Center roof, Mastadon Sand Mill sign.",
+      "Then Downtown rooftop parachute rings and the VCIA boat jumps over the VICE CITY sign.",
+      "These do not count toward the 250 stunt jumps."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Catching a Whale",
+     "steps": [
+      "Sundown Airfield: fly around Leaf Links, the harbour, Tequesta Retreat, the courthouse and the cruise ship; fly NORTH along Ocean Beach level, climb, then parachute to the yacht."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "The Audacity",
+     "steps": [
+      "Save first. Neo Paloma Apartments, Tequesta. Sell your DacityCoin at the top of the ramp (about $5.05 each, ~$25,250) BEFORE riding the bike into the rooftop pool.",
+      "Fight out, lose the police and call Papa."
+     ],
+     "reward": "About $25,000 if sold in time; nothing if you hold"
+    }
+   ],
+   "rewards": "About $25,000 (DacityCoin) + AudaCity Sandking",
+   "choices": [
+    "When to sell DacityCoin: in the elevator (about $3,000 less) or at the ramp top (best). Holding past the jump = worthless."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
+    "https://www.gtabase.com/gta-6/strangers/trial-by-tire",
+    "https://www.gtabase.com/gta-6/strangers/quit-your-job-sell-your-house",
+    "https://www.gtabase.com/gta-6/strangers/audacity-stunts",
+    "https://www.gtabase.com/gta-6/strangers/catching-a-whale",
+    "https://www.gtabase.com/gta-6/strangers/the-audacity"
+   ]
+  },
+  {
+   "name": "Dodos Rising (animal-rights group)",
+   "giver": "Rosebud, Noah, Tyler, Yvonne",
+   "area": "",
+   "x": 790,
+   "y": 1060,
+   "region": "vice-city",
+   "gtabase": "landmark-021",
+   "chapter": 3,
+   "character": "Either (finale played as Lucia)",
+   "counts": "disputed",
+   "parts": [
+    {
+     "name": "Sisters of the Sea",
+     "steps": [
+      "A purple 'protest' marker can appear even before Vice City. Talk to Rosebud outside the Vice City Oceanarium (Catalan Key).",
+      "Days later meet her in the lot south of the Oceanarium; at night sneak in (knock guards out to stay Professional).",
+      "Dive in the manatee tank for her crystal (Focus shows it), choke out the guard by the vending machines, scare off the orca loaders.",
+      "Drive the orca truck to the coast north-east of Key Lento, then lose the police (swap cars)."
+     ],
+     "reward": "Healing crystal; no cash"
+    },
+    {
+     "name": "Bring Out the Chimp",
+     "steps": [
+      "Talk to Noah (megaphone) at the freeway protest in south VCIA; when he texts, meet at the boat under the bridge.",
+      "At night choke out guards, photograph 7 monkey cages and the chimps, beat the two guards, lift the cage with the forklift."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Twin Flames",
+     "steps": [
+      "After both above. Meet Tyler and Steve at the Watson Bay gas station; drive their toilet truck into the fracking site.",
+      "Pull the fire alarm on the red building, turn the valves (black/red-stripe pipe valve, then 2nd of four on the lower pink pipe), climb and retract the drill.",
+      "Choose: carry Steve out (Tyler dies) or follow Tyler (Steve dies)."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Dodo, Rise!",
+     "steps": [
+      "Unknown-number text. At Emerald Springs zoo, take the red bag from the guard; follow green Sprunk signs to the glass incubation building.",
+      "Taking the egg always trips the alarm: fight out the back, take the fan boat to Jeff's RV.",
+      "Buy the dodo a Sprunk from the vending machine, chase the thief on a dirt bike, survive the PetPep vet ambush in Capri, reach the watchtower with Jason's help."
+     ],
+     "reward": "$5,000 from Yvonne (sent later)"
+    }
+   ],
+   "rewards": "$5,000",
+   "choices": [
+    "Twin Flames: save Steve or follow Tyler (decides who survives)."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea",
+    "https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp",
+    "https://www.gtabase.com/gta-6/strangers/twin-flames",
+    "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+    "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   ]
+  },
+  {
+   "name": "Jose Bermudez (President Russo conspiracy)",
+   "giver": "Jose Bermudez",
+   "area": "Downtown Vice City",
+   "region": "vice-city",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "President Russo's Bunkers",
+     "steps": [
+      "Talk to the drunk man by the Friends of Freedom memorial (east Downtown) and ask what really happened.",
+      "In his Little Cuba apartment (salmon building with Cuban flags, NW 4th Ave) inspect the projector, frame, photo and recording (Russo born 3 Jan 1917).",
+      "Sharktooth Island bunker (north of Waning Sands): keypad 010317; restore power.",
+      "Pick up the red phone in the desk drawer, play the radio (5-2-9-7, Protocol #2), read the folder (Protocol #2 = 2341) and open the safe with 2975.",
+      "Big Pine woods hatch (keypad on a tree, south of the highway Ammu-Nation): code 085355 ('OBSESS' upside down).",
+      "Restore power, read the Project Rumba dossier, open the vehicle bay."
+     ],
+     "reward": "Russo's 1922 pistol, Cold War 556 rifle, Hauners Ridgway tank (respawns in the bunker; can't be garaged)"
+    },
+    {
+     "name": "Project Rumba (Brainwashing)",
+     "steps": [
+      "Play the new recording, press the second control-room button, sit in the chair by the hypnotic monitor.",
+      "Use the reception clock to switch between past and present. Keypad 090607 (beds 06, 07, 09), computer password President Russo 0612; choose Open Your Eyes, then Find the Source.",
+      "In the ruined lab, zoom on your photo until the screen turns red and take the pistol; back in the past choose Break the Cycle and kill Russo with one fatal shot."
+     ],
+     "reward": "Brainwasher 1922 pistol, permanent max Focus increase, Brainwash tattoo"
+    }
+   ],
+   "rewards": "Two unique pistols, Cold War 556, Ridgway tank, Focus boost, tattoo",
+   "source": "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+    "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing"
+   ]
+  },
+  {
+   "name": "Capri Cops (By Invitation Only)",
+   "giver": "None (crooked Capri police)",
+   "area": "Capri",
+   "region": "vice-city",
+   "gtabase": "random-event-319",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "By Invitation Only",
+     "steps": [
+      "At the Beacon Circle pavilion (gold street performer outside the Bean Machine), keep talking back to a cop until he arrests you, or bump the performer, talk to the officers, then get 1-2 stars in Capri and surrender.",
+      "In the cage: when the officer takes the performer out, hit the door (Square) until it breaks.",
+      "Take down the officer by the garage door for the keys; get your gear and the CPD Moreland 850 from the open police-car trunk (not auto-awarded).",
+      "Pick off the officers one by one; spare or kill the trainee; free the two prisoners; leave by car or the dock boat."
+     ],
+     "reward": "CPD Moreland 850 shotgun"
+    }
+   ],
+   "rewards": "CPD Moreland 850",
+   "source": "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/by-invitation-only"
+   ]
+  },
+  {
+   "name": "Chase (No Paws Clause)",
+   "giver": "Chase (fox furry)",
+   "area": "Crosstown",
+   "region": "vice-city",
+   "gtabase": "random-event-065",
+   "chapter": 3,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "No Paws Clause",
+     "steps": [
+      "Random at night (about 9 PM-4 AM) from Chapter 3 on Miramar Drive, Crosstown; also reported in Bayside east of Jack of Hearts.",
+      "Pull up, hold d-pad Up and choose Offer Ride quickly or the police shoot him.",
+      "With 3 stars, drive into the garage he names (clears the wanted level), then drive the furries' van carefully to Starfish Island.",
+      "Pick the reward."
+     ],
+     "reward": "Furry DW-9 SMG (default) or $15,000; permanent access to the hideout armory"
+    }
+   ],
+   "rewards": "Furry DW-9 or $15,000 + free armory (easter-egg-094)",
+   "source": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/no-paws-clause"
+   ]
+  },
+  {
+   "name": "Scarlet Sun (spirit medium)",
+   "giver": "Scarlet",
+   "area": "Grayson",
+   "region": "kalaga",
+   "gtabase": "random-event-315",
+   "chapter": 0,
+   "character": "Either (solo)",
+   "counts": "disputed",
+   "parts": [
+    {
+     "name": "Scarlet Sun (Return to Scarlet)",
+     "steps": [
+      "Meet Scarlet on the main road in Grayson and accept an aura reading.",
+      "A few days later she texts results; return solo and sit in the chair for the second reading."
+     ],
+     "reward": "None (you can lift $30 from her tip jar)"
+    }
+   ],
+   "rewards": "None",
+   "source": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+   "missable": "No",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/"
+   ]
+  },
+  {
+   "name": "Manhunt (Hyde Island)",
+   "giver": "None (masked captor)",
+   "area": "Hyde Island",
+   "region": "port-gellhorn",
+   "gtabase": "easter-egg-043",
+   "chapter": 2,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Manhunt (Hyde Island)",
+     "steps": [
+      "Take a boat from the Moreau River docks to Hyde Island (north Lummox County), or help a woman load a couch into her pickup in Vice City (random-event-387) and get kidnapped.",
+      "You wake with no gear and a bomb collar. You have 10 seconds to grab the 2-bullet pistol in the lit tent ahead.",
+      "Loot the lit outposts for the shotgun, ammo (aim for 5-6 shells) and an Adrenaline shot; keep moving.",
+      "Kill the dog Caesar (red collar light) from cover, then ambush the Hunter in the dark: pistol headshot to stagger, shotgun up close or to the legs. Melee doesn't work.",
+      "Take his Island Poacher FF-50 before leaving, then get on the boat at the west boathouse and open the duffel bag."
+     ],
+     "reward": "Island Poacher FF-50 sniper; your gear back + about $15,000"
+    }
+   ],
+   "rewards": "Island Poacher FF-50 + cash (Sources disagree: $10,000-$25,000; GTABase found about $15,000)",
+   "tips": [
+    "Dying here costs a chunk of cash and you wake near a safehouse; you must sit through the speech again."
+   ],
+   "source": "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island"
+   ]
+  },
+  {
+   "name": "UFO Abduction",
+   "giver": "None",
+   "area": "Port Gellhorn",
+   "region": "port-gellhorn",
+   "gtabase": "random-event-063",
+   "chapter": 2,
+   "character": "Either (the abducted one does part 2)",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Part 1: the abandoned car",
+     "steps": [
+      "Chapter 2+, after 10 PM, on dark Kelly County roads (radio cutting out is the clue). Go alone.",
+      "Confirm the glitching car with Focus, follow the trail of clothes (flashlight), walk to the blue-white light, help and calm the woman, then try to get into her car."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Part 2: the dream",
+     "steps": [
+      "Sleep as the abducted character. Run into the void; crouch-walk slowly through the egg room.",
+      "Look at the globe (it shows the Part 3 building). Keypad code is drawn as line groups (2314 for IGN; another guide got 2431).",
+      "Light panel: red button, then press 3-2-4-4-3-2-2-1. Avoid the middle door; take milk from the left room and put it in the right room's receptacle."
+     ],
+     "reward": "None"
+    },
+    {
+     "name": "Part 3: the facility",
+     "steps": [
+      "North of Key Lento by the Shoeless Keys bridge toward Hamlet (easter-egg-019). Ram the gate or climb via the vent.",
+      "Use the dream code on the keypad, go down to the control room, repeat 3-2-4-4-3-2-2-1 and the milk step.",
+      "Carry the alien out following the green lights."
+     ],
+     "reward": "Permanent max Health, Stamina and Focus increase; Bronze trophy The Truth Is Out There"
+    }
+   ],
+   "rewards": "All three stats boosted + The Truth Is Out There (Bronze)",
+   "source": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
+   ]
+  },
+  {
+   "name": "Defeat Satan (Circles of Hell)",
+   "giver": "Dave and Beelzebub",
+   "area": "North Port Gellhorn",
+   "region": "port-gellhorn",
+   "gtabase": "easter-egg-005",
+   "chapter": 2,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Defeat Satan",
+     "steps": [
+      "Brown-yellow 'Welcome to the Hellhole!' house one block south of the north Port Gellhorn water tower, 10 PM-1 AM, garage open with red light.",
+      "Be friendly (take a beer, don't provoke), get in the van, look into the fire when told.",
+      "In hell you have the Hellspawn Comshot 12 with infinite ammo: left at the giant skull, green portal, right at the ribcages, then left to the throne.",
+      "Kill the summoned minions (especially exploders) while Satan's bar is black; shoot him when it turns red. If you die, sit on the throne and choose Eat to retry.",
+      "Back at camp, pick up the Comshot 12 beside the throne."
+     ],
+     "reward": "Permanent max Health increase, Hellspawn Comshot 12, Circles of Hell top, Satan tattoo"
+    }
+   ],
+   "rewards": "Health boost, unique shotgun, top, tattoo",
+   "source": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/defeat-satan"
+   ]
+  },
+  {
+   "name": "Mushroom Trip (obstacle course)",
+   "giver": "None",
+   "area": "Lake Tallaloko",
+   "region": "kalaga",
+   "gtabase": "random-event-312",
+   "chapter": 1,
+   "character": "Either (the one who eats)",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Mushroom Trip",
+     "steps": [
+      "Orange shipping container (middle of three, open doors) at the camp on the south-east shore of Lake Tallaloko, north of Millport. Eat the '???' package. Ignore Give Up.",
+      "Pull the lever at the end of the grey corridor, then go back through the logs, the pink hallway and the lit passage in the red area.",
+      "Climb the floating containers to the blue-lit opening (dropping back into the room is expected), then follow EXIT into the water (you can't drown).",
+      "Cross the fire and purple-shard rooms and jump off the ledge toward your dancing double."
+     ],
+     "reward": "Permanent max Stamina increase; Mind Maze Left Leg Award tattoo"
+    }
+   ],
+   "rewards": "Stamina boost + tattoo",
+   "source": "https://www.gtabase.com/gta-6/strangers/mushroom-trip",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/mushroom-trip"
+   ]
+  },
+  {
+   "name": "Pilot Pete (The Last Mile)",
+   "giver": "Pilot Pete",
+   "area": "Waning Sands",
+   "region": "leonard",
+   "gtabase": "public-transport-018",
+   "chapter": 4,
+   "character": "Jason",
+   "counts": true,
+   "parts": [
+    {
+     "name": "The Last Mile: Passing the Torch",
+     "steps": [
+      "Call shortly after Pool Day. At Sundown Private Airfield, red door to the back room: take the KZ-59 rifle and open the safe (code 3718).",
+      "Drop packages over 3 points, land at the airstrip south of Port Gellhorn and taxi to the hangar."
+     ],
+     "reward": "$12,000; KZ-59 assault rifle; safe contents"
+    },
+    {
+     "name": "The Last Mile: Backseat Pilot",
+     "steps": [
+      "Seaplane at Wild Hog Airfield / Port Gellhorn airstrip (entering skips to 9:40 PM). Two in-game hours for 7 drops.",
+      "Raise gear (L3), fly low, avoid the red Coast Guard circles, land beside the supplier's boat, drop all 7, return the plane to the hangar (or Pete docks pay)."
+     ],
+     "reward": "$20,000 (pay scales with drops)"
+    },
+    {
+     "name": "Pete's Deliveries: Southpoint Airfield",
+     "steps": [
+      "Starts in Grassrivers/Mariana. A shootout breaks out at the supplier: grab the bag and go. 7 drops before 20:00."
+     ],
+     "reward": "$20,000"
+    },
+    {
+     "name": "Pete's Deliveries: Avery Allen & Co.",
+     "steps": [
+      "Seaplane from the Kelly County hangar; supplier throws you the packages. 7 drops before 14:00, route around Coast Guard zones."
+     ],
+     "reward": "$20,000"
+    },
+    {
+     "name": "Deliver Packages",
+     "steps": [
+      "From the Sundown hangar to a Leonard County farm; 7 drops before 08:00. A buyer gets busted after drop 4 (wanted level): fly out low."
+     ],
+     "reward": "$20,000"
+    }
+   ],
+   "rewards": "$92,000 + KZ-59",
+   "source": "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
+    "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot",
+    "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield",
+    "https://www.gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co",
+    "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete"
+   ]
+  },
+  {
+   "name": "Eddie Acosta (crypto bro)",
+   "giver": "Eddie Acosta",
+   "area": "Downtown Vice City",
+   "region": "vice-city",
+   "chapter": 4,
+   "character": "Either (solo)",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Attend Eddie Acosta's Party",
+     "steps": [
+      "Meet him at the Y Hotel bar during Pool Day; days later his invite marks Heathcliff Heights.",
+      "On the roof he locks you out and demands $50,000. Refuse (or pay for a worthless NFT).",
+      "To escape, ride the bike flat out over the solar panels to the next roof and take that elevator.",
+      "Optionally confront him at the lobby elevator."
+     ],
+     "reward": "None"
+    }
+   ],
+   "rewards": "None (paying costs $50,000)",
+   "source": "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party",
+   "missable": "No",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party"
+   ]
+  },
+  {
+   "name": "Andrea / Felipe (Bad Driver!)",
+   "giver": "Andrea",
+   "area": "",
+   "x": 470,
+   "y": 175,
+   "region": "kalaga",
+   "chapter": 4,
+   "character": "Either",
+   "counts": false,
+   "parts": [
+    {
+     "name": "Bad Driver!",
+     "steps": [
+      "After Party Hard. Millport bar (Lummox County): walk to the back, chase Felipe into the woods, wing him, melee to surrender, question with Focus.",
+      "Kill him or let him go."
+     ],
+     "reward": "$20,000 if killed; spare him for Collect Felipe's Gift (a vehicle; model Not yet documented)"
+    }
+   ],
+   "rewards": "$20,000 or a vehicle",
+   "missable": "Yes: gone once you start Power Play.",
+   "choices": [
+    "Kill Felipe ($20,000) or spare him (gift vehicle)."
+   ],
+   "source": "https://www.gtabase.com/gta-6/missions/bad-driver",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/bad-driver"
+   ]
+  },
+  {
+   "name": "Shayna (prison friend)",
+   "giver": "Shayna",
+   "area": "Hamlet",
+   "region": "grassrivers",
+   "chapter": 3,
+   "character": "Lucia",
+   "counts": false,
+   "parts": [
+    {
+     "name": "This is a Free Call From... (Pick Up Shayna)",
+     "steps": [
+      "Drive near Hamlet as Lucia (Chapter 3 or 4; GTABase saw it in both). Pick Shayna up at the prison.",
+      "At Raph's house in Southside loot about $1,500 (kitchen table, right bedroom) while they argue.",
+      "Talk her down when she draws on Raph; when the gang arrives, shoot all three for the biggest payout, then leave before police arrive."
+     ],
+     "reward": "Up to about $6,500 in goods and drugs"
+    }
+   ],
+   "rewards": "Up to ~$6,500",
+   "missable": "Yes: time-limited. Not needed for 100%.",
+   "choices": [
+    "Talk Shayna down or tell her to shoot; talk the gang down (~$1,200 drugs) or kill them (~$5,000 share)."
+   ],
+   "source": "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from"
+   ]
+  }
+ ],
+ "_sources": [
+  "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
+  "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
+  "https://www.gtabase.com/gta-6/strangers/help-kirk-find-mr-mangrove",
+  "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+  "https://www.gtabase.com/gta-6/strangers/maritime-disputes",
+  "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+  "https://www.gtabase.com/gta-6/missions/ring-the-bell",
+  "https://www.gtabase.com/gta-6/missions/get-shirleys-rum",
+  "https://www.gtabase.com/gta-6/missions/steal-the-scooter",
+  "https://www.gtabase.com/gta-6/strangers/the-final-flush",
+  "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+  "https://www.gtabase.com/gta-6/strangers/check-out-mckittrick-farm",
+  "https://www.gtabase.com/gta-6/strangers/collect-chemicals-for-kyle",
+  "https://www.gtabase.com/gta-6/strangers/buddy",
+  "https://www.gtabase.com/gta-6/strangers/gellhorns-missing-tourists",
+  "https://www.gtabase.com/gta-6/strangers/missing-person",
+  "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+  "https://www.gtabase.com/gta-6/strangers/collect-moses-gift",
+  "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+  "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+  "https://www.gtabase.com/gta-6/missions/thrillbillies",
+  "https://www.gtabase.com/gta-6/missions/twist-wrist-smash-grab",
+  "https://www.gtabase.com/gta-6/strangers/mall-rats",
+  "https://www.gtabase.com/gta-6/strangers/the-impaler",
+  "https://www.gtabase.com/gta-6/strangers/hometown-heroes",
+  "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips",
+  "https://www.gtabase.com/gta-6/strangers/join-a-street-race",
+  "https://www.gtabase.com/gta-6/strangers/bumper-to-bumper",
+  "https://www.gtabase.com/gta-6/missions/race-against-yago",
+  "https://www.gtabase.com/gta-6/strangers/brother-to-brother",
+  "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+  "https://www.gtabase.com/gta-6/strangers/pay-the-cellerica-fee",
+  "https://www.gtabase.com/gta-6/strangers/peach",
+  "https://www.gtabase.com/gta-6/strangers/read-the-label",
+  "https://www.gtabase.com/gta-6/strangers/puff-puff-pass",
+  "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs",
+  "https://www.gtabase.com/gta-6/strangers/yasmanis-payday-loans-jobs",
+  "https://www.gtabase.com/gta-6/strangers/steal-the-gold-blammer",
+  "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is",
+  "https://www.gtabase.com/gta-6/strangers/tail-the-security-van",
+  "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+  "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+  "https://www.gtabase.com/gta-6/strangers/dale-mamba",
+  "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+  "https://www.gtabase.com/gta-6/strangers/delivery-day",
+  "https://www.gtabase.com/gta-6/strangers/collect-the-tempesta",
+  "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter",
+  "https://www.gtabase.com/gta-6/strangers/spin-on-this",
+  "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
+  "https://www.gtabase.com/gta-6/strangers/trial-by-tire",
+  "https://www.gtabase.com/gta-6/strangers/quit-your-job-sell-your-house",
+  "https://www.gtabase.com/gta-6/strangers/audacity-stunts",
+  "https://www.gtabase.com/gta-6/strangers/catching-a-whale",
+  "https://www.gtabase.com/gta-6/strangers/the-audacity",
+  "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea",
+  "https://www.gtabase.com/gta-6/strangers/bring-out-the-chimp",
+  "https://www.gtabase.com/gta-6/strangers/twin-flames",
+  "https://www.gtabase.com/gta-6/strangers/dodo-rise",
+  "https://www.gtabase.com/gta-6/strangers/president-russos-bunkers",
+  "https://www.gtabase.com/gta-6/strangers/project-rumba-brainwashing",
+  "https://www.gtabase.com/gta-6/strangers/by-invitation-only",
+  "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+  "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+  "https://www.gtabase.com/gta-6/strangers/manhunt-hyde-island",
+  "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+  "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+  "https://www.gtabase.com/gta-6/strangers/mushroom-trip",
+  "https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch",
+  "https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot",
+  "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield",
+  "https://www.gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co",
+  "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete",
+  "https://www.gtabase.com/gta-6/missions/attend-eddie-acostas-party",
+  "https://www.gtabase.com/gta-6/missions/bad-driver",
+  "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from",
+  "https://www.gtabase.com/gta-6/strangers-missions/",
+  "https://gta6.wiki.fextralife.com/Strangers_&_Freaks",
+  "https://www.gtabase.com/gta-6/map/",
+  "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+  "https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho",
+  "https://gta.wiki/w/Wanted_Level_in_GTA_VI",
+  "https://gta6pat.com/how-to-lose-the-cops/",
+  "https://gta6bugs.com/guides/can-you-go-to-jail-gta-6",
+  "https://www.vicecityhustle.com/guides/gta-6-wasted-busted-what-you-lose",
+  "https://pro-gamer.gg/gta-6-wanted-levels-heat-guide/",
+  "https://www.gfinityesports.com/article/gta-6-wantedheat-level-system-explained",
+  "https://www.dexerto.com/wikis/gta-6/wanted-system-explained/",
+  "https://www.engadget.com/2320983/gta-6s-cops-will-remember-you-thanks-to-the-heat-system/",
+  "https://gta.tech4gamers.com/gta-6/properties/pay-n-spray/",
+  "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+  "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide",
+  "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+  "https://www.gtabase.com/gta-6/articles/gta-6-fence-locations-all-fences-what-they-buy",
+  "https://www.gtabase.com/gta-6/properties/",
+  "https://digitaloft.net/game/grand-theft-auto-vi/guide/gta-6-how-to-make-money-fast-guide/",
+  "https://vicecitymethods.com/money-methods",
+  "https://www.mmogah.com/news/gta6/gta-6-8-best-side-jobs-to-make-money",
+  "https://www.g2a.com/news/gta-6-news/gta-6-money-making-guide/",
+  "https://www.notebookcheck.net/New-GTA-6-update-leaves-infinite-money-glitch-untouched.1457986.0.html",
+  "https://comicbook.com/gaming/news/gta-6-money-infinite-glitch-bug-update/",
+  "https://www.sportskeeda.com/esports/new-gta-6-money-duplication-glitch-can-net-600k-three-minutes",
+  "https://retrobroker.com/en-US/us/blog/gta-6-teddy-bear-van-money-glitch-guide",
+  "https://beebom.com/gta-6-fence-locations/",
+  "https://gta6bugs.com/patch-notes",
+  "https://gta6bugs.com/",
+  "https://esports.gg/guides/grand-theft-auto-6/gta-6-patch-notes-now-live-update-01-002-002-fixes-weather-crashes-and-more/",
+  "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+  "https://tech.yahoo.com/gaming/breaking-news/live/gta-6-live-updates-record-38-billion-launch-viral-clips-and-the-secrets-players-are-finding-in-leonida-163038757.html",
+  "https://www.keengamer.com/articles/news/gta-6s-mandy-goes-viral-on-launch-day-after-pipework-scene/",
+  "https://americanalmanac.com/gta-6-players-send-activist-mauling-scenes-viral-after-launch/",
+  "https://gamewiredaily.net/article/2026-11-24-the-6-most-outrageous-gta-6-myths-debunk",
+  "https://thestashdaily.com/record",
+  "https://www.gamesradar.com/games/grand-theft-auto/the-first-gta-6-speedrun-is-less-than-40-hours-with-no-breaks-from-a-streamer-who-stayed-up-for-50-plus-hours/",
+  "https://gta6dusk.com/gta-6-speedrun-world-record/",
+  "https://gta6direct.com/story/speedrun",
+  "https://www.saffarazzi.com/games/busting-33-myths-gta-6/",
+  "https://www.bgr.com/2321451/gta-6-removed-popular-feature-replay-missions/",
+  "https://www.youtube.com/watch?v=X54pK6784-c",
+  "https://www.youtube.com/watch?v=OFC1ZVSjB3o",
+  "https://www.youtube.com/watch?v=t1pw5cnFMEo"
+ ]
+}

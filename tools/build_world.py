@@ -5,9 +5,10 @@ Inputs:
   tools/world_seed.py          hand-compiled POIs from the researched guide
   research/*.json (optional)   extra POIs / detailed missions from research passes (same schema)
   src/data/05-story.js         mission tables, used as the base for companion pages
-Coordinates are in the base-map frame: x 0..1000 (west->east), y 0..1414 (north->south),
-calibrated against assets/img/leonida-map.webp. Pins sit at their area anchor with a small,
-deterministic spread so stacked pins stay clickable.
+Positions are GTABase in-game map coordinates (see tools/geo.py), drawn on the base map
+rendered from the same data by tools/render_map.py. Pins with a known spot are exact
+(acc "exact"); pins known only by area sit at that area's anchor with a small deterministic
+spread (acc "area"); a few areas GTABase doesn't name are estimated (acc "est").
 """
 import hashlib, json, math, pathlib, re, subprocess, sys
 
@@ -15,7 +16,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from world_seed import POIS  # noqa: E402
 
-FRAME_H = 1414
 # name: (x, y, region, kind)  — kind 'region' / 'town' get map labels
 GAZ = {
     # Kelly County: Port Gellhorn & surroundings (north-west Gulf coast)
@@ -81,22 +81,48 @@ REGIONS = [
 ]
 
 
+from geo import g2f, region_of, geocode, build_warp, FRAME, MARKERS, REGION_LABEL  # noqa: E402
+FRAME_H = FRAME["H"]
+GEO_REPORT = []
+_found = geocode(GAZ, GEO_REPORT)
+warp = build_warp([GAZ[k][:2] for k in _found], [_found[k][:2] for k in _found])
+GAME = {k: (_found[k][0], _found[k][1]) if k in _found else warp(GAZ[k][0], GAZ[k][1]) for k in GAZ}
+GAME_ACC = {k: "area" if k in _found else "est" for k in GAZ}
+
+
+def resolve_area(area):
+    """Map free-text areas ('near Little Cuba', 'Vice-Dale (exact spot unconfirmed)') to a gazetteer key."""
+    if area in GAME: return area
+    s0 = re.sub(r"\(.*?\)", "", area or "").strip()
+    s0 = re.sub(r"^(near|north of|south of|east of|west of|outside|off|behind|by|in|around)\s+", "", s0, flags=re.I).strip()
+    if s0 in GAME: return s0
+    low = s0.lower(); best = None
+    for k in GAME:
+        if re.search(r"\b" + re.escape(k.lower()) + r"\b", low) and (best is None or len(k) > len(best)): best = k
+    return best
+
+
 def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:60]
 
 
-def place(area, uid, xy=None):
-    if area not in GAZ and xy and xy[0] is None:
-        return None, None, xy[2]
-    if area not in GAZ and xy:
-        return round(float(xy[0]), 1), round(float(xy[1]), 1), xy[2]
-    if area not in GAZ:
-        raise SystemExit(f"Unknown area '{area}' (add it to GAZ)")
-    x, y, region, _ = GAZ[area]
-    h = int(hashlib.md5(uid.encode()).hexdigest()[:8], 16)
-    a = (h % 360) * math.pi / 180
-    r = 4 + (h >> 9) % 12
-    return round(x + math.cos(a) * r, 1), round(y + math.sin(a) * r, 1), region
+def place(area, uid, xy=None, game=None):
+    """-> (frame x, frame y, region, accuracy). game = exact in-game coords when known."""
+    if game:
+        gx, gy = game; acc = "exact"
+    else:
+        k = resolve_area(area)
+        if k:
+            gx, gy = GAME[k]; acc = GAME_ACC[k]
+            h = int(hashlib.md5(uid.encode()).hexdigest()[:8], 16)
+            a = (h % 360) * math.pi / 180; r = 60 + (h >> 9) % 170          # spread in game units
+            gx += math.cos(a) * r; gy += math.sin(a) * r
+        elif xy and xy[0] is not None:
+            gx, gy = warp(xy[0], xy[1]); acc = "est"
+        else:
+            return None, None, (xy[2] if xy else ""), "none"
+    fx, fy = g2f(gx, gy)
+    return fx, fy, region_of(gx, gy), acc
 
 
 pois, seen, byname = [], set(), {}
@@ -112,7 +138,7 @@ def norm_name(name):
     return re.sub(r"[^a-z0-9]+", "", n)
 
 
-def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, link="", source="", xy=None):
+def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, link="", source="", xy=None, game=None, sub=""):
     pid = slug(cat + "-" + name + "-" + area)
     key = cat + ":" + norm_name(name)
     if pid in seen or key in byname:
@@ -120,12 +146,16 @@ def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, 
         if cur is not None:  # merge richer text into the first entry
             if len(loot or "") > len(cur["loot"] or ""): cur["loot"] = loot
             if len(details or "") > len(cur["details"] or ""): cur["details"] = details
-            if cur["x"] is None and area in GAZ:
-                cur["x"], cur["y"], cur["region"] = place(area, cur["id"], None); cur["area"] = area
+            if game and cur.get("acc") != "exact":          # upgrade to an exact spot
+                cur["x"], cur["y"], cur["region"], cur["acc"] = place(area, cur["id"], None, game)
+            elif cur["x"] is None:
+                x, y, r, acc = place(area, cur["id"], xy, game)
+                if x is not None: cur.update(x=x, y=y, region=r, acc=acc, area=area or cur["area"])
+            if sub and not cur.get("sub"): cur["sub"] = sub
         return
     seen.add(pid)
-    x, y, region = place(area, pid, xy)
-    poi = {"id": pid, "cat": cat, "name": name, "area": area, "region": region, "x": x, "y": y,
+    x, y, region, acc = place(area, pid, xy, game)
+    poi = {"id": pid, "cat": cat, "name": name, "area": area, "region": region, "x": x, "y": y, "acc": acc, **({"sub": sub} if sub else {}),
            "chapter": int(chapter or 0), "spoiler": int(spoiler or 0), "secret": bool(secret),
            "loot": loot, "details": details, **({"link": link} if link else {}), **({"source": source} if source else {})}
     byname[key] = poi
@@ -149,7 +179,9 @@ research = ROOT / "research"
 skipped = []
 if research.exists():
     for f in sorted(research.glob("*.json")):
+        if f.name in ("gtabase_markers.json", "gtadb_landmarks.json", "map_frame.json") or f.name.startswith("guide_gapfill"): continue
         data = json.loads(f.read_text())
+        if not isinstance(data, dict): continue
         buckets = []
         for key, val in data.items():
             if isinstance(val, list) and val and isinstance(val[0], dict) and "cat" in val[0]:
@@ -159,21 +191,144 @@ if research.exists():
                 buckets += ch.get(key, [])
         for p in buckets:
             area = p.get("area", "") or ""
-            xy = None
-            if area not in GAZ:
-                if isinstance(p.get("x"), (int, float)) and isinstance(p.get("y"), (int, float)) and p.get("region") in {r["id"] for r in REGIONS}:
-                    xy = (p["x"], p["y"], p["region"])
-                elif p.get("region") in {r["id"] for r in REGIONS}:
-                    xy = (None, None, p["region"]); skipped.append(area + " (listed, no pin)")
-                else:
-                    skipped.append(area); continue
+            game = None
+            if isinstance(p.get("gtabase_xy"), list) and len(p["gtabase_xy"]) == 2: game = tuple(p["gtabase_xy"])
+            elif isinstance(p.get("gx"), (int, float)) and isinstance(p.get("gy"), (int, float)): game = (p["gx"], p["gy"])
+            xy = (p["x"], p["y"], p.get("region", "")) if isinstance(p.get("x"), (int, float)) and isinstance(p.get("y"), (int, float)) else (None, None, p.get("region", ""))
+            if not game and not resolve_area(area) and xy[0] is None: skipped.append(area + " (listed, no pin)")
             extra = []
             for k, label in (("gang", "Gang"), ("security", "Security"), ("take", "Typical take"), ("safe_code", "Safe"), ("fence", "Fence"), ("hours", "Hours")):
                 if p.get(k): extra.append(label + ": " + str(p[k]))
             details = p.get("details", "") or ""
             if extra: details = (" · ".join(extra) + (". " + details if details else ""))
             add(p.get("cat", "landmark"), p.get("name", "?"), area, p.get("chapter", 0), p.get("loot", ""), details,
-                p.get("secret", False), p.get("spoiler", 0), LINKS.get(p.get("cat", ""), ""), p.get("source", ""), xy)
+                p.get("secret", False), p.get("spoiler", 0), LINKS.get(p.get("cat", ""), ""), p.get("source", ""), xy, game)
+
+# ---------------------------------------------------------------- GTABase map markers (exact in-game positions)
+# category -> (our category, label for the sub-type filter)
+GB_CATS = {
+    "smash-n-grab": ("robbery", "Smash 'n' grab store"), "liquor-store": ("robbery", "Liquor store"), "convenience-store": ("robbery", "Convenience store"),
+    "bank": ("robbery", "Bank"), "payday-loan": ("robbery", "Payday loan job"), "towable-atm": ("robbery", "Towable ATM"),
+    "gang-operation": ("gang-op", "Illegal operation"), "gang-compound": ("gang-op", "Gang compound"), "kitty-litter-lab": ("gang-op", "Kitty Litter lab"),
+    "safe": ("stash", "Safe"), "yellow-loot-box": ("stash", "Yellow loot box"), "scoop-container": ("stash", "SCOOP container"), "hidden-package": ("stash", "Hidden stash"),
+    "unique-weapon": ("weapon", "Unique weapon"), "weapon-spawn": ("weapon", "Weapon pickup"),
+    "standout-vehicle": ("vehicle", "Standout vehicle"), "vehicle-spawn": ("vehicle", "Vehicle spawn"), "vehicle-request": ("vehicle", "Vehicle request"), "wyman-car": ("vehicle", "Wyman project part"),
+    "meteorite": ("collectible", "Meteorite"), "treasure": ("collectible", "Kenton treasure"), "shipwreck": ("collectible", "Shipwreck"), "cocaine-flamingo": ("collectible", "Cocaine flamingo"),
+    "magazine": ("collectible", "Magazine"), "style-magazine": ("collectible", "Discovered Style magazine"), "luxury-watch": ("collectible", "Luxury watch"),
+    "message-bottle": ("collectible", "Message in a bottle"), "underwater": ("collectible", "Underwater discovery"), "ahol-street-art": ("collectible", "Ahol street art"),
+    "mural": ("collectible", "1010 mural"), "comics": ("collectible", "Comic"), "book-swap": ("collectible", "Book swap"), "playlist": ("collectible", "Playlist poster"),
+    "clothing-pickups": ("collectible", "Clothing pickup"), "waink-curiosity": ("collectible", "WAiNK: curiosity"), "waink-landmark": ("collectible", "WAiNK: landmark"),
+    "waink-sculpture": ("collectible", "WAiNK: sculpture"), "waink-noflusher": ("collectible", "WAiNK: No Flusher"), "waink-peewee": ("collectible", "WAiNK: Peewee"),
+    "race": ("activity", "Race"), "race-challenge": ("activity", "Race challenge"), "drone-race": ("activity", "Drone trial"), "knife-flight": ("activity", "Knife flight"),
+    "base-jump": ("activity", "Base jump"), "parachuting": ("activity", "Parachuting"), "stunt-jump": ("activity", "Stunt jump"), "under-the-bridge": ("activity", "Under the bridge"),
+    "basketball": ("activity", "Basketball hoop"), "fishing": ("activity", "Fishing spot"), "hunting": ("activity", "Hunting"), "golf": ("activity", "Golf"),
+    "mini-golf": ("activity", "Mini golf"), "arcade": ("activity", "Arcade"), "pool": ("activity", "Pool"), "meditation": ("activity", "Meditation"), "gym": ("activity", "Gym"),
+    "shooting-range": ("activity", "Shooting range"), "car-meet": ("activity", "Car meet"), "nightclub": ("activity", "Nightclub"), "bar": ("activity", "Bar"),
+    "easter-egg": ("secret", "Easter egg"), "random-event": ("event", "Random event"),
+    "landmark": ("landmark", "Landmark"), "safehouse": ("landmark", "Safehouse"),
+    "ammu-nation": ("shop", "Ammu-Nation"), "clothing": ("shop", "Clothing"), "clothing-souvenir": ("shop", "Souvenir clothing"), "clothing-sportswear": ("shop", "Sportswear"),
+    "clothing-formal": ("shop", "Formal wear"), "clothing-thrift": ("shop", "Thrift store"), "footwear": ("shop", "Footwear"), "haircut": ("shop", "Hair salon"),
+    "tattoo": ("shop", "Tattoo parlour"), "electronics": ("shop", "Electronics"), "phone-store": ("shop", "Phone store"), "vehicle-mod-shop": ("shop", "Mod shop"),
+    "pay-n-spray": ("shop", "Pay 'n' Spray"), "car-wash": ("shop", "Car wash"), "vehicle-rental": ("shop", "Vehicle rental"), "garage": ("shop", "Garage"), "fence": ("shop", "Fence"),
+    "atm": ("service", "ATM"), "bus-stop": ("service", "Bus stop"), "ev-charger": ("service", "EV charger"), "gas-station": ("service", "Gas station"),
+    "street-food": ("service", "Street food"), "cafe-takeout": ("service", "Cafe / takeout"), "food-and-drink": ("service", "Food & drink"), "public-transport": ("service", "Public transport"),
+    "ferry": ("service", "Ferry"), "helipad": ("service", "Helipad"), "hospital": ("service", "Hospital"), "police-station": ("service", "Police station"),
+    "fire-station": ("service", "Fire station"), "marina": ("service", "Marina"), "airport": ("service", "Airport"),
+}
+GB_SECRET = {"easter-egg", "treasure", "underwater"}
+GB_URL = "https://www.gtabase.com/gta-6/map/"
+gb_new = gb_upgraded = 0
+GB_ID2POI = {}
+for m in MARKERS:
+    cat_sub = GB_CATS.get(m["category"])
+    if not cat_sub: continue
+    cat, sub = cat_sub
+    if cat == "landmark" and m["category"] == "landmark" and m["name"] in GAZ: pass
+    desc = re.sub(r"\s+", " ", (m.get("description") or "").replace("; ", ". ")).strip()
+    name = m["name"].strip() or sub
+    key = cat + ":" + norm_name(name)
+    cur = byname.get(key)
+    if cur is not None and cur.get("_gb"): cur = None      # never merge two distinct GTABase markers that share a name
+    if cur is None and cat == "gang-op":
+        cur = next((p for p in pois if p["cat"] == "gang-op" and not p.get("_gb") and norm_name(p["name"]).startswith(norm_name(name)[:10])), None)
+    if cur is not None:                       # same place already researched: take GTABase's exact position, keep the research text
+        if cur.get("acc") != "exact":
+            cur["x"], cur["y"] = g2f(m["x"], m["y"]); cur["region"] = region_of(m["x"], m["y"]); cur["acc"] = "exact"; gb_upgraded += 1
+        cur.setdefault("sub", sub)
+        if desc and desc.lower()[:40] not in (cur.get("details") or "").lower():
+            cur["details"] = (cur.get("details") or "") + (" · " if cur.get("details") else "") + "GTABase: " + desc
+        cur.setdefault("srcs", []).append("GTABase map"); GB_ID2POI[m["id"]] = cur["id"]
+        continue
+    uid = slug(cat + "-" + m["id"] + "-" + name)
+    fx, fy = g2f(m["x"], m["y"])
+    poi = {"id": uid, "cat": cat, "sub": sub, "name": name, "area": "", "region": region_of(m["x"], m["y"]), "x": fx, "y": fy, "acc": "exact",
+           "chapter": 0, "spoiler": 0, "secret": m["category"] in GB_SECRET, "loot": "", "details": desc,
+           "link": LINKS.get(cat, ""), "source": GB_URL, "srcs": ["GTABase map"], "_gb": 1}
+    pois.append(poi); byname.setdefault(key, poi); gb_new += 1; GB_ID2POI[m["id"]] = uid
+
+# researched pins known only by area -> snap to the GTABase marker for the same place
+# (same category, within ~2.3 km, >= 2 distinctive words shared covering >= 75% of the research name)
+_STOP = set("the and with near from into north south east west island key keys lake beach city county store shop safe stash loot house gang operation illegal unique vehicle weapon car mission".split())
+def _tok(s): return {w for w in re.split(r"[^a-z0-9']+", re.sub(r"\(.*?\)", " ", s.lower())) if len(w) >= 4 and w not in _STOP}
+_gbs = [p for p in pois if p.get("_gb")]
+_drop = set(); snapped = 0
+for r in pois:
+    if r.get("_gb") or r.get("acc") == "exact" or r["cat"] == "inspo": continue
+    tr = _tok(r["name"])
+    if len(tr) < 2: continue
+    best = None
+    for g in _gbs:
+        if g["cat"] != r["cat"] or g["id"] in _drop: continue
+        d = 0 if r["x"] is None else math.hypot(g["x"] - r["x"], g["y"] - r["y"])
+        if d > 160: continue
+        hit = len(tr & _tok(g["name"] + " " + g.get("sub", "")))
+        if hit >= 2 and hit / len(tr) >= .75 and (best is None or (hit, -d) > best[0]): best = ((hit, -d), g)
+    if best:
+        g = best[1]; _drop.add(g["id"]); snapped += 1
+        r.update(x=g["x"], y=g["y"], region=g["region"], acc="exact"); r.setdefault("sub", g.get("sub", ""))
+        if g["details"] and g["details"].lower()[:40] not in (r["details"] or "").lower():
+            r["details"] = (r["details"] or "") + (" · " if r["details"] else "") + "GTABase: " + g["details"]
+        r.setdefault("srcs", []).append("GTABase map")
+pois[:] = [p for p in pois if p["id"] not in _drop]
+print(f"snapped {snapped} researched pins onto exact GTABase spots")
+
+# ---------------------------------------------------------------- gtadb.org landmarks: real-world inspirations (CC BY 4.0)
+from geo import LM  # noqa: E402
+lm_n = 0
+for l in LM:
+    name = l["addr"].split(",")[0].strip()
+    if not name: continue
+    fx, fy = g2f(l["x"], l["y"])
+    if not (0 <= fx <= FRAME["W"] and 0 <= fy <= FRAME["H"]): continue
+    where = ", ".join(p.strip() for p in l["addr"].split(",")[1:])
+    poi = {"id": "lm-" + l["id"].lower(), "cat": "inspo", "sub": (l["types"][0].replace("-", " ").title() if l["types"] else "Building"),
+           "name": name, "area": where, "region": region_of(l["x"], l["y"]), "x": fx, "y": fy, "acc": "exact",
+           "chapter": 0, "spoiler": 0, "secret": False, "loot": ("Real life: " + l["rl"]) if l["rl"] else "", "details": "In-game address: " + l["addr"] + ".",
+           "source": "https://map.gtadb.org", "srcs": ["gtadb.org landmarks"]}
+    pois.append(poi); lm_n += 1
+
+# provenance: every pin lists its sources; two or more independent sources = cross-checked
+for p in pois:
+    s = list(p.get("srcs", []))
+    for u in re.findall(r"https?://(?:www\.)?([^/\s;]+)", p.get("source", "") or ""):
+        d = {"gtabase.com": "GTABase", "powerpyx.com": "PowerPyx", "game8.co": "Game8", "ign.com": "IGN", "gta.fandom.com": "GTA Wiki",
+             "gamerant.com": "Game Rant", "thegamer.com": "TheGamer", "dexerto.com": "Dexerto", "beebom.com": "Beebom", "map.gtadb.org": "gtadb.org landmarks"}.get(u, u)
+        if d == "GTABase" and "GTABase map" in s: continue
+        s.append(d)
+    if not s: s = ["Guide research"]
+    p["srcs"] = list(dict.fromkeys(s))
+    p.pop("_gb", None)
+print(f"GTABase: {gb_new} new pins, {gb_upgraded} researched pins moved to exact spots · gtadb landmarks: {lm_n}")
+
+# regions and labels from the real positions
+REGIONS = []
+for rid, label in REGION_LABEL.items():
+    xs = sorted(p["x"] for p in pois if p["region"] == rid and p["x"] is not None and p["cat"] != "inspo")
+    ys = sorted(p["y"] for p in pois if p["region"] == rid and p["y"] is not None and p["cat"] != "inspo")
+    if not xs: continue
+    q = lambda a, f: a[min(len(a) - 1, max(0, int(len(a) * f)))]
+    REGIONS.append({"id": rid, "name": label, "x1": q(xs, .02), "y1": q(ys, .02), "x2": q(xs, .98), "y2": q(ys, .98),
+                    "lx": q(xs, .5), "ly": q(ys, .5)})
 
 # Companion missions: base from the story tables, overridden by detailed research when present
 js = subprocess.run(["node", "-e", """
@@ -186,6 +341,18 @@ for (const s of st.sections) { const m=/^chapter-(\\d)$/.exec(s.id); if(!m) cont
 console.log(JSON.stringify(out));
 """], cwd=ROOT, capture_output=True, text=True, check=True).stdout
 base = json.loads(js)
+
+
+def mkeys(name):
+    """Match keys for a mission name: the whole name, the name without brackets, and each multi-word '/' alternative.
+    Bracketed text is never a key on its own: it is often just the character's name, shared by many missions."""
+    n = name.lower().replace("’", "'").replace("…", "...")
+    bare = re.sub(r"\s*\(.*?\)\s*", " ", n).strip()
+    parts = [n, bare] + [q for q in re.split(r"\s+/\s+|\s+aka\s+", bare) if len(q.split()) > 1]
+    if ": " in bare and len(bare.split(": ", 1)[1].split()) > 1: parts.append(bare.split(": ", 1)[1])
+    return [k for k in dict.fromkeys(re.sub(r"[^a-z0-9]+", "", p) for p in parts) if len(k) > 3]
+
+
 missions = {}
 for n, rows in base.items():
     missions[n] = {"summary": "", "missions": [{"name": r["name"], "type": "main", "character": r["character"], "steps": [], "tips": [r["note"]] if r["note"].strip() else []} for r in rows]}
@@ -194,17 +361,25 @@ if research.exists():
         for ch in json.loads(f.read_text()).get("chapters", []):
             n = str(ch["chapter"]); cur = missions.setdefault(n, {"summary": "", "missions": []})
             if ch.get("summary"): cur["summary"] = ch["summary"]
-            idx = {m["name"].lower(): m for m in cur["missions"]}
+            idx = {}
+            for old in cur["missions"]:
+                for k in mkeys(old["name"]): idx.setdefault(k, old)
             for m in ch.get("missions", []):
-                k = m["name"].lower()
-                if k in idx:
-                    old_tips = idx[k].get("tips", [])
-                    idx[k].update({kk: vv for kk, vv in m.items() if vv and kk != "tips"})
-                    idx[k]["tips"] = list(dict.fromkeys((m.get("tips") or []) + old_tips))
-                else: cur["missions"].append(m)
+                hit = next((idx[k] for k in mkeys(m["name"]) if k in idx), None)
+                if hit is not None:
+                    old_tips = hit.get("tips", [])
+                    if m["name"] != hit["name"]: hit.setdefault("aka", m["name"])
+                    for kk, vv in m.items():
+                        if not vv or kk in ("tips", "name"): continue
+                        if kk == "steps" and len(hit.get("steps") or []) > len(vv): continue  # keep the more detailed walkthrough
+                        hit[kk] = vv
+                    hit["tips"] = list(dict.fromkeys((m.get("tips") or []) + old_tips))
+                else:
+                    cur["missions"].append(m)
+                    for k in mkeys(m["name"]): idx.setdefault(k, m)
 
 labels = [{"t": r["name"], "x": r["lx"], "y": r["ly"], "k": "region"} for r in REGIONS]
-labels += [{"t": n, "x": v[0], "y": v[1], "k": v[3]} for n, v in GAZ.items() if v[3] in ("town", "poi")]
+labels += [{"t": n, "x": g2f(*GAME[n])[0], "y": g2f(*GAME[n])[1], "k": v[3]} for n, v in GAZ.items() if v[3] in ("town", "poi") and GAME_ACC[n] != "est"]
 world = {"frameH": FRAME_H, "regions": REGIONS, "labels": labels, "pois": pois, "missions": missions}
 out = ROOT / "src" / "data" / "50-world.js"
 out.write_text("/* Generated by tools/build_world.py, do not edit by hand. */\nwindow.GUIDE.world = " + json.dumps(world, ensure_ascii=False, separators=(",", ":")) + ";\n")
@@ -319,10 +494,110 @@ if vf.exists():
         secs.append({"id": "car-catalog", "title": "Every vehicle, by class", "body": body})
     if secs: extra_sections["vehicles"] = secs
 
+# ---------------------------------------------------------------- researched chapter rewrites (guide_gapfill_*.json)
+BTN_RE = re.compile(r"(?<![\w/])(L1|R1|L2|R2|L3|R3|Options|Touchpad|✕|○|□|△)(?![\w])")
+FACE_RE = re.compile(r"\b(press|hold|tap|mash|release|then|or|and|with|\()\s*(Cross|Circle|Square|Triangle)\b")
+FACE = {"Cross": "✕", "Circle": "○", "Square": "□", "Triangle": "△"}
+
+
+def rich(t):
+    """Escape research text, then turn PS5 button names into console-aware keycaps."""
+    h = E(t)
+    h = FACE_RE.sub(lambda m: m.group(1) + " " + FACE[m.group(2)], h)
+    h = BTN_RE.sub(lambda m: '<kbd class="ps">' + m.group(1) + "</kbd>", h)
+    return h
+
+
+def note(t):
+    if re.match(r"(?i)sources? disagree", t): return '<p class="note note-conflict"><b>Sources disagree</b> ' + rich(re.sub(r"(?i)^sources? disagree[:,.]?\s*", "", t)) + "</p>"
+    if re.match(r"(?i)not yet documented", t): return '<p class="note note-warn"><b>Not yet documented</b> ' + rich(re.sub(r"(?i)^not yet documented[:,.]?\s*", "", t)) + "</p>"
+    return None
+
+
+def render_sec(s):
+    body = ""
+    if s.get("intro"): body += "<p>" + rich(s["intro"]) + "</p>"
+    if s.get("bullets"):
+        items, extra = [], ""
+        for b in s["bullets"]:
+            n = note(b)
+            if n: extra += n
+            else: items.append("<li>" + rich(b) + "</li>")
+        if items: body += "<ul>" + "".join(items) + "</ul>"
+        body += extra
+    t = s.get("table")
+    if t and t.get("rows"):
+        body += tbl([rich(h) for h in t.get("head", [])], [[rich(c) for c in r] for r in t["rows"]])
+    for tp in s.get("tips") or []:
+        body += note(tp) or '<p class="note note-tip"><b>Tip</b> ' + rich(tp) + "</p>"
+    ch = int(s.get("chapter") or 0)
+    if ch > 1: body = gated(ch, body, block=True)
+    return {"id": "r-" + s["id"], "title": s["title"], "body": body}
+
+
+replace_sections = {}   # chapter id -> (old section ids to keep, new sections)
+for gf in sorted(research.glob("guide_gapfill_*.json")):
+    G_ = json.loads(gf.read_text())
+    for cid, secs in (G_.get("chapters") or {}).items():
+        keep = {"collectibles": ["checklist"]}.get(cid, [])
+        new = [render_sec(s) for s in secs if not (cid == "trophies" and s["id"] in ("trophies-story", "trophies-strangers", "trophies-activities", "trophies-crime", "trophies-hidden-misc"))]
+        if cid == "trophies" and G_.get("trophy_list"):
+            # one checklist from the verified 55-trophy list, grouped like the research tables
+            group_of = {}
+            for s in secs:
+                if s["id"].startswith("trophies-") and s.get("table"):
+                    for r in s["table"]["rows"]: group_of.setdefault(r[0], s["title"])
+            groups = {}
+            for t in G_["trophy_list"]: groups.setdefault(group_of.get(t["name"], "Platinum" if t["grade"] == "Platinum" else "Other trophies"), []).append(t)
+            body = '<p class="lede-sm">All %d trophies (%s). Tick them off as you go; progress saves to your account. Story trophies past your Spoiler Shield stay masked, and hidden trophy descriptions are click-to-reveal.</p>' % (
+                len(G_["trophy_list"]), ", ".join("%d %s" % (sum(1 for t in G_["trophy_list"] if t["grade"] == g), g) for g in ("Platinum", "Gold", "Silver", "Bronze")))
+            for gname in sorted(groups, key=lambda g: (g != "Platinum", g)):
+                rows = []
+                for t in groups[gname]:
+                    sl = re.sub(r"[^a-z0-9]+", "-", t["name"].lower()).strip("-")
+                    chk = '<label class="tick"><input type="checkbox" class="track" data-key="trophy:%s"><span class="tick-box" aria-hidden="true"></span><span class="sr">%s</span></label>' % (sl, E(t["name"]))
+                    name, desc = "<b>%s</b>" % E(t["name"]), rich(t["description"]) + ('<span class="t-tip">%s</span>' % rich(t["how"]) if t.get("how") else "")
+                    if (t.get("missable") or "No") != "No": desc += '<span class="t-tip"><b>Missable:</b> %s</span>' % rich(t["missable"])
+                    ch = int(t.get("chapter") or 0)
+                    if ch > 1: name, desc = gated(ch, name), gated(ch, desc)
+                    elif t.get("secret"): desc = '<span class="spoil" data-kind="secret">' + desc + "</span>"
+                    gs = ("%dG" % t["xbox_gs"]) if t.get("xbox_gs") else "n/a"
+                    rows.append([chk, name, '<span class="grade g-%s">%s</span><small class="cat-note">%s</small>' % (t["grade"].lower(), t["grade"], gs), desc])
+                body += fold(gname, len(rows), '<div class="tbl-wrap"><table class="trophies"><thead><tr><th></th><th>Trophy</th><th>Grade</th><th>How to unlock</th></tr></thead><tbody>' +
+                             "".join("<tr>" + "".join("<td>%s</td>" % c for c in r) + "</tr>" for r in rows) + "</tbody></table></div>")
+            new.insert(2, {"id": "r-trophy-checklist", "title": "Every trophy: the checklist", "body": body})
+        if cid == "strangers" and G_.get("strangers_list"):
+            body = '<p class="lede-sm">Every Strangers &amp; Freaks chain and side character, part by part. Chains past your Spoiler Shield stay masked.</p>'
+            for st in sorted(G_["strangers_list"], key=lambda x: (int(x.get("chapter") or 0), x["name"])):
+                pid = GB_ID2POI.get(st.get("gtabase") or "")
+                head = '<p class="mc-meta"><b>Giver:</b> %s · <b>Where:</b> %s%s · <b>Play as:</b> %s · <b>Counts for the trophy:</b> %s</p>' % (
+                    rich(st.get("giver", "")), rich(st.get("area", "") or "n/a"),
+                    (' <button type="button" class="pinchip" data-gopin="%s">Map</button>' % pid) if pid else "",
+                    rich(st.get("character", "") or "Either"), {True: "Yes", False: "No"}.get(st.get("counts"), "Sources disagree"))
+                parts = "".join("<h4>%s</h4>%s%s" % (rich(p.get("name", "")), ("<ol>" + "".join("<li>%s</li>" % rich(x) for x in p.get("steps") or []) + "</ol>") if p.get("steps") else "",
+                                                       ('<p class="pop-loot"><b>Reward</b> %s</p>' % rich(p["reward"])) if p.get("reward") else "") for p in st.get("parts") or [])
+                tail = "".join(note(x) or '<p class="note note-tip"><b>Tip</b> %s</p>' % rich(x) for x in (st.get("tips") or []))
+                if st.get("choices"): tail += "<p><b>Choices:</b> " + rich("; ".join(st["choices"]) if isinstance(st["choices"], list) else st["choices"]) + "</p>"
+                if st.get("missable"): tail += '<p class="note note-warn"><b>Missable</b> %s</p>' % rich(st["missable"])
+                if st.get("rewards"): tail += '<p class="pop-loot"><b>Chain rewards</b> %s</p>' % rich(st["rewards"])
+                inner = gated(int(st.get("chapter") or 0), head + parts + tail, block=True)
+                ch_ = int(st.get("chapter") or 0)
+                title_ = ("Ch %d · " % ch_ if ch_ else "") + gated(ch_, E(st["name"]))
+                body += '<details class="cat-fold"><summary><b>%s</b> <span class="cat-count">%d</span></summary>%s</details>' % (title_, len(st.get("parts") or []), inner)
+            new.insert(1, {"id": "r-every-chain", "title": "Every chain, step by step", "body": body})
+        replace_sections[cid] = (keep, new)
+print("chapter rewrites:", {k: len(v[1]) for k, v in replace_sections.items()})
+
+TROPHY_TOTAL = max([len(json.loads(f.read_text()).get("trophy_list") or []) for f in research.glob("guide_gapfill_*.json")] + [54])
+
 cat_out = ROOT / "src" / "data" / "51-catalog.js"
 cat_out.write_text("/* Generated by tools/build_world.py, do not edit by hand. */\n(function () {\n  var X = " + json.dumps(extra_sections, ensure_ascii=False) +
                    ";\n  var N = " + json.dumps(new_chapters, ensure_ascii=False) +
-                   ";\n  window.GUIDE.chapters.forEach(function (c) { if (X[c.id]) c.sections = c.sections.concat(X[c.id]); });\n"
+                   ";\n  var R = " + json.dumps(replace_sections, ensure_ascii=False) +
+                   ";\n  window.GUIDE.trophyTotal = " + str(TROPHY_TOTAL) +
+                   ";\n  window.GUIDE.chapters.forEach(function (c) {\n"
+                   "    if (R[c.id]) { var keep = R[c.id][0]; c.sections = R[c.id][1].concat(c.sections.filter(function (s) { return keep.indexOf(s.id) >= 0; })); }\n"
+                   "    if (X[c.id]) c.sections = c.sections.concat(X[c.id]);\n  });\n"
                    "  var at = window.GUIDE.chapters.findIndex(function (c) { return c.id === \"sources\"; });\n"
                    "  N.forEach(function (c) { window.GUIDE.chapters.splice(at < 0 ? window.GUIDE.chapters.length : at, 0, c); at++; });\n})();\n")
 print("catalog:", {k: len(v) for k, v in extra_sections.items()}, "new chapters:", [c["id"] for c in new_chapters])

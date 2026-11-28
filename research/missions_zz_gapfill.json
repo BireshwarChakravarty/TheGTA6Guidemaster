@@ -1,0 +1,1079 @@
+{
+ "_sources": "Gap-fill compiled 28 Nov 2026 from PowerPyx and GTABase (plus others named per mission). Only missions added or updated vs the other missions_*.json files.",
+ "chapters": [
+  {
+   "chapter": 1,
+   "missions": [
+    {
+     "name": "Groceries, Flowers, Necklace, Get the Chop, Clock Out",
+     "type": "optional",
+     "character": "Jason",
+     "giver": "Lucia",
+     "start": "Key Lento. Groceries, Flowers, Necklace and Get the Chop appear before Coming Home; Clock Out is a phone call after Day Release.",
+     "steps": [
+      "Groceries: enter the marked grocery store in Key Lento and pick up any 3 products with pink markers (paid automatically as you take them).",
+      "Groceries: put the bags in your car's trunk, drive to Jason's house, take them out of the trunk and carry them inside (short cutscene).",
+      "Flowers: go to the flower stand in south Key Lento, talk to the merchant and buy a Large Bouquet ($10) or Roses ($25). They are delivered home automatically.",
+      "Necklace: go to The Siren's Chest jewellery store in south Key Lento (next to the barbershop), talk to the clerk and order the custom gold chain engraved with Tommy's name.",
+      "Necklace: pay for it ($475 per PowerPyx's necklace page; $425 per its Coming Home page).",
+      "Get the Chop: go to the barbershop next to The Siren's Chest, talk to the clerk and pay for any haircut. Hair colour and beard are optional.",
+      "Clock Out (after Day Release): accept Lucia's daytime call - she finished her shift early.",
+      "Clock Out: drive any car (a stolen one is fine) to the Key Lento Community Center before 4pm and pick her up.",
+      "Clock Out: drive Lucia home. The task completes when she gets out."
+     ],
+     "tips": [
+      "These are five separate optional tasks grouped in one row; each gives a Lucia relationship boost.",
+      "Buy the necklace: it is used as collateral at the Starlet Motel in Chapter 2 (Overnight Charges / Behind on Payments).",
+      "Any 3 grocery items work - grab the closest.",
+      "Bought hairstyles are not saved like clothes: switching back costs money again.",
+      "Clock Out may need the 'Crazy in Love' (3/4) relationship level and does not always trigger. Walking to the pickup makes Lucia complain - bring a car.",
+      "Short on cash for the necklace? Rob store registers or clear the Exotic Animals Front."
+     ],
+     "choices": [
+      "Flowers: Large Bouquet ($10) or Roses ($25). PowerPyx recommends Roses.",
+      "Haircut style, colour and beard are cosmetic.",
+      "Clock Out: accept or decline the call (declining skips it)."
+     ],
+     "rewards": "Lucia relationship boost for each task. Costs: flowers $10/$25, necklace $425-$475, haircut varies. The necklace later serves as motel collateral in Chapter 2.",
+     "missable": "Groceries, Flowers, Necklace and Get the Chop must be done before Coming Home. Clock Out fails if you arrive after 4pm and only exists in Chapter 1.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/ ; https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/ ; https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/ ; https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/ ; https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
+    },
+    {
+     "name": "Meditate with Lucia",
+     "type": "optional",
+     "character": "Jason",
+     "giver": "Lucia",
+     "start": "Kitchen of Jason's house, Key Lento, the morning after Down to Earth (no regular marker).",
+     "steps": [
+      "The morning after Down to Earth, talk to Lucia in the kitchen of Jason's house. There is no normal mission marker.",
+      "She heads out to the balcony with the training equipment - follow her.",
+      "An optional-quest notification appears top right. Choose Accept to meditate with her; finishing the session completes it."
+     ],
+     "tips": [
+      "Short optional activity. Each meditation adds 1 to the 18-meditation counter for the Positive Mental Attitude trophy (GTABase says 15 of 18 are needed for 100%).",
+      "The site's story notes recommend accepting: the Down to Earth trophy may need it.",
+      "GTABase is inconsistent on whether this specific session is required for 100%. An unverified user comment says Lucia offers meditation again in Chapter 2 or 3."
+     ],
+     "choices": [
+      "Accept or decline the meditation."
+     ],
+     "rewards": "Meditation counter +1 (Positive Mental Attitude trophy progress); GTABase lists '1 unlock' without naming it.",
+     "missable": "Missable: only offered the morning after Down to Earth.",
+     "trophy": "Positive Mental Attitude (progress)",
+     "source": "https://www.gtabase.com/gta-6/missions/meditate-with-lucia"
+    },
+    {
+     "name": "Ring the Bell!",
+     "type": "optional",
+     "character": "Jason",
+     "giver": "Cal Hampton",
+     "start": "The Rusty Anchor bar, Leonida Keys. Cal texts after Day Release while Jason is on the way to meet Brian for Swamped.",
+     "steps": [
+      "After Day Release, on the drive to the marina for Swamped, answer Cal's text and stop at the Rusty Anchor before meeting Brian.",
+      "Have a drink with Cal. Accepting shots makes Jason tipsy (blurry screen, clumsier controls); you can decline, but Cal keeps drinking.",
+      "When asked about the ride home, choose 'Give Ride Home'. 'Give It a Minute' stalls once; refusing again ends the mission with no reward.",
+      "Walk Cal to the car. He stops to relieve himself in the plants (optional interaction); help him up when he falls and open the passenger door.",
+      "Drive Cal home carefully (harder to control if Jason drank).",
+      "Help Cal up the stairs to finish."
+     ],
+     "tips": [
+      "Turning Cal's first text down does not end it - he messages again.",
+      "Leaving Cal behind after agreeing to drive him forfeits the reward.",
+      "Later Cal texts about a wet T-shirt contest prize; the clothing then becomes available at the bar."
+     ],
+     "choices": [
+      "Drink or decline the shots.",
+      "Give Ride Home (needed for the reward) or Give It a Minute / refuse."
+     ],
+     "rewards": "White Rusty Anchor T-Shirt and Rusty Anchor Cap (unlocked for purchase at the bar after Cal's follow-up text).",
+     "missable": "Missable per GTABase: if skipped, the Rusty Anchor shirt and cap can never be bought. (An unverified comment says Cal texts again after Swamped.)",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/missions/ring-the-bell ; https://www.powerpyx.com/?p=367985"
+    }
+   ]
+  },
+  {
+   "chapter": 2,
+   "missions": [
+    {
+     "name": "Pick Up A Gun",
+     "type": "optional",
+     "character": "Lucia",
+     "giver": "Lucia",
+     "start": "Gellhorn Outfitters (Ammu-Nation), Port Gellhorn, Kelly County. Marked after Girls' Trip.",
+     "steps": [
+      "Finish Girls' Trip; the task appears on the map (black bubble with pink lettering = optional).",
+      "Go to the Ammu-Nation (Gellhorn Outfitters) in Port Gellhorn.",
+      "Either buy any gun at the counter, or open the green weapon locker and take out a gun you already own (free). Getting a gun completes the task."
+     ],
+     "tips": [
+      "This is a one-action task (about a minute).",
+      "Cheapest new gun: Scorpio Nipper .38 at $495 (GTABase). Locker weapons cost nothing.",
+      "Weapon lockers hold unique weapons you have unlocked (e.g. Laird 350, H&L .38).",
+      "Ultimate Edition owners can switch some owned weapons to a gold unique variant here (GTABase).",
+      "Counts toward the 100% checklist (100 optional missions needed)."
+     ],
+     "choices": [
+      "Buy a new gun or retrieve one from the locker."
+     ],
+     "rewards": "A gun for Lucia. No cash.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/ ; https://www.gtabase.com/gta-6/missions/pick-up-a-gun"
+    },
+    {
+     "name": "New Look",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Lucia",
+     "start": "Pearl House Hair Salon, Port Gellhorn. Marked after Girls' Trip.",
+     "steps": [
+      "Make sure Lucia has about $150 cash (mug someone, rob a register, or sell collectable cards at a pawn shop).",
+      "Go to the Pearl House Hair Salon in Port Gellhorn.",
+      "Talk to the stylist and buy any hairstyle. The mission completes immediately."
+     ],
+     "tips": [
+      "One-action mission (about a minute).",
+      "Lucia can do the Wavy Topknot herself in any mirror at home if her hair is long enough (GTABase), but the mission needs a salon purchase."
+     ],
+     "choices": [
+      "Hairstyle (cosmetic)."
+     ],
+     "rewards": "None (PowerPyx). Costs about $150.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-new-look-walkthrough/ ; https://www.gtabase.com/gta-6/missions/new-look"
+    },
+    {
+     "name": "Behind on Payments",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Linda (Starlet Motel manager)",
+     "start": "Starlet Motel reception, Kelly County. Marked after Overnight Charges.",
+     "steps": [
+      "After Overnight Charges you owe Linda for the room; she holds Lucia's necklace as collateral.",
+      "Raise the money: play the other Chapter 2 missions, or after Moses sell stolen cars to him, mug people, or rob store registers.",
+      "Go to the Starlet Motel reception and talk to Linda to pay. This completes the mission and gets the necklace back."
+     ],
+     "tips": [
+      "Sources disagree on the amount: PowerPyx says $900. GTABase says $900 if you pay right away, $1,080 if you go grocery shopping first and Linda comes to the room, and shows a $1,500 example if you take longer. Pay early.",
+      "This money is separate from the $15,000 goal for moving to Vice City."
+     ],
+     "choices": [],
+     "rewards": "No cash reward. Lucia's necklace is returned (GTABase lists '1 unlock'). Costs $900 or more.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/ ; https://www.gtabase.com/gta-6/missions/behind-on-payments"
+    },
+    {
+     "name": "Bret's Target Decks",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Bret Vogel",
+     "start": "Map > Activities > Target Deck (purple search areas). Unlocks by text after Veteran Hunted. GTABase calls it 'Bret's Hunting Decks'.",
+     "steps": [
+      "Finish Veteran Hunted as Jason (it gives the Killtelligence SM-69). Bret then texts 15 Target Decks, found under Activities > Target Deck on the map. Go without Lucia.",
+      "Only Pristine or Good carcasses count: track with Focus (L3 + R3), confirm the species with binoculars or your scope, match the weapon to the animal's size and aim for the head or heart.",
+      "Large animals are collected by Bret's team; carry smaller ones in an open-bed pickup.",
+      "Deck 1: one whitetail buck and one doe (Mount Kalaga National Park or near the Abandoned Concrete Plant).",
+      "Deck 2: Leonida Wild White Tom (white turkey), Eastern Spotted Skunk (nocturnal) and Wild Boar (Adler Creek, Bonanza, Mount Kalaga).",
+      "Deck 3: Cane Toad, Nutria and Nile Monitor (West and East Buckskin Swamps, Pelican Valley).",
+      "Deck 4: Golden Fox, Eastern Diamondback Rattlesnake and Nine-Banded Armadillo (about $3,100 + Camo Hunting Outfit).",
+      "Deck 5: Northern Black Coyote, Black Fox and Leonida Black Panther (about $7,250 total).",
+      "Deck 6: American Crocodile, Leonida Cottonmouth and Marsh Rabbit (about $1,100).",
+      "Decks 7-15: follow Bret's latest message and search the marked circles (regions, not fixed spawns). Per-deck lists not yet documented."
+     ],
+     "tips": [
+      "If a new deck does not arrive, the previous one is missing an animal - check Bret's contact entry to confirm deliveries counted.",
+      "Decks stay available after the story.",
+      "Hunting a unique animal for Bret unlocks the Fair Game trophy; sources disagree on which deck triggers it."
+     ],
+     "choices": [],
+     "rewards": "Per-deck cash ($885-$7,250 per the existing Veteran Hunted data; GTABase: deck 4 ~$3,100, deck 5 ~$7,250, deck 6 ~$1,100); Camo/Killtelligence hunting clothes; all 15 decks needed for 100%.",
+     "missable": "Not missable.",
+     "trophy": "Fair Game",
+     "source": "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks ; https://www.powerpyx.com/?p=367985"
+    }
+   ]
+  },
+  {
+   "chapter": 3,
+   "missions": [
+    {
+     "name": "Sinfrontera National Bank",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul Bautista",
+     "start": "Sinfrontera National Bank, Tequesta (Vice City). Raul calls after Credit Check / Raul's Next Job.",
+     "steps": [
+      "Answer Raul's call after Credit Check and drive to Sinfrontera National Bank in Tequesta (the La Polilla Negra laundering bank).",
+      "Climb the main stairs and go in through the front entrance. You play this part as Lucia, with Jason beside you.",
+      "Follow Jason to a table in the lobby and interact with it so you both lean on it and blend in with the customers.",
+      "Turn on Focus (L3 + R3) to highlight points of interest.",
+      "Inspect each point of interest (hold R1 on it): the cameras above the counter.",
+      "Inspect the man in the pink suit standing behind Jason.",
+      "Inspect the two guards next to the elevators.",
+      "Inspect the security panel between the elevators.",
+      "Once all four are checked, Raul calls you upstairs. Go up, join Raul and Andrea, and sit in the chair to end the mission."
+     ],
+     "tips": [
+      "The only real way to fail: walking toward the elevators or other secure areas. A guard stops you for questioning.",
+      "Raul does not call you up until every security feature has been inspected. If nothing happens, re-scan with Focus for one you missed.",
+      "Security Expert starts straight after this mission ends."
+     ],
+     "choices": [],
+     "rewards": "No cash or item reward (PowerPyx lists none; GTABase's reward section is empty). Unlocks Security Expert.",
+     "missable": "Nothing missable.",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/missions/sinfrontera-national-bank ; https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/"
+    },
+    {
+     "name": "Security Expert",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul Bautista",
+     "start": "Waning Sands, Leonard County. Starts automatically right after Sinfrontera National Bank. Ends at the planning room in Stockyard.",
+     "steps": [
+      "Drive to Waning Sands. In the neighbourhood, head south toward the marked house.",
+      "Drive slowly past the marked house as Jason directs (do not stop in front of it).",
+      "Park nearby once you have passed the house.",
+      "Sneak to the house behind Jason. Stay crouched and keep right behind him.",
+      "Wait at the back of the house as directed until a guard walks out through the back door.",
+      "Follow the guard's opening and slip inside while he stands guard outside.",
+      "Optional: grab the watch in the bedroom before you take Nicole (GTABase lists it as a collectible).",
+      "Cross the hallway to the bedrooms and open the closed door of the north-east room.",
+      "After the cutscene Nicole is unconscious. Pick her up off the floor.",
+      "Follow Jason out the back door, down the side of the house and round to the front. Stay directly behind him so the guards do not see you.",
+      "At your car, open the trunk and put Nicole inside.",
+      "Drive out of the area quickly before the guards react.",
+      "Drive to the planning room in Stockyard. Arriving completes the mission (Raul confronts Nicole about stealing from La Polilla Negra and she joins the crew)."
+     ],
+     "tips": [
+      "Stealth is easiest: stay glued to Jason, especially while carrying Nicole.",
+      "Going loud is possible: two guards watch the front, one is at the back and at least one more arrives by car. Gunfire brings police, so stealth saves time.",
+      "Bring a car with room for three if you might lose the trunk option in a firefight (GTABase).",
+      "Sources disagree on numbering: PowerPyx calls it main mission 64, GTABase 63/66 depending on the page. Order is the same: right after Sinfrontera National Bank."
+     ],
+     "choices": [
+      "Stealth (recommended) or loud approach. No lasting story choice."
+     ],
+     "rewards": "No cash reward (PowerPyx: 'Reward: None'; GTABase reward section empty). Nicole Park joins the crew; unlocks Company Property. Pick-up: a watch in the bedroom (per GTABase).",
+     "missable": "The bedroom watch can only be grabbed before you leave with Nicole.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/ ; https://www.gtabase.com/gta-6/missions/security-expert"
+    },
+    {
+     "name": "Company Property",
+     "type": "main",
+     "character": "Both",
+     "giver": "Brian Heder",
+     "start": "Skeeter's bar, south Hamlet (Vice-Dale County). Requires Security Expert.",
+     "steps": [
+      "Go to Skeeter's in the south of Hamlet and talk to Brian at the bar.",
+      "Follow Brian outside and get into his truck.",
+      "Ride to the airfield south of Hamlet and wait for Pilot Pete's plane.",
+      "When Pete lands he hands each character a weapons crate. Carry yours to the back of Brian's truck.",
+      "Pick up the remaining crate from the ground and load it too.",
+      "IAA agents and police raid the airfield. Lucia leaves with Brian; you now play Jason.",
+      "Follow Pete through the garage door on the right into the hangar. An assault rifle and health items are opposite the door - grab them.",
+      "Follow Pete into the next room and fight off the agents coming into the building.",
+      "Follow Pete out the back and south down the road, shooting enemies as they appear.",
+      "Climb onto the rooftop with Pete and shoot the cars coming down the road.",
+      "Follow Pete through the trees and across the runway to the second hangar. Watch for cars from the far side of the runway.",
+      "Board the plane with Pete (automatic). Taxi out of the hangar, turn left down the runway at full speed and pull back to take off as early as you can.",
+      "The game switches to Lucia in the back of Brian's truck with an unlimited-ammo LMG. Shoot every vehicle before it rams the truck - each ram can knock cargo boxes off.",
+      "When Lucia jumps into a car, follow the road objective until the game switches you back to Jason.",
+      "The plane is too damaged to land normally: crash-land it in the colourful field to the right of the river to finish."
+     ],
+     "tips": [
+      "Reload the LMG only when no vehicle is right behind the truck.",
+      "Do not leave Pete behind during the airfield escape: GTABase says abandoning him permanently locks some optional content (likely Pete's later side jobs).",
+      "Every cargo box kept = one explosive charge in Hidden Charges (max 3), and more time in The Cartel Heist."
+     ],
+     "choices": [
+      "Performance only: how much cargo you protect. No dialogue choice."
+     ],
+     "rewards": "No cash reward listed by PowerPyx or GTABase. Keeping all cargo boxes earns a Professional bonus and the maximum 3 charges for Hidden Charges. GTABase lists '1 unlock' without naming it. Loot: assault rifle + health items in the first hangar.",
+     "missable": "Lost cargo boxes cannot be recovered (fewer charges and less heist time). Abandoning Pete can lock optional content (GTABase).",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-company-property-walkthrough/ ; https://www.gtabase.com/gta-6/missions/company-property"
+    },
+    {
+     "name": "Safe Word",
+     "type": "main",
+     "character": "Both",
+     "giver": "Nicole Park",
+     "start": "Raul's compound, Stockyard (talk to Nicole). Target: Gil's mansion, Peacock Estates (far south of Vice City). Requires Company Property.",
+     "steps": [
+      "Talk to Nicole at Raul's compound in Stockyard. She wants Lucia to practise on a smaller copy of the bank safe owned by Gil, a pornographer in Peacock Estates.",
+      "Take the big truck parked outside and drive to Gil's mansion.",
+      "Switch to Jason. Crouch, go through the front gate and move along the right side of the house through the archway.",
+      "When a woman stops you, blend in and follow Gil's assistant to the backyard film shoot.",
+      "After makeup, pick up the pool skimmer and move it back and forth until told to stop.",
+      "Look at Samantha on the lounger, then pick up the lotion and rub it on Sasha's back (move both sticks).",
+      "When Rodney steps in: hit him a few times, stop and let him hit you, then keep punching until he is knocked out.",
+      "Run round the house to the door you could not use earlier. Go through the first double doors, then the closed doors on the right of the hallway into Gil's office.",
+      "Open the left drawer of the desk and take the remote that reveals the safe.",
+      "Lucia backs the truck up to the house. Open the window and attach the winch to the safe.",
+      "As Lucia, hold R2 to drag the safe out of the house.",
+      "Drive west to Felipe's garage with the safe dragging behind. Steer left and right to swing it into pursuing cars, including police.",
+      "Avoid the cyclists Jason warns about and the cemetery gravestones. Drive into Felipe's garage to drop off the safe.",
+      "Back at Raul's compound, practise safecracking: drill (hold the right gauge steady, adjust as the left one rises, never let the drill light turn red), cable camera (left stick moves, right stick looks, do not touch the walls, hook the gold ring), door (hold the triggers and mash the prompt while Nicole drills and enters the combination).",
+      "Practise as often as you like, then quit the practice to complete the mission."
+     ],
+     "tips": [
+      "Hitting cyclists or gravestones during the safe drag gives a Psycho criminal-rating hit.",
+      "You can tell Nicole you'll practise later and come back before the heist.",
+      "If you fail a safecracking step, Nicole resets it so you can retry.",
+      "Settings > Simplified Mini Games makes the drill and cable easier.",
+      "The practice minigames are identical to the vault in The Cartel Heist."
+     ],
+     "choices": [
+      "Take part in the shoot (Jason stays in the scene longer; Lucia is unhappy, costs relationship) or refuse and go straight for the safe. The site's story notes recommend saying no to the director.",
+      "You can stop fighting Rodney early to avoid upsetting Lucia (PowerPyx)."
+     ],
+     "rewards": "$1,500 cash inside the practice safe + Gil's Kalinga .50 (variant pistol) for opening it. No mission payout beyond that.",
+     "missable": "Gil's Kalinga .50 is only awarded for opening the practice safe.",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/missions/safe-word ; https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/"
+    },
+    {
+     "name": "The Missing Link",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Andrea",
+     "start": "Sloppy Molly's, Watson Bay (Grassrivers / Mariana County). Go as Lucia alone. Requires Company Property.",
+     "steps": [
+      "As Lucia, go alone to Sloppy Molly's in Watson Bay to meet Andrea. Andrea has set up a meeting with Monty, a La Polilla Negra enforcer, at an illegal cockfight.",
+      "After Lucia changes, follow Andrea across the street to the warehouse.",
+      "Wait for Andrea to text her contact, then check in with her at the north door next to the bouncer in the white suit.",
+      "Follow Andrea to the back of the area to meet Monty and enter the back room when he asks.",
+      "Take Monty's photos for the cartel's social media: left stick changes his pose, R2 takes the picture.",
+      "The meeting turns into a fistfight. Beat Monty until he is unconscious.",
+      "Kill the first gunman, then go back into the photo room and pick up Monty's 1992 Pistol from the floor before moving on.",
+      "Shoot your way out while Andrea carries Monty. Check doorways and corners. In the big cockfight (chicken) room, gunmen drive in through the garage on the right.",
+      "Outside, Andrea and Lucia throw Monty in the car. Get in quickly.",
+      "Drive toward the Vice City marker. Ignore the pursuers - they drop off soon after you leave Hamlet.",
+      "About halfway, switch to Jason when prompted.",
+      "As Jason, meet Lucia and Andrea at the front of the building, open the trunk and pull Monty out.",
+      "Walk behind Monty with your gun drawn until he reaches the backyard.",
+      "Knock Monty down with melee when Raul says so.",
+      "Use the loader to swing Monty over the alligator pool. Raise or lower him as Raul questions him - never lower him fully into the water.",
+      "When Raul is done, choose: put Monty down on dry land, or drop him into the pool for the alligator. Either ends the mission."
+     ],
+     "tips": [
+      "Answer every question without drowning Monty for a Professional bonus.",
+      "The 1992 Pistol is a unique variant only obtainable here."
+     ],
+     "choices": [
+      "Spare Monty (set him on land) or feed him to the alligator (drop him in the pool). Sources do not report a later consequence."
+     ],
+     "rewards": "No cash reward listed. Monty's 1992 Pistol (unique variant, if picked up); Professional bonus for keeping Monty alive during questioning. GTABase lists '1 unlock' without naming it.",
+     "missable": "Monty's 1992 Pistol: only on the photo-room floor right after the first enemy dies. Moving on loses it.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/ ; https://www.gtabase.com/gta-6/missions/the-missing-link"
+    },
+    {
+     "name": "Hidden Charges",
+     "type": "main",
+     "character": "Both",
+     "giver": "Karim",
+     "start": "Planning room, Stockyard (Vice City). Shows on the map as 'Prepping the Explosives' after Company Property; Karim calls once Cooties and most other main missions are done.",
+     "steps": [
+      "Answer Karim's call and go to the planning room in Stockyard. Talk to Karim and Raul (the plan: blow up cell towers as a distraction and cut the bank's emergency communications).",
+      "Get into the van Raul has loaded with explosives.",
+      "Drive to the downtown destination Karim sets and park inside the marked garage in the alley.",
+      "Unload with one character, or both (faster, and it raises relationship). The number of charges equals the cargo boxes you saved in Company Property (max 3).",
+      "East Cell Tower (directly above the van): enter the west building with the helipad, take the elevator to the roof, climb the stairs to the helipad, cross the walkway to the tower's roof and plant the charge.",
+      "Switch to the other character near the South Cell Tower: go past the pool to the elevator, ride to the roof, climb the ladder and plant the charge.",
+      "West Cell Tower: take the bag with the last charge into the construction building on the north side. Take the elevator on the left, go round the far side of the grey tower, climb the ladder and plant the charge on the box.",
+      "Move fast at the West tower: construction workers report trespassers almost immediately.",
+      "Escape: grab a parachute from the rooftop box if you don't have one, jump, glide away and leave the police search area. The mission ends when the search stops."
+     ],
+     "tips": [
+      "Towers can be done in any order.",
+      "For the third charge, use the character nearest the van - swapping back is slightly faster.",
+      "Dying or getting arrested while carrying a charge loses that charge for good (GTABase).",
+      "Unverified user tip (GTABase comments): a side security door off the West tower lobby leads straight to the elevator and avoids the workers."
+     ],
+     "choices": [
+      "One or both characters; any tower order; with 3 charges you pick who plants the last one."
+     ],
+     "rewards": "No cash reward. Each charge planted adds time to the vault phase of The Cartel Heist (up to 3 charges). GTABase lists '1 unlock' without naming it.",
+     "missable": "Charges lost in Company Property, or lost here by dying/arrest while carrying one, are gone for good and shorten the heist timer.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/ ; https://www.gtabase.com/gta-6/missions/hidden-charges"
+    },
+    {
+     "name": "Take Out Kitty Litter (Tyrone)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Tyrone (tips also from Dook)",
+     "start": "First lab: trailer in the southern central block of Vice City (story lab, assigned right after Here, Kitty Kitty). Each lab is a purple search area on the map.",
+     "steps": [
+      "Finish Here, Kitty Kitty. Tyrone assigns the first Kitty Litter lab.",
+      "Go to the purple search area and find the building leaking pink smoke (yellow tubes from the windows, usually two guards outside).",
+      "Optional: go inside and inspect clues (papers, receipts, business cards) or question the cook for another lab's location.",
+      "Destroy the lab: shoot the propane tanks or gas cans inside, or throw a Molotov through the doorway from outside.",
+      "Escape the police if they respond. Tyrone pays via BuckMe.",
+      "Repeat for the other labs (Tyrone/Dook send tips, or find them yourself). Story lab $2,000; Balsero x3 (north-edge garage $2,000, central-building garage with keypad code 1999 from a nearby billboard $2,500, second trailer from the south $2,500).",
+      "Central Rockridge: middle garage entered from the west alley ($2,500). Crosstown: north-side second-floor apartment ($2,000), garage behind Cross My Heart Tattoos ($2,500), garage on the east side of the central building ($2,500).",
+      "Decor District: north-west building garage by the highway ($2,500). Little Cuba: long central building ($2,500). Salton: locked apartment in the large building, enter via the east window ($2,000).",
+      "Tequesta: top floor of the eastern C-shaped motel ($2,500). Vice-Dale: central trailer, enter via the east window ($2,500).",
+      "Destroy enough labs and gather enough information to unlock Tyrone's final mission, Spin On This."
+     ],
+     "tips": [
+      "13 labs in total per GTABase; the listed per-lab payouts add up to $30,500.",
+      "Crosstown apartment: wait a moment after breaking in - the cook may set the room on fire.",
+      "Salton: the two cooks may torch the lab if you open fire. Tequesta: the cook may throw a burning beaker.",
+      "Vice-Dale: the occupant is a vagrant, not a cook - you can tell him to leave.",
+      "Labs stay burnt out and are not missable; they can be done after the story."
+     ],
+     "choices": [],
+     "rewards": "$2,000-$2,500 per lab via BuckMe ($30,500 for all 13 by GTABase's figures). Unlocks Spin On This.",
+     "missable": "Not missable.",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/strangers/take-out-kitty-litter ; https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Send More Money to Lorena",
+     "type": "main",
+     "character": "Both",
+     "giver": "Lorena",
+     "start": "Anywhere (no marker). Appears a few in-game days after Send Money to Lorena.",
+     "steps": [
+      "A few in-game days after Send Money to Lorena, Lorena messages with pictures of Tommy and the task is added to the story list.",
+      "Open the BuckMe app on either character's phone and send Lorena $5,000 (same process as the first payment). This completes the mission instantly.",
+      "Later Lorena calls: the bank is suspicious of the two large transfers and told her to stop; she told them she won the money."
+     ],
+     "tips": [
+      "This is a phone/app action only - there is nowhere to go.",
+      "Keep at least $5,000 in BuckMe."
+     ],
+     "choices": [],
+     "rewards": "None. Costs $5,000.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/ ; https://www.gtabase.com/gta-6/missions/send-more-money-to-lorena"
+    },
+    {
+     "name": "Raul's Next Job",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul Bautista",
+     "start": "Anywhere (no marker). Appears after Credit Check.",
+     "steps": [
+      "Finish Credit Check. 'Wait for Raul to reach out' is added to the story list.",
+      "Pass time - usually within one in-game day: sleep, or play other missions.",
+      "It completes automatically when Raul calls and gives you Sinfrontera National Bank."
+     ],
+     "tips": [
+      "A waiting task, not a playable mission."
+     ],
+     "choices": [],
+     "rewards": "None. Unlocks The Cartel Heist questline.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Heist Planning",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul Bautista",
+     "start": "No marker. Tracker task added after Security Expert.",
+     "steps": [
+      "Finish Security Expert; Heist Planning is added to the main mission list as a tracker.",
+      "Complete Company Property (Meet Brian).",
+      "Complete Safe Word (Steal the Practice Safe) - includes the safecracking practice.",
+      "Complete The Missing Link (Meet Andrea) as Lucia.",
+      "Complete Hidden Charges (Prepping the Explosives) after Cooties.",
+      "Start The Cartel Heist; Heist Planning completes automatically."
+     ],
+     "tips": [
+      "Sinfrontera National Bank and Security Expert are counted as part of the prep chain too.",
+      "Check the mission list to confirm each prep is done - there is no marker for this tracker."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/"
+    },
+    {
+     "name": "Get Your Wheels",
+     "type": "optional",
+     "character": "Both",
+     "giver": "Self",
+     "start": "Anywhere (Map > story icon; no marker). Appears after Dealer's Choice.",
+     "steps": [
+      "After Dealer's Choice, open the map's story list to see Get Your Wheels (both characters' cars were impounded after Chapter 2).",
+      "Option A: open the Scooter Bros app and pay the retrieval + delivery charge (about $700-$900) to get an impounded car back.",
+      "Option B: register another vehicle at a Pay 'n' Spray. You need a free registration slot, so buy another garage first if you are at the limit.",
+      "Getting one personal vehicle completes the task. You can recover the other character's car the same way."
+     ],
+     "tips": [
+      "Pay 'n' Spray registration can be cheaper if you already have a free slot."
+     ],
+     "choices": [
+      "Recover an impounded car or register a new one."
+     ],
+     "rewards": "A personal vehicle for Chapter 3.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/"
+    },
+    {
+     "name": "Collect the Tempesta",
+     "type": "side",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "Marked garage, Balsero (Leonard County edge of Vice City). After Delivery Day.",
+     "steps": [
+      "Finish Randy's fourth mission, Delivery Day.",
+      "Wait for Randy's call - he leaves you an extra reward.",
+      "Drive to the marked garage in Balsero and collect Raul's Tempesta (the car you stole for Raul in Meet the Heders).",
+      "Decide: sell it (about $27,150 in good condition) or register it ($11,600).",
+      "Registering/keeping it unlocks the Domestic Timbers garage (1 parking space)."
+     ],
+     "tips": [
+      "Drive carefully on the way to a buyer: the sale price depends on condition."
+     ],
+     "choices": [
+      "Sell (~$27,150) or register ($11,600)."
+     ],
+     "rewards": "Raul's Tempesta + Domestic Timbers garage (1 space).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/"
+    },
+    {
+     "name": "Pay the Cellerica Fee",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Andy",
+     "start": "Anywhere (Map > Story). After Climbing the Cellerichain.",
+     "steps": [
+      "Finish Climbing the Cellerichain (Parts 1-3) as Lucia and wait for Andy's call.",
+      "Open the BuckMe app and pay Andy the $5,000 initiation fee. This completes it.",
+      "Keep playing as Lucia; after a delay Peach! (Join the Cellerica Initiation) unlocks."
+     ],
+     "tips": [
+      "A phone/app action only. Lucia only.",
+      "Refund: not documented by PowerPyx. Other research notes claim it is refunded at the end of Andy's chain - unverified."
+     ],
+     "choices": [],
+     "rewards": "None. Costs $5,000.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
+    },
+    {
+     "name": "Read the Label (Retrieve the Cellerica Van)",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Cecilia (Andy's Cellerica strand)",
+     "start": "Northern Vice City (marked after Cecilia contacts you). Drop-off: Cellerica warehouse, Belville.",
+     "steps": [
+      "Finish Peach! and keep doing other tasks as Lucia until Cecilia contacts you (it takes a while).",
+      "Go to the marker in the north of Vice City: the stolen van is there with two junkies.",
+      "Knock out both junkies and get into the van.",
+      "Drive the short distance to the Cellerica warehouse in Belville.",
+      "Park in the yellow spot at the warehouse to finish."
+     ],
+     "tips": [
+      "Lucia only. Puff Puff Pass (Meet at the Warehouse) follows after more Lucia activity."
+     ],
+     "choices": [],
+     "rewards": "$1,800 via BuckMe from Cecilia.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/"
+    },
+    {
+     "name": "AudaCity Stunts (Papa Audacity 4)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "Ocean Beach, Vice City. Contacted shortly after Quit Your Job, Sell Your House. A dirt bike is provided for the first five jumps.",
+     "steps": [
+      "Dalton Island Statue: reach the island by ferry, boat or helicopter (no roads), ride up the back of the gold statue and jump. Reset if you clip anything on landing.",
+      "Leonida Power and Light: drive north to the dirt ramp and jump over the river.",
+      "Ocean Beach Parking: take the elevator just inside the garage entrance to the roof, hit the jump at the south end and land in the alley - stay centred to avoid the walls.",
+      "St. Vitus Medical Center: elevator near the road to the garage roof, follow the roof 'road' to the north-east corner and jump heading roughly north.",
+      "Mastadon Sand Mill: in the construction site, go straight to the north-east corner, hit the dirt ramp, fly through the hole in the sign and land on the highway. Do not linger - workers report trespassers.",
+      "Downtown (unlocks after the five jumps): enter the marked room, take the elevator to the roof, wait for the engineer, pick up the parachute and jump off the end of the ramp.",
+      "Open the parachute, follow the markers and aim for the circle on the street (landing near the crowd also counts).",
+      "VCIA: go to the west side of VCIA to meet the engineer, ride the bike to the marked spot, clear the jumps across the boats, then the big jump over the Vice City sign. This completes the mission."
+     ],
+     "tips": [
+      "Use resets freely on the first five jumps.",
+      "Leonida Power and Light: resetting despawns the road traffic, making retries easier.",
+      "Next in the strand: Catching a Whale."
+     ],
+     "choices": [],
+     "rewards": "None (PowerPyx).",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
+    },
+    {
+     "name": "Dunk's Robbery Tips",
+     "type": "side",
+     "character": "Both",
+     "giver": "Dunk",
+     "start": "Kelly County (tips arrive by phone; locations marked on the map). Follows Slam Dunk.",
+     "steps": [
+      "Get the tips from Dunk; they appear on the map and hovering over each shows his hint.",
+      "Scattered Pines (Port Gellhorn, south of Wild Hog Point): search the trailers for crystal.",
+      "Lost Vista (Kelly County): search the trailers one by one for pills.",
+      "247 Gas Station (Kelly County, near the Leonard County border, a dealer meeting spot): search for crystal.",
+      "Use Focus (L3 + R3) when close to highlight each stash.",
+      "Take the narcotics to Dunk's Trailer in Port Gellhorn and sell them."
+     ],
+     "tips": [
+      "GTABase's narcotics from the first two tips sold for $2,160.",
+      "Dunk is one of the worst-paying fences: use him for small drug stashes, sell jewellery and marked bills elsewhere.",
+      "GTABase lists this under Chapter 3 Strangers even though the targets are in Kelly County."
+     ],
+     "choices": [],
+     "rewards": "Narcotics to fence (about $2,160 for the first two stashes per GTABase). No fixed payout documented.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips"
+    },
+    {
+     "name": "The Impaler (Steal the Impaler)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Billy (text from Wyman)",
+     "start": "Ambrosia Police Impound, Kelly County. A few in-game days after Mall Rats: Billy calls and Wyman texts - reply to Wyman to mark it.",
+     "steps": [
+      "Finish Thrillbillies, Twist Wrist, Smash, Grab and Mall Rats. After a few in-game days Billy calls and Wyman texts; reply to Wyman.",
+      "Go to the Ambrosia Police Impound and climb the fence.",
+      "The target is the only black-and-white Police Impaler, at the back of the lot with two officers beside it. Knock them out or shoot them.",
+      "Get in, press the button to the left of the front gate to open it, and drive out. You get a 3-star wanted level.",
+      "Lose the cops by following the rail tracks into the train tunnel in northern Ambrosia - police will not follow you there.",
+      "Once clear, drive to the marked drop-off without damaging the car, park it inside the tunnel and walk away."
+     ],
+     "tips": [
+      "Locate the gate button before you start the getaway - it is much harder under a 3-star wanted level.",
+      "Rail tracks show as thin grey lines on the zoomed-in map.",
+      "Crashing the car can fail the delivery."
+     ],
+     "choices": [],
+     "rewards": "None (PowerPyx). The modified Impaler is used in Hometown Heroes.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/?p=372110 ; https://www.gtabase.com/gta-6/strangers/the-impaler"
+    },
+    {
+     "name": "Hometown Heroes (Join Billy on a Job)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Billy",
+     "start": "Thrillbilly Mud Club, Kelly County. A few in-game days after The Impaler (Billy's text).",
+     "steps": [
+      "Finish The Impaler and wait a few in-game days for Billy's text; go to the Thrillbilly Mud Club. Both characters are needed (your partner is called in automatically if you go alone).",
+      "As Jason in the modified police Impaler, follow Billy's bikers to the raceway and drive over the hill onto the track.",
+      "Ram other racers until the game switches to Lucia.",
+      "As Lucia on a dirt bike, follow Billy, park outside the track and go on foot into the raceway office. Billy takes the trophy; loot the cash from the small open safe.",
+      "Back at the bikes the Final Chapter gang ambushes you (Ricky and Ian die in scripted scenes). Shoot the enemies.",
+      "Ride after Billy and Sam (Sam crashes automatically), then defend Billy while he helps Sara.",
+      "The game switches to Jason: drive the police car to the sugar factory.",
+      "Go upstairs to Lucia, shooting enemies on the way.",
+      "Fight your way out of the factory protecting Billy and your partner (Sara dies whatever you do), then take any vehicle and drive away to trigger the ending cutscene."
+     ],
+     "tips": [
+      "Bring body armour and healing - long fight at the factory.",
+      "Ricky, Ian and Sara's deaths are scripted and cannot be prevented; Billy must survive.",
+      "Sources disagree on the ending scene: PowerPyx says Billy goes into a gas station and you take $10,000 of the stolen cash; GTABase says you keep $10,000 after a cutscene."
+     ],
+     "choices": [],
+     "rewards": "$10,000 + The Lone Rider trophy (Bronze). Completes Billy's strand (does not count toward Strangers & Freaks).",
+     "missable": "",
+     "trophy": "The Lone Rider",
+     "source": "https://www.powerpyx.com/?p=372111 ; https://www.gtabase.com/gta-6/strangers/hometown-heroes"
+    }
+   ]
+  },
+  {
+   "chapter": 4,
+   "missions": [
+    {
+     "name": "The Last Mile (Pilot Pete)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Pilot Pete",
+     "start": "Sundown Private Airfield, Leonard County. Pete calls early in Chapter 4, shortly after Pool Day. Official name: The Last Mile: Passing the Torch (Recover Pete's Plane).",
+     "steps": [
+      "Answer Pete's call (shortly after Pool Day) as Jason and drive to Sundown Private Airfield in Leonard County.",
+      "Search the hangar: go through the red door into the back room.",
+      "Take Pete's KZ-59 Assault Rifle (unique) from the table.",
+      "Open the safe with code 3718 and loot it.",
+      "Get into Pete's plane parked at the hangar and take off.",
+      "Fly over each of the three marked drop-off points and press Cross to release a package at each.",
+      "Fly to the marked airstrip south of Port Gellhorn and land.",
+      "Taxi to the hangar, park near it and get out. Pete pays immediately via BuckMe."
+     ],
+     "tips": [
+      "Jason only. First of Pilot Pete's five jobs; the strand counts toward the Strangers & Freaks trophy.",
+      "Raise the landing gear after take-off (L3) and fly low to avoid police attention.",
+      "Pete's later jobs pay $20,000 each: The Last Mile: Backseat Pilot, then Pete's Deliveries: Southpoint Airfield and Avery Allen & Co., then Deliver Packages.",
+      "Sources disagree on Pete's mission names: PowerPyx/GTABase use Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. and Deliver Packages; gta.wiki lists The Last Mile: Hostile Takeover, Stormy Weather and Over and Out after Backseat Pilot."
+     ],
+     "choices": [],
+     "rewards": "$12,000 via BuckMe; Pete's KZ-59 Assault Rifle (unique); contents of the hangar safe (code 3718).",
+     "missable": "The KZ-59 and the safe are in the hangar back room - grab them before boarding the plane.",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/?p=372374 ; https://www.gtabase.com/gta-6/strangers/the-last-mile-passing-the-torch"
+    },
+    {
+     "name": "The Last Mile: Backseat Pilot",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Pilot Pete",
+     "start": "Pete's seaplane hangar. Sources disagree: PowerPyx/GTABase info boxes say Wild Hog Airfield (Kelly County); their text says the Port Gellhorn/Gellhorn airstrip. Pete texts about half an in-game day after Passing the Torch.",
+     "steps": [
+      "Wait about half an in-game day after The Last Mile (Passing the Torch) for Pete's text, then go to the marked hangar as Jason. Entering the hangar skips the clock to 9:40 PM (GTABase).",
+      "Get in the seaplane. You have 2 in-game hours to make all 7 deliveries.",
+      "Fly to the supplier and slow down early so you can land on the water right beside his boat; the packages are loaded.",
+      "Fly over all 7 drop points (pink dots on the map) and press Cross to release a package at each.",
+      "Fly lower than usual and stay out of the large red Coast Guard circles - entering one gives a wanted level and wastes time.",
+      "Make the drop closest to the hangar last, lower the landing gear, land and park the plane back where you found it before time runs out."
+     ],
+     "tips": [
+      "Suggested route (GTABase): start with the buyer directly north of the supplier and go counter-clockwise.",
+      "Skipping deliveries is allowed, but each one adds to the pay. Not parking the plane back in its spot makes Pete deduct money.",
+      "Raise the gear with L3 after take-off.",
+      "Sources disagree on Pete's mission names: PowerPyx/GTABase use Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. and Deliver Packages; gta.wiki lists The Last Mile: Hostile Takeover, Stormy Weather and Over and Out after Backseat Pilot."
+     ],
+     "choices": [],
+     "rewards": "$20,000 if all 7 packages are delivered in time (less for skipped drops or a badly parked plane).",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/?p=372375 ; https://www.gtabase.com/gta-6/strangers/the-last-mile-backseat-pilot"
+    },
+    {
+     "name": "Pete's Deliveries: Southpoint Airfield",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Pilot Pete",
+     "start": "Plane starts outside the hangar at Pete's place in Grassrivers; supplier's field at Southpoint Airfield, Mariana County. Unlocks with Avery Allen & Co. after Backseat Pilot (either order).",
+     "steps": [
+      "After Backseat Pilot, wait for Pete's call; both Pete's Deliveries jobs are marked at once.",
+      "Take the plane from outside Pete's hangar in Grassrivers and fly to the supplier's field in Mariana County.",
+      "Land on the field. A shootout starts - you can fight or ignore the gunmen.",
+      "Grab the bag quickly, get back in the plane and take off.",
+      "Deliver all 7 packages (press Cross over each drop) before 20:00 - about two in-game hours.",
+      "Return and leave the plane in front of the hangar (it does not need to go inside)."
+     ],
+     "tips": [
+      "If the plane is far away after the shootout, take one of the gunmen's cars back to it.",
+      "If police chase you, fly out of range, stay low and head south-east toward Mariana County.",
+      "Start with the nearest buyer and work round clockwise or counter-clockwise.",
+      "Deadlines: GTABase/PowerPyx give 20:00 for this job; PowerPyx's combined page also mentions 'before 08:00' for the strand - that is the final Deliver Packages job.",
+      "Sources disagree on Pete's mission names: PowerPyx/GTABase use Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. and Deliver Packages; gta.wiki lists The Last Mile: Hostile Takeover, Stormy Weather and Over and Out after Backseat Pilot."
+     ],
+     "choices": [],
+     "rewards": "$20,000, only if all packages are delivered on time.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.gtabase.com/gta-6/strangers/petes-deliveries-southpoint-airfield ; https://www.powerpyx.com/?p=372376"
+    },
+    {
+     "name": "Pete's Deliveries: Avery Allen & Co.",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Pilot Pete",
+     "start": "Avery Allen & Co. hangar / Kelly County airstrip. Unlocks with Southpoint Airfield after Backseat Pilot (either order).",
+     "steps": [
+      "After Backseat Pilot, take Pete's call; this job is marked together with Southpoint Airfield.",
+      "Go to the Kelly County airstrip; the seaplane is parked outside the Avery Allen & Co. hangar.",
+      "Fly to the supplier and land on the water near him. He throws the packages to you - no manual pickup.",
+      "Deliver all 7 packages (press Cross over each drop) before 14:00 - less than two in-game hours.",
+      "Avoid the red circles (Coast Guard/police) and sharp turns; plan your route around them.",
+      "Park the plane back outside the Avery Allen & Co. hangar."
+     ],
+     "tips": [
+      "Fly low and keep the landing gear up (L3) between drops.",
+      "Sources disagree on Pete's mission names: PowerPyx/GTABase use Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. and Deliver Packages; gta.wiki lists The Last Mile: Hostile Takeover, Stormy Weather and Over and Out after Backseat Pilot."
+     ],
+     "choices": [],
+     "rewards": "$20,000, only if all packages are delivered on time.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.gtabase.com/gta-6/strangers/petes-deliveries-avery-allen-co ; https://www.powerpyx.com/?p=372376"
+    },
+    {
+     "name": "Deliver Packages (Pilot Pete)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Pilot Pete",
+     "start": "Plane outside the hangar at Sundown Private Airfield; supplier on a farm in Leonard County. A couple of in-game days after both Pete's Deliveries jobs.",
+     "steps": [
+      "Finish both Pete's Deliveries jobs and wait a couple of in-game days for Pete's message with a Leonard County marker.",
+      "Take the plane from outside the Sundown Private Airfield hangar.",
+      "Fly to the supplier's farm and slow down early; land in the field next to him.",
+      "Deliver all 7 packages before 08:00 (about two in-game hours). Start with the drop just north or south of the farm, then circle Leonard County for the other six.",
+      "After the fourth delivery a buyer is caught by police and you get a wanted level: fly out of their range and stay low until you lose them, then continue.",
+      "Fly back and park the plane at the starting hangar. This completes Pilot Pete's strand."
+     ],
+     "tips": [
+      "Final job of Pilot Pete's strand (counts toward the Strangers & Freaks trophy).",
+      "Sources disagree on Pete's mission names: PowerPyx/GTABase use Backseat Pilot, Pete's Deliveries: Southpoint Airfield, Pete's Deliveries: Avery Allen & Co. and Deliver Packages; gta.wiki lists The Last Mile: Hostile Takeover, Stormy Weather and Over and Out after Backseat Pilot."
+     ],
+     "choices": [],
+     "rewards": "$20,000 if all packages are delivered in time. Completes Pilot Pete's strand.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete ; https://www.powerpyx.com/?p=372376"
+    },
+    {
+     "name": "Tail the Security Van",
+     "type": "side",
+     "character": "Both",
+     "giver": "Yasmani",
+     "start": "Yasmani's shop or phone ($10,000 tip). Vans run set routes through Downtown and Ocean Beach. Requires Yasmani's Payday Loan Jobs and That's Where the Money Is…",
+     "steps": [
+      "Finish Yasmani's Payday Loan Jobs and the optional That's Where the Money Is…",
+      "Pay Yasmani $10,000 for a security-van tip, at his shop or by phone. The tip expires after a while, so buy it when ready.",
+      "Find the van: purple icon on the map and in the Robberies list.",
+      "Tail it to the bank at a distance - never overtake. If the driver spots you, the tail restarts.",
+      "Wear a disguise. The vault only opens while a guard delivers cash: follow him inside and break through the keypad door at the back. Guards there open fire immediately.",
+      "Loot cash trolleys, deposit boxes and the safe until your bag is full. You get a 4-star wanted level once inside, so be quick. Bags can be thrown to your partner.",
+      "Escape: a fast motorcycle in Downtown or a boat from the Ocean Beach docks.",
+      "Once the wanted level clears, sell the marked bills to Yasmani."
+     ],
+     "tips": [
+      "Bring body armour, a strong weapon and a partner if possible.",
+      "If the tail fails, you can cut open the van's back doors, fight the guards and take the cash and weapon inside - only a few thousand dollars, but it counts toward the A Classic Blitz Play trophy.",
+      "Each vault counts toward the '$250,000 Marked Bills Fenced' and '8 of 8 Vaults Hit' 100% items; five vaults robbed and escaped = Maximum Withdrawal trophy.",
+      "GTABase files this as a Chapter 3 Yasmani mission, but it needs That's Where the Money Is… (Chapter 4 optional), so in practice it opens in Chapter 4."
+     ],
+     "choices": [
+      "Tail to the vault (big payout) or hit the van itself (small payout)."
+     ],
+     "rewards": "Marked bills, usually about $100,000; large Lombank branches up to about $205,000. Costs $10,000 for the tip.",
+     "missable": "The bought tip expires if not used in time (money lost).",
+     "trophy": "A Classic Blitz Play / Maximum Withdrawal progress",
+     "source": "https://www.gtabase.com/gta-6/strangers/tail-the-security-van"
+    },
+    {
+     "name": "Pay Abe's Fee",
+     "type": "main",
+     "character": "Both",
+     "giver": "Abe Gonzalez (law group text)",
+     "start": "Anywhere (Map > story list, no marker). Text arrives right after Party Hard.",
+     "steps": [
+      "Finish Party Hard. A text from Abe's law group asks you to pay his fee.",
+      "Make sure you have $75,000 in BuckMe (rob registers, banks, sell cars or jewellery first if short).",
+      "Open the BuckMe app and send $75,000 to the law group. The mission completes instantly."
+     ],
+     "tips": [
+      "Phone/app action only. Mandatory: it pays for the new 'Mr. and Mrs. Walker' identities.",
+      "The firm's name is spelled 'Lucretia Law Group' and 'Lureatia' on PowerPyx's page.",
+      "A separate Pay Abe's Fee in Chapter 5 costs $150,000."
+     ],
+     "choices": [],
+     "rewards": "None. Costs $75,000.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/"
+    },
+    {
+     "name": "Dre'Quan's Gift",
+     "type": "optional",
+     "character": "Both",
+     "giver": "Dre'Quan",
+     "start": "Alley behind the Pay 'n' Spray, La Perle (Vice City). A few in-game days after Photo/Shoot.",
+     "steps": [
+      "Finish Photo/Shoot and keep playing for a few in-game days until Dre'Quan contacts you and marks La Perle on the map.",
+      "Drive to the alley behind the La Perle Pay 'n' Spray.",
+      "Collect the bike (KD's SFB 1000). Collecting it completes the task.",
+      "Decide whether to keep (register) or sell it."
+     ],
+     "tips": [
+      "Keep it if you have no race bike - PowerPyx calls it extremely fast once upgraded.",
+      "Sale value is not documented."
+     ],
+     "choices": [
+      "Keep or sell the bike."
+     ],
+     "rewards": "KD's SFB 1000 race bike.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/"
+    },
+    {
+     "name": "Call Nate",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Nate",
+     "start": "Anywhere (phone; no marker). After Amateur Hour.",
+     "steps": [
+      "Finish Amateur Hour. Lucia texts Raul, and a few minutes later Nate texts Lucia; the task appears in the map's story list.",
+      "Call Nate from Lucia's phone, or select the task on the map and press Triangle to call automatically.",
+      "The call completes the task and marks Cash Injections (Hang Out With Nate)."
+     ],
+     "tips": [
+      "Phone call only. Lucia only - it is not available as Jason."
+     ],
+     "choices": [],
+     "rewards": "None. Unlocks Cash Injections.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-call-nate-walkthrough/"
+    },
+    {
+     "name": "Nate Will Be in Touch",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Nate",
+     "start": "Anywhere (waiting task; phone call). Added after Dirty Work.",
+     "steps": [
+      "Finish Dirty Work (Deal with Raina); the task is added to the story list.",
+      "Finish all of Jason's outstanding main missions: Too Much Baggage, Watch It, Adventures in Babysitting, Rafa's Kidnapping, Fresh Evidence and Child's Play (the call only comes after Child's Play).",
+      "Switch to Lucia and keep playing until Nate calls. The call starts Power Play (Help Kordell's Crew)."
+     ],
+     "tips": [
+      "Waiting task, no marker. If the call never comes, one of Jason's six missions is unfinished."
+     ],
+     "choices": [],
+     "rewards": "None. Unlocks Power Play.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/"
+    },
+    {
+     "name": "Rafa's Kidnapping",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Abe Gonzalez (the description names Andrés, but Abe calls)",
+     "start": "Anywhere (waiting task; phone call). After Adventures in Babysitting.",
+     "steps": [
+      "Finish Adventures in Babysitting (Work Security for Andrés).",
+      "Finish Jason's other available main missions, including Dre'Quan's Watch It and Fresh Evidence; check the story list for anything unfinished.",
+      "Play as Jason and wait for Abe's call telling you to get Rafa back. Child's Play is marked as soon as the call ends."
+     ],
+     "tips": [
+      "Waiting task with no marker - only shows in the story list."
+     ],
+     "choices": [],
+     "rewards": "None. Unlocks Child's Play.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/"
+    },
+    {
+     "name": "Heist Plans in Place",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Raul / Nate",
+     "start": "Anywhere (waiting task). Raul's message the morning after Fully Catered adds it; shows as 'Heist Planning' until all VCIA prep is done.",
+     "steps": [
+      "Finish Fully Catered and every other VCIA Takedown prep mission. The morning after Fully Catered, Raul's message adds the task; it renames from 'Heist Planning' to 'Heist Plans in Place'.",
+      "Finish the Dre'Quan/Dimez line: Watch It (Jason), Fresh Evidence (Jason), then Headliners.",
+      "Play as Lucia. Nate calls the morning after Headliners, which completes this and starts VCIA Takedown."
+     ],
+     "tips": [
+      "You cannot advance it directly - finish the listed missions, then wait as Lucia."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/"
+    },
+    {
+     "name": "Tie Up Loose Ends",
+     "type": "main",
+     "character": "Both",
+     "giver": "Valentina",
+     "start": "Anywhere (waiting task, no marker). Added after VCIA Takedown.",
+     "steps": [
+      "Finish VCIA Takedown; 'Wait for a message' is added to the story list.",
+      "Keep playing (either character) until Valentina's message about selling the hard drive arrives. That completes it.",
+      "If Valentina calls offering to speed things up, phoning her back (Call Valentina Back) brings Sunset sooner."
+     ],
+     "tips": [
+      "Waiting task. Good moment to bank money, or do the optional That's Where The Money Is… (Yasmani)."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/"
+    },
+    {
+     "name": "Call Valentina Back",
+     "type": "main",
+     "character": "Both",
+     "giver": "Valentina",
+     "start": "Anywhere (phone). After VCIA Takedown, Valentina calls about the hard drive sale.",
+     "steps": [
+      "After VCIA Takedown, Valentina calls with an update and offers to speed things up.",
+      "Call her back from Jason's or Lucia's phone, or select the objective on the map to call automatically. This completes it and leads to Sunset (Stop by the Front Desk)."
+     ],
+     "tips": [
+      "Phone call only. Calling is optional in effect - waiting also works - but calling makes Sunset arrive sooner."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/"
+    }
+   ]
+  },
+  {
+   "chapter": 5,
+   "missions": [
+    {
+     "name": "Honest Abe",
+     "type": "main",
+     "character": "Both",
+     "giver": "Abe Gonzalez",
+     "start": "Triggers the first time you leave the penthouse (Tequesta Retreat) after Operation Savage Glory. Destination: Abe's office, Downtown Vice City.",
+     "steps": [
+      "After Operation Savage Glory, leave the penthouse; the mission starts.",
+      "Drive to Abe's office in Downtown Vice City.",
+      "Watch the cutscene: Giorgio has arranged a deal that could solve Jason and Lucia's legal problems.",
+      "Walk out of the office - the full open world is available again."
+     ],
+     "tips": [
+      "Cutscene mission, no combat.",
+      "Next: Unfinished Business, then Pay Abe's Fee (Chapter 5, $150,000) - start saving now."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/ ; https://www.gtabase.com/gta-6/missions/honest-abe"
+    },
+    {
+     "name": "Pay Abe's Fee (Chapter 5)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Abe Gonzalez",
+     "start": "Anywhere (story list, no marker). Added automatically after Honest Abe.",
+     "steps": [
+      "After Honest Abe the task appears in the map's story section.",
+      "Get $150,000 into BuckMe. If short, PowerPyx suggests robbing a Large Bank Vault (about 3 minutes).",
+      "Open BuckMe and send $150,000 to the Lucretia Law Group. It completes instantly and leads to Protective Custody."
+     ],
+     "tips": [
+      "Phone/app action only. Mandatory to reach the ending.",
+      "Not the same as the Chapter 4 Pay Abe's Fee ($75,000)."
+     ],
+     "choices": [],
+     "rewards": "None. Costs $150,000.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/"
+    }
+   ]
+  }
+ ]
+}

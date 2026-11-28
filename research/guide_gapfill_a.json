@@ -1,0 +1,2930 @@
+{
+ "chapters": {
+  "collectibles": [
+   {
+    "id": "collectibles-summary",
+    "title": "All collectible types at a glance",
+    "chapter": 0,
+    "intro": "Every tracked and untracked collectible type, with totals and how many the 100% checklist needs. Tracked types live in Progress > Collections. Untracked types are loot or map extras that count for nothing but money or cheats.",
+    "table": {
+     "head": [
+      "Type",
+      "Total",
+      "Needed for 100%",
+      "Main reward",
+      "Tracked in"
+     ],
+     "rows": [
+      [
+       "Collectible Card sets",
+       "480 cards in 18 sets",
+       "15 sets",
+       "3 sets: Don't Touch My Deck (silver); all 24 Vice City Flamingos cards: Bubblegum filter; cards sell at pawn shops",
+       "Progress > Collections > Collectible Cards"
+      ],
+      [
+       "WAiNK Locations",
+       "108 (31 landmarks, 35 curiosities, 23 sculptures, 4 Peewees billboards, 15 No Flusher tags)",
+       "100",
+       "100: You WAiNKer! (silver)",
+       "Progress > Collections > WAiNK Locations"
+      ],
+      [
+       "Cocaine Flamingos",
+       "125",
+       "100",
+       "50 destroyed: Inflatable Flamingo spawn cheat; cocaine to fence",
+       "Progress > Collections > Exploration (after the first)"
+      ],
+      [
+       "Kenton's Treasures (dive-site sets)",
+       "7 sets",
+       "5 sets",
+       "Cash from Kenton plus a bonus per complete set; Kenton's questline trophy",
+       "Progress > Collections > Kenton's Treasures"
+      ],
+      [
+       "Underwater Discoveries",
+       "33",
+       "33",
+       "Counts for 100% only",
+       "Progress > Collections > Exploration > Underwater Discoveries"
+      ],
+      [
+       "Magazines, Books & Comics",
+       "34 (27 magazines/books/comics + 7 Book Swaps)",
+       "30",
+       "Some reveal hunting and fishing spots",
+       "Progress > Collections > Exploration"
+      ],
+      [
+       "Meditation Spots",
+       "18 meditations at 10 locations",
+       "15",
+       "All: Positive Mental Attitude; 50 meditations: Fast Forward filter",
+       "Progress > Collections > Exploration > Meditations"
+      ],
+      [
+       "Unique Playlists",
+       "2",
+       "2",
+       "New radio playlists (The Sniper of La Perle, The Vault)",
+       "Progress > Collections > Exploration (after the first)"
+      ],
+      [
+       "Discovered Styles",
+       "79 (45 magazine tattoos + 34 luxury watches)",
+       "70",
+       "Tattoo/hair/make-up options; 10 watches: Move Time Forward, 20 watches: Pause Time of Day",
+       "Progress > Collections > Discovered Styles"
+      ],
+      [
+       "Ahol Street Art",
+       "112 (GTABase map)",
+       "Not required",
+       "Not yet documented",
+       "Own section in Progress > Collections"
+      ],
+      [
+       "1010 Murals",
+       "5 (GTABase map)",
+       "Not required",
+       "Not yet documented",
+       "Own section in Progress > Collections"
+      ],
+      [
+       "Space debris (WAiNK scans)",
+       "Not yet documented",
+       "Not required",
+       "Scan all: Powdered Sugar filter",
+       "Not yet documented"
+      ],
+      [
+       "Meteorite fragments",
+       "136 markers on GTABase map",
+       "Not required",
+       "Sell at pawn shops",
+       "Not tracked as a collection (no source lists one)"
+      ],
+      [
+       "Messages in a Bottle",
+       "6 markers on GTABase map",
+       "Not required",
+       "Not yet documented",
+       "Not yet documented"
+      ],
+      [
+       "Hidden stashes (GTABase 'hidden package' layer)",
+       "147 markers",
+       "Not required",
+       "Cash, drugs and items to fence",
+       "Not tracked"
+      ],
+      [
+       "Yellow loot boxes / safes",
+       "585 boxes, 306 safes (GTABase map)",
+       "Not required",
+       "Random cash, jewelry, cards; safes hold cash and sometimes watches or meteorites",
+       "Not tracked"
+      ]
+     ]
+    },
+    "tips": [
+     "The 100% page itself (Progress > Stats > 100% Completion) only appears after the credits, but everything you collect before then still counts.",
+     "PowerPyx and GTABase both say nothing on the checklist is permanently missable; a few individual pickup spots close with the story, but each has a backup copy or alternative."
+    ]
+   },
+   {
+    "id": "collectible-cards",
+    "title": "Collectible Card sets (18 sets, 480 cards)",
+    "chapter": 0,
+    "intro": "Trading cards lie around Leonida in fixed spots. Finish 3 sets for a silver trophy and 15 of the 18 sets for 100%. No source documents a per-set completion reward except the Vice City Flamingos filter cheat.",
+    "bullets": [
+     "Total: 480 unique cards in 18 sets of 12 to 36 cards (PowerPyx, games.gg, gta.wiki agree).",
+     "Needed: any 15 complete sets for 100% (at least 372 cards if you skip three 36-card sets). 3 sets for Don't Touch My Deck (smallest combo: Backyard Wrestling 12 + Delights Dancers 18 + any 24-card set = 54 cards).",
+     "Where: indoors on tables, counters, shelves, fridges and walls; outdoors in yellow phone boxes on walls and in toolboxes around garages. Yellow loot boxes (GTABase maps 585) sometimes hold a card.",
+     "Colour variants (e.g. Standard/Silver/Gold, Pink/Light Blue) each count as a separate card. Exact duplicates do not count but can be sold.",
+     "Selling: any pawn shop buys cards, roughly $20 to $1,000+ depending on rarity. Sources disagree: PowerPyx and games.gg say selling does not remove a card from your collection (so selling is optional); gta.wiki says a card must be sold at a pawn shop to count toward its set. Check your Collections screen after your first sale.",
+     "Cards cannot be bought or farmed from packs; every card is a one-time world pickup.",
+     "Tracking: Progress > Collections > Collectible Cards.",
+     "GTABase's map lists 487 card markers; some sets have one or two extra markers (alternate spots for the same card), e.g. Delights 19, Right Wing 37."
+    ],
+    "table": {
+     "head": [
+      "Set",
+      "Cards",
+      "GTABase map markers",
+      "Set reward"
+     ],
+     "rows": [
+      [
+       "Vice City Flamingos",
+       "24",
+       "25",
+       "All 24: Bubblegum screen-filter cheat"
+      ],
+      [
+       "Vice City Narcos",
+       "24",
+       "25",
+       "Not yet documented"
+      ],
+      [
+       "Vice City Manatees",
+       "24",
+       "24",
+       "Not yet documented"
+      ],
+      [
+       "Vice City Club De Fútbol",
+       "30",
+       "30",
+       "Not yet documented"
+      ],
+      [
+       "Liberty City Swingers",
+       "24",
+       "24",
+       "Not yet documented"
+      ],
+      [
+       "Liberty City Penetrators",
+       "24",
+       "24",
+       "Not yet documented"
+      ],
+      [
+       "Liberty City Wrath",
+       "24",
+       "24",
+       "Not yet documented"
+      ],
+      [
+       "Los Santos Corkers",
+       "24",
+       "25",
+       "Not yet documented"
+      ],
+      [
+       "Los Santos Panic",
+       "24",
+       "24",
+       "Not yet documented"
+      ],
+      [
+       "Los Santos Pounders",
+       "24",
+       "24",
+       "Not yet documented"
+      ],
+      [
+       "Backyard Wrestling",
+       "12",
+       "12",
+       "Not yet documented"
+      ],
+      [
+       "America's Next Top Hooker",
+       "24",
+       "26",
+       "Not yet documented"
+      ],
+      [
+       "Delights Dancers",
+       "18",
+       "19",
+       "Not yet documented"
+      ],
+      [
+       "Jack of Hearts Dancers",
+       "36",
+       "36",
+       "Not yet documented"
+      ],
+      [
+       "Nine1Nine Dancers",
+       "36",
+       "36",
+       "Not yet documented"
+      ],
+      [
+       "The Legends of Ratface",
+       "36",
+       "36",
+       "Not yet documented"
+      ],
+      [
+       "Right Wing: America's Hero",
+       "36",
+       "37",
+       "Not yet documented"
+      ],
+      [
+       "Ed Comics Universe",
+       "36",
+       "36",
+       "Not yet documented"
+      ]
+     ]
+    },
+    "tips": [
+     "Missable spot: the Delights card for Vicki (Standard) at the Starlet Motel, Port Gellhorn, is reported unreachable after Chapter 2 (gta.wiki). GTABase lists a second spot for it, so it is not permanently lost. Some Starlet Motel pickups close at the end of Chapter 2, so sweep the motel during Chapter 2.",
+     "Delights card for Jason only appears in Chapter 3 after Delights reopens (GTABase community note).",
+     "Work toward the set with the fewest missing cards rather than the smallest set; several sets share a city name, so note the full set name.",
+     "Check each building's interior and exterior on the same stop: the outdoor card is usually in a yellow wall phone box or a toolbox."
+    ]
+   },
+   {
+    "id": "waink-locations",
+    "title": "WAiNK Locations (landmarks, curiosities, sculptures, Peewees, No Flusher)",
+    "chapter": 0,
+    "intro": "WAiNK is the phone's scan app. Scanning tagged spots on foot logs them in five sets. Any 100 of 108 count for both the trophy and 100%.",
+    "bullets": [
+     "How: hold D-pad Up to open the phone camera/WAiNK, aim at the starburst WAiNK icon and hold R1 to scan. Must be on foot.",
+     "Near a spot the controller vibrates, a sound plays and a notification appears bottom-right.",
+     "Reward: 100 scans unlock You WAiNKer! (silver) and the 100% requirement.",
+     "Tracking: Progress > Collections > WAiNK Locations.",
+     "Ahol Street Art, 1010 Murals and magazine tattoos are scanned the same way but go to their own lists and do not count toward the 100."
+    ],
+    "table": {
+     "head": [
+      "Set",
+      "Total (PowerPyx)",
+      "GTABase map markers",
+      "Notes"
+     ],
+     "rows": [
+      [
+       "Landmarks",
+       "31",
+       "31",
+       "Famous buildings and sights"
+      ],
+      [
+       "Curiosities",
+       "35",
+       "36",
+       "Odd objects and scenes; GTABase has one extra marker"
+      ],
+      [
+       "Sculptures",
+       "23",
+       "23",
+       "Public art pieces"
+      ],
+      [
+       "Peewees Billboards",
+       "4",
+       "4",
+       "One each in Vice-Dale (Balsero), Mariana County, Lummox County (near Grayson), Leonard County (Lake Leonida); scan a specific side of each billboard"
+      ],
+      [
+       "No Flusher Tags",
+       "15",
+       "15",
+       "Sidewalk tags in Vice Beach/Ocean Beach outside bars, apartments and shops"
+      ]
+     ]
+    },
+    "tips": [
+     "Sources disagree on the total: PowerPyx and GTABase give 108 in 5 sets; GMTreks says 112 in 4 categories; TheGamesWiki said a fifth category was still uncounted. Since 100 is the target, the gap does not matter for completion.",
+     "Scan everything you pass while doing other collectibles; most landmarks and sculptures are in Vice City and Vice Beach.",
+     "For the Peewees billboards, the scan only works from the side noted on the map (e.g. west side in Vice-Dale and Mariana County, north side in Lummox and Leonard County)."
+    ]
+   },
+   {
+    "id": "cocaine-flamingos",
+    "title": "Cocaine Flamingos",
+    "chapter": 0,
+    "intro": "Pink lawn flamingos with a hidden cocaine package. Shoot or smash one to break it open and drop the drugs.",
+    "bullets": [
+     "Total: 125. Needed for 100%: 100.",
+     "Only flamingos with a black-and-white beak count. Black-and-yellow-beaked ones are decoration and cannot be destroyed.",
+     "Reward: the cocaine (sell to any fence; also counts toward the $100,000 Narcotics Fenced requirement). Destroying 50 unlocks the Inflatable Flamingo vehicle-spawn cheat (cheats need the story finished).",
+     "Tracking: Progress > Collections > Exploration > Cocaine Flamingos, which appears after you find the first one.",
+     "GTABase's map has 113 flamingo markers so far (not the full 125).",
+     "Six sit together on south-east Belpoint island in Mariana County (PowerPyx), a quick early haul."
+    ],
+    "tips": [
+     "Available from the start of the game; none are missable.",
+     "Shoot them from a vehicle as you drive past suburban lawns; you still need to collect the dropped package for the money."
+    ]
+   },
+   {
+    "id": "kenton-treasures",
+    "title": "Kenton's Treasures (shipwreck dive sets)",
+    "chapter": 1,
+    "intro": "Kenton Rees at Island Dreams Boat Charters, Key Lento, sends you diving on Spanish wrecks. Each wreck holds a set of treasures you dig up with the metal detector and sell back to him.",
+    "bullets": [
+     "Unlock: Chapter 1 mission Island Dreams. Kenton's quests (Search the Dive Sites, Check in with Kenton, Maritime Dispute) follow; Maritime Dispute triggers after Chapter 3 (PowerPyx). Dive sites are temporarily unavailable in Chapter 2 and come back between Chapters 2 and 3.",
+     "Total: 7 sets. Needed for 100%: 5. All 7 are needed to get every Underwater Discovery (GTABase).",
+     "Gear: Scuba Gear, Metal Detector and Arras Bullhead speargun are on the boat outside Jason's house and on Kenton's Huntress. Hold R1 to dive, L3 to swim faster. Metal detector is in the bottom-right weapon-wheel slot: hold L2 to sweep; faster pings and a green flash mean you are close; press Triangle to dig.",
+     "Reward: cash from Kenton for each item, a bonus for a complete set (amounts not yet documented), and Kenton's final mission trophy This Was No Boat Accident.",
+     "Map: wrecks show as purple chest icons; each site's map card shows how many treasures you have recovered.",
+     "Tracking: Progress > Collections > Kenton's Treasures; also Progress > Characters > Kenton Rees."
+    ],
+    "table": {
+     "head": [
+      "Wreck (GTABase map)",
+      "Area",
+      "Treasures"
+     ],
+     "rows": [
+      [
+       "Nuestra Señora del Ocio",
+       "Off Key Lento (Island Dreams story dive)",
+       "10 gold doubloons (games.gg); the story visit logs the discovery but the site clears only after all doubloons"
+      ],
+      [
+       "Nuestra Señora de la Noche",
+       "South of Key Lento",
+       "7: Antique Candlestick, Dragon Pipe, Ivory Saint, Pewter Gauntlet, Purple Gemstone, Serpentine Statue, Stained Doubloon"
+      ],
+      [
+       "Nuestra Señora de la Ética Laxa",
+       "South of Key Lento and Abismo Key",
+       "5: Ancient Snuff Box, Battered Doubloon, Ceremonial Spoon, Golden Chalice, Golden Pendant"
+      ],
+      [
+       "Urca de Cinco Torres",
+       "South-east, near the green islands",
+       "6: Ancient Ceremonial Mask, Ceremonial Plate, Golden Glove, Jade-Eye Cup, Rusty Doubloon, Sacred Necklace"
+      ],
+      [
+       "Nuestra Señora Lujuriosa",
+       "South-east, near the green islands",
+       "6: Ceremonial Bowl, Ceremonial Knife, Golden Llama, Golden Statuette, Jade-Lobe Tankard, Shiny Doubloon"
+      ],
+      [
+       "Urca de Santa Sierra",
+       "East of Key Lento",
+       "6: Brass Spyglass, Dividing Compass, Ornate Pocket Watch, Santa Sierra Bell, Silver Hip Flask, Worn Doubloon"
+      ],
+      [
+       "Bobcat Dive Site",
+       "Bobcat Key area",
+       "6: Astrolabe, Captain's Whistle, Ceramic Pirate, Ivory Sundial, Naval Hourglass, Pirate's Buckle"
+      ],
+      [
+       "Belpoint Strait",
+       "Belpoint Strait, Mariana County",
+       "5: Ancient Bracelet, Ancient Ingot, Avian Plate, Golden Fish, Lover's Grail"
+      ]
+     ]
+    },
+    "tips": [
+     "GTABase's map lists 8 wreck sites (above) while the game counts 7 sets. The most likely reading is that the Ocio story wreck is not one of the 7 sets, but no source confirms which 7 count; Not yet documented.",
+     "Treasure sells well early and funds Chapter 1-2 purchases.",
+     "A shark attacks on the way back during Island Dreams: equip the speargun, hold L2 to aim, then press Cross to surface.",
+     "Clear every item at a wreck; the first find does not complete a site. Combine Cinco Torres and Lujuriosa in one boat trip."
+    ]
+   },
+   {
+    "id": "underwater-discoveries",
+    "title": "Underwater Discoveries",
+    "chapter": 1,
+    "intro": "Points of interest on the sea floor that log when you swim close. All 33 are required for 100%.",
+    "bullets": [
+     "Total: 33. Needed: 33.",
+     "Unlock: you need Scuba Gear, first available from Kenton's Island Dreams (Chapter 1).",
+     "Tracking: Progress > Collections > Exploration > Underwater Discoveries.",
+     "Reward: 100% credit only. Several sites hide loot: the Burg Facility bases contain safes (one holds a meteorite; code reported as 80085), the Wrecked Submarine and Freighter Wreck each have a meteorite fragment, and the Sunken Yacht has a safe with a luxury watch (GTABase).",
+     "The 33 on GTABase's map: Burg Facility 1-5 (5 sites under yellow buoys); Wrecked Submarine; Freighter Wreck; Aquatic Bones; Sailboat Wreck; Wrecked Galleon; Submerged Fishing Boat; Downed Private Jet; Bobcat Key Carcass; Leonida Bay Carcass; Capri Sound Carcass; Underwater Hotel; Kraken Sculpture; Trolley Car Reefs; Wrecked Sailing Ship; Sunken Helicopter; Sunken Fishing Vessel; Selfie Circle; Sunken Fighter Plane; Old Shipwreck; Coral Farm; Sunken Yacht; Sunken Passenger Jet; The 6 Kenton wrecks: Nuestra Señora del Ocio, de la Noche, de la Ética Laxa, Lujuriosa, Urca de Cinco Torres, Urca de Santa Sierra."
+    ],
+    "tips": [
+     "Doing all 7 Kenton sets covers the wreck entries (GTABase).",
+     "The computer inside Burg Facility 2 hints at the other facilities, each marked by a yellow buoy on the surface.",
+     "Bring the speargun: sharks appear in deeper water."
+    ]
+   },
+   {
+    "id": "magazines-books-comics",
+    "title": "Magazines, Books & Comics + Book Swaps",
+    "chapter": 0,
+    "intro": "Readable items on tables and magazine racks. 27 unique titles plus 7 Book Swap boxes make 34; 100% needs 30 unique items.",
+    "bullets": [
+     "Total: 34 (27 magazines/books/comics + 7 Book Swaps). Needed: 30.",
+     "Pick up/read once; reading the same title twice does not count. The menu shows your total but not which titles you have.",
+     "Some titles mark hunting or fishing hotspots on your map (e.g. a fishing magazine adds hotspots; hunting magazines describe where to find specific animals).",
+     "Book Swaps are turtle-shaped street bookcases in front of houses (GTABase marks 7).",
+     "Tracking: Progress > Collections > Exploration > Magazines, Books & Comics."
+    ],
+    "table": {
+     "head": [
+      "Title",
+      "Where (first or easiest copy)",
+      "Chapter lock"
+     ],
+     "rows": [
+      [
+       "Ashes of Glory",
+       "Jason's house, Key Lento: bedside table",
+       "Chapter 1 spot (other copies exist)"
+      ],
+      [
+       "Body Copy",
+       "Jason's house: back deck by the gym equipment",
+       "Chapter 1 spot (other copies exist)"
+      ],
+      [
+       "Lethal By Design",
+       "Jason's house: living-room glass table",
+       "Chapter 1 spot (other copies exist)"
+      ],
+      [
+       "Orca: A Whole Different Animal",
+       "Jason's house: table under living-room window",
+       "Chapter 1 spot (other copies exist)"
+      ],
+      [
+       "Off the Hook: Reel Talk",
+       "Jason's house tool shed; second copy at 247 Key Lento",
+       "No (247 copy)"
+      ],
+      [
+       "Help Me, Help You, Help Me",
+       "Starlet Motel reception, Port Gellhorn",
+       "Chapter 2 spot (other copies exist)"
+      ],
+      [
+       "Children of Wizard Wang",
+       "Starlet Motel cafeteria",
+       "Chapter 2 spot (other copies exist)"
+      ],
+      [
+       "Passion B.C.",
+       "Jason's Bayside apartment, Vice City: by the bathtub",
+       "Chapter 3 spot (other copies exist)"
+      ],
+      [
+       "Two Pricks in the Bush",
+       "Bayside apartment: table in front of TV",
+       "Chapter 3 spot (other copies exist)"
+      ],
+      [
+       "Remote Strike",
+       "Ajax Gym trauma floor, Washington Beach (Lucia, Chapter 4)",
+       "Chapter 4 spot (other copies exist)"
+      ],
+      [
+       "Lights, Camera, Affirmative Action",
+       "Pegassi Residences penthouse, Tequesta",
+       "Chapter 5 spot (other copies exist)"
+      ],
+      [
+       "RX Men",
+       "247 Key Lento magazine rack",
+       "No"
+      ],
+      [
+       "Trigger Happy",
+       "White stilt house, Sunset Dr, Key Lento (break in)",
+       "No"
+      ],
+      [
+       "Foiled",
+       "Fishing hut, NW Pelican Valley; also Belville garage",
+       "No"
+      ],
+      [
+       "11:59 Survivalist Culture",
+       "Palladia Lane mansion garage, Peacock Bay; also Mount Kalaga lookout",
+       "No"
+      ],
+      [
+       "Drive Shaft",
+       "Dolos Exotic Car Rental office, Crosstown",
+       "No"
+      ],
+      [
+       "Pêche",
+       "Palladia Lane detached garage",
+       "No"
+      ],
+      [
+       "High Rollerz",
+       "Jack of Hearts club recording studio, Crosstown",
+       "No"
+      ],
+      [
+       "Endowed",
+       "Glass-walled house, Vespucci Island; also Waning Sands",
+       "No"
+      ],
+      [
+       "The Legends of Ratface",
+       "Xero Food Mart rack, La Perle",
+       "No"
+      ],
+      [
+       "Special Friends Force",
+       "Xero Food Mart rack, La Perle",
+       "No"
+      ],
+      [
+       "¡Bombazo!",
+       "Alpha Gas (Belville) and Ron Stop'n'Snack (Oldby Island) racks",
+       "No"
+      ],
+      [
+       "Dicked Down in Deep Space",
+       "Trailer at Lost Vista, Port Gellhorn (Dunk's job area)",
+       "No"
+      ],
+      [
+       "The Johnsons",
+       "Alpha Gas rack, Port Gellhorn",
+       "No"
+      ],
+      [
+       "Manly Gaze",
+       "Red Apple Orchard farmhouse, Manifest Canyon",
+       "No"
+      ],
+      [
+       "The Cowboy's Prayer Is to Die Young",
+       "Grayson Motel reception, Moreau",
+       "No"
+      ],
+      [
+       "27th title",
+       "Not yet documented (ScreenHype lists 26 of 27; GTABase also lists Are You Manifesting?, Law & Litigation in Leonida, Watchpost Log Book and Martha and Lyle's Scrapbook, unconfirmed as tracked)",
+       "Not yet documented"
+      ]
+     ]
+    },
+    "tips": [
+     "The 5 magazines in Jason's house are the easy first five: read them before Chapter 1 ends. PowerPyx and ScreenHype say most chapter-locked titles also exist elsewhere, so nothing is truly lost.",
+     "Comics such as Ratface and Special Friends Force sit on gas-station magazine racks; check the rack in every 24/7 you rob.",
+     "Keep your own list, because the game never shows which titles you already have."
+    ]
+   },
+   {
+    "id": "meditation-spots",
+    "title": "Meditation Spots",
+    "chapter": 0,
+    "intro": "Quiet spots where Jason and Lucia meditate. Each outdoor spot counts once per character, so 18 meditations come from 10 locations.",
+    "bullets": [
+     "Total: 18 meditations at 10 locations. Needed for 100%: 15. All of them: Positive Mental Attitude.",
+     "Meditating at a spot as Jason and again as Lucia counts as 2.",
+     "50 meditations (repeats count) unlock the Fast Forward screen-filter cheat.",
+     "Tracking: Progress > Collections > Exploration > Meditations."
+    ],
+    "table": {
+     "head": [
+      "Spot (GTABase)",
+      "Where"
+     ],
+     "rows": [
+      [
+       "Jason's House",
+       "Chapter 1 only: after a morning kitchen talk, follow Lucia to the balcony and accept. If missed, Lucia texts in Chapter 2 with a replacement spot"
+      ],
+      [
+       "Swamp",
+       "Wooden dock by the lookout tower, Buckskin Swamp (airboat)"
+      ],
+      [
+       "Smooth Sand",
+       "Sandbar off west Capri, north of Belpoint"
+      ],
+      [
+       "Worn Stone",
+       "Emerald River water's edge, Camp Moonflower"
+      ],
+      [
+       "Red Rocks",
+       "Manifest Canyon, where the railway crosses the highway"
+      ],
+      [
+       "Water Wheel",
+       "Old water wheel by the Lawton Co. Paper Mill ruins, south Moreau"
+      ],
+      [
+       "Jutting Cliff",
+       "Mount Kalaga National Park, cliff by a tower north of Kalaga Reservoir"
+      ],
+      [
+       "Waterfall",
+       "Northwest of Tallaloko, overlooking a waterfall"
+      ],
+      [
+       "Seaside",
+       "Rocky outcrop on the beach east of Waning Sands"
+      ],
+      [
+       "Ascent",
+       "Stone circle on Mount Kalaga summit; appears only after all others are done"
+      ]
+     ]
+    },
+    "tips": [
+     "Sources disagree on the Chapter 1 balcony meditation: GTABase calls it missable, PowerPyx says skip it because it does not affect the trophy, and GTABase notes a replacement spot appears in Chapter 2 if you skip it. Do it anyway to be safe.",
+     "Bring your partner to each outdoor spot and switch characters to log both meditations in one trip."
+    ]
+   },
+   {
+    "id": "unique-playlists",
+    "title": "Unique Playlists",
+    "chapter": 3,
+    "intro": "Two hidden radio playlists unlocked by scanning posters with WAiNK. Both are needed for 100%.",
+    "bullets": [
+     "Tracking: Progress > Collections > Exploration > Unique Playlists, shown after the first one.",
+     "Both venues are in Vice City, so this is realistically a Chapter 3+ task."
+    ],
+    "table": {
+     "head": [
+      "Playlist",
+      "Posters",
+      "Where"
+     ],
+     "rows": [
+      [
+       "The Sniper of La Perle",
+       "4",
+       "La Perle: Aunt Zola's Soul Food, Twa Ponya Tattoo, Drip Drops; Crosstown: inside the Jack of Hearts club on a crate in the east recording booth. Plays under On Demand."
+      ],
+      [
+       "The Vault Radio",
+       "1 (GTABase maps 3 candidate spots)",
+       "Inside The Vault nightclub, Downtown Vice City. Sources disagree on the look: one says a red poster, another a gas-mask poster. Plays under Radio > The Vault."
+      ]
+     ]
+    }
+   },
+   {
+    "id": "discovered-styles",
+    "title": "Discovered Styles: magazine tattoos and luxury watches",
+    "chapter": 0,
+    "intro": "Scanning style magazines with WAiNK and picking up golden luxury watches adds looks to your wardrobe. 70 of 79 count for 100%.",
+    "bullets": [
+     "Total: 79 = 45 magazine tattoos (13 Jason, 15 Lucia, 17 shared) + 34 luxury watches (PowerPyx). Needed: 70.",
+     "Magazine tattoos: scan the magazine with WAiNK (hold D-pad Up, then hold R1). GTABase's style-magazine layer (47 markers) also includes styling magazines that unlock hair, facial-hair and make-up looks.",
+     "Luxury watches: gold-icon pickups, often inside Gang Operations, houses and safes. GTABase maps 35 watch markers. Models include Crowex Ambassador, Crowex Octane, Crowex Submerge, B&G Ark Royal, Novak Laurent Argonaut/Alcazar/Haute Grandeur and Ashure Chrono.",
+     "Watch cheats: 10 watches unlock Move Time Forward; 20 unlock Pause Time of Day (environment cheats).",
+     "Tracking: Progress > Collections > Discovered Styles."
+    ],
+    "tips": [
+     "Some watches are conditional: one appears only when the VR-gamer resident is home (safe), one is found by following a dog on the beach in the morning while playing solo, and one sits in the Sunken Yacht safe (GTABase).",
+     "Kingpin Bowling (Chapter 2 optional robbery) has a watch among its three key valuables.",
+     "Rob every Gang Operation fully: watches are one of the most common key valuables there."
+    ]
+   },
+   {
+    "id": "ahol-street-art-1010-murals",
+    "title": "Ahol Street Art and 1010 Murals",
+    "chapter": 0,
+    "intro": "Painted street objects and large murals you log with WAiNK. They have their own Collections pages but are not part of the 100% checklist or the WAiNK 100.",
+    "bullets": [
+     "Ahol Street Art: GTABase maps 112 pieces, each a painted everyday object with a number (painted wheel caps, chairs, pallets, mattresses, tyres) tucked into alleys, mostly in Vice City.",
+     "1010 Murals: GTABase maps 5: Privatized Pains Socialized Gains; You Signed the Terms & Conditions; Loophole Architecture; Extraction Service (across from the BuckMe building); Compliance Theater.",
+     "Reward for finishing either list: Not yet documented."
+    ],
+    "tips": [
+     "Skip these on a pure 100% run; do them while hunting cards in Vice City alleys."
+    ]
+   },
+   {
+    "id": "meteorites",
+    "title": "Meteorite Fragments",
+    "chapter": 0,
+    "intro": "Small space rocks lying on beaches, under boats and logs, in caves and inside a few safes. They are loot you sell, not a tracked collection.",
+    "bullets": [
+     "GTABase's map lists 136 meteorite markers across Mariana County, Lummox County, Capri, Key Lento and elsewhere. No guide documents an official total or a Collections entry.",
+     "Reward: cash at pawn shops (existing guide notes). Exact prices: Not yet documented.",
+     "Several are underwater (Wrecked Submarine, Freighter Wreck, Selkie Hole cave route) and in safes in the Burg Facility chain.",
+     "Not required for 100% or any trophy."
+    ],
+    "tips": [
+     "Look under overturned dinghies and beside carcasses on beaches; GTABase's community notes put many there."
+    ]
+   },
+   {
+    "id": "messages-in-a-bottle",
+    "title": "Messages in a Bottle",
+    "chapter": 0,
+    "intro": "Bottles washed up on beaches and islands. GTABase's map lists 6 (numbered 1 to 6).",
+    "bullets": [
+     "Total: 6 markers on GTABase. Purpose, contents and reward: Not yet documented by any guide checked.",
+     "Not on the 100% checklist and not tied to a trophy."
+    ]
+   },
+   {
+    "id": "hidden-stashes-loot",
+    "title": "Hidden stashes, yellow loot boxes and safes",
+    "chapter": 0,
+    "intro": "Untracked loot that funds your run. None count for 100%.",
+    "bullets": [
+     "Hidden stashes: GTABase's 'hidden package' layer has 147 entries, a mix of drug stashes (weed, cocaine, acid, pills), cash boxes, mailboxes you spot with Focus, scuba gear and a few unique items (Aviator Sunglasses, Gentrificator Mask). There is no single 'hidden package' collectible in the game.",
+     "Yellow loot boxes: 585 on GTABase. Random contents: a card, cash or jewelry.",
+     "Safes: 306 on GTABase. Codes are on nearby notes or computers; many store safes change code each game. Some hold watches or meteorites.",
+     "Scoop containers: 157; towable ATMs: 127 (GTABase)."
+    ]
+   }
+  ],
+  "activities": [
+   {
+    "id": "activities-summary",
+    "title": "Every activity at a glance",
+    "chapter": 0,
+    "intro": "Activities show as blue icons on the map (filter: Activities, dumbbell icon) once you come within about 100 m/yd. Progress > Activities tracks each type. Trying the 9 core types once earns Master of None.",
+    "table": {
+     "head": [
+      "Activity",
+      "Total",
+      "Needed for 100%",
+      "Unlock",
+      "Main rewards"
+     ],
+     "rows": [
+      [
+       "Races",
+       "40 unique (6 groups)",
+       "30 wins",
+       "Varies by group (Chapter 2-3 for some)",
+       "Prize money; 20 wins: Earn Cash, Not Kudos; 10 wins at Gellhorn/Thrillbilly/Boone: Repair Vehicle cheat"
+      ],
+      [
+       "Race Challenges (trials and stunt runs)",
+       "13",
+       "10 golds",
+       "Found on map",
+       "Medals"
+      ],
+      [
+       "Top Fun drone time trials",
+       "42 (14 locations x 3)",
+       "All 42",
+       "Found on map",
+       "Top Fun (one win per location)"
+      ],
+      [
+       "Stunts",
+       "397 (130 jumps, 202 under-bridge, 40 knife flights, 25 base jumps)",
+       "300",
+       "From the start",
+       "250: Cunning Stunts; 50 jumps: Unlimited Nitrous cheat"
+      ],
+      [
+       "Shooting ranges",
+       "42 gold medals at 2 ranges",
+       "42 golds",
+       "$5 Waiver Pass",
+       "The Shootist; 25 medals: ammo cheats"
+      ],
+      [
+       "Basketball hoops",
+       "100",
+       "90",
+       "From the start",
+       "Focus stat; Basketball challenges"
+      ],
+      [
+       "Pool",
+       "7 opponents (17 tables)",
+       "5 opponents",
+       "Rusty Anchor in Chapter 1",
+       "Wagers, Focus"
+      ],
+      [
+       "Mini golf",
+       "3 courses",
+       "2",
+       "From the start",
+       "Golf challenges"
+      ],
+      [
+       "Full golf",
+       "2 courses (Leaf Links, Mount Hailes)",
+       "Not required",
+       "From the start",
+       "Golf stats only"
+      ],
+      [
+       "Video games",
+       "4",
+       "Play all 4 once",
+       "Home console (not in Chapter 2) + arcade cabinets",
+       "Finish one: Stick Fiddler"
+      ],
+      [
+       "Fishing",
+       "34-35 species (sources differ)",
+       "Not required (Cal's quest is an optional task)",
+       "Pier by Jason's house",
+       "Baited My Tackle; 100 fish: Fisheye filter"
+      ],
+      [
+       "Hunting / Bret's Target Decks",
+       "15 decks",
+       "All 15",
+       "Jason only, Veteran Hunted after Coffee Break (Ch.2)",
+       "Cash, Camo Hunting Outfit; Fair Game"
+      ],
+      [
+       "Meditation",
+       "18 at 10 spots",
+       "15",
+       "Chapter 1 onward",
+       "Positive Mental Attitude; 50: Fast Forward filter"
+      ],
+      [
+       "Gym workouts",
+       "9 gyms on GTABase map (sources say 8 memberships)",
+       "Not required",
+       "Buy a membership",
+       "Strength/Cardio; 100 workouts: Body Armor cheat; Personal Best"
+      ],
+      [
+       "Challenges",
+       "80 (8 x 10)",
+       "70",
+       "All available from the start",
+       "50: One Last Thing; vehicle-spawn cheats; all 80: P-996 Lazer"
+      ],
+      [
+       "Crime (gang ops, banks, payday loans, stick-ups, smash 'n' grabs, vaults, fencing)",
+       "See Crime sections",
+       "See Crime sections",
+       "Chapters 1-4",
+       "Cash; several trophies"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "races",
+    "title": "Races",
+    "chapter": 0,
+    "intro": "40 unique races in 6 groups. Each has an entry fee and, if you lack a suitable car, a rental fee; a win should turn a profit. Winning one race at a venue unlocks the next.",
+    "bullets": [
+     "Needed: win any 30 of 40 for 100%; 20 different wins for Earn Cash, Not Kudos. Repeat wins of the same race don't count.",
+     "Winning 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway unlocks the Repair Vehicle cheat.",
+     "Track: Map > Activities > Racing; Progress > Activities > Racing (same order as PowerPyx's list).",
+     "GTABase's map lists 41 race markers because the Gellhorn Introduction has its own marker."
+    ],
+    "table": {
+     "head": [
+      "Group",
+      "Races",
+      "Where",
+      "Unlock"
+     ],
+     "rows": [
+      [
+       "Hit 'N' Run VC (street)",
+       "9",
+       "Vice City: Salton 3, La Perle 2, Ocean Beach 2, Gloriana Key 2",
+       "Chapter 3: after Dealer's Choice, Dre'Quan adds you to Manuel's group chat; then the optional mission Join a Street Race"
+      ],
+      [
+       "Animal Crackers (off-road)",
+       "8",
+       "Grayson, Redshaw's, Ranchers, Big Pine (2 each), Lummox and Mariana County",
+       "Not yet documented (found on map)"
+      ],
+      [
+       "Gellhorn International Raceway",
+       "11",
+       "South of Port Gellhorn, Kelly County",
+       "Talk to Beau and finish the supervised Introduction lap (beat 1:00.00); that opens the 5-race 'Keep it PG' amateur series, which opens the rest"
+      ],
+      [
+       "Boone Speedway (elimination)",
+       "2",
+       "South-west Hamlet, Vice-Dale County",
+       "Found on map"
+      ],
+      [
+       "Ambrosia Raceway (demolition)",
+       "2",
+       "North Ambrosia, Kelly County",
+       "Found on map"
+      ],
+      [
+       "Thrillbilly Mud Club",
+       "8 (6 dirt track, 2 oval)",
+       "Frogswater, North Kelly County",
+       "Chapter 2: Billy's optional Thrillbillies (Check Out the Mud Club) mission"
+      ]
+     ]
+    },
+    "tips": [
+     "You have 10 spare races, so skip the ones you can't win.",
+     "The Winning Streak challenge wants 1st place with a muscle car, a sports car and a supercar; Rally Winner wants consecutive wins at Thrillbilly, Gellhorn and Boone in one day."
+    ]
+   },
+   {
+    "id": "race-challenges",
+    "title": "Race Challenges (trials and stunt runs)",
+    "chapter": 0,
+    "intro": "13 solo time trials and trick-score runs with bronze, silver and gold targets. 100% needs 10 golds.",
+    "bullets": [
+     "Track: Progress > Activities > Race Challenges.",
+     "Stunt runs score points, so finishing fast alone won't earn a medal."
+    ],
+    "table": {
+     "head": [
+      "Challenge",
+      "Where",
+      "Gold target (games.gg)"
+     ],
+     "rows": [
+      [
+       "Ambrosia Raceway Trial",
+       "Ambrosia, Kelly County",
+       "0:15.000"
+      ],
+      [
+       "Hamlet BMX Stunt Run",
+       "North Hamlet (BMX)",
+       "3,000 pts"
+      ],
+      [
+       "Boone Speedway Trial",
+       "South-west Hamlet (rent a car for $400 if needed)",
+       "0:21.000"
+      ],
+      [
+       "Gellhorn Raceway Trial",
+       "Gellhorn Raceway",
+       "3:15.000"
+      ],
+      [
+       "Gellhorn Dragway Trial",
+       "Gellhorn Raceway",
+       "0:11.000"
+      ],
+      [
+       "Kalaga Cycling Trial",
+       "Starts at the Mount Kalaga summit, ends at the foot",
+       "1:05.000"
+      ],
+      [
+       "Mud Club Air Time Stunt Run",
+       "Thrillbilly Mud Club",
+       "1,600 pts"
+      ],
+      [
+       "Mud Club Drag Trial",
+       "Thrillbilly Mud Club",
+       "0:08.000"
+      ],
+      [
+       "Mud Club Hill Climb Trial",
+       "Thrillbilly Mud Club",
+       "0:20.000"
+      ],
+      [
+       "Mud Club Dirt Track Trial",
+       "Thrillbilly Mud Club",
+       "2:45.000"
+      ],
+      [
+       "Mud Club Oval Trial",
+       "Thrillbilly Mud Club",
+       "0:20.000"
+      ],
+      [
+       "Mud Club Swamp Run Trial",
+       "Thrillbilly Mud Club",
+       "0:32.000"
+      ],
+      [
+       "Waning Sands Motocross Stunt Run",
+       "North Waning Sands (motocross bike; checkpoints plus trick score)",
+       "3,000 pts"
+      ]
+     ]
+    },
+    "tips": [
+     "Skip the three you find hardest; 10 golds is enough."
+    ]
+   },
+   {
+    "id": "drone-trials",
+    "title": "Top Fun drone time trials",
+    "chapter": 0,
+    "intro": "Fly a Top Fun drone through checkpoint courses. 14 locations each have 3 trials (42 total), all needed for 100%.",
+    "bullets": [
+     "Beat par on the first two trials at a location to unlock the third; the third only needs to be finished.",
+     "Top Fun trophy: win one drone race at each of the 14 locations (you can have it before finishing all 42).",
+     "Locations (GTABase): Abandoned Mining Pit, Adler Creek, MacAlister Gold Mine, Tallaloko Lakeside Resort, Rushwood Logging, Millport, Draper Refinery West, Draper Refinery East, Draper Island Terminal, Port Gellhorn, Red Apple Orchard, Manifest Canyon, Evergreen Mall, Thundergolf, Hot Skidz, Waste Transfer Services, Allied Crystal, Captain O'Malley Marina and more (GTABase marks 42 course markers; it does not group them into 14).",
+     "Track: Map > Activities > Top Fun Drones; Progress > Activities > Top Fun Drones.",
+     "Par times: Not yet documented by the guides checked."
+    ]
+   },
+   {
+    "id": "stunts",
+    "title": "Stunts: stunt jumps, under the bridges, knife flights, base jumps",
+    "chapter": 0,
+    "intro": "Four stunt types share one counter of 397. Any 300 count for 100%; 250 earn Cunning Stunts (silver).",
+    "bullets": [
+     "Track: Progress > Activities > Stunts (press R3 on a type for the region breakdown). Map > Exploration (magnifying glass) > Stunt Spots: found = purple, done = white.",
+     "Rewards: 50 stunt jumps unlock the Unlimited Nitrous cheat. 50 skydives or base jumps from 300 ft+ unlock the Parachute cheat.",
+     "Parachutes: GTABase marks 16 parachute pickups on rooftops, towers, cranes and silos. Base-jump sites include Mount Kalaga, Kalaga Outcrop, Providence Canyon Antenna Mast and Vice City towers (The Sumerian, Pike Financial Center, Heath Bank, Arcadia Towers, Vice Civic Center).",
+     "Nothing is missable; every stunt stays on the map after completion."
+    ],
+    "table": {
+     "head": [
+      "Type",
+      "Total",
+      "Region split (PlayDay/PowerPyx)",
+      "How it counts"
+     ],
+     "rows": [
+      [
+       "Stunt Jumps",
+       "130",
+       "Vice-Dale 55, Kelly 29, Mariana 17, Lummox 16, Leonard 13",
+       "Land the jump. Each jump also has an optional side challenge (hover the icon to read it) that 100% does not need"
+      ],
+      [
+       "Under the Bridges",
+       "202",
+       "Vice-Dale 67, Kelly 51, Mariana 35, Leonard 32, Lummox 17",
+       "Fly an aircraft under the bridge or overpass"
+      ],
+      [
+       "Knife Flights",
+       "40",
+       "Not yet documented",
+       "Fly at a 90-degree bank through the gap between tall buildings"
+      ],
+      [
+       "Base Jumps",
+       "25",
+       "Not yet documented",
+       "Jump from the marked rooftop/peak and land; each has an optional par time"
+      ]
+     ]
+    },
+    "tips": [
+     "Under-the-bridge flights are the fastest way to the total: take a small plane or helicopter along the Macalister River, Moreau overpasses and Vice-Dale causeways.",
+     "97 stunts are spare, so you can skip knife flights entirely if they frustrate you."
+    ]
+   },
+   {
+    "id": "shooting-ranges",
+    "title": "Shooting ranges",
+    "chapter": 0,
+    "intro": "Two ranges with themed courses. Every gold medal (42) is needed for both 100% and The Shootist.",
+    "bullets": [
+     "Griffin Shooting Range (north-west Vice City / north of the airport): 6 courses x 3 difficulties = 18 golds. Courses on GTABase: Villa, Compound, Maze, Loop, Hook, 3-Point, Free Fire.",
+     "Rodgers Ranch (north-east of Port Gellhorn): 6 courses x 4 difficulties = 24 golds. Courses: Alien, Market, Cops & Robbers, Zombie, Hunting, Saloon.",
+     "Sources disagree on the course list: GTABase and PowerPyx count 6 per range; PlayDay's stats page lists 7 per range (including a 'Shooting' entry), and GTABase's map shows 7 named Griffin courses.",
+     "Entry: buy a $5 Waiver Pass from the clerk. Rental weapons ($10) are good enough for gold.",
+     "Cheats: 25 medals bronze+ = Max Ammo, 25 silver+ = Infinite Ammo, 25 golds = No Reload. Sources disagree on Max Ammo: one says 20 medals.",
+     "Track: Progress > Activities > Shooting Ranges."
+    ],
+    "tips": [
+     "Griffin courses reward speed over perfect hits; keep moving. Guides suggest Lucia there.",
+     "Rodgers Ranch is score-based and stationary: open with body shots to build the multiplier. Start with Market Range on Beginner.",
+     "Marksman challenge: a medal at both ranges in one day. Pro Marksman: gold in the hardest tier of 3 range events in a row."
+    ]
+   },
+   {
+    "id": "basketball",
+    "title": "Basketball hoops",
+    "chapter": 0,
+    "intro": "Pick up the ball beside any public hoop and score. Each hoop counts once.",
+    "bullets": [
+     "Total: 100 hoops. Needed: 90 for 100%; all 100 for the Basketball Pro challenge.",
+     "Scoring trains Focus.",
+     "Track: Map > Exploration > Points of Interest; Progress > Activities > Basketball (also tracks jump shots, layups, streaks and an 'Eris Challenge' checkbox whose requirement is Not yet documented).",
+     "Related challenges: Basketball Rookie (3 hoops in a day), Basketball Streak (10 in a row in under 2 minutes), Basketball Tour (score in every county), Basketball Pro (all 100)."
+    ]
+   },
+   {
+    "id": "pool",
+    "title": "Pool",
+    "chapter": 1,
+    "intro": "Eight-ball against bar regulars. 17 tables exist but only 7 have an opponent. Beat 5 different opponents for 100%.",
+    "bullets": [
+     "Track: Progress > Activities > Sports > Pool.",
+     "Pool trains Focus. You can wager on games (amounts Not yet documented).",
+     "Challenges: Pool Streak (win at 3 locations in a day), Triple Bank, 8-Ball Break."
+    ],
+    "table": {
+     "head": [
+      "Opponent location",
+      "Area",
+      "Note"
+     ],
+     "rows": [
+      [
+       "The Rusty Anchor",
+       "Key Lento, Mariana County",
+       "First game happens in Chapter 1; the opponent isn't always there"
+      ],
+      [
+       "Skeeter's",
+       "South Hamlet, Vice-Dale County",
+       ""
+      ],
+      [
+       "Zotico's",
+       "West Balsero, Vice City",
+       ""
+      ],
+      [
+       "The Thirsty Wolf",
+       "Belville, Leonard County",
+       ""
+      ],
+      [
+       "Jacob's Tavern",
+       "East Millport, Lummox County, by the Pay 'n' Spray",
+       ""
+      ],
+      [
+       "Delights Cabaret",
+       "Port Gellhorn, Kelly County",
+       "Closes after Chapter 2 but reopens later"
+      ],
+      [
+       "Kowaachobee Cafe & Bar",
+       "Buckskin Swamp, Kelly County",
+       ""
+      ]
+     ]
+    },
+    "tips": [
+     "If an opponent is missing, leave and return later or reload."
+    ]
+   },
+   {
+    "id": "golf",
+    "title": "Golf and mini golf",
+    "chapter": 0,
+    "intro": "Three mini-golf courses count for 100% (any 2). Two full golf courses exist but are not required.",
+    "bullets": [
+     "Track: Progress > Activities > Sports (one entry per course).",
+     "Hole counts: Not fully documented. One Polish guide says Mount Hailes has 18 holes and Leaf Links 9; King Gator and Frontier support 9 and 18 holes.",
+     "Challenges: Golf Rookie (18 holes at King Gator or Frontier in under 30 minutes, 3 under par or better), Golf Pro (18 holes at both in a day at par or better), Double Hole In One.",
+     "Controls: Not yet documented by the guides checked; follow the on-screen prompts."
+    ],
+    "table": {
+     "head": [
+      "Course",
+      "Type",
+      "Where"
+     ],
+     "rows": [
+      [
+       "King Gator Adventure Golf",
+       "Mini golf",
+       "Buckskin Swamp, Vice-Dale County"
+      ],
+      [
+       "Frontier Adventure Golf",
+       "Mini golf",
+       "Waning Sands, Leonard County"
+      ],
+      [
+       "Dino Golf Challenge",
+       "Mini golf (has a driving-range record)",
+       "Frogswater, Kelly County"
+      ],
+      [
+       "Leaf Links Golf Challenge",
+       "Full golf",
+       "Leaf Links, Vice Beach"
+      ],
+      [
+       "Mount Hailes Golf Challenge",
+       "Full golf (with driving range)",
+       "Mount Hailes Club, Waning Sands"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "video-games",
+    "title": "Video games and arcades",
+    "chapter": 1,
+    "intro": "Four in-game games. Launching each once counts for 100%; finishing every level of any one earns Stick Fiddler.",
+    "bullets": [
+     "Availability: the home console works in Chapter 1 (you play Tenebrae Lux and Street Trash III during Feng Shui), is gone in Chapter 2, and returns from Chapter 3.",
+     "Track: Progress > Activities > Games.",
+     "Which game is quickest for Stick Fiddler: Not yet documented; Bang For Your Buck has only 3 stages."
+    ],
+    "table": {
+     "head": [
+      "Game",
+      "Where",
+      "Content (PlayDay stats page)"
+     ],
+     "rows": [
+      [
+       "Tenebrae Lux",
+       "JoySystem console by the TV at home",
+       "Black-and-white exploration: 11 notebook pages, 12 puzzles, 20 shadow-creature sightings"
+      ],
+      [
+       "Street Trash III: Dezombifier",
+       "Home console; GTABase also maps Street Trash 3 arcade cabinets",
+       "Action shooter: 66 Core Cards and 6 Obsidian Cards to unlock"
+      ],
+      [
+       "Time Jackers: Rewind",
+       "Home console (third in the library)",
+       "7 zones"
+      ],
+      [
+       "Bang For Your Buck",
+       "Arcade cabinets around Leonida (GTABase maps 31 arcade cabinets of both games), e.g. outside Bargain World, Port Gellhorn",
+       "Light-gun hunting game: 3 stages, 15 cabinets"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "fishing",
+    "title": "Fishing",
+    "chapter": 1,
+    "intro": "Catch-and-release fishing from piers, shores and boats. It is not on the 100% list itself, but Cal's fishing quest counts as an optional task and earns a trophy.",
+    "bullets": [
+     "Unlock: pick up the rod on the small pier beside Jason's house in Key Lento (starts the tutorial). Starting lure: Small Saltwater Lure.",
+     "Controls: hold L2 to grip the rod and use Focus to see likely spots; hold R2 to charge and release to cast; press R2 to hook on a bite; steer a fighting fish with the left stick; rotate the right stick to reel; Circle resets a cast (and releases the fish on the result screen); Square cuts the line.",
+     "Fish cannot be kept or sold (GTABase); the result screen shows species, weight and records.",
+     "Species: sources disagree. GTABase says 35 fish; GTABase's map has hotspots for 34 named species (e.g. Tiger Grouper, Mahi-Mahi, Yellowfin Tuna, Largemouth Bass, Florida Gar, Atlantic Tarpon, Great Barracuda); one guide shows a '1/25' catch counter.",
+     "Hotspots: GTABase marks 36; reading the fishing magazine adds hotspots to your map.",
+     "Cal's quest: after Chapter 1's Feng Shui, Cal texts about a purple marker west of Key Lento. games.gg says the target is a Stoplight Parrotfish over 2 lb, caught from a boat in Gambit Bay. Beating him: Baited My Tackle.",
+     "Rewards: 100 fish caught unlocks the Fisheye filter cheat. Each catch adds Focus.",
+     "Challenges: Big Fish (20 lb+), Catch of the Day (3 fish with each lure type in a day), Angler (4 species in under 6 minutes), Pro Angler (every species)."
+    ],
+    "tips": [
+     "Cast slightly past visible fish and reel slowly so they can bite."
+    ]
+   },
+   {
+    "id": "hunting-target-decks",
+    "title": "Hunting and Bret's Target Decks",
+    "chapter": 2,
+    "intro": "Jason hunts for Bret Vogel in Lummox County and beyond. All 15 Target Decks are required for 100%.",
+    "bullets": [
+     "Unlock: Jason only, alone. Bret's first quest Veteran Hunted appears after Chapter 2's Coffee Break; it gives you the Killtelligence SM-69 rifle. Later decks appear as purple markers.",
+     "Track: Map > Activities > Target Deck; Progress > Contacts > Bret Vogel.",
+     "Carcasses must be Pristine or Good: one clean head or heart shot. Use Focus (L3 + R3) to see vital spots; check the exact species with binoculars or the scope first.",
+     "Large animals (bear, boar, crocodile) are collected by Bret's team after you photograph and call; small ones go in an open-bed vehicle such as a Declasse Yosemite 1500.",
+     "Weapons: SM-69 for deer, boars and predators; Wortham W-22 for small game.",
+     "Fair Game: kill one of the unique animals, photograph it and call Bret; pops when the call ends. GTABase notes sources disagree on which animal triggers it.",
+     "Unique animals (Legendary Hunter challenge needs all 8; GTABase map candidates): Legendary Deer, soot-spotted cottontail rabbit, albino alligator, mutant American crocodile (power-plant cooling basin), tranquilized bear with a rope, caged tiger, Northern albino raccoon, Karkinos giant crab. Which 8 count: Not yet documented.",
+     "Hunting spots: GTABase marks 21 entries, including Pelican Valley (gators, black foxes), Grassrivers (panthers), Big Pine (black bears), Bobcat Key (bobcats), Gellhorn, Grayson and Moreau."
+    ],
+    "table": {
+     "head": [
+      "Deck",
+      "Animals",
+      "Where",
+      "Reward"
+     ],
+     "rows": [
+      [
+       "1",
+       "Whitetail Buck + Whitetail Doe",
+       "Mount Kalaga National Park, around the Abandoned Concrete Plant",
+       "Not yet documented"
+      ],
+      [
+       "2",
+       "Leonida Wild White Tom, Eastern Spotted Skunk, Wild Boar",
+       "Adler Creek, Bonanza, Mount Kalaga NP",
+       "Not yet documented"
+      ],
+      [
+       "3",
+       "Cane Toad, Nutria, Nile Monitor",
+       "West and East Buckskin Swamp, Pelican Valley",
+       "Not yet documented"
+      ],
+      [
+       "4",
+       "Golden Fox, Eastern Diamondback Rattlesnake, Nine-Banded Armadillo",
+       "Marked search areas",
+       "About $3,100 + Camo Hunting Outfit"
+      ],
+      [
+       "5",
+       "Northern Black Coyote, Black Fox, Leonida Black Panther",
+       "Fields; panther in the densest woods",
+       "About $7,250"
+      ],
+      [
+       "6",
+       "American Crocodile, Leonida Cottonmouth, Marsh Rabbit",
+       "Water's edge and nearby brush",
+       "About $1,100"
+      ],
+      [
+       "7-15",
+       "Not yet documented",
+       "Not yet documented",
+       "Not yet documented"
+      ]
+     ]
+    },
+    "tips": [
+     "If the next deck doesn't arrive, recheck the last one for a missing or damaged animal.",
+     "Hunting Spree challenge: a boar, a rattlesnake and a panther in under 15 minutes without taking damage."
+    ]
+   },
+   {
+    "id": "gym-fitness",
+    "title": "Gyms, workouts and stats",
+    "chapter": 0,
+    "intro": "Strength raises max health; Cardio raises max stamina. Gyms are the fastest way to train both.",
+    "bullets": [
+     "Gyms on GTABase's map (9): Ajax Gym, Vice Beach Outdoor Gym, Aichi Condominiums Outdoor Gym, Y Hotel Fitness Club, Dynamix Fitness, Venus Fitness, Zenith, Vice Seven Condominiums Gym, Grand Majestic Gym. The existing guide counts 8 gym memberships (not required for 100%).",
+     "Buy a membership at the front desk (price Not yet documented). Jason's house has free weights on the terrace.",
+     "Equipment: lat pulldown, bench press, squat, deadlift, chest fly, treadmill, bike, punching bag. Three exercises complete the day's workout; missing your workout window too often can drop a level.",
+     "Vending machines sell protein and energy drinks that boost stamina before exercise. Eat and sleep first for better gains.",
+     "Running, cycling and swimming outdoors also build Cardio. Focus is trained by basketball, pool, fishing and meditation, not the gym.",
+     "Rewards: 100 workouts unlock the Body Armor cheat. Maxing Strength for both characters earns Personal Best; train together after Coffee Break, since the partner trains too.",
+     "Challenges: Gym Member, Balanced Workout (every equipment type in one day), Strength Regime and Cardio Regime (level 4 for both characters for 5 consecutive days)."
+    ]
+   },
+   {
+    "id": "challenges",
+    "title": "Challenges (80)",
+    "chapter": 0,
+    "intro": "Eight categories of ten, all open from the start. 70 for 100%, 50 for One Last Thing. Five in a category and all ten in a category each unlock a vehicle-spawn cheat; all 80 unlock the P-996 Lazer.",
+    "table": {
+     "head": [
+      "Category",
+      "Challenges (PowerPyx)",
+      "Cheats (5 / all 10)"
+     ],
+     "rows": [
+      [
+       "Survival",
+       "Alligator Kills (3), Big Fish (20 lb+), Marksman, Catch of the Day, Zoologist (20 species), Angler, Pro Marksman, Hunting Spree, Pro Angler (every species), Legendary Hunter (8 unique animals)",
+       "Airboat 09 / Rhino Tank"
+      ],
+      [
+       "Combat",
+       "Speed Kills, Melee Combat, Explosive Combat, Headshots (4 in one Combat Focus), Drive-Bys, Stealth Sniping, Incendiary, Revolver Headshots (6 without reloading), Long-Range Sniping (300 ft), High Explosive",
+       "Speeder 700 GT / Bravado Banshee"
+      ],
+      [
+       "Criminal",
+       "Mugging, Stick Ups (3 in a day), Carjacking, Mugging Spree ($500), Cop Car Theft, Cop Weapon Theft, Stick Up Spree (2 stores in each county in 20 min), Cop Tow (1 mile), Carjacking Spree (10 makes in 30 min), Carjacking Pro ($100,000 in a day)",
+       "Maibatsu Sanchez / Western Zombie Bobber"
+      ],
+      [
+       "Exploration",
+       "WAiNK Locations (4), Skyscrapers (5 tallest), Collectible Cards (3 in all 5 counties), Encyclopedia (100 discoveries), Underwater Discoveries (25), Rail Tour, Underwater Treasures (85), Black Hole Wrecks (all 11), Road Trip, Helipad Flyovers (41 in 10 min)",
+       "Nagasaki Sea Sparrow / Nagasaki Carbon RS"
+      ],
+      [
+       "Fitness",
+       "Gym Member, Foot Travel (5 mi), Pro Cyclist (15 mi), Pro Swimmer (3 mi), Balanced Workout, Strength Regime, Cardio Regime, Waning Sands Run (13 min), Tequesta Swim (15 min), Southwind Cycle (22 min)",
+       "Tuff BMX / '65 Vapid Dominator"
+      ],
+      [
+       "Shopping",
+       "Vehicle Modder, Grocery Shopper, Well Armed, Well Groomed ($1,000), Stylishly Armed, Well Dressed ($5,000), Custom Ride ($20,000 in one visit), Heavily Armed ($50,000), Serious Modder ($125,000), Nest Egg ($1,500,000 banked)",
+       "Maibatsu Boomazoom / Truffade Thrax"
+      ],
+      [
+       "Sports",
+       "Basketball Rookie, Golf Rookie, Basketball Streak, Pool Streak, Basketball Tour, Golf Pro, Triple Bank, Basketball Pro (all 100), 8-Ball Break, Double Hole In One",
+       "Vapid Stanier G2 Taxi / Brimstone Golfer"
+      ],
+      [
+       "Vehicle",
+       "Vehicle Discovery, Wheelie (0.25 mi), Winning Streak, Throttled (100 mph for 2 min), Drawbridge Jump, Top Speed (175 mph), Train Landing, Oceanarium Jump, Rally Winner, Train Jump",
+       "Lapwing Mallard / Progen Emerus"
+      ]
+     ]
+    },
+    "tips": [
+     "Good skip candidates (only 70 needed): Nest Egg, Serious Modder, Black Hole Wrecks, Helipad Flyovers, Train Landing, Pro Angler, Legendary Hunter, Basketball Pro, 8-Ball Break, Double Hole In One.",
+     "Black Hole Wrecks and Underwater Treasures (85) overlap with Kenton's dives, so do them together."
+    ]
+   },
+   {
+    "id": "nightlife-services",
+    "title": "Nightclubs, bars, tattoos, hair and partner time",
+    "chapter": 0,
+    "intro": "Free-roam venues that cost money and build your relationship but are not on the 100% list.",
+    "bullets": [
+     "Nightclubs (GTABase, 5): The Vault and NINE1NINE (Downtown Vice City), Effluvia (Ocean Beach), plus the Jack of Hearts (Crosstown) and Delights cabaret (Port Gellhorn). Delights is closed for part of the story and reopens in Chapter 3.",
+     "Bars: GTABase maps 140. Buying your partner a drink raises the relationship meter. The Ocean View rooftop bar on Ocean Beach is the In The Beginning... trophy spot.",
+     "Tattoo parlours (11), each with a style: Inked Mermaid (American Traditional, Key Lento), Layin' Ink (Black & Gray), Dominion Ink (Anime), Hyper Ink (Illustrative), Cross My Heart (New School), Inkomplete (Old School), Twa Ponya (Neo-Traditional), Black Spot (Geometric & Blackwork), Blood Sugar (Lettering), Freedom Tattoo (Stick & Poke). Electric Fang (Stockyard, FAILE designs) opens only with the Ultimate Edition.",
+     "Barbers and salons: GTABase maps 18. Spending $1,000 there completes the Well Groomed challenge. Magazine scans add extra styles (see Discovered Styles).",
+     "Car meets: GTABase maps 3 (including Sebring Circle and a late-night meet in the Vice Dock parking lot, seen around 11 pm). What they offer: Not yet documented.",
+     "Relationship meter (GTABase): 4 levels (Hot Together, Crazy in Love, Not So Hot, Running on Empty). Raise it by greeting your partner, buying drinks, holding hands, answering calls and texts, robbing together and doing sports/leisure as a couple. Ignoring them, long separations and abandoning them lower it. Check it with the Touchpad or by holding D-pad Right.",
+     "Sources disagree on consequences: GTABase says the meter affects the ending and a breakup is possible; GamesRadar says Jason and Lucia can't break up.",
+     "Partner cheats: 4 hours holding hands = Golden Hour; 8 hours together = Dollhouse; 50 activities together = Videotape; 25 gang ops together = Pinhole; 50 store robberies together = Faded Glory.",
+     "Dedicated date missions: Not yet documented."
+    ]
+   },
+   {
+    "id": "crime-overview",
+    "title": "Crime activities: what counts for 100%",
+    "chapter": 0,
+    "intro": "Robberies are filtered under Map > Robberies (money-bag icon). Hovering a target shows security level, estimated take and key valuables.",
+    "table": {
+     "head": [
+      "Crime",
+      "Total",
+      "Needed",
+      "Unlock"
+     ],
+     "rows": [
+      [
+       "Gang Operations (Illegal Operations)",
+       "39 (+1 Ultimate Edition store that doesn't count)",
+       "39",
+       "From Chapter 1; about 19 are marked automatically by story tips"
+      ],
+      [
+       "Stick-ups (convenience, fast food, liquor)",
+       "91",
+       "50",
+       "From the start"
+      ],
+      [
+       "Smash 'n' Grabs (pawn shops + jewelry stores)",
+       "35",
+       "34",
+       "Pawn shops after Coffee Break (Ch.2); jewelry stores after Yasmani's Jewelry Jobs (Ch.3)"
+      ],
+      [
+       "Payday Loans",
+       "7",
+       "7",
+       "After Credit Check (Ch.3)"
+      ],
+      [
+       "Bank Jobs",
+       "22 (14 small + 8 large)",
+       "22",
+       "After Credit Check (Ch.3)"
+      ],
+      [
+       "Vaults (large banks)",
+       "8",
+       "8",
+       "After the optional Chapter 4 mission That's Where The Money Is..."
+      ],
+      [
+       "Narcotics fenced",
+       "-",
+       "$100,000",
+       "Any fence"
+      ],
+      [
+       "Jewelry fenced",
+       "-",
+       "$100,000",
+       "Any fence"
+      ],
+      [
+       "Marked bills fenced",
+       "-",
+       "$250,000",
+       "Needs the Dye Pack Jammer (Credit Check, Ch.3)"
+      ],
+      [
+       "Vehicles fenced",
+       "-",
+       "$200,000",
+       "Moses (Ch.2); Pay 'n' Spray tracker cars and Randy's Wish List (Ch.3)"
+      ]
+     ]
+    },
+    "tips": [
+     "Nothing in crime is missable: cleared targets respawn after a long cooldown (e.g. Kingpin Bowling returns in Chapter 3), and cash and drugs restock; unique weapons, watches and cars are one-time.",
+     "Pocket cash caps at $20,000; deposit at an ATM. Loot bags and pocket cash are lost if you die or are busted."
+    ]
+   },
+   {
+    "id": "gang-operations",
+    "title": "Gang Operations",
+    "chapter": 1,
+    "intro": "Armed gang hideouts holding drugs, cash, safes and key valuables. An operation only counts when every key valuable (unique weapon, watch, safe, standout car) is taken.",
+    "bullets": [
+     "Total: 39 for 100% across 9 gang groups (crime research file): Kingfishers 3, Kolt & Associates 5, M7 2, La Polilla Negra 2, Final Chapter 4, San4San 5, PTT Youngin$ 2, Guardia Brothers 3, other criminals 13.",
+     "Pest Control: rob one from each gang. Track in Progress > Gangs.",
+     "Safes: enter a code found on notes, laptops or wall maps (Focus L3 + R3 highlights people who know it), force small safes, or sticky-bomb (loud, destroys some cash).",
+     "Rewards: Let's Go Bowling (Kingpin Bowling, Chapter 2); 25 ops with your partner unlock the Pinhole filter. Watches here count toward Discovered Styles.",
+     "Unvisited ops show as 'Robbery Opportunity'; cleared ones read 'Gang temporarily disbanded'."
+    ]
+   },
+   {
+    "id": "store-robberies",
+    "title": "Stick-ups and Smash 'n' Grabs",
+    "chapter": 0,
+    "intro": "Quick shop robberies. Stick-ups are cashier jobs; Smash 'n' Grabs are pawn and jewelry stores where you must also loot the back safe and display cases.",
+    "bullets": [
+     "Threaten the clerk and rob the register, or take a hostage to the back-room safe. A back-room laptop lets you disarm security and destroy footage so police don't get your description.",
+     "Stores show 'Previously hit' with a lower take and restock after a few in-game days.",
+     "Trophies: Sneakthief (undetected jewelry store robbery, after Yasmani's Jewelry Jobs); Retail Therapy (3 shops back-to-back with your partner while wanted).",
+     "Challenges: Stick Ups (3 in a day), Stick Up Spree (2 in each county in 20 minutes). Faded Glory filter: 50 store robberies with your partner."
+    ]
+   },
+   {
+    "id": "banks-payday-vaults",
+    "title": "Bank Jobs, Payday Loans and Vaults",
+    "chapter": 3,
+    "intro": "Marked-bill robberies unlocked by Raul's crew. All 22 banks, 7 payday loans and 8 vaults are needed for 100%.",
+    "bullets": [
+     "Credit Check (Chapter 3) gives the Dye Pack Jammer; without it fences won't take marked bills.",
+     "Small banks: loot the teller cash drawer and the back safe (both needed). Large banks also need the vault.",
+     "Payday loans: threaten the teller, take the drawers, loot the back safe, escape. Take values on GTABase: $2,000 to $25,000 depending on the store.",
+     "Vaults: after the optional Chapter 4 mission That's Where The Money Is..., follow an armored van to a large bank and break in while the vault is open; instant 4-star wanted level. Yasmani sells van tips for $10,000 after you rob two payday loans. GTABase lists vault takes from about $65,000 to $205,000.",
+     "Trophies: Maximum Withdrawal (5 vaults), A Classic Blitz Play (armored truck), Hot Together (4 stars with partner), Bad Luck, I Guess (Lucia alone at Little Cuba Payday Loans), Dime on the Dollar ($250,000 marked bills)."
+    ]
+   },
+   {
+    "id": "fencing",
+    "title": "Fences and laundering",
+    "chapter": 1,
+    "intro": "Fences buy drugs, jewelry, marked bills and cars. Rates differ a lot, so sell to the right person.",
+    "table": {
+     "head": [
+      "Fence",
+      "Chapter",
+      "Buys (rate)"
+     ],
+     "rows": [
+      [
+       "Brian's Lockup, Key Lento",
+       "1 (gone after Ch.1)",
+       "Narcotics, jewelry, marked bills (all very low)"
+      ],
+      [
+       "Donnie's trailer, Key Lento",
+       "1 (gone after Swamped)",
+       "Narcotics low; jewelry and bills very low"
+      ],
+      [
+       "Moses, Watkins Auto Parts, Port Gellhorn",
+       "2",
+       "Untracked stolen cars; respray, repair, register"
+      ],
+      [
+       "Dunk's trailer, Port Gellhorn",
+       "2",
+       "Narcotics low, jewelry low, bills very low"
+      ],
+      [
+       "Tyrone, La Perle",
+       "3 (after Here, Kitty Kitty)",
+       "Narcotics high, jewelry and bills medium"
+      ],
+      [
+       "Yasmani, Little Cuba",
+       "3 (after Boobie Time)",
+       "Narcotics medium, jewelry and bills high"
+      ],
+      [
+       "Randy, Balsero",
+       "3",
+       "High-end cars (Wish List)"
+      ],
+      [
+       "Kenton Rees, Key Lento",
+       "1",
+       "Shipwreck treasure"
+      ],
+      [
+       "Pawn shops",
+       "2 (crime research file)",
+       "Collectible cards, meteorites"
+      ]
+     ]
+    },
+    "tips": [
+     "Best rates: narcotics to Tyrone; jewelry and marked bills to Yasmani.",
+     "You can also fence by garage drop-off after Yasmani, or ask your partner to 'Fence Goods' when the bag is in your car's trunk.",
+     "Pixel Art filter: $250,000 from selling collectibles. Dark Mirror filter: $500,000 selling vehicles."
+    ]
+   },
+   {
+    "id": "kitty-litter-labs",
+    "title": "Kitty Litter labs (Tyrone)",
+    "chapter": 3,
+    "intro": "Jason burns down synthetic-drug labs for Tyrone. Required for his strand and the Spin On This! trophy; the strand counts as optional tasks.",
+    "bullets": [
+     "Unlock: Chapter 3 mission Here, Kitty Kitty; Dook sends the first lab (East La Perle trailer). Jason only.",
+     "Count: sources disagree. PowerPyx says 14 labs (and lists 13); GTABase's map lists 20 (trailers, condos and lockups in La Perle, Crosstown, Rockridge, Balsero, Decor District, Little Cuba, Salton, Tequesta, Vice-Dale and Vice City).",
+     "Pay: $2,000 or $2,500 per lab via BuckMe (PowerPyx).",
+     "How: look for a laundry van outside, get in (Snap Gun or forced door on some), then shoot the gas canisters or throw a Molotov. North Balsero lockup keypad: 1999 (on the billboard).",
+     "Labs show as purple search areas; destroyed labs stay burnt. Not missable."
+    ]
+   },
+   {
+    "id": "discovery",
+    "title": "Discovery: vehicles, weapons and animals",
+    "chapter": 0,
+    "intro": "The 3% Discovery block of the 100% list. Everything is logged by scanning or holding items.",
+    "table": {
+     "head": [
+      "Item",
+      "Total",
+      "Needed",
+      "How"
+     ],
+     "rows": [
+      [
+       "Base-model vehicles",
+       "277",
+       "200",
+       "Scan with WAiNK (hold D-pad Up, then hold R1); boats and aircraft count. 100 = Whip It Good"
+      ],
+      [
+       "Standout vehicles",
+       "about 280 (GTABase maps 273)",
+       "Not required",
+       "Unique variants; scanning them is optional"
+      ],
+      [
+       "Standard-issue weapons",
+       "66 (53 guns, 9 melee, 4 explosives)",
+       "50",
+       "Hold each once: buy at Ammu-Nation or take from enemies"
+      ],
+      [
+       "Unique weapons",
+       "GTABase maps 117 (existing guide: 130)",
+       "Not required",
+       "Found in gang ops, wrecks and hideouts"
+      ],
+      [
+       "Animals studied",
+       "255",
+       "100",
+       "Hold L1 for binoculars, zoom with D-pad Up, hold R1 to study. Each dog and cat breed, fish and bird counts"
+      ]
+     ]
+    }
+   }
+  ],
+  "trophies": [
+   {
+    "id": "trophy-overview",
+    "title": "Trophy list overview",
+    "chapter": 0,
+    "intro": "55 trophies: 1 Platinum, 2 Gold, 6 Silver, 46 Bronze; 28 hidden. On Xbox the 54 achievements total 1,000 Gamerscore, and the Platinum equivalent is a 0G Mythic achievement (GTABase).",
+    "bullets": [
+     "All trophies are single-player; there are no online, DLC or difficulty trophies, and there is no New Game+.",
+     "Difficulty 4/10, about 200 hours, 1 playthrough (PowerPyx).",
+     "Cheats disable trophies and saving for the session; save before trying any.",
+     "Missable trophies: none according to PowerPyx. The only debated item is the Chapter 1 balcony meditation for Positive Mental Attitude (GTABase flags it as possibly missable; a Chapter 2 replacement spot is reported).",
+     "Avoid the permanent 'Irredeemable' Criminal Profile (GTABase); it is not a trophy blocker in any source, but it changes how your characters are treated.",
+     "Story spoilers: every trophy's 'chapter' field in trophy_list gives the earliest chapter whose content it reveals, so the site can mask names and text until then."
+    ]
+   },
+   {
+    "id": "trophy-roadmap",
+    "title": "Platinum roadmap",
+    "chapter": 0,
+    "intro": "One playthrough. Story first, mopping up as you go, then the 100% grind.",
+    "bullets": [
+     "Chapter 1: read the 5 magazines in Jason's house, do the balcony meditation, start Kenton's dives after Island Dreams, beat Cal at fishing after Feng Shui, play Tenebrae Lux and Street Trash III at home.",
+     "Chapter 2: Starlet Motel magazines and the Delights Vicki card; Billy's Mud Club strand; Bret's Veteran Hunted (Jason alone); Moses and Scooter Bros; Hit Kingpin Bowling for Let's Go Bowling; buy garages after Daily Driver. Hot Together, Retail Therapy and Personal Best become possible after Coffee Break.",
+     "Chapter 3: Dye Pack Jammer (Credit Check) opens banks and payday loans (do Bad Luck, I Guess here as Lucia); Yasmani's jewelry jobs (Sneakthief, Retail Therapy); Key Cloner (Capital Offense); Andy, Randy and Tyrone strands; Hit 'N' Run races.",
+     "Chapter 4: That's Where The Money Is... opens vaults (Maximum Withdrawal, A Classic Blitz Play, often Hot Together).",
+     "After the credits: cheats menu and the 100% page open. Finish collectibles (cards, WAiNK, flamingos, styles), activities (shooting golds, drones, 300 stunts, 70 challenges, 15 target decks), and crime totals for A Long Road.",
+     "Do the hidden one-offs any time: In The Beginning..., Catch Me If You Can, Challenging Tank, Ten Pin, The Truth Is Out There (after 2 AM, solo)."
+    ]
+   },
+   {
+    "id": "trophies-story",
+    "title": "Story trophies",
+    "chapter": 1,
+    "intro": "Unmissable trophies for main missions. Mask by chapter.",
+    "table": {
+     "head": [
+      "Trophy",
+      "Grade",
+      "Xbox",
+      "Description",
+      "How",
+      "Earliest",
+      "Hidden"
+     ],
+     "rows": [
+      [
+       "Just Like Paradise",
+       "Bronze",
+       "5G",
+       "Complete Gone Fishing.",
+       "Story: the first main mission of Chapter 1.",
+       "Ch.1",
+       "Yes"
+      ],
+      [
+       "Paradise Lost",
+       "Bronze",
+       "20G",
+       "Complete Chapter 1.",
+       "Story. Pops after the first Chapter 2 main mission, What's in the Bag?",
+       "Ch.2",
+       "Yes"
+      ],
+      [
+       "Trust",
+       "Bronze",
+       "10G",
+       "Complete Breakfast Run.",
+       "Story: Chapter 2 main mission.",
+       "Ch.2",
+       "Yes"
+      ],
+      [
+       "T**s Ass Drug Money",
+       "Bronze",
+       "20G",
+       "Complete Chapter 2.",
+       "Story. Pops after the first Chapter 3 main mission, Welcome to Vice City.",
+       "Ch.3",
+       "Yes"
+      ],
+      [
+       "Break the Bank",
+       "Bronze",
+       "25G",
+       "Complete The Cartel Heist.",
+       "Story: Chapter 3 main mission.",
+       "Ch.3",
+       "Yes"
+      ],
+      [
+       "Vice City, Baby!",
+       "Bronze",
+       "20G",
+       "Complete Chapter 3.",
+       "Story. Pops after the first two Chapter 4 main missions, Ocean Beach and Another Life.",
+       "Ch.4",
+       "Yes"
+      ],
+      [
+       "Family Matters",
+       "Bronze",
+       "15G",
+       "Complete Child's Play.",
+       "Story: Chapter 4 main mission.",
+       "Ch.4",
+       "Yes"
+      ],
+      [
+       "DWNFALL",
+       "Bronze",
+       "15G",
+       "Complete Headliners.",
+       "Story: Chapter 4 main mission.",
+       "Ch.4",
+       "Yes"
+      ],
+      [
+       "Hi-Jacked",
+       "Bronze",
+       "25G",
+       "Complete VCIA Takedown.",
+       "Story: Chapter 4 main mission.",
+       "Ch.4",
+       "Yes"
+      ],
+      [
+       "Top Of The World, Ma",
+       "Bronze",
+       "20G",
+       "Complete Chapter 4.",
+       "Story. Sources disagree on when it pops: PowerPyx ties it to Starting From Zero; GTABase lists it only as a Chapter 4 story trophy.",
+       "Ch.5",
+       "Yes"
+      ],
+      [
+       "Snow Storm",
+       "Bronze",
+       "25G",
+       "Complete Operation Savage Glory.",
+       "Story: Chapter 5 main mission.",
+       "Ch.5",
+       "Yes"
+      ],
+      [
+       "You Gotta Know When to Get Off",
+       "Gold",
+       "50G",
+       "Complete the final mission.",
+       "Finish the last main mission (PowerPyx names it Starting From Zero). Free roam continues afterward, and cheats and the 100% page unlock.",
+       "Ch.6",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "trophies-strangers",
+    "title": "Strangers and contact trophies",
+    "chapter": 1,
+    "intro": "Side strands. The contact names reveal story characters, so mask by chapter.",
+    "table": {
+     "head": [
+      "Trophy",
+      "Grade",
+      "Xbox",
+      "Description",
+      "How",
+      "Earliest",
+      "Hidden"
+     ],
+     "rows": [
+      [
+       "Strangers & Freaks",
+       "Silver",
+       "30G",
+       "Complete 8 mission strands for strangers across Leonida.",
+       "PowerPyx: Kirk (3), Kyle (3), Alvan (2), Yago (4), Pilot Pete (5), Dr. Merle (1), Freddie (1), Papa Audacity (6). Moses, Tyrone, Yasmani, Andy, Billy and Eddie don't count. GTABase confirms only Kirk, Kyle, Yago and Pilot Pete.",
+       "Any",
+       "No"
+      ],
+      [
+       "Baited My Tackle",
+       "Bronze",
+       "10G",
+       "Beat Cal in a fishing challenge.",
+       "After Chapter 1's Feng Shui, Cal texts about a purple fishing marker west of Key Lento. Do it and out-fish him.",
+       "Ch.1",
+       "No"
+      ],
+      [
+       "This Was No Boat Accident",
+       "Bronze",
+       "15G",
+       "Complete the final mission for Kenton.",
+       "Kenton strand from Chapter 1 (after Island Dreams): Search the Dive Sites, Check in with Kenton, Maritime Dispute. Maritime Dispute triggers after Chapter 3.",
+       "Ch.1",
+       "Yes"
+      ],
+      [
+       "The Lone Rider",
+       "Bronze",
+       "15G",
+       "Complete the final mission for Billy.",
+       "Billy's strand at Thrillbillies Mudclub, Kelly County, after Chapter 2's Coffee Break; ends with Hometown Heroes.",
+       "Ch.2",
+       "Yes"
+      ],
+      [
+       "Fair Game",
+       "Bronze",
+       "15G",
+       "Hunt a unique animal for Bret.",
+       "Jason only. After Bret's first quest Veteran Hunted (after Coffee Break), kill one of the unique animals, photograph it and call Bret. Pops when the call ends.",
+       "Ch.2",
+       "Yes"
+      ],
+      [
+       "Road to Rehabilitation",
+       "Bronze",
+       "15G",
+       "Complete the final mission for Andy.",
+       "Lucia's Andy strand from Chapter 3: Climbing the Cellerichain (Parts 1-3), Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.",
+       "Ch.3",
+       "Yes"
+      ],
+      [
+       "Supply & Demand",
+       "Bronze",
+       "20G",
+       "Complete the final mission for Randy.",
+       "Randy's strand after Chapter 3's Clonin' Keys, Makin' GS: Randy's Wish List (16 cars), Dale Mamba, Mansion Thrax, Delivery Day.",
+       "Ch.3",
+       "Yes"
+      ],
+      [
+       "Spin On This!",
+       "Bronze",
+       "15G",
+       "Complete the final mission for Tyrone.",
+       "Jason only, after Chapter 3's Here, Kitty Kitty. Destroy the Kitty Litter (synthetic) labs for Tyrone, then complete Spin On This.",
+       "Ch.3",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "trophies-activities",
+    "title": "Activity and collection trophies",
+    "chapter": 0,
+    "intro": "Earned through free-roam activities and collectibles.",
+    "table": {
+     "head": [
+      "Trophy",
+      "Grade",
+      "Xbox",
+      "Description",
+      "How",
+      "Earliest",
+      "Hidden"
+     ],
+     "rows": [
+      [
+       "A Long Road",
+       "Gold",
+       "100G",
+       "Attain 100% Completion.",
+       "Fill every row of Progress > Stats > 100% Completion (visible after the credits). See the 100% checklist. Hardest trophy on the list.",
+       "Any",
+       "No"
+      ],
+      [
+       "Cunning Stunts",
+       "Silver",
+       "40G",
+       "Complete 250 Stunts.",
+       "Any mix of the 397 stunts: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights, 25 base jumps. Under-bridge flights are fastest. 100% needs 300.",
+       "Any",
+       "No"
+      ],
+      [
+       "The Shootist",
+       "Silver",
+       "40G",
+       "Earn a gold medal in all Shooting Range challenges.",
+       "42 golds: Griffin Shooting Range (18) and Rodgers Ranch (24). Buy the $5 Waiver Pass from the clerk at each.",
+       "Any",
+       "No"
+      ],
+      [
+       "Don't Touch My Deck",
+       "Silver",
+       "30G",
+       "Complete 3 Collectible Card sets.",
+       "Fastest: Backyard Wrestling (12) + Delights Dancers (18) + any 24-card set.",
+       "Any",
+       "No"
+      ],
+      [
+       "You WAiNKer!",
+       "Silver",
+       "30G",
+       "WAiNK It at 100 locations.",
+       "Any 100 of 108 WAiNK locations (landmarks, curiosities, sculptures, Peewees billboards, No Flusher tags). Ahol art and murals don't count.",
+       "Any",
+       "No"
+      ],
+      [
+       "Master of None",
+       "Bronze",
+       "20G",
+       "Try each type of activity once.",
+       "Do all 9 types once: fishing, hunting, golf, shooting range, pool, score a basketball hoop, play an arcade game, win a race or drone race, perform a stunt.",
+       "Any",
+       "No"
+      ],
+      [
+       "Top Fun",
+       "Bronze",
+       "15G",
+       "Win a Top Fun Drone Race at every location.",
+       "Win one race at each of the 14 drone locations. 100% needs all 42 trials.",
+       "Any",
+       "No"
+      ],
+      [
+       "Earn Cash, Not Kudos",
+       "Bronze",
+       "20G",
+       "Win 20 different races.",
+       "Win 20 unique races of the 40; repeat wins don't count.",
+       "Any",
+       "No"
+      ],
+      [
+       "Stick Fiddler",
+       "Bronze",
+       "10G",
+       "Complete an arcade game.",
+       "Clear every level of one game. Three are on the TV at home (Tenebrae Lux, Street Trash III, Time Jackers Rewind); Bang For Your Buck is on arcade cabinets.",
+       "Any",
+       "No"
+      ],
+      [
+       "One Last Thing",
+       "Bronze",
+       "5G",
+       "Complete 50 Challenges.",
+       "50 of the 80 challenges in Progress > Challenges. 100% needs 70.",
+       "Any",
+       "No"
+      ],
+      [
+       "Positive Mental Attitude",
+       "Bronze",
+       "10G",
+       "Meditate at every spot across Leonida.",
+       "18 meditations at 10 spots; both characters at each outdoor spot. Ascent on Mount Kalaga appears last. Sources disagree on whether the Chapter 1 balcony meditation is needed (see Meditation Spots).",
+       "Any",
+       "No"
+      ],
+      [
+       "Whip It Good",
+       "Bronze",
+       "20G",
+       "Discover 100 vehicles.",
+       "Scan 100 different vehicles with WAiNK (hold D-pad Up, then hold R1). Covered by the 200 base-model scans for 100%.",
+       "Any",
+       "No"
+      ],
+      [
+       "The Goodtime State",
+       "Bronze",
+       "20G",
+       "Explore all of Leonida.",
+       "Clear all map fog; fly a plane over every dark area.",
+       "Any",
+       "No"
+      ],
+      [
+       "Personal Best",
+       "Bronze",
+       "5G",
+       "\"A partnership with mass appeal.\"",
+       "Max Strength for both Jason and Lucia. Train together at gyms after Coffee Break; the partner also trains.",
+       "Ch.2",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "trophies-crime",
+    "title": "Crime and money trophies",
+    "chapter": 0,
+    "intro": "Robberies, fencing and spending.",
+    "table": {
+     "head": [
+      "Trophy",
+      "Grade",
+      "Xbox",
+      "Description",
+      "How",
+      "Earliest",
+      "Hidden"
+     ],
+     "rows": [
+      [
+       "Hot Together",
+       "Bronze",
+       "20G",
+       "Lose a 4-star Wanted Level with your partner and escape the heat.",
+       "Possible after Chapter 2's Coffee Break. Hide in the train tunnel north of Ambrosia, Kelly County, or it pops during the Chapter 4 optional mission That's Where The Money Is.",
+       "Ch.2",
+       "No"
+      ],
+      [
+       "Retail Therapy",
+       "Bronze",
+       "20G",
+       "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+       "After Coffee Break. Keep the flashing wanted level between shops. The three north Vice City jewelry stores (after Yasmani's Jewelry Jobs) are close together; pops about 30 seconds after the third.",
+       "Ch.2",
+       "No"
+      ],
+      [
+       "Gunslinger",
+       "Bronze",
+       "10G",
+       "Take down 5 enemies in a single use of Combat Focus.",
+       "Fill Focus, aim and press L3 + R3, then drop 5 gang members with an assault rifle. Soldiers, police and civilians don't count (PowerPyx). Gang Operations work well.",
+       "Any",
+       "No"
+      ],
+      [
+       "Sneakthief",
+       "Bronze",
+       "10G",
+       "Rob a jewelry store without being detected.",
+       "After Chapter 3's Yasmani's Jewelry Jobs (Snap Gun). Pick the back door, use the safe code note, disable the alarm and destroy the footage. Richardson Jewelry & Diamonds works well.",
+       "Ch.3",
+       "No"
+      ],
+      [
+       "Maximum Withdrawal",
+       "Silver",
+       "40G",
+       "Rob 5 Bank Vaults and escape.",
+       "After the Chapter 4 optional mission That's Where The Money Is. Follow armored vans to the 8 large banks; Yasmani sells van tips for $10,000 after two Payday Loan robberies. 100% needs all 8.",
+       "Ch.4",
+       "No"
+      ],
+      [
+       "A Classic Blitz Play",
+       "Bronze",
+       "10G",
+       "Rob an Armored Truck and escape.",
+       "Pops during That's Where The Money Is (Chapter 4), or sticky-bomb a roaming armored truck's back doors and escape the heat.",
+       "Any",
+       "No"
+      ],
+      [
+       "Pest Control",
+       "Bronze",
+       "20G",
+       "Rob an Illegal Operation belonging to each gang.",
+       "One Gang Operation from each of the 9 gangs (39 total). Track in Progress > Gangs.",
+       "Any",
+       "No"
+      ],
+      [
+       "Dime on the Dollar",
+       "Bronze",
+       "20G",
+       "Earn $250,000 laundering Marked Bills through your contacts.",
+       "After Chapter 3's Credit Check (Dye Pack Jammer), sell $250,000 of marked bills from banks and payday loans to fences. Yasmani pays most.",
+       "Ch.3",
+       "No"
+      ],
+      [
+       "Treat Yo Self",
+       "Bronze",
+       "15G",
+       "Spend $100,000 across all shops.",
+       "Guns, car mods and tattoos add up fastest.",
+       "Any",
+       "No"
+      ],
+      [
+       "Little Boxes",
+       "Bronze",
+       "15G",
+       "Purchase all garage properties.",
+       "Buy all 8 garages (about $160,000) in the Vice City Real Estate app, available after Chapter 2's Daily Driver.",
+       "Ch.2",
+       "No"
+      ],
+      [
+       "On the Spot",
+       "Bronze",
+       "15G",
+       "Register 10 vehicles to the Scooter Bros app.",
+       "App unlocks after Chapter 2's Moses quest. Take stolen cars to Moses (Port Gellhorn) and Respray and Register; you need garage space for 10. From Chapter 3, Pay 'n' Spray also registers.",
+       "Ch.2",
+       "No"
+      ],
+      [
+       "Let's Go Bowling",
+       "Bronze",
+       "5G",
+       "Follow-through at the Kolt & Associates' bowling alley.",
+       "Chapter 2 optional Hit Kingpin Bowling, Port Gellhorn: take all 3 key valuables (luxury watch, Gutterball Moreland 850 shotgun, office safe, code reported as 0300) and lose the police. Respawns if missed.",
+       "Ch.2",
+       "Yes"
+      ],
+      [
+       "Bad Luck, I Guess",
+       "Bronze",
+       "5G",
+       "\"Second time's the charm.\"",
+       "After Chapter 3's Credit Check, as Lucia alone, rob the Payday Loans in Little Cuba: drop the guards, empty the 3 drawers and escape on foot far enough (PowerPyx).",
+       "Ch.3",
+       "Yes"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "trophies-hidden-misc",
+    "title": "Hidden one-off trophies and the Platinum",
+    "chapter": 0,
+    "intro": "Hidden trophies that need a specific action (mask the 'how' text as a secret), plus the Platinum.",
+    "table": {
+     "head": [
+      "Trophy",
+      "Grade",
+      "Xbox",
+      "Description",
+      "How",
+      "Earliest",
+      "Hidden"
+     ],
+     "rows": [
+      [
+       "In The Beginning…",
+       "Bronze",
+       "5G",
+       "Enjoy a cocktail with a view on Ocean Beach.",
+       "Buy an Apple Martini at the Ocean View rooftop bar on Ocean Beach and drink it standing by the bar.",
+       "Any",
+       "Yes"
+      ],
+      [
+       "Catch Me If You Can",
+       "Bronze",
+       "10G",
+       "Make an unscheduled departure at VCIA.",
+       "Board a passenger jet at a VCIA departure gate (E3/E4 easiest), go upstairs to the cockpit, back onto the runway, take off and fly 1 km away.",
+       "Any",
+       "Yes"
+      ],
+      [
+       "Challenging Tank",
+       "Bronze",
+       "10G",
+       "\"Kinda hot in these Rhinos.\"",
+       "Steal a tank at Mile Zero Air Station (south-west island, Mariana County) and shoot enemies until it pops.",
+       "Any",
+       "Yes"
+      ],
+      [
+       "Capital Offense",
+       "Bronze",
+       "5G",
+       "Smash your way out of a vehicle showroom in classic style.",
+       "After Chapter 3's Clonin' Keys, Makin' GS (Key Cloner), steal the blue Banshee from the showroom in southern Vice City and drive through the window. Only that car counts; slight delay.",
+       "Ch.3",
+       "Yes"
+      ],
+      [
+       "Ten Pin",
+       "Bronze",
+       "5G",
+       "Bowl 'em over with a melee drive-by.",
+       "On a bike, kick 10 pedestrians with the melee button within 60 seconds (PowerPyx). Crowded Ocean Beach works.",
+       "Any",
+       "Yes"
+      ],
+      [
+       "The Truth Is Out There",
+       "Bronze",
+       "5G",
+       "\"What the hell just happened?\"",
+       "UFO easter egg: solo after 2 AM, road north-west of the Starlet Motel, Kelly County. Find the blinking car, follow the path into the woods, talk to the abducted woman and return her to her car.",
+       "Any",
+       "Yes"
+      ],
+      [
+       "Actions Speak Louder",
+       "Bronze",
+       "5G",
+       "Choices made (for better or worse).",
+       "500 actions that change your Criminal Profile; comes naturally. Avoid the permanent Irredeemable profile (GTABase).",
+       "Any",
+       "Yes"
+      ],
+      [
+       "Vice Got a Price!",
+       "Platinum",
+       "0G",
+       "Congratulations, you're a Leonida Legend.",
+       "Unlocks after all 54 other trophies. All single-player; no online or DLC trophies. About 200 hours (PowerPyx).",
+       "Any",
+       "No"
+      ]
+     ]
+    }
+   },
+   {
+    "id": "trophy-source-conflicts",
+    "title": "Where sources disagree",
+    "chapter": 0,
+    "intro": "Points to verify in-game before publishing as fact.",
+    "bullets": [
+     "Spin On This!: PowerPyx says it is Tyrone's second quest; the in-game text says 'final mission for Tyrone'.",
+     "Top Of The World, Ma: PowerPyx says it pops after Starting From Zero, which it also names as the final mission for You Gotta Know When to Get Off; GTABase only lists it as Chapter 4.",
+     "Strangers & Freaks: PowerPyx lists 8 qualifying strands (Kirk, Kyle, Alvan, Yago, Pilot Pete, Dr. Merle, Freddie, Papa Audacity); GTABase confirms only Kirk, Kyle, Yago and Pilot Pete.",
+     "Shooting ranges: GTABase's trophy note says 12 ranges; its 100% guide and PowerPyx say 2 venues (Griffin 18 golds, Rodgers Ranch 24 golds) with 6 courses each.",
+     "Fair Game: GTABase says the qualifying animal is unconfirmed; PowerPyx says any of the 9 unique Snapmatic animals; the Legendary Hunter challenge counts 8 unique animals.",
+     "Positive Mental Attitude: GTABase says possibly missable (Chapter 1 balcony); PowerPyx says not missable."
+    ]
+   }
+  ]
+ },
+ "trophy_list": [
+  {
+   "name": "Vice Got a Price!",
+   "grade": "Platinum",
+   "description": "Congratulations, you're a Leonida Legend.",
+   "how": "Unlocks after all 54 other trophies. All single-player; no online or DLC trophies. About 200 hours (PowerPyx).",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 0
+  },
+  {
+   "name": "Just Like Paradise",
+   "grade": "Bronze",
+   "description": "Complete Gone Fishing.",
+   "how": "Story: the first main mission of Chapter 1.",
+   "chapter": 1,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Paradise Lost",
+   "grade": "Bronze",
+   "description": "Complete Chapter 1.",
+   "how": "Story. Pops after the first Chapter 2 main mission, What's in the Bag?",
+   "chapter": 2,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 20
+  },
+  {
+   "name": "T**s Ass Drug Money",
+   "grade": "Bronze",
+   "description": "Complete Chapter 2.",
+   "how": "Story. Pops after the first Chapter 3 main mission, Welcome to Vice City.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Vice City, Baby!",
+   "grade": "Bronze",
+   "description": "Complete Chapter 3.",
+   "how": "Story. Pops after the first two Chapter 4 main missions, Ocean Beach and Another Life.",
+   "chapter": 4,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Top Of The World, Ma",
+   "grade": "Bronze",
+   "description": "Complete Chapter 4.",
+   "how": "Story. Sources disagree on when it pops: PowerPyx ties it to Starting From Zero; GTABase lists it only as a Chapter 4 story trophy.",
+   "chapter": 5,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 20
+  },
+  {
+   "name": "You Gotta Know When to Get Off",
+   "grade": "Gold",
+   "description": "Complete the final mission.",
+   "how": "Finish the last main mission (PowerPyx names it Starting From Zero). Free roam continues afterward, and cheats and the 100% page unlock.",
+   "chapter": 6,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 50
+  },
+  {
+   "name": "Trust",
+   "grade": "Bronze",
+   "description": "Complete Breakfast Run.",
+   "how": "Story: Chapter 2 main mission.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Break the Bank",
+   "grade": "Bronze",
+   "description": "Complete The Cartel Heist.",
+   "how": "Story: Chapter 3 main mission.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 25
+  },
+  {
+   "name": "Family Matters",
+   "grade": "Bronze",
+   "description": "Complete Child's Play.",
+   "how": "Story: Chapter 4 main mission.",
+   "chapter": 4,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "DWNFALL",
+   "grade": "Bronze",
+   "description": "Complete Headliners.",
+   "how": "Story: Chapter 4 main mission.",
+   "chapter": 4,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "Hi-Jacked",
+   "grade": "Bronze",
+   "description": "Complete VCIA Takedown.",
+   "how": "Story: Chapter 4 main mission.",
+   "chapter": 4,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 25
+  },
+  {
+   "name": "Snow Storm",
+   "grade": "Bronze",
+   "description": "Complete Operation Savage Glory.",
+   "how": "Story: Chapter 5 main mission.",
+   "chapter": 5,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 25
+  },
+  {
+   "name": "A Long Road",
+   "grade": "Gold",
+   "description": "Attain 100% Completion.",
+   "how": "Fill every row of Progress > Stats > 100% Completion (visible after the credits). See the 100% checklist. Hardest trophy on the list.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 100
+  },
+  {
+   "name": "Cunning Stunts",
+   "grade": "Silver",
+   "description": "Complete 250 Stunts.",
+   "how": "Any mix of the 397 stunts: 130 stunt jumps, 202 under-the-bridge flights, 40 knife flights, 25 base jumps. Under-bridge flights are fastest. 100% needs 300.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 40
+  },
+  {
+   "name": "Master of None",
+   "grade": "Bronze",
+   "description": "Try each type of activity once.",
+   "how": "Do all 9 types once: fishing, hunting, golf, shooting range, pool, score a basketball hoop, play an arcade game, win a race or drone race, perform a stunt.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "The Shootist",
+   "grade": "Silver",
+   "description": "Earn a gold medal in all Shooting Range challenges.",
+   "how": "42 golds: Griffin Shooting Range (18) and Rodgers Ranch (24). Buy the $5 Waiver Pass from the clerk at each.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 40
+  },
+  {
+   "name": "Top Fun",
+   "grade": "Bronze",
+   "description": "Win a Top Fun Drone Race at every location.",
+   "how": "Win one race at each of the 14 drone locations. 100% needs all 42 trials.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 15
+  },
+  {
+   "name": "Earn Cash, Not Kudos",
+   "grade": "Bronze",
+   "description": "Win 20 different races.",
+   "how": "Win 20 unique races of the 40; repeat wins don't count.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Baited My Tackle",
+   "grade": "Bronze",
+   "description": "Beat Cal in a fishing challenge.",
+   "how": "After Chapter 1's Feng Shui, Cal texts about a purple fishing marker west of Key Lento. Do it and out-fish him.",
+   "chapter": 1,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Stick Fiddler",
+   "grade": "Bronze",
+   "description": "Complete an arcade game.",
+   "how": "Clear every level of one game. Three are on the TV at home (Tenebrae Lux, Street Trash III, Time Jackers Rewind); Bang For Your Buck is on arcade cabinets.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Road to Rehabilitation",
+   "grade": "Bronze",
+   "description": "Complete the final mission for Andy.",
+   "how": "Lucia's Andy strand from Chapter 3: Climbing the Cellerichain (Parts 1-3), Pay the Cellerica Fee, Peach!, Read the Label, Puff Puff Pass.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "This Was No Boat Accident",
+   "grade": "Bronze",
+   "description": "Complete the final mission for Kenton.",
+   "how": "Kenton strand from Chapter 1 (after Island Dreams): Search the Dive Sites, Check in with Kenton, Maritime Dispute. Maritime Dispute triggers after Chapter 3.",
+   "chapter": 1,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "The Lone Rider",
+   "grade": "Bronze",
+   "description": "Complete the final mission for Billy.",
+   "how": "Billy's strand at Thrillbillies Mudclub, Kelly County, after Chapter 2's Coffee Break; ends with Hometown Heroes.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "Strangers & Freaks",
+   "grade": "Silver",
+   "description": "Complete 8 mission strands for strangers across Leonida.",
+   "how": "PowerPyx: Kirk (3), Kyle (3), Alvan (2), Yago (4), Pilot Pete (5), Dr. Merle (1), Freddie (1), Papa Audacity (6). Moses, Tyrone, Yasmani, Andy, Billy and Eddie don't count. GTABase confirms only Kirk, Kyle, Yago and Pilot Pete.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 30
+  },
+  {
+   "name": "Supply & Demand",
+   "grade": "Bronze",
+   "description": "Complete the final mission for Randy.",
+   "how": "Randy's strand after Chapter 3's Clonin' Keys, Makin' GS: Randy's Wish List (16 cars), Dale Mamba, Mansion Thrax, Delivery Day.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Spin On This!",
+   "grade": "Bronze",
+   "description": "Complete the final mission for Tyrone.",
+   "how": "Jason only, after Chapter 3's Here, Kitty Kitty. Destroy the Kitty Litter (synthetic) labs for Tyrone, then complete Spin On This.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "Positive Mental Attitude",
+   "grade": "Bronze",
+   "description": "Meditate at every spot across Leonida.",
+   "how": "18 meditations at 10 spots; both characters at each outdoor spot. Ascent on Mount Kalaga appears last. Sources disagree on whether the Chapter 1 balcony meditation is needed (see Meditation Spots).",
+   "chapter": 0,
+   "missable": "Possibly (Chapter 1 balcony meditation; a Chapter 2 replacement spot is reported)",
+   "secret": false,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Fair Game",
+   "grade": "Bronze",
+   "description": "Hunt a unique animal for Bret.",
+   "how": "Jason only. After Bret's first quest Veteran Hunted (after Coffee Break), kill one of the unique animals, photograph it and call Bret. Pops when the call ends.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 15
+  },
+  {
+   "name": "Don't Touch My Deck",
+   "grade": "Silver",
+   "description": "Complete 3 Collectible Card sets.",
+   "how": "Fastest: Backyard Wrestling (12) + Delights Dancers (18) + any 24-card set.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 30
+  },
+  {
+   "name": "You WAiNKer!",
+   "grade": "Silver",
+   "description": "WAiNK It at 100 locations.",
+   "how": "Any 100 of 108 WAiNK locations (landmarks, curiosities, sculptures, Peewees billboards, No Flusher tags). Ahol art and murals don't count.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 30
+  },
+  {
+   "name": "One Last Thing",
+   "grade": "Bronze",
+   "description": "Complete 50 Challenges.",
+   "how": "50 of the 80 challenges in Progress > Challenges. 100% needs 70.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Hot Together",
+   "grade": "Bronze",
+   "description": "Lose a 4-star Wanted Level with your partner and escape the heat.",
+   "how": "Possible after Chapter 2's Coffee Break. Hide in the train tunnel north of Ambrosia, Kelly County, or it pops during the Chapter 4 optional mission That's Where The Money Is.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Retail Therapy",
+   "grade": "Bronze",
+   "description": "Rob 3 shops back-to-back with your partner without losing your Wanted Level.",
+   "how": "After Coffee Break. Keep the flashing wanted level between shops. The three north Vice City jewelry stores (after Yasmani's Jewelry Jobs) are close together; pops about 30 seconds after the third.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Whip It Good",
+   "grade": "Bronze",
+   "description": "Discover 100 vehicles.",
+   "how": "Scan 100 different vehicles with WAiNK (hold D-pad Up, then hold R1). Covered by the 200 base-model scans for 100%.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Gunslinger",
+   "grade": "Bronze",
+   "description": "Take down 5 enemies in a single use of Combat Focus.",
+   "how": "Fill Focus, aim and press L3 + R3, then drop 5 gang members with an assault rifle. Soldiers, police and civilians don't count (PowerPyx). Gang Operations work well.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Catch Me If You Can",
+   "grade": "Bronze",
+   "description": "Make an unscheduled departure at VCIA.",
+   "how": "Board a passenger jet at a VCIA departure gate (E3/E4 easiest), go upstairs to the cockpit, back onto the runway, take off and fly 1 km away.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Challenging Tank",
+   "grade": "Bronze",
+   "description": "\"Kinda hot in these Rhinos.\"",
+   "how": "Steal a tank at Mile Zero Air Station (south-west island, Mariana County) and shoot enemies until it pops.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Sneakthief",
+   "grade": "Bronze",
+   "description": "Rob a jewelry store without being detected.",
+   "how": "After Chapter 3's Yasmani's Jewelry Jobs (Snap Gun). Pick the back door, use the safe code note, disable the alarm and destroy the footage. Richardson Jewelry & Diamonds works well.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 10
+  },
+  {
+   "name": "Maximum Withdrawal",
+   "grade": "Silver",
+   "description": "Rob 5 Bank Vaults and escape.",
+   "how": "After the Chapter 4 optional mission That's Where The Money Is. Follow armored vans to the 8 large banks; Yasmani sells van tips for $10,000 after two Payday Loan robberies. 100% needs all 8.",
+   "chapter": 4,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 40
+  },
+  {
+   "name": "A Classic Blitz Play",
+   "grade": "Bronze",
+   "description": "Rob an Armored Truck and escape.",
+   "how": "Pops during That's Where The Money Is (Chapter 4), or sticky-bomb a roaming armored truck's back doors and escape the heat.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 10
+  },
+  {
+   "name": "The Goodtime State",
+   "grade": "Bronze",
+   "description": "Explore all of Leonida.",
+   "how": "Clear all map fog; fly a plane over every dark area.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Pest Control",
+   "grade": "Bronze",
+   "description": "Rob an Illegal Operation belonging to each gang.",
+   "how": "One Gang Operation from each of the 9 gangs (39 total). Track in Progress > Gangs.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "In The Beginning…",
+   "grade": "Bronze",
+   "description": "Enjoy a cocktail with a view on Ocean Beach.",
+   "how": "Buy an Apple Martini at the Ocean View rooftop bar on Ocean Beach and drink it standing by the bar.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Capital Offense",
+   "grade": "Bronze",
+   "description": "Smash your way out of a vehicle showroom in classic style.",
+   "how": "After Chapter 3's Clonin' Keys, Makin' GS (Key Cloner), steal the blue Banshee from the showroom in southern Vice City and drive through the window. Only that car counts; slight delay.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Let's Go Bowling",
+   "grade": "Bronze",
+   "description": "Follow-through at the Kolt & Associates' bowling alley.",
+   "how": "Chapter 2 optional Hit Kingpin Bowling, Port Gellhorn: take all 3 key valuables (luxury watch, Gutterball Moreland 850 shotgun, office safe, code reported as 0300) and lose the police. Respawns if missed.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Personal Best",
+   "grade": "Bronze",
+   "description": "\"A partnership with mass appeal.\"",
+   "how": "Max Strength for both Jason and Lucia. Train together at gyms after Coffee Break; the partner also trains.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Actions Speak Louder",
+   "grade": "Bronze",
+   "description": "Choices made (for better or worse).",
+   "how": "500 actions that change your Criminal Profile; comes naturally. Avoid the permanent Irredeemable profile (GTABase).",
+   "chapter": 0,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Bad Luck, I Guess",
+   "grade": "Bronze",
+   "description": "\"Second time's the charm.\"",
+   "how": "After Chapter 3's Credit Check, as Lucia alone, rob the Payday Loans in Little Cuba: drop the guards, empty the 3 drawers and escape on foot far enough (PowerPyx).",
+   "chapter": 3,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "The Truth Is Out There",
+   "grade": "Bronze",
+   "description": "\"What the hell just happened?\"",
+   "how": "UFO easter egg: solo after 2 AM, road north-west of the Starlet Motel, Kelly County. Find the blinking car, follow the path into the woods, talk to the abducted woman and return her to her car.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Ten Pin",
+   "grade": "Bronze",
+   "description": "Bowl 'em over with a melee drive-by.",
+   "how": "On a bike, kick 10 pedestrians with the melee button within 60 seconds (PowerPyx). Crowded Ocean Beach works.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": true,
+   "xbox_gs": 5
+  },
+  {
+   "name": "Dime on the Dollar",
+   "grade": "Bronze",
+   "description": "Earn $250,000 laundering Marked Bills through your contacts.",
+   "how": "After Chapter 3's Credit Check (Dye Pack Jammer), sell $250,000 of marked bills from banks and payday loans to fences. Yasmani pays most.",
+   "chapter": 3,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 20
+  },
+  {
+   "name": "Treat Yo Self",
+   "grade": "Bronze",
+   "description": "Spend $100,000 across all shops.",
+   "how": "Guns, car mods and tattoos add up fastest.",
+   "chapter": 0,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 15
+  },
+  {
+   "name": "Little Boxes",
+   "grade": "Bronze",
+   "description": "Purchase all garage properties.",
+   "how": "Buy all 8 garages (about $160,000) in the Vice City Real Estate app, available after Chapter 2's Daily Driver.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 15
+  },
+  {
+   "name": "On the Spot",
+   "grade": "Bronze",
+   "description": "Register 10 vehicles to the Scooter Bros app.",
+   "how": "App unlocks after Chapter 2's Moses quest. Take stolen cars to Moses (Port Gellhorn) and Respray and Register; you need garage space for 10. From Chapter 3, Pay 'n' Spray also registers.",
+   "chapter": 2,
+   "missable": "No",
+   "secret": false,
+   "xbox_gs": 15
+  }
+ ],
+ "_sources": [
+  "https://www.gtabase.com/gta-6/achievements",
+  "https://gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist",
+  "https://www.gtabase.com/gta-6/map/ (markers_decoded.json, 6,512 markers)",
+  "https://www.gtabase.com/gta-6/strangers/brets-hunting-decks",
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://www.gtabase.com/de/side-missions/gta-6/fishing",
+  "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+  "https://www.powerpyx.com/?p=368070",
+  "https://www.powerpyx.com/?p=374397",
+  "https://www.powerpyx.com/?p=372970",
+  "https://www.powerpyx.com/?p=374045",
+  "https://www.powerpyx.com/?p=373486",
+  "https://www.powerpyx.com/?p=374112",
+  "https://www.powerpyx.com/?p=372506",
+  "https://www.powerpyx.com/?p=373327",
+  "https://www.powerpyx.com/?p=372656",
+  "https://www.powerpyx.com/?p=374021",
+  "https://www.powerpyx.com/?p=373173",
+  "https://www.powerpyx.com/?p=373986",
+  "https://www.powerpyx.com/?p=373260",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-collectible-cards-all-sets-guide/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-underwater-discoveries-treasure-sharks-guide/",
+  "https://games.gg/grand-theft-auto-vi/guides/gta-6-cheat-list/",
+  "https://games.gg/grand-theft-auto-vi/guides/all-race-challenge-locations-in-gta-6/",
+  "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-fishing-guide/",
+  "https://gta.wiki/w/Collectible_Card_Sets",
+  "https://www.screenhype.co.uk/?p=33204",
+  "https://playday.one/2026/11/18/all-leisure-activities-in-gta-6/",
+  "https://www.shacknews.com/article/151400/gta6-how-unlock-cheats",
+  "https://www.gtaboom.com/every-gta-6-trophy-and-achievement-at-launch-and-how-to-unlock-them-fc5f",
+  "https://bloxodes.com/wiki/gta-6/achievements-and-trophies",
+  "https://egamers.io/gta-6-shooting-range-guide-how-to-earn-all-42-gold-medals/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-wont-let-you-break-up-lucia-and-jason-no-matter-how-poorly-you-treat-them-they-will-remain-partners-in-crime/",
+  "research/crime_loot.json (existing repo research, read-only)"
+ ]
+}
