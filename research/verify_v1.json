@@ -1,1 +1,412 @@
-{"agent":"v1","files":["src/data/01-start.js","src/data/02-settings.js","src/data/03-controls.js","src/data/04-beginner.js"],"checked":0,"entries":[]}
+{
+ "agent": "v1",
+ "files": [
+  "src/data/01-start.js",
+  "src/data/02-settings.js",
+  "src/data/03-controls.js",
+  "src/data/04-beginner.js"
+ ],
+ "checked": 37,
+ "entries": [
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Release 19 Nov 2026, midnight local; NZ first",
+   "verdict": "corrected",
+   "sources": [
+    "https://hothardware.com/news/gta-6-preload-guide-212gb-size-start-times-what-to-know",
+    "https://wikily.gg/gta-6/launch-day"
+   ],
+   "before": "rolling regional unlock; New Zealand went first",
+   "after": "midnight local time in each region, earliest time zones first (no source names NZ specifically)"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "No PC version announced",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.pcgamer.com/no-gta-6-pc-release-announced",
+    "https://beebom.com/gta-6-performance-mode/"
+   ],
+   "before": "No PC version has been announced.",
+   "after": "Rockstar has not announced a PC release date; reports point to 2027"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Single-player only, no online date",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-single-player-no-online-at-launch/",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-online-looks-unlikely-for-launch-as-rockstar-refers-to-the-game-as-a-single-player-experience/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Set in Leonida/Vice City in 2026",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.rockstargames.com/VI",
+    "https://www.pcgamer.com/gta-6-trailers-release-date-gameplay-details"
+   ],
+   "before": "in 2026",
+   "after": "in the present day (no source states the in-game year)"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Jason and Lucia, switchable couple",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Story 60-80h, Platinum ~200h",
+   "verdict": "corrected",
+   "sources": [
+    "https://techradar.com/gaming/gta-6-will-be-a-massive-game-and-rockstars-longest-yet-as-the-studio-confirms-it-can-take-up-to-80-hours-to-beat",
+    "https://games.gg/grand-theft-auto-vi/guides/how-long-to-complete-gta-6/",
+    "https://notebookcheck.net/Leak-says-GTA-6-story-takes-50-hours-to-complete-and-PS5-platinum-trophy-200-hours.1450952.0.html"
+   ],
+   "before": "Roughly 60\u201380 hours for the story",
+   "after": "Reviewer runs 42\u2013115h; Rob Nelson ~80h incl. optional goals; Platinum ~200h estimate"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Install up to 212 GB",
+   "verdict": "confirmed",
+   "sources": [
+    "https://gamesradar.com/games/grand-theft-auto/rockstar-confirms-gta-6-is-212gb-pre-loading-opens-earlier-than-previously-announced-for-digital-orders",
+    "https://tweaktown.com/news/114473/rockstar-reveals-gta-6-pre-load-times-confirms-212gb-install-size"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Pre-load opened 10 Nov",
+   "verdict": "confirmed",
+   "sources": [
+    "https://gamesradar.com/games/grand-theft-auto/rockstar-confirms-gta-6-is-212gb-pre-loading-opens-earlier-than-previously-announced-for-digital-orders",
+    "https://hothardware.com/news/gta-6-preload-guide-212gb-size-start-times-what-to-know"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Physical copies 12 Nov, code in box not disc",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+    "https://www.videogameschronicle.com/news/rockstar-confirms-grand-theft-auto-6-ultimate-edition-and-pre-order-bonuses-but-still-no-price/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "Prices $79.99/$99.99, Ultimate digital only",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+    "https://labs.invenglobal.com/articles/23103/standard-edition-7999-gta6-ultimate-edition-and-pre-order-bonuses-revealed"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "facts",
+   "claim": "GTA+ $7.99/month",
+   "verdict": "added",
+   "sources": [
+    "https://www.rockstargames.com/VI/gta-plus",
+    "https://www.technobezz.com/gta-6-editions"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Ultimate Edition item list (Cheetah, Squalo, Ganado Retro Build, Enduro, Kayak, Dominator Buggy & garage, revolvers, ES9/K17, Vice City Style, Goodtime Gear, PTT Youngin$ compound, Classic Car Collection, 5 shops)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+    "https://www.videogameschronicle.com/news/rockstar-confirms-grand-theft-auto-6-ultimate-edition-and-pre-order-bonuses-but-still-no-price/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Dominator Buggy garage is Paradise Garage, Watson Bay",
+   "verdict": "confirmed",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-all-garage-locations/",
+    "https://meowdb.com/gta6/vehicles/vapid-dominator-buggy"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Electric Fang Tattoo 50+ FAILE tattoos (Stockyard); One-Eyed Willie's at Lake Leonida",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/gb-en/gta-6-ultimate-edition-bonuses",
+    "https://www.gtaboom.com/electric-fang-tattoo-parlor-33ff",
+    "https://www.shacknews.com/article/149779/what-are-the-grand-theft-auto-6-exclusive-single-player-shops"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Ultimate Upgrade purchasable any time",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+    "https://www.technobezz.com/gta-6-editions"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Vintage Vice City Pack: Stanier + Shore Court garage, outfits/hairstyles, Kingpin pattern, eligibility before 20 Nov",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+    "https://www.videogameschronicle.com/news/rockstar-confirms-grand-theft-auto-6-ultimate-edition-and-pre-order-bonuses-but-still-no-price/",
+    "https://beebom.com/gta-6-garage-locations/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Shore Court garage has weapon locker and fence drop-off",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://beebom.com/gta-6-garage-locations/",
+    "https://meowdb.com/gta6/vehicles/vapid-stanier"
+   ],
+   "before": "The garage has a weapon locker and a fence drop-off",
+   "after": "removed; garage location and free car kept"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "editions",
+   "claim": "Free month of GTA+ for digital pre-orders",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-editions-guide-pre-order-bonus-special-editions-content",
+    "https://www.technobezz.com/gta-6-editions"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "No graphics modes, 30 fps on all consoles, no performance mode",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-performance-mode/",
+    "https://www.videogameschronicle.com/news/gta-6-is-confirmed-to-be-30-frames-per-second-at-launch-no-performance-mode-at-launch/",
+    "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "Rockstar has said a performance mode is not coming",
+   "verdict": "corrected",
+   "sources": [
+    "https://beebom.com/gta-6-performance-mode/",
+    "https://www.tomshardware.com/video-games/grand-theft-auto-6-will-run-at-only-30-fps-on-consoles-at-launch-no-performance-mode-promised-even-the-souped-up-ps5-pro-might-not-get-60-fps-support"
+   ],
+   "before": "Rockstar has said a performance mode is not coming.",
+   "after": "Quoted the 10 Nov Newswire 30 fps statement; 'no performance mode has been promised'"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "PS5 real-world dips; worst cases low 20s",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/",
+    "https://www.tweaktown.com/news/114763/gta-6-deemed-the-single-most-visually-striking-game-of-the-generation-by-tech-experts/index.html",
+    "https://www.tweaktown.com/news/114764/gta-6-struggles-to-hold-30-fps-on-base-ps5-more-often-than-expected/index.html"
+   ],
+   "before": "dips to the high 20s and worst cases in the low 20s",
+   "after": "minor dips in normal play, sustained in stress tests, worst 23\u201324 fps"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "PS5 Pro near-locked 30, dip to 24",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.videogameschronicle.com/news/gta-6-base-ps5-performance-analysis-shows-struggle-to-maintain-30-fps-at-all-times/",
+    "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "Internal ~1440p both; base TAA to 4K, Pro PSSR",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-resolution-every-console/",
+    "https://www.tweaktown.com/news/113337/rockstar-says-gta-6-will-run-at-30-fps-and-its-tech-team-is-still-unsure-about-a-60-fps-mode/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "Base PS5 RT reflections and GI",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html",
+    "https://games.gg/news/gta-6-console-performance-analysis/"
+   ],
+   "before": "Reflections and global illumination",
+   "after": "Ray-traced GI (inherent, per DF); base-PS5 RT reflections not confirmed by a second source"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "Pro adds RT shadows",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.tweaktown.com/news/114598/rockstar-confirms-gta-6-targets-30-fps-on-ps5-pro-with-pssr-and-ray-traced-shadows/index.html",
+    "https://games.gg/news/gta-6-console-performance-analysis/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "Xbox Series X ~PS5, Series S lower res/more dips",
+   "verdict": "corrected",
+   "sources": [
+    "https://twistedvoxel.com/gta-6-xbox-series-x-vs-series-s-performance/",
+    "https://www.ggrecon.com/articles/gta-6-resolution-every-console/",
+    "https://www.digitalcitizen.life/gta-6-runs-at-30-fps-on-xbox-series-x-but-struggles-to-maintain-stable-performance-on-series-s/"
+   ],
+   "before": "Series X is broadly comparable...; Series S runs at a noticeably lower resolution",
+   "after": "Added exact figures: Series X 1440p\u21924K TAA; Series S 720p\u21921080p FSR, mid-high 20s fps"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "ps5-vs-pro",
+   "claim": "Pro enhancements automatic, no toggle",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-performance-mode/",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "Metacritic 99 from 150+ PS5 reviews, tied with Ocarina",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.metacritic.com/game/grand-theft-auto-vi/",
+    "https://www.ggrecon.com/articles/gta-6-reviews-metacritic-99/",
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "Lowest critic score is 90",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.metacritic.com/game/grand-theft-auto-vi/"
+   ],
+   "before": "The lowest critic score is 90.",
+   "after": "the lowest listed is an 80 (ScreenHub) - Metacritic page itself"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "GTA IV 98, GTA V 97, RDR2 97",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/",
+    "https://www.notebookcheck.net/GTA-6-reviews-award-99-Metacritic-score-topping-GTA-4-to-become-Rockstar-s-top-rated.1453363.0.html"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "User score 5.6-5.7 due to zero-score review bombing; verified buyers rate higher",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.metacritic.com/game/grand-theft-auto-vi/",
+    "https://www.itechguides.com/gta-6-reviews-vs-player-scores-what-metacritics-numbers-mean/"
+   ],
+   "before": "because of mass zero-score review bombing. Verified buyers rate it far higher.",
+   "after": "about 5.7 from 128,000+ ratings; many posted before launch (verified-buyer claim removed)"
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "Sensor Tower ~19M copies, ~$1.8B",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record",
+    "https://80.lv/articles/report-gta-6-generated-nearly-usd2b-in-sales-by-launch-day",
+    "https://criticalhits.com.br/games/gta-6-chega-a-19-milhoes-de-copias-vendidas-estima-a-sensor-tower/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "Streaming peak 7.9M, 3.3M Twitch, 125M hours",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.invenglobal.com/articles/28854/gta-vi-sets-livestreaming-records-with-791m-peak-viewers-on-launch-day",
+    "https://insider-gaming.com/gta-6-streaming-launch-record/"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "reception",
+   "claim": "Common criticisms: 30 fps cap, Series S, slow middle",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles",
+    "https://www.tweaktown.com/news/114779/gta-6-drops-to-720p-and-below-30-fps-on-one-console-gamers-advised-to-play-elsewhere/index.html"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "patches",
+   "claim": "1.002.001 16 Nov day-one",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/ca-en/gta-6-updates-patch-notes",
+    "https://mp1st.com/news/gta-6-update-1-002-001-released-latest-ps5-firmware-gets-cracked-days-before-release"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "patches",
+   "claim": "01.002.000 13 Nov update",
+   "verdict": "added",
+   "sources": [
+    "https://www.redbull.com/ca-en/gta-6-updates-patch-notes",
+    "https://en.gamegpu.com/news/igry/studiya-rockstar-games-vypustila-pervyj-ofitsialnyj-patch-1-002-000-dlya-gta-vi-na-ps5"
+   ]
+  },
+  {
+   "file": "src/data/01-start.js",
+   "section": "patches",
+   "claim": "01.002.002 23 Nov, ~604 MB, fix list; Xbox 1.0.2.2 1.6 GB",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/",
+    "https://games.gg/news/gta-6-update-1-002-002-patch-notes/",
+    "https://www.gamerfuzion.com/gta-6-update-01-002-002-patch-notes-weather-autosave-wanted-level-fix/"
+   ]
+  }
+ ]
+}

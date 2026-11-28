@@ -9,7 +9,7 @@ chapter({
       ["2", "<b>Progen Emerus</b>", "Super", "8.3 / 8.3 / 8.4", "Rare spawn in wealthy Vice City areas; or the cheat (all Vehicle challenges). Three custom Emeruses rate 8.9 speed, above the stock Thrax: Seaspray (garage in Capri), Honeycomb (Dolos Exotic Car Rental, may need a reload) and Black Widow (SCOOP container at the docks, needs the Cut-Off Tool)."],
       ["3", "<b>Pegassi Vitello</b>", "Super", "8.2 / 8.4 / 8.2", "Key Cloner: villa garage on Flamingo Pinkway (Waning Sands); pale-green mansion in NW Capri; Starfish Island mansion garage. Dante's Vitello (8.6 / 8.9, Dante Fresh's Starfish Island mansion) is quicker."],
       ["4", "Piccia Furia", "Super", "7.8 / 8.2 / 7.3", "Key Cloner: yellow mansion garage, Palladia Lane (Peacock Estates); southern-peninsula mansion in Capri"],
-      ["5", "Bravado Gauntlet Hellfire", "Muscle", "7.8 / 7.8", "M7's junkyard on the SE edge of Hamlet, east of Boone Speedway (the Nova Auto Junkyard operation; south side)"],
+      ["5", "Bravado Gauntlet Hellfire", "Muscle", "7.8 / 7.8", "South side of M7's Nova Auto Junkyard in Hamlet (Beebom calls it the All Grade Scrapyard); needs the Key Cloner"],
       ["6", "Pfister Comet S2", "Sports", "7.7 / 8.0 / 7.6", sp(4, "Free: choose it for Jason in <i>Company Cars</i>")],
       ["7", "Pegassi Tempesta", "Super", "7.6 / 7.8", "Cabin west of Lake Tallaloko; Eden Grove Mariana Hotels (Vice Beach); a NE 3rd St repossession tow around 1 PM. A VCPD interceptor version exists too."]
     ]) },

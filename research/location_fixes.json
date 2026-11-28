@@ -761,6 +761,1196 @@
    "matched": "GTABase easter-egg-010 \"Easter Egg: Haunted Marbelle Hotel\"",
    "evidence": "The pin says the watch is upstairs in the abandoned Marbelle Hotel during the horror event. GTABase marks the Haunted Marbelle Hotel at (-648, 677).",
    "confidence": "medium"
+  },
+  "robbery-billy-s-mall-jewelry-heist-legendary-custom-jewelry-": {
+   "x": 1578,
+   "y": 230,
+   "matched": "GTABase smash-n-grab-029 \"Legendary Custom Jewelry\"",
+   "evidence": "GTABase 'Legendary Custom Jewelry', Smash 'n' Grab store in Ocean Beach. Same store name.",
+   "confidence": "high"
+  },
+  "stash-pelican-valley-abandoned-research-outpost-pelican-vall": {
+   "x": -3954,
+   "y": -4094,
+   "matched": "GTABase safe-070 \"Safe - Abandoned Research Lab\"",
+   "evidence": "GTABase 'Safe - Abandoned Research Lab': computer password CLEAVES, code 0072. Matches the pin's PC password. Lab marked by easter-egg-036 Crab Lab Puzzle (-3962, -4104).",
+   "confidence": "high"
+  },
+  "stash-pelican-valley-crab-lab-pelican-valley": {
+   "x": -3954,
+   "y": -4094,
+   "matched": "GTABase safe-070 \"Safe - Abandoned Research Lab\"",
+   "evidence": "Pin password 'Cleves' / safe 0072 = GTABase 'Safe - Abandoned Research Lab' (password CLEAVES, code 0072) in the Pelican Valley crab lab.",
+   "confidence": "high"
+  },
+  "stash-black-eagle-warehouse-armory-balsero": {
+   "x": -2593,
+   "y": 1378,
+   "matched": "GTABase weapon-spawn-050 \"Black Eagle Import Kalinga\"",
+   "evidence": "GTABase 'Black Eagle Import Kalinga: in the safe; door code 789987; code 031462'. Both codes match the pin. Black Eagle Ammu-Nation (ammu-nation-018) is next door.",
+   "confidence": "high"
+  },
+  "stash-stone-hills-firewatch-shed-mount-kalaga-summit": {
+   "x": -4250,
+   "y": 6541,
+   "matched": "GTABase magazine-124 \"Watchpost Log Book\"",
+   "evidence": "GTABase 'Watchpost Log Book: gives the door code 69185' (-4250, 6541). Same code as the pin. It sits at the fire tower (magazine-055 'at the top of the tower', 4 m away). The fire tower is not at the summit stone circle.",
+   "confidence": "high"
+  },
+  "collectible-discovered-style-graffiti-point-tattoo-magazine-": {
+   "x": -4251,
+   "y": 6545,
+   "matched": "GTABase magazine-055 \"Waink Tattoo Style (tower)\"",
+   "evidence": "Pin: tattoo magazine at the top of the Mount Kalaga fire watch tower. GTABase 'Waink Tattoo Style (tower): at the top of the tower, scan it with Waink to unlock a tattoo style' (-4251, 6545), next to the firewatch Watchpost Log Book. GTABase does not name the style.",
+   "confidence": "medium"
+  },
+  "stash-afternoon-delight-office-safe-delights": {
+   "x": -6375,
+   "y": 3580,
+   "matched": "GTABase nightclub-002 \"Delights\"",
+   "evidence": "GTABase 'Delights' cabaret: 'In the mission Afternoon Delight, Vicki gives you the safe code (a member found 2008)'. Same code and mission.",
+   "confidence": "high"
+  },
+  "stash-brian-s-lockup-strong-box-key-lento": {
+   "x": -3251,
+   "y": -6554,
+   "matched": "GTABase fence-005 \"Brian's Lockup\"",
+   "evidence": "GTABase 'Brian's Lockup' with door code 7700 (= gtadb L4395).",
+   "confidence": "high"
+  },
+  "stash-nuestra-senora-del-ocio-shipwreck-dive-key-lento": {
+   "x": -464,
+   "y": -5271,
+   "matched": "GTABase hidden-package-002 \"Nuestra Señora del Ocio\"",
+   "evidence": "GTABase 'Nuestra Señora del Ocio' shipwreck (Kenton side mission), east of Key Lento.",
+   "confidence": "high"
+  },
+  "stash-nuestra-senora-de-la-noche-shipwreck-dive-key-lento": {
+   "x": -2614,
+   "y": -7161,
+   "matched": "GTABase shipwreck-002 \"Nuestra Señora de la Noche\"",
+   "evidence": "GTABase shipwreck 'Nuestra Señora de la Noche', SE of Key Lento.",
+   "confidence": "high"
+  },
+  "stash-nuestra-senora-de-la-etica-laxa-shipwreck-dive-key-len": {
+   "x": -3233,
+   "y": -7485,
+   "matched": "GTABase shipwreck-001 \"Nuestra Señora de la Ética Laxa\"",
+   "evidence": "GTABase shipwreck 'Nuestra Señora de la Ética Laxa', south of the Noche wreck, as the pin says.",
+   "confidence": "high"
+  },
+  "stash-urca-de-cinco-torres-shipwreck-dive-key-lento": {
+   "x": -2574,
+   "y": -6809,
+   "matched": "GTABase shipwreck-004 \"Urca de Cinco Torres\"",
+   "evidence": "GTABase shipwreck 'Urca de Cinco Torres'.",
+   "confidence": "high"
+  },
+  "stash-nuestra-senora-lujuriosa-shipwreck-dive-key-lento": {
+   "x": -2797,
+   "y": -6927,
+   "matched": "GTABase shipwreck-005 \"Nuestra Señora Lujuriosa\"",
+   "evidence": "GTABase shipwreck 'Nuestra Señora Lujuriosa', about 250 m from Cinco Torres, as the pin says.",
+   "confidence": "high"
+  },
+  "stash-urca-de-santa-sierra-shipwreck-dive-key-lento": {
+   "x": -1858,
+   "y": -7033,
+   "matched": "GTABase shipwreck-006 \"Urca de Santa Sierra\"",
+   "evidence": "GTABase shipwreck 'Urca de Santa Sierra', east of Key Lento.",
+   "confidence": "high"
+  },
+  "stash-drug-mule-kz-59-underwater-wreck-riquezas-keys": {
+   "x": -7471,
+   "y": -5339,
+   "matched": "GTABase weapon-spawn-039 \"Drug Mule KZ-59\"",
+   "evidence": "GTABase 'Drug Mule KZ-59: underwater, under the sunken boat' off Riquezas Keys.",
+   "confidence": "high"
+  },
+  "stash-double-cross-vatra-seabed-wreck-bobcat-key": {
+   "x": -7172,
+   "y": -2420,
+   "matched": "GTABase weapon-spawn-069 \"Double Cross Vatra (Heavy SMG)\"",
+   "evidence": "GTABase 'Double Cross Vatra (Heavy SMG): on the sea floor, right under the Cocaine Yacht', west of Bobcat Key.",
+   "confidence": "high"
+  },
+  "stash-smuggler-s-boat-permit-keys-permit-keys": {
+   "x": -6121,
+   "y": -5884,
+   "matched": "GTABase weapon-spawn-003 \"Smuggler Gorse 425\"",
+   "evidence": "GTABase 'Smuggler Gorse 425: next to a wrecked smuggler's boat' (-6121, -5884), on Permit Keys east of Mile Zero Air Station. The Assassin Nipper .38 the pin mentions is a separate spot (weapon-spawn-002, (-5552, -6730)).",
+   "confidence": "medium"
+  },
+  "shop-donnie-s-trailer-fence-key-lento": {
+   "x": -2680.8,
+   "y": -6053.6,
+   "matched": "GTABase fence-006 \"Donnie\"",
+   "evidence": "GTABase fence 'Donnie' (Chapter 1 fence) at (-2681, -6054). unique-weapon-039 'Donnie's H&L .38: only available while you head to Donnie's trailer' is at the same spot. The pin's 'N Key Lento' wording disagrees.",
+   "confidence": "medium"
+  },
+  "shop-moses-mo-watkins-watkins-auto-parts-vehicle-fence-port-": {
+   "x": -6443.6,
+   "y": 3283.9,
+   "matched": "GTABase fence-007 \"Moses\"",
+   "evidence": "GTABase fence 'Moses' (auto shop) = gtadb L348 Watkins Auto Parts.",
+   "confidence": "high"
+  },
+  "shop-tyrone-russo-fence-la-perle": {
+   "x": -808.1,
+   "y": 1420.4,
+   "matched": "GTABase fence-012 \"Tyrone\"",
+   "evidence": "GTABase fence 'Tyrone' in La Perle.",
+   "confidence": "high"
+  },
+  "shop-yasmani-cabrera-s-shop-fence-little-cuba": {
+   "x": -1208.3,
+   "y": 85,
+   "matched": "GTABase fence-013 \"Yasmani\"",
+   "evidence": "GTABase fence 'Yasmani' in Little Cuba.",
+   "confidence": "high"
+  },
+  "shop-randy-kozlov-s-showroom-high-end-vehicle-fence-balsero": {
+   "x": -2634,
+   "y": 855,
+   "matched": "GTABase fence-009 \"Randy\"",
+   "evidence": "GTABase fence 'Randy' (Chapter 3 onward), Balsero.",
+   "confidence": "high"
+  },
+  "shop-kenton-rees-treasure-buyer-key-lento": {
+   "x": -2001.3,
+   "y": -5711.6,
+   "matched": "GTABase fence-014 \"Kenton\"",
+   "evidence": "GTABase fence 'Kenton' in Key Lento.",
+   "confidence": "high"
+  },
+  "secret-save-the-alien-underground-lab-abandoned-site-southpo": {
+   "x": -2649,
+   "y": -4151,
+   "matched": "GTABase easter-egg-019 \"Alien Encounter (abandoned building)\"",
+   "evidence": "GTABase 'Alien Encounter (abandoned building)': door code a variation of 1234, make all the lights go blue. Same puzzle as the pin. At (-2649, -4151), south of Hamlet near Southpoint Airfield (gtadb L1562 (-2776, -4421)).",
+   "confidence": "high"
+  },
+  "secret-alien-research-facility-keypad-manifest-canyon": {
+   "x": -2649,
+   "y": -4151,
+   "matched": "GTABase easter-egg-019 \"Alien Encounter (abandoned building)\"",
+   "evidence": "Same lab as 'Save the Alien': the keypad code is a permutation of 1-4 (GTABase: 1243/4312; pin: 2314). GTABase puts it south of Hamlet (-2649, -4151), not Manifest Canyon.",
+   "confidence": "medium"
+  },
+  "secret-ufo-abduction-starlet-motel": {
+   "x": -5623,
+   "y": 3599,
+   "matched": "GTABase random-event-063 \"Alien Encounter\"",
+   "evidence": "GTABase 'Alien Encounter': car on the road with doors open, headlights flashing, a bright light in a field and a naked woman. Same event as the pin, at (-5623, 3599), about 300 m north-west of the Starlet Motel (safehouse-003 (-5355, 3462)).",
+   "confidence": "high"
+  },
+  "secret-satan-boss-fight-circles-of-hell-party-north-port-gel": {
+   "x": -6337,
+   "y": 4373,
+   "matched": "GTABase easter-egg-005 \"Easter Egg: Satan\"",
+   "evidence": "GTABase 'Easter Egg: Satan' (-6337, 4373), north Port Gellhorn. The Circles of Hell Skull tattoo magazine (magazine-042) is at the same house.",
+   "confidence": "high"
+  },
+  "secret-tony-the-talking-parrot-kingfisher-stash-three-sheets": {
+   "x": -2476.8,
+   "y": -5973.8,
+   "matched": "GTABase liquor-store-002 \"Three Sheets Liquor\"",
+   "evidence": "GTABase 'Three Sheets Liquor' (Key Lento). The pin says the event is behind it.",
+   "confidence": "high"
+  },
+  "secret-mario-luigi-caps-block-lummox-ruins": {
+   "x": -4082,
+   "y": 7391,
+   "matched": "GTABase easter-egg-044 \"Super Mario Block\"",
+   "evidence": "GTABase 'Super Mario Block' at the Lawton Co. Paper Mill ruins (-4082, 7391).",
+   "confidence": "high"
+  },
+  "vehicle-mile-zero-air-station-tank-fighter-jet-mile-zero-air": {
+   "x": -6829,
+   "y": -6508,
+   "matched": "GTABase vehicle-spawn-002 \"Fighter Jets\"",
+   "evidence": "GTABase 'Fighter Jets: F-16 Hangar' at Mile Zero Air Station (-6829, -6508). Tanks spawn separately at vehicle-spawn-044 (-7337, -6202).",
+   "confidence": "medium"
+  },
+  "vehicle-rhino-tanks-fighter-jet-mile-zero-air-station": {
+   "x": -7337,
+   "y": -6202,
+   "matched": "GTABase vehicle-spawn-044 \"Tanks\"",
+   "evidence": "GTABase 'Tanks: more than 10 tanks spawn here' at Mile Zero Air Station (-7337, -6202). Jets: vehicle-spawn-002 (-6829, -6508).",
+   "confidence": "medium"
+  },
+  "secret-ghost-woman-on-the-road-grayson": {
+   "x": -5815,
+   "y": 6109,
+   "matched": "GTABase random-event-261 \"Ghost Woman (car)\"",
+   "evidence": "GTABase 'Ghost Woman (car): headlights flicker, the car stops, a female ghost runs at you' (-5815, 6109), the closest of three ghost-road spots to Grayson. Others: random-event-092 (-2783, 7636) and random-event-290 (-3922, 7464).",
+   "confidence": "medium"
+  },
+  "stranger-tootsie-the-runaway-cow-emerald-springs": {
+   "x": -4022,
+   "y": 3338,
+   "matched": "GTABase random-event-459 \"Capture Tootsie the Cow\"",
+   "evidence": "GTABase 'Capture Tootsie the Cow' (-4022, 3338), west of Ambrosia. Same named cow.",
+   "confidence": "high"
+  },
+  "stash-tiger-mansion-vice-beach": {
+   "x": -278,
+   "y": -2579,
+   "matched": "GTABase hunting-015 \"Tiger in a Cage\"",
+   "evidence": "GTABase 'Tiger in a Cage' (-278, -2579), with hidden-package-179 'Pills (tiger cage): outside, in the square enclosure with the tiger cage'. This is the only caged-tiger property GTABase marks; the pin's Vice Beach region was a guess.",
+   "confidence": "medium"
+  },
+  "secret-mount-kalaga-meteorite-stone-circle-mount-kalaga-summ": {
+   "x": -3401,
+   "y": 6330,
+   "matched": "GTABase meditation-010 \"Ascent Meditation\"",
+   "evidence": "GTABase 'Ascent Meditation: in the stone circle at the summit of Mount Kalaga' (-3401, 6330). meteorite-018 'Meteorite Fragment: Mount Kalaga #3' is about 50 m away (-3447, 6352).",
+   "confidence": "medium"
+  },
+  "secret-mount-kalaga-meteorite-stonehenge-mount-kalaga-summit": {
+   "x": -3401,
+   "y": 6330,
+   "matched": "GTABase meditation-010 \"Ascent Meditation\"",
+   "evidence": "Same summit stone circle (GTABase meditation-010). The nearest meteorite is GTABase meteorite-018 (-3447, 6352).",
+   "confidence": "medium"
+  },
+  "secret-giant-crab-crab-lab-puzzle-pelican-valley": {
+   "x": -3962,
+   "y": -4104,
+   "matched": "GTABase easter-egg-036 \"Crab Lab Puzzle\"",
+   "evidence": "GTABase 'Crab Lab Puzzle: power and code puzzle in the abandoned swamp lab in Pelican Valley' (-3962, -4104). hidden-package-128 Mutated Giant Crab lab is at the same spot.",
+   "confidence": "high"
+  },
+  "secret-portal-to-2002-vice-city-12-lpl-substations-key-lento": {
+   "x": -2621,
+   "y": -6020,
+   "matched": "GTABase easter-egg-081 \"Vice City Portal: Step 1\"",
+   "evidence": "The pin starts at the Badger R&D radio tower. GTABase 'Vice City Portal: Step 1' (-2621, -6020) is beside waink-landmark-028 Badger R&D Tower. The final portal spot is easter-egg-085 (-1570, -3631).",
+   "confidence": "high"
+  },
+  "secret-dexter-s-rooftop-kill-kit-trinity-apartments-washingt": {
+   "x": 1431,
+   "y": 2203,
+   "matched": "GTABase easter-egg-003 \"Easter Egg: Dexter's Apartment\"",
+   "evidence": "GTABase 'Easter Egg: Dexter's Apartment' (1431, 2203) / landmark-040. Dexerto says the Trinity Apartments are on Washington Island (Vice Beach). The kit is on this building's roof.",
+   "confidence": "high"
+  },
+  "secret-dexter-s-kill-room-washington-island": {
+   "x": 1431,
+   "y": 2203,
+   "matched": "GTABase easter-egg-003 \"Easter Egg: Dexter's Apartment\"",
+   "evidence": "Same Dexter apartment building (GTABase easter-egg-003 / landmark-040). The pin's 'kill room' is the rooftop kit plus the dock boat there. Not the separate 'Dexter's Garage' kill room in Key Lento (easter-egg-016).",
+   "confidence": "medium"
+  },
+  "secret-cool-dog-on-a-jet-ski-dog-island-gambit-bay": {
+   "x": -3959,
+   "y": -5200,
+   "matched": "GTABase random-event-038 \"Cool Dog on a Jet Ski\"",
+   "evidence": "GTABase 'Cool Dog on a Jet Ski: jump off a boat in this area and swim until you hear a dog barking' (-3959, -5200), in Gambit Bay waters (gtadb L3450 Gambit Bay (-2779, -5237)).",
+   "confidence": "high"
+  },
+  "collectible-cool-dog-sunglasses-open-sea-random-encounter": {
+   "x": -3959,
+   "y": -5200,
+   "matched": "GTABase random-event-038 \"Cool Dog on a Jet Ski\"",
+   "evidence": "The sunglasses come from the Cool Dog jet-ski encounter. GTABase marks its trigger area at (-3959, -5200). easter-egg-072 is a second reported spot (-3088, -5776).",
+   "confidence": "medium"
+  },
+  "secret-russo-cold-war-bunkers-iaa-black-site-north-mariana": {
+   "x": -5710,
+   "y": -1639,
+   "matched": "GTABase hidden-package-112 \"Secret Bunker (tank)\"",
+   "evidence": "GTABase 'Secret Bunker (tank): the IAA bunker of the secret President Russo's Bunkers questline' (-5710, -1639), Big Pine, North Mariana. Cold War 556 (unique-weapon-012) is 130 m away.",
+   "confidence": "high"
+  },
+  "secret-final-flush-dr-merle-no-flushers-corsair-key": {
+   "x": -958,
+   "y": -4003,
+   "matched": "GTABase random-event-137 \"Non-Flusher Movement QR Code\"",
+   "evidence": "GTABase 'Non-Flusher Movement QR Code': scan with WAiNK and reply, which unlocks the side mission to meet a contact at Frank's Waffles (-958, -4003). The public restroom QR is hidden-package-022, 20 m away. Off North Key Largo, Corsair Key area.",
+   "confidence": "high"
+  },
+  "stranger-dr-merle-the-final-flush-tequesta": {
+   "x": -1207,
+   "y": -1228,
+   "matched": "GTABase food-and-drink-018 \"Frank’s Waffles\"",
+   "evidence": "The pin says meet at Frank's Waffles. GTABase marks one Frank's Waffles (-1207, -1228, Tequesta/Salton edge). random-event-137 says the QR mission leads to Frank's Waffles. It is a chain, so another branch is possible.",
+   "confidence": "medium"
+  },
+  "vehicle-paul-walker-s-green-tuner-car-vespucci-island": {
+   "x": 561,
+   "y": 1281,
+   "matched": "GTABase standout-vehicle-086 \"Maibatsu Penumbra FF (Paul Walker tribute)\"",
+   "evidence": "GTABase 'Maibatsu Penumbra FF (Paul Walker tribute): inside the garage of a house on Vespucci Island'. Same car and island.",
+   "confidence": "high"
+  },
+  "stranger-gellhorn-s-missing-tourists-serial-killer-starlet-m": {
+   "x": -5355,
+   "y": 3462,
+   "matched": "GTABase safehouse-003 \"Starlet Motel\"",
+   "evidence": "The quest starts by reading the posters in the Starlet Motel office. GTABase safehouse-003 Starlet Motel (-5355, 3462); gtadb 'Starlet Motel, Kelly County' (-5317, 3472).",
+   "confidence": "medium"
+  },
+  "secret-serial-killer-cave-alvin-west-near-dawson-dam-norther": {
+   "x": -1997,
+   "y": 6691,
+   "matched": "GTABase random-event-256 \"Mines Encounter\"",
+   "evidence": "GTABase 'Mines Encounter: after connecting the dots between all the bodies in Port Gellhorn, a mysterious encounter' (-1997, 6691), the end of the missing-tourists chain. It is in northern Lummox County, about 900 m from gtadb L1563 Dawson Dam (-2878, 6824).",
+   "confidence": "medium"
+  },
+  "secret-ghost-ship-haunted-lighthouse-st-lucia-lighthouse-lit": {
+   "x": 685,
+   "y": 6264,
+   "matched": "GTABase random-event-093 \"Ghost Ship (lighthouse)\"",
+   "evidence": "GTABase 'Ghost Ship (lighthouse): go to the lighthouse at night, ghosts leave clues to a cursed knife' (685, 6264), at St. Lucia Lighthouse (waink-landmark-007 (673, 6333)).",
+   "confidence": "high"
+  },
+  "secret-control-mushroom-box-lake-tallaloko": {
+   "x": -1422,
+   "y": 7051,
+   "matched": "GTABase easter-egg-098 \"Mushroom Trip\"",
+   "evidence": "GTABase 'Mushroom Trip: lick a mushroom' (-1422, 7051), Lake Tallaloko north of Millport. The pin itself says it is the Mushroom Trip.",
+   "confidence": "high"
+  },
+  "secret-the-backrooms-orange-container-lake-tallaloko": {
+   "x": -1396,
+   "y": 7056,
+   "matched": "GTABase random-event-312 \"Mushroom Trip (Stamina boost)\"",
+   "evidence": "GTABase 'Mushroom Trip (Stamina boost): find the open orange container, eat the mushrooms and enter a trance obstacle course' (-1396, 7056). This is the open orange container at the Lake Tallaloko dig site the pin describes.",
+   "confidence": "medium"
+  },
+  "secret-ninja-turtles-storm-drain-lake-tallaloko": {
+   "x": -1315,
+   "y": 6932,
+   "matched": "GTABase easter-egg-095 \"Teenage Mutant Ninja Turtles Reference\"",
+   "evidence": "GTABase 'Teenage Mutant Ninja Turtles Reference' (-1315, 6932), by the Tallaloko dam/pumping area (gtadb L1831 dam at (-1398, 6969)).",
+   "confidence": "high"
+  },
+  "secret-burg-industries-underwater-labs-seabed-west-of-mile-z": {
+   "x": -8783,
+   "y": -6757,
+   "matched": "GTABase easter-egg-022 \"Burg Facility 1\"",
+   "evidence": "GTABase 'Burg Facility 1 (underwater): under a yellow buoy; safe with a meteorite (code 80085)' (-8783, -6757), west of Mile Zero Air Station. Facilities 2, 4 and 5 are elsewhere.",
+   "confidence": "high"
+  },
+  "weapon-notepad-yacht-double-cross-vatra-smg-yacht-west-of-bo": {
+   "x": -7172,
+   "y": -2420,
+   "matched": "GTABase weapon-spawn-069 \"Double Cross Vatra (Heavy SMG)\"",
+   "evidence": "GTABase 'Double Cross Vatra (Heavy SMG): on the sea floor, right under the Cocaine Yacht' (-7172, -2420). random-event-012 Cocaine Yacht is reached by following the Pelican Valley plane-crash map.",
+   "confidence": "high"
+  },
+  "secret-sos-sendbeer-island-remote-island-in-gulf-leonida-far": {
+   "x": -7276,
+   "y": -3902,
+   "matched": "GTABase easter-egg-086 \"#SendBeer Sign\"",
+   "evidence": "GTABase '#SendBeer Sign: written with empty beer bottles and cans' (-7276, -3902), on gtadb L1007 'Mariana Island'.",
+   "confidence": "high"
+  },
+  "secret-mount-kalaga-secret-tower-bunker-69185-stone-hills-fi": {
+   "x": -4250,
+   "y": 6541,
+   "matched": "GTABase magazine-124 \"Watchpost Log Book\"",
+   "evidence": "GTABase 'Watchpost Log Book: gives the door code 69185' at the fire tower (-4250, 6541).",
+   "confidence": "high"
+  },
+  "secret-arthur-morgan-s-hat-yard-sale-orchard-avenue-yard-sal": {
+   "x": -6505,
+   "y": 2951,
+   "matched": "GTABase random-event-028 \"Yard Sale (Arthur Morgan hat)\"",
+   "evidence": "GTABase 'Yard Sale (Arthur Morgan hat)', south Port Gellhorn (-6505, 2951).",
+   "confidence": "high"
+  },
+  "secret-tiny-arthur-on-a-chihuahua-frontier-adventure-golf-fr": {
+   "x": -271.3,
+   "y": 3737.2,
+   "matched": "GTABase mini-golf-002 \"Frontier Adventure Golf\"",
+   "evidence": "GTABase 'Frontier Adventure Golf' mini golf, Waning Sands (-271, 3737).",
+   "confidence": "high"
+  },
+  "stranger-merman-beach-shoot-shoeless-keys-beach-near-gambit-": {
+   "x": -3937,
+   "y": -5459,
+   "matched": "GTABase random-event-076 \"Merman Encounter\"",
+   "evidence": "GTABase 'Merman Encounter: a man in a mermaid tail lies on the beach, livestreaming' (-3937, -5459).",
+   "confidence": "high"
+  },
+  "weapon-permit-keys-spy-wreck-smuggler-boat-permit-keys": {
+   "x": -5555,
+   "y": -6721,
+   "matched": "GTABase waink-landmark-029 \"Derelict Spy Vessel\"",
+   "evidence": "GTABase 'Derelict Spy Vessel' (-5555, -6721), south tip of the SE Permit Keys island. The Assassin Nipper .38 (weapon-spawn-002) is there. The smuggler boat is weapon-spawn-003 (-6121, -5884).",
+   "confidence": "high"
+  },
+  "stash-brooks-boatworks-safes-brooks-boatworks": {
+   "x": -6561,
+   "y": 4321,
+   "matched": "GTABase safe-004 \"Warehouse Safe - Brooks Boatworks\"",
+   "evidence": "GTABase 'Warehouse Safe - Brooks Boatworks, code 6823' (matches the pin). Office safe-006 is 30 m away.",
+   "confidence": "high"
+  },
+  "vehicle-1010-cheetah-prize-garage-rockridge": {
+   "x": -1405.4,
+   "y": -1282.7,
+   "matched": "GTABase garage-017 \"Southside Storage\"",
+   "evidence": "GTABase 'Southside Storage: reward for finding all 5 1010 Murals, with the unique 1010 Cheetah inside' (-1405, -1283). It is in Salton/Southside, not Rockridge.",
+   "confidence": "high"
+  },
+  "vehicle-vanessa-s-growler-garage-92665-la-perle": {
+   "x": -978,
+   "y": 1380,
+   "matched": "GTABase garage-016 \"Del Rio Boulevard Garage (Vanessa's)\"",
+   "evidence": "GTABase 'Del Rio Boulevard Garage (Vanessa's)' (-978, 1380). standout-vehicle-112 Vanessa's Growler is in it.",
+   "confidence": "high"
+  },
+  "stash-teddy-bear-van-warehouse-stash-apollo-aggregates-wareh": {
+   "x": -1837.4,
+   "y": -2876.1,
+   "matched": "gtadb L2453 \"Apollo Aggregates, Peregrine Bay\"",
+   "evidence": "gtadb L2453 'Apollo Aggregates, Peregrine Bay' (-1837, -2876), just north-east of Hamlet. GTABase 'Apollo Aggregates Quarry Stunt Jump' is nearby (-1970, -2733). Assumed to be the red building with the teddy-bear vans.",
+   "confidence": "medium"
+  },
+  "stash-teddy-bear-warehouse-stash-south-vice-dale": {
+   "x": -1837.4,
+   "y": -2876.1,
+   "matched": "gtadb L2453 \"Apollo Aggregates, Peregrine Bay\"",
+   "evidence": "Same Apollo Aggregates / teddy-bear van warehouse near Hamlet (gtadb L2453).",
+   "confidence": "medium"
+  },
+  "landmark-waink-landmark-old-goliath-ambrosia": {
+   "x": -3359.3,
+   "y": 4243.2,
+   "matched": "GTABase waink-landmark-011 \"Old Goliath\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Old Goliath'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-bonanza-giant-bonanza": {
+   "x": -4130.4,
+   "y": 8142.3,
+   "matched": "GTABase waink-landmark-002 \"Bonanza Giant\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Bonanza Giant'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-bobcat-key-experimental-home-bobcat-": {
+   "x": -6547.8,
+   "y": -2399.9,
+   "matched": "GTABase waink-landmark-026 \"Bobcat Key Experimental Home\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Bobcat Key Experimental Home'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-lawton-co-paper-mill-lummox-ruins": {
+   "x": -4073.8,
+   "y": 7392.7,
+   "matched": "GTABase waink-landmark-003 \"Lawton Co. Paper Mill\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Lawton Co. Paper Mill'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-farmer-scrumpy-s-apple-orchard-manif": {
+   "x": -5831.3,
+   "y": 5270.5,
+   "matched": "GTABase waink-landmark-010 \"Farmer Scrumpy's Apple Orchard\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Farmer Scrumpy's Apple Orchard'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-unidentified-building-little-hardin-": {
+   "x": 134.7,
+   "y": 5297.7,
+   "matched": "GTABase waink-landmark-009 \"Unidentified Building\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Unidentified Building'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-thicc-herbie-abismo-key-position-est": {
+   "x": -4915.5,
+   "y": -7170.2,
+   "matched": "GTABase waink-landmark-031 \"Thicc Herbie\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Thicc Herbie'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-riquezas-keys-radome-riquezas-keys": {
+   "x": -8086.2,
+   "y": -6807.4,
+   "matched": "GTABase waink-landmark-030 \"Riquezas Keys Radome\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Riquezas Keys Radome'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-gellhorn-fun-fair-ferris-wheel-port-": {
+   "x": -6529.9,
+   "y": 3233.7,
+   "matched": "GTABase waink-landmark-014 \"Gellhorn Fun Fair\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Gellhorn Fun Fair'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-downtown-periscope-downtown-vice-cit": {
+   "x": -325.5,
+   "y": -327,
+   "matched": "GTABase waink-landmark-021 \"Downtown Periscope\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Downtown Periscope'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-st-lucia-lighthouse-little-hardin-is": {
+   "x": 672.6,
+   "y": 6333.2,
+   "matched": "GTABase waink-landmark-007 \"St. Lucia Lighthouse\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'St. Lucia Lighthouse'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-sky-ride-emerald-springs": {
+   "x": -4182.7,
+   "y": 2629,
+   "matched": "GTABase waink-landmark-016 \"Sky Ride\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Sky Ride'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-pelican-valley-observation-tower-pel": {
+   "x": -3746.2,
+   "y": -2712.2,
+   "matched": "GTABase waink-landmark-027 \"Pelican valley Observation Tower\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Pelican valley Observation Tower'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-outlaw-s-cabin-moreau": {
+   "x": -3553.4,
+   "y": 8152.1,
+   "matched": "GTABase waink-landmark-001 \"Outlaw's Cabin\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Outlaw's Cabin'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-belpoint-lighthouse-belpoint": {
+   "x": -7980.7,
+   "y": -500,
+   "matched": "GTABase waink-landmark-023 \"Belpoint Lighthouse\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Belpoint Lighthouse'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-kalaga-lookout-mount-kalaga-national": {
+   "x": -4102.2,
+   "y": 6425.8,
+   "matched": "GTABase waink-landmark-005 \"Kalaga Lookout\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Kalaga Lookout'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-grayson-cairns-grayson": {
+   "x": -4256.7,
+   "y": 6347.1,
+   "matched": "GTABase waink-landmark-006 \"Grayson Cairns\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Grayson Cairns'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-hoffman-observatory-north-kelly-coun": {
+   "x": -4424.4,
+   "y": 5360,
+   "matched": "GTABase waink-landmark-008 \"Hoffman Observatory\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Hoffman Observatory'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-dock-ring-downtown-vice-city": {
+   "x": 28.6,
+   "y": 129.6,
+   "matched": "GTABase waink-landmark-019 \"Dock Ring\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Dock Ring'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-grayson-assembly-grayson": {
+   "x": -5503,
+   "y": 6878,
+   "matched": "GTABase waink-curiosity-007 \"Grayson Assembly\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Grayson Assembly'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-wild-hog-point-radar-base-wild-hog-p": {
+   "x": -7516.3,
+   "y": 3242.9,
+   "matched": "GTABase waink-landmark-013 \"Wild Hog Point Radar Base\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Wild Hog Point Radar Base'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-howe-dairy-farm-s-big-udder-emerald-": {
+   "x": -5045.5,
+   "y": 3386.6,
+   "matched": "GTABase waink-landmark-012 \"Howe Dairy Farm's Big Udder\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Howe Dairy Farm's Big Udder'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-badger-r-d-tower-key-lento": {
+   "x": -2645,
+   "y": -6034.5,
+   "matched": "GTABase waink-landmark-028 \"Badger R&D Tower\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Badger R&D Tower'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-aqua-stadium-gloriana-key-position-e": {
+   "x": 601.6,
+   "y": -1845.7,
+   "matched": "GTABase waink-landmark-024 \"Aqua Stadium\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Aqua Stadium'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-tucker-s-citrus-farms-water-tower-em": {
+   "x": -3911.7,
+   "y": 2967.3,
+   "matched": "GTABase waink-landmark-015 \"Tucker's Citrus Farms Water Tower\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Tucker's Citrus Farms Water Tower'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-tallaloko-amphitheater-lake-tallalok": {
+   "x": -2480.8,
+   "y": 7053,
+   "matched": "GTABase waink-landmark-004 \"Tallaloko Amphitheater\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Tallaloko Amphitheater'.",
+   "confidence": "high"
+  },
+  "landmark-waink-landmark-courtland-park-stadium-catalan-key-p": {
+   "x": -256.5,
+   "y": -1916.2,
+   "matched": "GTABase waink-landmark-025 \"Courtland Park Stadium\"",
+   "evidence": "Exact name match: GTABase waink-landmark 'Courtland Park Stadium'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-pet-cemetery-grayson": {
+   "x": -5614.3,
+   "y": 6623.6,
+   "matched": "GTABase waink-curiosity-008 \"Pet Cemetery\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Pet Cemetery'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-dino-golf-dino-golf": {
+   "x": -4511.5,
+   "y": 3828.9,
+   "matched": "GTABase waink-curiosity-013 \"Dino Golf\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Dino Golf'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-halloween-house-capri": {
+   "x": -6648,
+   "y": 44.9,
+   "matched": "GTABase waink-curiosity-021 \"Halloween House\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Halloween House'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-christmas-house-pink-house-happy-ho": {
+   "x": -2774.7,
+   "y": -6148.6,
+   "matched": "GTABase waink-curiosity-031 \"Christmas House\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Christmas House'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-dead-sharks-wetman-bay": {
+   "x": -4127.5,
+   "y": -4848.1,
+   "matched": "GTABase waink-curiosity-027 \"Dead Sharks\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Dead Sharks'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-noflusher-homestead-wetman-bay": {
+   "x": -4814.8,
+   "y": -4246.3,
+   "matched": "GTABase waink-curiosity-025 \"NoFlusher Homestead\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'NoFlusher Homestead'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-wetman-bay-carcass-wetman-bay": {
+   "x": -4542.6,
+   "y": -4608.6,
+   "matched": "GTABase waink-curiosity-026 \"Wetman Bay Carcass\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Wetman Bay Carcass'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-fossilized-prints-moreau": {
+   "x": -4390.2,
+   "y": 7377.7,
+   "matched": "GTABase waink-curiosity-005 \"Fossilized Prints\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Fossilized Prints'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-imperial-spanish-ruins-moreau": {
+   "x": -4589.8,
+   "y": 6197.5,
+   "matched": "GTABase waink-curiosity-010 \"Imperial Spanish Ruins\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Imperial Spanish Ruins'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-intriguing-substance-lake-tallaloko": {
+   "x": -1297.4,
+   "y": 6929.6,
+   "matched": "GTABase waink-curiosity-006 \"Intriguing Substance\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Intriguing Substance'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-promotional-sand-vehicles-ocean-bea": {
+   "x": 2031.2,
+   "y": 325.7,
+   "matched": "GTABase waink-curiosity-020 \"Promotional Sand Vehicles\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Promotional Sand Vehicles'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-belville-topiary-belville": {
+   "x": -1102.9,
+   "y": 2635,
+   "matched": "GTABase waink-curiosity-016 \"Belville Topiary\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Belville Topiary'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-big-entrance-dalton-island": {
+   "x": 1870.2,
+   "y": -1352.3,
+   "matched": "GTABase waink-curiosity-022 \"Big Entrance\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Big Entrance'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-anti-sugar-residence-ambrosia": {
+   "x": -3189.8,
+   "y": 3748,
+   "matched": "GTABase waink-curiosity-014 \"Anti Sugar Residence\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Anti Sugar Residence'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-spaceship-house-ambrosia": {
+   "x": -3193.9,
+   "y": 4073.5,
+   "matched": "GTABase waink-curiosity-012 \"Spaceship House\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Spaceship House'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-vibrant-pond-cottonmouth-lake": {
+   "x": -3392.5,
+   "y": -5187.9,
+   "matched": "GTABase waink-curiosity-028 \"Vibrant Pond\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Vibrant Pond'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-selkie-hole-emerald-springs": {
+   "x": -4528.1,
+   "y": 2691.4,
+   "matched": "GTABase waink-curiosity-015 \"Selkie Hole\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Selkie Hole'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-plunge-masters-deep-sea-chalet-key-": {
+   "x": -2918,
+   "y": -6304,
+   "matched": "GTABase waink-curiosity-034 \"Plunge Masters Deep Sea Chalet\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Plunge Masters Deep Sea Chalet'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-derelict-spy-vessel-permit-keys": {
+   "x": -5555,
+   "y": -6721,
+   "matched": "GTABase waink-landmark-029 \"Derelict Spy Vessel\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Derelict Spy Vessel'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-beach-party-site-permit-keys": {
+   "x": -5896,
+   "y": -6172,
+   "matched": "GTABase waink-curiosity-032 \"Beach Party Site\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Beach Party Site'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-fingerpost-permit-keys": {
+   "x": -5965.3,
+   "y": -6244.9,
+   "matched": "GTABase waink-curiosity-033 \"Fingerpost\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Fingerpost'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-goose-key-carcass-mile-zero-air-sta": {
+   "x": -6617.4,
+   "y": -5805,
+   "matched": "GTABase waink-curiosity-030 \"Goose Key Carcass\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Goose Key Carcass'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-camp-moonflower-emerald-river-south": {
+   "x": -4113.5,
+   "y": 1878,
+   "matched": "GTABase waink-curiosity-018 \"Camp Moonflower\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Camp Moonflower'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-deserted-home-emerald-river-south-k": {
+   "x": -4078.3,
+   "y": 2035.2,
+   "matched": "GTABase waink-curiosity-017 \"Deserted Home\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Deserted Home'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-lovers-lookout-mount-kalaga-nationa": {
+   "x": -4996.2,
+   "y": 5963.9,
+   "matched": "GTABase waink-curiosity-011 \"Lovers Lookout\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Lovers Lookout'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-desert-island-piano-carcer-city-sig": {
+   "x": -3864.1,
+   "y": -5526.8,
+   "matched": "GTABase waink-curiosity-029 \"Desert Island Piano\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Desert Island Piano'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-mermaid-display-catalan-key-positio": {
+   "x": 193.2,
+   "y": -1642.6,
+   "matched": "GTABase waink-curiosity-023 \"Mermaid Display\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Mermaid Display'.",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-abismo-key-carcass-abismo-key-posit": {
+   "x": -4470.7,
+   "y": -7438.4,
+   "matched": "GTABase waink-curiosity-035 \"Abismo Key Carcass\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Abismo Key Carcass'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-leonida-snow-downtown-vice-city": {
+   "x": -374.2,
+   "y": -388.2,
+   "matched": "GTABase waink-sculpture-017 \"Leonida Snow\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Leonida Snow'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-junkyard-t-rex-lake-tallaloko": {
+   "x": -2652.3,
+   "y": 7541.5,
+   "matched": "GTABase waink-sculpture-001 \"Junkyard T-Rex\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Junkyard T-Rex'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-fatal-incursion-plaque-key-lento": {
+   "x": -3391.9,
+   "y": -6853,
+   "matched": "GTABase waink-sculpture-023 \"Fatal Incursion Plaque\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Fatal Incursion Plaque'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-triangler-sculpture-corsair-key": {
+   "x": -1460.5,
+   "y": -4690.5,
+   "matched": "GTABase waink-sculpture-020 \"Triangler Sculpture\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Triangler Sculpture'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-monument-of-leonida-port-gellhorn": {
+   "x": -5926.9,
+   "y": 3589.5,
+   "matched": "GTABase waink-sculpture-006 \"Monument of Leonida\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Monument of Leonida'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-large-lure-ocean-beach": {
+   "x": 1573.3,
+   "y": -319.7,
+   "matched": "GTABase waink-sculpture-016 \"Large Lure\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Large Lure'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-pixel-fountain-tequesta": {
+   "x": -749.6,
+   "y": -869.2,
+   "matched": "GTABase waink-sculpture-018 \"Pixel Fountain\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Pixel Fountain'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-thrillbilly-mascot-thrillbilly-mud-": {
+   "x": -4837.6,
+   "y": 4353.4,
+   "matched": "GTABase waink-sculpture-005 \"Thrillbilly Mascot\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Thrillbilly Mascot'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-the-grand-turkey-of-capri-capri": {
+   "x": -6634,
+   "y": 395.1,
+   "matched": "GTABase waink-sculpture-015 \"The Grand Turkey of Capri\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'The Grand Turkey of Capri'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-neptune-rises-washington-beach": {
+   "x": 1293,
+   "y": 2748.9,
+   "matched": "GTABase waink-sculpture-007 \"Neptune Rises\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Neptune Rises'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-vice-museum-of-art-sculpture-washin": {
+   "x": 1838.5,
+   "y": 1447.3,
+   "matched": "GTABase waink-sculpture-011 \"Vice Museum of Art Sculpture\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Vice Museum of Art Sculpture'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-the-wonder-whale-key-lento": {
+   "x": -2937.4,
+   "y": -6433.1,
+   "matched": "GTABase waink-sculpture-022 \"The Wonder Whale\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'The Wonder Whale'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-monument-of-leonidan-supremacy-mani": {
+   "x": -5871.9,
+   "y": 5552,
+   "matched": "GTABase waink-sculpture-004 \"Monument of Leonidan Supremacy\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Monument of Leonidan Supremacy'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-colossus-peacock-estates": {
+   "x": -1159.2,
+   "y": -1920.3,
+   "matched": "GTABase waink-sculpture-019 \"Colossus\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Colossus'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-mother-rushwood-millport-position-e": {
+   "x": -945.5,
+   "y": 6850.4,
+   "matched": "GTABase waink-sculpture-003 \"Mother Rushwood\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Mother Rushwood'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-buckskin-swamp-totem-buckskin-swamp": {
+   "x": -4142.4,
+   "y": 1161.6,
+   "matched": "GTABase waink-sculpture-012 \"Buckskin Swamp Totem\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Buckskin Swamp Totem'.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-grassrivers-visitor-center-statue-s": {
+   "x": -2702,
+   "y": -4723,
+   "matched": "GTABase waink-sculpture-021 \"Grassrivers Visitor Center Statue\"",
+   "evidence": "Exact name match: GTABase waink-sculpture 'Grassrivers Visitor Center Statue'.",
+   "confidence": "high"
+  },
+  "activity-bobcat-dive-site-bobcat-key": {
+   "x": -7148,
+   "y": -2563,
+   "matched": "GTABase shipwreck-003 \"Bobcat Dive Site\"",
+   "evidence": "Exact name match: GTABase shipwreck 'Bobcat Dive Site'.",
+   "confidence": "high"
+  },
+  "robbery-vice-city-gun-pawn-gold-blammer-rockridge": {
+   "x": -1248.7,
+   "y": 646.5,
+   "matched": "GTABase ammu-nation-003 \"Vice City Gun & Pawn\"",
+   "evidence": "Exact name match: GTABase ammu-nation 'Vice City Gun & Pawn'.",
+   "confidence": "high"
+  },
+  "landmark-jack-of-hearts-crosstown": {
+   "x": -673,
+   "y": 1210.1,
+   "matched": "GTABase nightclub-003 \"Jack of Hearts\"",
+   "evidence": "Exact name match: GTABase nightclub 'Jack of Hearts'.",
+   "confidence": "high"
+  },
+  "landmark-courtyard-bar-stockyard": {
+   "x": -355.3,
+   "y": 1739.3,
+   "matched": "GTABase bar-040 \"Courtyard Bar\"",
+   "evidence": "Exact name match: GTABase bar 'Courtyard Bar'.",
+   "confidence": "high"
+  },
+  "landmark-vercetti-mansion-starfish-island": {
+   "x": 906.3,
+   "y": 661.1,
+   "matched": "gtadb L2731 \"Vercetti Estate, Starfish Island\"",
+   "evidence": "gtadb L2731 'Vercetti Estate, Starfish Island' (21 W Star Island Dr).",
+   "confidence": "high"
+  },
+  "landmark-bad-boys-vice-city-sign-vcia": {
+   "x": -3771,
+   "y": -458,
+   "matched": "GTABase landmark-023 \"Vice City Sign\"",
+   "evidence": "GTABase 'Vice City Sign: a big Vice City sign at Vice City International Airport' (= gtadb L456, waink-landmark-022).",
+   "confidence": "high"
+  },
+  "landmark-scarface-diner-bobby-hurricane-s-ocean-beach": {
+   "x": 1924,
+   "y": 398,
+   "matched": "GTABase food-and-drink-009 \"Bobby Hurricane's\"",
+   "evidence": "GTABase 'Bobby Hurricane's: a restaurant on Shore Drive, Ocean Beach' (1924, 398). easter-egg-039 'Scarface' starts 7 m away.",
+   "confidence": "high"
+  },
+  "collectible-card-54-marquise-bernard-key-lento": {
+   "x": -2008,
+   "y": -5706.5,
+   "matched": "GTABase hidden-package-001 \"Los Santos Panic card: Marquise Bernard (Standard)\"",
+   "evidence": "GTABase 'Los Santos Panic card: Marquise Bernard' (-2008, -5707), 9 m from Kenton's shop (fence-014 (-2001, -5712)). Pin: barrel outside Kenton's Island Dreams shop.",
+   "confidence": "high"
+  },
+  "collectible-card-59-santiago-lopez-key-lento": {
+   "x": -2386.5,
+   "y": -5582.4,
+   "matched": "GTABase card-los-santos-panic-001 \"Los Santos Panic card: Santiago Lopez (Standard)\"",
+   "evidence": "GTABase 'Santiago Lopez: in a trailer house on the bedroom nightstand' (-2387, -5582), just west of Jason's house (-2354, -5532).",
+   "confidence": "high"
+  },
+  "collectible-card-66-lionel-taber-key-lento": {
+   "x": -1857.3,
+   "y": -5341.1,
+   "matched": "GTABase card-los-santos-pounders-007 \"Los Santos Pounders card: Lionel Taber (Standard)\"",
+   "evidence": "GTABase 'Lionel Taber: on the toilet in the party house on Dolphin Dr' (-1857, -5341). Same party house as the pin, though the pin calls it the south-east corner of Key Lento.",
+   "confidence": "medium"
+  },
+  "collectible-card-79-drake-key-lento": {
+   "x": -2222.7,
+   "y": -6350.3,
+   "matched": "GTABase card-americas-next-top-hooker-002 \"America's Next Top Hooker card: Drake (Silver)\"",
+   "evidence": "GTABase 'Drake (Silver): next to the chair by the campfire, near the tents' (-2223, -6350), on an island off Key Lento. Matches 'near a tent and deck chair'.",
+   "confidence": "high"
+  },
+  "collectible-card-34-alexander-avain-hamlet": {
+   "x": -2574.7,
+   "y": -3059,
+   "matched": "GTABase card-liberty-city-penetrators-001 \"Liberty City Penetrators card: Alexander Avain (Navy Blue)\"",
+   "evidence": "GTABase 'Alexander Avain (Navy Blue): in the service station's employee-only area' (-2575, -3059), in Hamlet. Pin: back room of LTD Food Mart Hamlet.",
+   "confidence": "high"
+  },
+  "collectible-card-53-xavier-gomez-boone-speedway": {
+   "x": -3005.3,
+   "y": -3245,
+   "matched": "GTABase card-los-santos-corkers-008 \"Los Santos Corkers card: Xavier Gomez (Standard)\"",
+   "evidence": "GTABase 'Los Santos Corkers card: Xavier Gomez' (-3005, -3245), just NE of Boone Speedway (gtadb L1570 (-3092, -3376)). The only Xavier Gomez card.",
+   "confidence": "high"
+  },
+  "collectible-card-89-nicole-hamlet": {
+   "x": -2686,
+   "y": -3177,
+   "matched": "GTABase collectible-card-080 \"Delights card: Nicole (Standard)\"",
+   "evidence": "GTABase 'Delights card: Nicole: upstairs, of the four doors the top-right room' (-2686, -3177), south of Leonida Penitentiary (-2680, -2949).",
+   "confidence": "high"
+  },
+  "collectible-card-112-illuminaughty-hamlet": {
+   "x": -2738.4,
+   "y": -3171.5,
+   "matched": "GTABase card-legends-of-ratface-002 \"The Legends of Ratface card: Illuminaughty (Blue)\"",
+   "evidence": "GTABase 'Illuminaughty (Blue): on the fridge in the kitchen, upstairs' (-2738, -3172), south of the Hamlet prison.",
+   "confidence": "high"
+  },
+  "collectible-card-62-laki-maivia-cottonmouth-lake": {
+   "x": -3836.8,
+   "y": -4957.3,
+   "matched": "GTABase card-los-santos-pounders-001 \"Los Santos Pounders card: Laki Maivia (Bronze)\"",
+   "evidence": "GTABase 'Laki Maivia (Bronze): in the safe' (-3837, -4957), SW of Cottonmouth Lake (gtadb L3748 (-3480, -4788)).",
+   "confidence": "high"
+  },
+  "stash-cottonmouth-lake-trailer-cottonmouth-lake": {
+   "x": -3836.8,
+   "y": -4957.3,
+   "matched": "GTABase card-los-santos-pounders-001 \"Los Santos Pounders card: Laki Maivia (Bronze)\"",
+   "evidence": "The Cottonmouth Lake trailer safe (code 44017) holds card #62 Laki Maivia. GTABase marks that card 'in the safe' at (-3837, -4957), SW of the lake.",
+   "confidence": "medium"
+  },
+  "stash-cottonmouth-lake-trailer-safe-cottonmouth-lake": {
+   "x": -3836.8,
+   "y": -4957.3,
+   "matched": "GTABase card-los-santos-pounders-001 \"Los Santos Pounders card: Laki Maivia (Bronze)\"",
+   "evidence": "Same trailer safe as card #62 (GTABase 'Laki Maivia: in the safe', (-3837, -4957)).",
+   "confidence": "medium"
+  },
+  "collectible-card-67-j-d-wild-manatee-motel": {
+   "x": -2953.7,
+   "y": -4083,
+   "matched": "GTABase collectible-card-094 \"Backyard Wrestling card: J.D. Wild (Standard)\"",
+   "evidence": "GTABase 'J.D. Wild: next to the headless alligator in the wooden shed' (-2954, -4083), directly NE of the Manatee Motel (gang-operation-003 (-3012, -4117)).",
+   "confidence": "high"
+  },
+  "collectible-card-55-nikkander-orlov-watson-bay": {
+   "x": -3903.6,
+   "y": -3039.6,
+   "matched": "GTABase card-los-santos-panic-002 \"Los Santos Panic card: Nikkander Orlov (Silver)\"",
+   "evidence": "GTABase 'Nikkander Orlov (Silver): on a shelf in the back of the garage' (-3904, -3040), east of Watson Bay. Matches the pin's 'shelf in a covered area beside a house'.",
+   "confidence": "medium"
+  },
+  "collectible-card-115-flamer-watson-bay": {
+   "x": -4048.2,
+   "y": -3055.5,
+   "matched": "GTABase card-right-wing-013 \"Right Wing: America's Hero card: Flamer (White)\"",
+   "evidence": "GTABase 'Flamer (White): on the table' (-4048, -3056), east edge of Watson Bay. The only Flamer card in Mariana County.",
+   "confidence": "medium"
+  },
+  "collectible-card-93-brianna-blue-gullet-marsh": {
+   "x": -4110.2,
+   "y": -3778.2,
+   "matched": "GTABase collectible-card-081 \"Jack of Hearts card: Brianna Blue (Deep Red)\"",
+   "evidence": "GTABase 'Brianna Blue (Deep Red)' (-4110, -3778), in the Pelican Valley / Gullet Marsh swamp. The only Brianna Blue card in that region (others are at Moreau and Capri).",
+   "confidence": "medium"
+  },
+  "collectible-card-82-vicki-missable-starlet-motel": {
+   "x": -5342,
+   "y": 3513,
+   "matched": "GTABase card-delights-022 \"Delights card: Vicki (Standard)\"",
+   "evidence": "GTABase 'Vicki: Starlet Motel, on the floor next to the toilet in the reception bathroom'. Identical spot.",
+   "confidence": "high"
+  },
+  "collectible-card-48-victor-maravilla-missable-starlet-motel": {
+   "x": -5335,
+   "y": 3438,
+   "matched": "GTABase card-los-santos-corkers-033 \"Los Santos Corkers card: Victor Maravilla (Standard)\"",
+   "evidence": "GTABase 'Victor Maravilla: Starlet Motel, on the fridge in the shared kitchen'. Identical spot.",
+   "confidence": "high"
+  },
+  "collectible-card-83-harley-delights": {
+   "x": -6363.3,
+   "y": 3578.9,
+   "matched": "GTABase collectible-card-024 \"Delights card: Harley (Standard)\"",
+   "evidence": "GTABase 'Delights card: Harley' (-6363, 3579), inside Delights (nightclub-002 (-6375, 3580)).",
+   "confidence": "high"
+  },
+  "collectible-cards-18-reggie-pierce-and-97-lexi-campbell-driv": {
+   "x": -6533.4,
+   "y": 3972.8,
+   "matched": "GTABase collectible-card-020 \"Jack of Hearts card: Lexi Campbell (Gold)\"",
+   "evidence": "GTABase 'Lexi Campbell (Gold)' (-6533, 3973), the only Lexi Campbell card in Port Gellhorn. Assumed to be the drive-in storage room. GTABase has no Reggie Pierce card there.",
+   "confidence": "medium"
+  },
+  "collectible-card-104-chrissie-port-gellhorn": {
+   "x": -6496.5,
+   "y": 3869.9,
+   "matched": "GTABase collectible-card-021 \"Nine1Nine card: Chrissie (Pink)\"",
+   "evidence": "GTABase 'Nine1Nine card: Chrissie (Pink)' (-6497, 3870), the only Chrissie card in Port Gellhorn. GTABase gives no description.",
+   "confidence": "medium"
+  },
+  "collectible-card-118-right-wing-vs-left-wing-port-gellhorn": {
+   "x": -6555.4,
+   "y": 3224,
+   "matched": "GTABase card-right-wing-006 \"Right Wing: America's Hero card: Right Wing vs Left Wing (Red)\"",
+   "evidence": "GTABase 'Right Wing vs Left Wing (Red): inside the car' (-6555, 3224), at the Gellhorn Fun Fair (waink-landmark-014 (-6530, 3234)). Pin: bumper car at the abandoned funfair.",
+   "confidence": "high"
+  },
+  "collectible-card-119-side-effect-port-gellhorn": {
+   "x": -6512.6,
+   "y": 3807.1,
+   "matched": "GTABase card-ed-comics-004 \"Ed Comics Universe card: Side Effect (Light Blue)\"",
+   "evidence": "GTABase 'Side Effect (Light Blue): in the bedroom of the trailer' (-6513, 3807), NW of Dunk's Trailer (fence-008 (-6433, 3696)).",
+   "confidence": "high"
+  },
+  "collectible-card-125-general-surgeon-port-gellhorn": {
+   "x": -6400.4,
+   "y": 2757.2,
+   "matched": "GTABase collectible-card-104 \"Ed Comics Universe card: General Surgeon (Pink)\"",
+   "evidence": "GTABase 'General Surgeon (Pink): in the trailer to far left' (-6400, 2757), south Port Gellhorn. The only General Surgeon card in Port Gellhorn.",
+   "confidence": "medium"
+  },
+  "collectible-card-124-funny-bones-north-port-gellhorn": {
+   "x": -6337,
+   "y": 4537,
+   "matched": "GTABase card-ed-comics-001 \"Ed Comics Universe card: Funny Bones (Orange)\"",
+   "evidence": "GTABase 'Funny Bones (Orange): on top of the water tower, follow the sound of the radio' (-6337, 4537).",
+   "confidence": "high"
+  },
+  "collectible-card-63-bingo-johnson-port-gellhorn": {
+   "x": -6773,
+   "y": 3896,
+   "matched": "GTABase card-los-santos-pounders-006 \"Los Santos Pounders card: Bingo Johnson (Standard)\"",
+   "evidence": "GTABase 'Bingo Johnson: in the kitchen, on top of the fridge' (-6773, 3896), SE of La Cascara Motel (gang-operation-006 (-6861, 3959)).",
+   "confidence": "high"
+  },
+  "collectible-card-103-braelynn-hoffman-observatory": {
+   "x": -4425.8,
+   "y": 5359.5,
+   "matched": "GTABase collectible-card-016 \"Nine1Nine card: Braelynn (Deep Red)\"",
+   "evidence": "GTABase 'Nine1Nine card: Braelynn (Deep Red)' (-4426, 5360), at Hoffman Observatory (waink-landmark-008 (-4424, 5360)).",
+   "confidence": "high"
   }
  }
 }

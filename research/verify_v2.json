@@ -4,7 +4,7 @@
   "src/data/05-story.js",
   "src/data/09-endings.js"
  ],
- "checked": 5,
+ "checked": 207,
  "entries": [
   {
    "file": "src/data/05-story.js",
@@ -61,6 +61,2232 @@
    ],
    "before": "Mission order follows OutputLag (verified on the launch build) and PowerPyx.",
    "after": "Order follows GTABase's numbered list, cross-checked with Dexerto, gta.wiki and PowerPyx"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Prologue",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Gone Fishing",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Gear Up",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Just a Scratch",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Lab Fees",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Unwanted Attention",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Pipework",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Hey Arnold!",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Island Dreams",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Feng Shui",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Coming Home",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Clean Up After Donnie",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Buck Me",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Down to Earth",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Clear Skies",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Day Release",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Swamped",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Don Gone",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Recalibration",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Tourist Trap",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Home Sweet Home",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 main mission exists and belongs to Chapter 1: Discharge Time",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 count 22 incl. Prologue",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ch1 order of Gear Up/Just a Scratch/Lab Fees/Unwanted Attention",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "after": "Kept Dexerto order; note that they unlock together and GTABase/PowerPyx order them differently"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Clear Skies before Day Release",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "after": "Kept order (Dexerto); noted GTABase, PowerPyx, gta.wiki put Day Release first"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Clean Up After Donnie before Buck Me (either order)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Gone Fishing trophy Just Like Paradise",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Gear Up: pick up another gun",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+   ],
+   "before": "Pick up another gun",
+   "after": "Buy a long gun"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Unwanted Attention: scissor lift / booth / tow-truck hook steps",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Get in with the scissor lift ... lower the hook and hotwire it",
+   "after": "removed; kept impound Phoenix, damage, hat/glasses, scanner app, $150/$350"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Lockup code 7700",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Brian's lockup (code 7700)",
+   "after": "code removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Pipework: Provoke/Defuse choice",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.gtabase.com/gta-6/missions/pipework"
+   ],
+   "before": "The Provoke/Defuse choice has no lasting effect.",
+   "after": "Interrupting Mandy or letting her talk gives the same result (Provoke/Defuse is in Girls' Trip, Ch2)"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Hey Arnold!: shoot = Hardened + $20,000; spare = $10,000 text",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/hey-arnold",
+    "https://www.dexerto.com/wikis/gta-6/should-you-kill-or-spare-arnold/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "shoot Arnold (Jason becomes Hardened, with a reported $20,000 payout) or spare him (... $10,000 patch-up)",
+   "after": "kill = Hardened (GTABase)/Violent (PowerPyx); spare = Restrained + $10,000 text much later; $20,000 removed; Arnold gone either way"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Island Dreams: saving Dobbs is a positive choice",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.gtabase.com/gta-6/missions/island-dreams"
+   ],
+   "before": "Use the harpoon gun on the shark to save Dobbs (a positive choice).",
+   "after": "Saving Dobbs only changes the final cutscene dialogue; $400"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Feng Shui furniture order TV/coffee table/couch/chair",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Place furniture in the order TV, coffee table, couch, chair.",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Feng Shui start conditions, Exit Game fix, unlocks Cal fishing",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json (OutputLag)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Coming Home: prep errands missable after this mission",
+   "verdict": "added",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.gtabase.com/gta-6/articles/gta-6-jason-and-lucia-s-relationship-system-explained"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Buck Me $100 bonus, $999 pocket cash limit",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.videogameschronicle.com/guide/gta-6-buck-me-mission-walkthrough/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Down to Earth: accept balcony meditation; Positive Mental Attitude trophy; optional Meditate with Lucia",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "research/missions_zz_gapfill.json (GTABase, PowerPyx)"
+   ],
+   "before": "accept the meditation (the trophy may need it)",
+   "after": "Meditate with Lucia, counts toward Positive Mental Attitude"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Day Release: jet ski + holding hands raise relationship",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Ride the jet ski together and hold hands for the balcony jump",
+   "after": "Going with Jason after the yacht scene and holding hands raise the relationship"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Swamped choice: tell Lucia",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Don Gone: H&L .38 + $1,200 stash bag in trunk",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Recalibration played as Jason & Lucia",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Jason &amp; Lucia",
+   "after": "Jason"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Tourist Trap point of no return; savings kept",
+   "verdict": "added",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Discharge Time played as Lucia only",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Lucia",
+   "after": "Jason &amp; Lucia"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Discharge Time trophy Paradise Lost (pops at start of Ch2)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Trophy: Paradise Lost",
+   "after": "pops when Chapter 2's first mission starts"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Shirley's Rum/Steal the Scooter missable, ~$1,300 in vent",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://beebom.com (via research/missions_ch1_2.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Ring the Bell! missable Rusty Anchor shirt/cap",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/ (via research/missions_zz_gapfill.json)",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Meditate with Lucia optional",
+   "verdict": "added",
+   "sources": [
+    "research/missions_zz_gapfill.json (GTABase, PowerPyx)",
+    "https://www.gtabase.com/gta-6/achievements"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "If the Clothes Fit optional",
+   "verdict": "added",
+   "sources": [
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "New contacts Dr. Merle, Freddie",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Dr. Merle, Freddie",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-1",
+   "claim": "Linking tasks Deposit Cash Into BuckMe, Save for the Future, Building a Life",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: What's in the Bag?",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Ambulance Chaser",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Just Moved In",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Girls' Trip",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Moses",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Daily Driver",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Slam Dunk",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Breakfast Run",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Coffee Break",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Afternoon Delight",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 main mission: Checking Out",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Ch2 has 7 main missions",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.gtabase.com/gta-6/missions/"
+   ],
+   "before": "7 rows",
+   "after": "11 main missions (GTABase's 18-entry list counts linking tasks)"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Girls' Trip: missions 1-3 any order",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/"
+   ],
+   "before": "Missions 1\u20133 can be done in any order",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Moses/Daily Driver/Slam Dunk order",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "after": "GTABase+Dexerto order; PowerPyx Slam Dunk before Daily Driver noted"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Breakfast Run $82-$2,214, trophy Trust",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Breakfast Run playable characters",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ],
+   "after": "GTABase says Lucia; PowerPyx/gta.wiki both; kept Jason & Lucia"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Afternoon Delight $10,000 via BuckMe next day",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Checking Out finale; chapter trophy pops start of Ch3",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Fair Game / Bret's Target Decks after Coffee Break",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "research/missions_zz_gapfill.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-2",
+   "claim": "Kingpin Bowling cash; Let's Go Bowling trophy; returns in Ch3",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.gtabase.com/gta-6/achievements"
+   ],
+   "before": "about $2,500 ... Crowex Octane Orca watch",
+   "after": "reported totals vary; trophy and not-missable added"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Welcome to Vice City",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Dealer's Choice",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Meet the Heders",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Dubious Provenance",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Mami Knows Best",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Tyrone",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Here, Kitty Kitty",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Car Service",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Top Billing",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Boobie Time",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: First Impressions",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Caught Slipping",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Crosstown Traffic",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Credit Check",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Clonin' Keys, Makin' Gs",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Sinfrontera National Bank",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Security Expert",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Ride or Die",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Company Property",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: The Missing Link",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Safe Word",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Cooties",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: South Leonida Real Estate",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Hidden Charges",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: Bricked Up",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 main mission: The Cartel Heist",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Ch3 order",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Boobie Time 5th, Meet the Heders 8th, Caught Slipping after Credit Check, Ride or Die 20th",
+   "after": "reordered to GTABase/Dexerto consensus; PowerPyx variants noted"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Missing Link vs Safe Word order; Hidden Charges vs Bricked Up; South Leonida RE placement",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "after": "noted in table"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Cooties played as Both",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Both",
+   "after": "Lucia"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Dubious Provenance second half arrives later",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/"
+   ],
+   "before": "Its second half arrives later",
+   "after": "Call Halifax objective or Parts 2-3 vanish at end of Ch3"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Credit Check unlocks jammer, bank jobs, payday loans; $6,000",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Clonin' Keys and Makin' Gs are one mission",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ],
+   "before": "Clonin' Keys (Key Cloner app), Makin' GS (steal the Zorrusso)",
+   "after": "Clonin' Keys, Makin' Gs"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Safe Word choice: say no to director",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Cartel Heist trophies Break the Bank + chapter trophy",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ],
+   "before": "Trophies: Break the Bank and the Chapter 3 trophy.",
+   "after": "Chapter 3 trophy pops a couple of missions into Ch4"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Softlock after Missing Persons (324+ reports)",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/"
+   ],
+   "before": "Known softlock: Jason greyed out after Missing Persons (324+ reports, no fix yet).",
+   "after": "generic manual-save advice"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Yasmani jewelry $10,000-$25,000 per store",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "($10,000\u2013$25,000 per store)",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "Race Against Yago missable (hourglass)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-3",
+   "claim": "The Impaler and Hometown Heroes (Billy), $10,000 + Lone Rider",
+   "verdict": "added",
+   "sources": [
+    "research/missions_zz_gapfill.json (PowerPyx, GTABase)",
+    "https://www.gtabase.com/gta-6/achievements"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Ocean Beach",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Another Life",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Pool Day",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Company Cars",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Lawyer Up",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Party Hard",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Heavy Lifting",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Photo/Shoot",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Making Gainz",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Too Much Baggage",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Watch It",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Cash Injections",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Amateur Hour",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Dirty Work",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Adventures in Babysitting",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Fresh Evidence",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Power Play",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Child's Play",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Headliners",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Close Surveillance",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Delivery Method",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Team Building",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Fully Catered",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: VCIA Takedown",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Sunset",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 main mission: Starting From Zero",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ch4 order (Party Hard/Heavy Lifting, Cash Injections/Amateur Hour, Power Play/Child's Play, Headliners after Child's Play)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Heavy Lifting before Party Hard; Child's Play before Power Play; Headliners after Fully Catered",
+   "after": "GTABase/Dexerto order; PowerPyx variants noted"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Ocean Beach hosts In The Beginning trophy",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ],
+   "before": "Hidden trophy In The Beginning\u2026 involves a cocktail with a view on Ocean Beach",
+   "after": "removed from mission note (trophy is a free-roam cocktail, steps unconfirmed)"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Another Life: Lucia, then Jason",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ],
+   "before": "Lucia, then Jason",
+   "after": "Lucia"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Pool Day: meet Eddie Acosta",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/"
+   ],
+   "before": "Meet Eddie Acosta",
+   "after": "replaced with Pilot Pete call (gapfill)"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Company Cars: Comet S2 fastest",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ],
+   "before": "the fastest sports car, for free",
+   "after": "best base stats"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Power Play / Child's Play / Headliners / Dirty Work / Fully Catered characters",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "Lucia, then Jason / Lucia; Jason protects Andres / Jason (Lucia on camera) / Jason",
+   "after": "Both"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Trophies Family Matters, DWNFALL, Hi-Jacked, Top Of The World Ma",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Fully Catered crash workaround",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Known crash at the delivery cutscene...",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Photo/Shoot bug Raul not calling",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Known bug: Raul not calling afterwards.",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Vault robberies via That's Where The Money Is",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Pilot Pete strand five jobs, $20,000 each; Tail the Security Van",
+   "verdict": "added",
+   "sources": [
+    "research/missions_zz_gapfill.json (PowerPyx, GTABase)",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-4",
+   "claim": "Free Call From time-limited/missable",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "research/missions_00_web.json"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Bird in the Hand",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Taking Liberties",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Doggie Bag",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: VC Baby",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Operation Savage Glory",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Honest Abe",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Unfinished Business",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: Protective Custody",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Ch5 main mission: The End of the Road",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Unfinished Business PowerPyx only",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ],
+   "before": "PowerPyx only",
+   "after": "GTABase also lists it; placed after Honest Abe"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Doggie Bag vs VC Baby order",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ],
+   "after": "either order; noted"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Doggie Bag played as Lucia",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Snow Storm trophy; Gold You Gotta Know When to Get Off",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Pay Abe's Fee $150,000; cash lost when ending starts",
+   "verdict": "added",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Post-story: return before finale, cheats + 100% checklist unlock",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://beebom.com/gta-6-endings/",
+    "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "chapter-5",
+   "claim": "Chapter 5 has 8-10 missions",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI",
+    "https://www.gtabase.com/gta-6/missions/"
+   ],
+   "before": "8\u201310 missions",
+   "after": "7 to 9 depending on source"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "Four relationship levels; Running on Empty, Crazy in Love, Hot Together",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "Level 2 name Not So Hot",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://insider-gaming.com/how-relationship-works-gta-6-explained/",
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+    "https://playday.one/2026/11/19/gta-6-relationship-guide/"
+   ],
+   "after": "conflict() added: Not So Hot vs Partners in Crime"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "View via touchpad Jason & Lucia menu or hold right",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "Raise/lower factors",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+   ],
+   "before": "dates and activities together, gifts, groceries ...",
+   "after": "added main missions/robberies together, activities, texts; lowering: time apart, abandoning partner"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "Rockstar: romance optional, partners either way",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.techradar.com/gaming/rockstar-says-if-you-want-gta-6s-romance-between-jason-and-lucia-to-flourish-you-have-to-nurture-it-but-its-completely-optional-its-not-something-that-we-want-to-foist-upon-players",
+    "https://gameinformer.com/exclusive-interview/2026/11/19/exclusive-behind-the-romance-rockstar-talks-gtavis-jason-and-lucia"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "Relationship matters for ending (Hot Together for best)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "relationship",
+   "claim": "Golden Hour cheat: 4 h holding hands; Dollhouse: 8 h together; post-story unlock",
+   "verdict": "confirmed",
+   "sources": [
+    "https://timesaver.gg/tools/gta-6/cheats/golden-hour",
+    "https://timesaver.gg/tools/gta-6/cheats/dollhouse",
+    "https://www.keengamer.com/articles/guides/gta-6-all-cheat-codes-for-ps5-and-xbox-and-how-to-unlock-them/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "profile",
+   "claim": "Tiers Professional, Hardened, Violent, Psycho, Irredeemable",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/?p=370526",
+    "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "profile",
+   "claim": "Per-character profile",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/?p=370526",
+    "https://www.notebookcheck.net/GTA-VI-criminal-profile-system-adds-permanent-point-of-no-return-as-Jason-and-Lucia-track-separately.1387694.0.html"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "profile",
+   "claim": "Shown at top of pause menu page",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/?p=370526",
+    "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"
+   ],
+   "before": "It's shown at the top of the pause menu page.",
+   "after": "top of each character's page in the Jason & Lucia tab; hold right for quick view"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "profile",
+   "claim": "Reviewer stayed Professional after 300+ kills",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "One reviewer stayed Professional after 300+ kills, so who you hurt matters more than the count.",
+   "after": "removed; replaced with PowerPyx's concrete Professional actions"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "profile",
+   "claim": "Irredeemable permanent after prolonged Psycho",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/?p=370526",
+    "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "profile",
+   "claim": "Recovers with clean play",
+   "verdict": "confirmed",
+   "sources": [
+    "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/",
+    "https://beebom.com/gta-6-criminal-profile-explained/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "savings",
+   "claim": "Joint account in BuckMe; only transfers count; can't withdraw",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "savings",
+   "claim": "Goal markers $5k/$15k/$100k/$2M",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/?p=369740"
+   ],
+   "before": "Goal markers sit at $5,000 \u00b7 $15,000 \u00b7 $100,000 \u00b7 $2,000,000.",
+   "after": "conflict() with PowerPyx ladder"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "savings",
+   "claim": "Earns interest",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/?p=369740",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "savings",
+   "claim": "Can't be lost to death/arrest; survives Tourist Trap",
+   "verdict": "added",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "savings",
+   "claim": "$2,000,000 described as cap",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/?p=369740"
+   ],
+   "before": "the cap",
+   "after": "the top goal"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "checklist",
+   "claim": "Best-ending prerequisites: Hot Together, both Professional, $2M",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://thedroidguy.com/gta-6-endings-1294370"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "checklist",
+   "claim": "Point-of-no-return confirmation prompt",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "checklist",
+   "claim": "Pay Abe's Fee $150,000; pocket cash lost at ending",
+   "verdict": "added",
+   "sources": [
+    "https://www.powerpyx.com/ (per-mission walkthroughs, via research/missions_ch1_2.json, missions_ch3.json, missions_ch4_5.json)",
+    "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "checklist",
+   "claim": "Returns to before finale after credits",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://kotaku.com/yes-you-can-keep-playing-gta-6-after-the-credits-roll-and-dont-worry-thats-not-a-spoiler-2000756333"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "GTABase documents 8 endings; others 5-13+",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://beebom.com/gta-6-endings/",
+    "https://outputlag.com/guides/gta-6-endings/"
+   ],
+   "before": "Other sites count the $2,000,000 post-credits variants separately (5 to 13+).",
+   "after": "PowerPyx 12 (13+), Beebom 14, OutputLag 3 confirmed"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Break-up talk at start of Protective Custody; tower ending",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Shoot (R2) immediately vs Take Deal (X) after ~1 minute",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://beebom.com/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "End of the Road route Cal's place, high-rise, South Point plane, ~25 min",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Bridge Swim for It (triangle) / No Surrender (R2); 'Don't draw your weapon'; Exit",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 1 M\u00e9ndez's Deal: double-cross",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://beebom.com/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 2 Defend Jason: 'relationship broken'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/"
+   ],
+   "before": "Relationship broken",
+   "after": "Relationship in a bad state; R2"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 3 The Sacrifice: Stay Down",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://beebom.com/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 4 Jason Escapes with Rocco ($500k+, Professional, broken up)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://beebom.com/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 5 Failed Escape (violent profile Swim for It)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://metaforge.app/gta-6/gta-6-endings-how-to-get-every-ending",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-endings-choices-and-consequences/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 6 No Surrender both die",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://beebom.com/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 7 Jason Takes the Fall (<$2M)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://outputlag.com/guides/gta-6-endings/",
+    "https://www.gametruth.com/guides/gta-6-endings-guide/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Ending 8 Two Years Later ($2M, Hot Together, Professional)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://beebom.com/gta-6-endings/"
+   ]
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Abe moves $2.5M",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained",
+    "https://www.powerpyx.com/gta-6-all-endings-guide/"
+   ],
+   "before": "Abe moves $2.5M",
+   "after": "Lucia's banking app shows $2.5M going out (GTABase); PowerPyx says $2M"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Alternative ending mappings (PowerPyx/Beebom)",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-endings-guide/",
+    "https://beebom.com/gta-6-endings/",
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+   ],
+   "after": "conflict() note added"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "Actions Speak Louder is an ending trophy",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ],
+   "before": "Actions Speak Louder (hidden)",
+   "after": "hidden Bronze tied to Criminal Profile actions, not an ending"
+  },
+  {
+   "file": "src/data/09-endings.js",
+   "section": "all-endings",
+   "claim": "You Gotta Know When to Get Off Gold any ending",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/",
+    "https://outputlag.com/guides/gta-6-endings/"
+   ]
   }
  ]
 }

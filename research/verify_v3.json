@@ -7,7 +7,7 @@
   "src/data/15-cheats.js",
   "src/data/17-world.js"
  ],
- "checked": 99,
+ "checked": 196,
  "entries": [
   {
    "file": "src/data/15-cheats.js",
@@ -1138,6 +1138,1105 @@
    "sources": [
     "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
     "research/vehicles.json (GTABase vehicle pages)"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "intro",
+   "claim": "~207 weapons, 120+ uniques, ~70 fixed; uniques gold name, can't mod, both characters",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/"
+   ],
+   "before": "about 207 weapons, including more than 120 unique ... Locations are from Beebom, Game8, KeenGamer and Insider Gaming.",
+   "after": "about 88 base weapons plus 127–130 uniques; swap at lockers; not needed for 100%; sources GTABase map + Beebom + games.gg"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rules",
+   "claim": "Carry 2 concealed handguns + 2 visible long guns; extras in trunk; lockers at Ammu-Nation",
+   "verdict": "confirmed",
+   "sources": [
+    "research/weapons.json",
+    "https://thegameswiki.com/gta6/wiki/weapons-and-combat",
+    "https://www.gtabase.com/weapons/gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rules",
+   "claim": "No dual-wielding; shoot while swimming; passenger drive-bys with rifles",
+   "verdict": "confirmed",
+   "sources": [
+    "https://thegameswiki.com/gta6/wiki/weapons-and-combat",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapons/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rules",
+   "claim": "Ammo types Pistol/Shotgun/Heavy/Spear/Rockets (+Expanded-store note added)",
+   "verdict": "confirmed",
+   "sources": [
+    "research/weapons.json",
+    "https://www.gtabase.com/weapons/gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rules",
+   "claim": "Equipment list (suppressors, Slim Jim, lock pick, tracker jammer, cut-off tool, zipties, taser, binoculars, armor, loot bag)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Swamp Bait Akulus + Cruel Huntsman's SM-69 in Pelican Valley marsh SW of Hamlet, Ch1",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Unpacked Comshot 12 NW Key Lento upstairs bathroom",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Gun Nut SMS-01 'opposite a poolside bar'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "The Gun Nut house on the Keys beach, opposite a poolside bar",
+   "after": "Case on the kitchen counter of the Gun Nut House, Key Lento"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Assassin Nipper .38 derelict spy boat hatch SE Permit Keys",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Kingpin Heathen wall mount Vespucci mansion",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Vice City Heathen $5,150 Prestige Firearms 'north of Ocean Beach'",
+   "verdict": "corrected",
+   "sources": [
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/",
+    "https://games.gg/grand-theft-auto-vi/"
+   ],
+   "before": "north of Ocean Beach",
+   "after": "Ocean Beach"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "La Polilla Negra KZ-59 Palmer Fishing Warehouse",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "best",
+   "claim": "Killtelligence SM-69 from Bret Vogel's first hunting job",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Drug Mule KZ-59 needs scuba",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "(scuba)",
+   "after": "floating packages mark the spot (scuba not required per most guides)"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Smuggler Gorse 425 Permit Keys island by smuggler boat",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Assassin Nipper .38",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Gun Nut SMS-01 Keys",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Unpacked Comshot 12",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Donnie's H&L .38 missable, Don Gone trunk",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Kingfishers W-22 Fishing Shacks Wetman Bay",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Kingfishers Akulus Sunrise RV Park",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Crabshack VF5 code 0212",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Swamp Bait Akulus",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Kingfisher's Laird 350 name",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Kingfisher's Laird 350",
+   "after": "Kingfishers Laird 350"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "La Polilla Negra KZ-59 location detail",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Hostile Super400 Mill Station Radar Base",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Double Cross Vatra underwater west of Bobcat Key",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Soldier's Combat Knife; 'Bobcat Blight' spelling",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Bobcat Blight",
+   "after": "Bobcat Bight"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Donnie's Knife Big Pine",
+   "verdict": "confirmed",
+   "sources": [
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/",
+    "research/gtabase_markers.json (unique-weapon)"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Cold War 556 / bunker code 085355",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json",
+    "https://www.gtabase.com/gta-6/vehicles/ridgway"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Chronic Vatra Industrial Weed Grow",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "mariana",
+   "claim": "Turnt Nipper .38 'Bobcat Blight' paraglider",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "crashed paraglider in a tree near Bobcat Blight",
+   "after": "crashed paratrike in a tree at Bobcat Bight"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Marabunta Grande Hobo location",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/"
+   ],
+   "before": "Weapon case in an industrial building south of Hamlet near the highway",
+   "after": "Warehouse behind the pawn shop in Hamlet"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Marabunta Grande KZ-59 Nova Auto Junkyard",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "PTT/Eris operations 'SE of VCI airport'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "SE of VCI airport",
+   "after": "Southside"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Cockroach Xtreme 556 Sunrise Motel Tequesta",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Cargo H&L .38 / Mercenary LMG 6 Scoop containers (cutter needed)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Little Friend W-10 Sunlite Motel (+ midday door trigger)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Quarter Mile ES9 'Charfield'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Charfield",
+   "after": "Chatfield"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Zodiac Nipper .38 Ocean Beach Lab",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "FIB SM-69 / IA FF-SR 'north of Vice Beach, beside Crimson Palms base jump'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Skyscraper rooftops north of Vice Beach (one beside the Crimson Palms base jump)",
+   "after": "Washington Beach rooftops; appear after a related story mission"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "IAA SMS-01 Aichi Condominiums",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "San4San K17 at Janjak's Garage",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "San4San K17 / San4San KZ-59 — Janjak's Garage",
+   "after": "San4San K17 — Sound4Sound Studio, Stockyard; KZ-59 — Janjak's Garage"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Chromium W-10 La Perle Trap House",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Guardia Brothers VF5 at Casa Guardia",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Guardia Brothers FRA / VF5 — Casas Guardia operation",
+   "after": "FRA — Casa Guardia; VF5 — Saber Shipping Facility (Balsero); added The Guardian ES18"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "San4San Gorse 425 'Safe Parlor Apartments SW of Rockridge'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Safe Parlor Apartments operation, SW of Rockridge",
+   "after": "Parlor Apartments operation, Rockridge, across from the Blood Center"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "Spangled Vatra $2,520 Jackson Firearms",
+   "verdict": "confirmed",
+   "sources": [
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/",
+    "https://games.gg/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "vicedale",
+   "claim": "GRX 556 Leonida Carrier Warehouse",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Convict Kalinga .50 location",
+   "verdict": "conflict",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/"
+   ],
+   "before": "North of Hoop 48, opposite the Boiled Peanuts shack",
+   "after": "Escaped Prisoners barn tunnel (GTABase) + Beebom landmark"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Explorer's Knife location",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/"
+   ],
+   "before": "NW of the Redfin Pickerel fishing spot, near the meteorite fragments",
+   "after": "Underground Emerald River via Selkie Hole"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Buntosaurus Bat 'by the highway opposite Dino Golf'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "By the highway opposite Dino Golf",
+   "after": "Red batting cage at Dino Golf, off SR-32 in Frogswater"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Hellspawn Comshot 12 Defeat Satan reward",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Second Gun Nut SMS-01 in Ambrosia (Beebom only; both GTABase pins in the Keys)",
+   "verdict": "unverifiable",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "https://beebom.com/gta-6-weapons/"
+   ],
+   "before": "Gun Nut house south of the spaceship house, Ambrosia",
+   "after": "(removed)"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Final Chapter Shortstraw at Irons Building Supply",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Final Chapter KVGA-12 / Shortstraw — Irons Building Supply; roof hatch opposite Hog Stars Garage",
+   "after": "KVGA-12 — Irons Building Supply; Shortstraw — Hog Stars Garage (roof hatch)"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Stoner K17 MCD Room 115 Big Day Motel",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Kolt & Associates Vatra at Stash House",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Kolt & Associates 556 / Vatra — Stash House",
+   "after": "556 — Stash House; Vatra — June Warehouse"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Clunker 556 'south of Brooks Boatworks'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Upstairs office south of Brooks Boatworks operation",
+   "after": "Brooks Boatworks operation itself, 2nd-floor office"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Darknite Drifter $2,420",
+   "verdict": "confirmed",
+   "sources": [
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/",
+    "https://games.gg/grand-theft-auto-vi/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Scrapper VF5C La Cascara Motel",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Couch Potato Mustang .357 Tanglewood Lane couch",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Basher Gorse 425 Pawn & Gun Port Gellhorn",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "kelly",
+   "claim": "Gutterball Moreland 850 Kingpin Bowling",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Conspiracist Type 9",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Black Eagle Import Kalinga codes",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Black Eagle warehouse, Balsero (keypad weapon storage)",
+   "after": "office safe; GTABase door 789987 / safe 031462 vs login-screen code"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Throttler Verro roof hatch Farm Fix",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Ride Free H&L .38 Biker Hideout",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "President Russo's Pistol 'isolated beach NE of Waning Sands'",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json",
+    "https://beebom.com/gta-6-weapons/"
+   ],
+   "before": "Isolated beach NE of Waning Sands",
+   "after": "Bunker safe on Sharktooth Island (questline)"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "The Patriarch DRX",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Twin's Laird 350",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Tallaloko Knife 'east shore'",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "east shore of Lake Tallaloko",
+   "after": "west shore"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Redneck W-22",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Deadringer 1922 'Pistols' (+ Money Bag 1922 same trailer)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ],
+   "before": "Deadringer 1922 Pistols",
+   "after": "Deadringer 1922 / Money Bag 1922"
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Martha's 1922 fireplace abandoned cabin",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Lyle's H&L .38 / Dirty Drifter Bonanza",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "north",
+   "claim": "Shark Knife",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: La Polilla Negra VF-G1",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: Low Point Nipper .38",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: Candy Suxxx Bat",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: EJ's K17",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: Midlife Crisis VF5",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: Black Eagle Import M306 TMR",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: Marabunta Grande Type 9",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "regional tables",
+   "claim": "Added missing unique: Copperheads W-14",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+    "research/gtabase_markers.json (unique-weapon)",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "store",
+   "claim": "Added store-exclusive unique table (24 stores + 2 ranges, prices)",
+   "verdict": "added",
+   "sources": [
+    "research/weapons.json",
+    "https://www.gtabase.com/gta-6/map/?feature=ammu-nation",
+    "https://www.powerpyx.com/"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Killtelligence SM-69",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Hunter's Laird 350",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Mister Mangrove Laird 350",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Gil's Kalinga .50",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Tyrone's W-10",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Furry DW-9",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Pete's KZ-59",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Francisco's LMG 6",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Monty's 1922",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Island Poacher FF-50",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Brainwasher 1922",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: Cursed Knife",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/11-weapons.js",
+   "section": "rewards",
+   "claim": "Added reward unique: CPD Moreland 850",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/weapons/gta-6/",
+    "research/weapons.json"
    ]
   }
  ]
