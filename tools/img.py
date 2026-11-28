@@ -1,6 +1,6 @@
 """Turn artwork into the web-ready images the site uses.
 
-Usage (from the repo root):  python3 tools_img.py pairs.json
+Usage (from the repo root):  python3 tools/img.py pairs.json
   pairs.json = [["vehicles", "https://.../export.jpg"], ["hero", ""], ...]
 Each image is downloaded to assets/raw/<name>.jpg (skipped if already there; assets/raw is git-ignored)
 and written as assets/img/<name>.webp (1600w) and assets/img/<name>-sm.webp (720w).

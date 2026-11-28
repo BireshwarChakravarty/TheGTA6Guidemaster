@@ -2,16 +2,16 @@ function cheats(rows) { return table(["Cheat", "Effect", "Unlock requirement", "
 var V = "L U R D L ";
 chapter({
   id: "cheats", num: 15, title: "Cheat Codes", short: "Cheats",
-  kicker: "All 61 cheats, how to unlock them, and every known PS5 code",
-  intro: "Cheats are earned, not free: the Cheats tab appears in the Progress menu <b>after you finish the story</b>, and each cheat has its own unlock requirement. Codes come from GTABase, cross-checked against Red Bull and Gamer Tweak (18–21 Nov).",
+  kicker: "All 61 cheats, how to unlock them, and every code for PS5 and Xbox",
+  intro: "Cheats are earned, not free: the Cheats page appears in the Progress menu <b>after you finish the story</b>, and each cheat has its own unlock requirement. Entering a code for a cheat you haven't unlocked does nothing. The D-pad sequences are identical on PS5 and Xbox Series X|S. Codes are from GTABase's PS5 and Xbox lists, cross-checked against GTABoom, GameSpot, VICE, Beebom and Insider Gaming (Nov 2026).",
   sections: [
     { id: "how", title: "How to enter a cheat", body: ol([
-      "Press " + btn("↑") + " to bring up the phone.",
+      "Press " + btn("↑") + " on the D-pad to bring up the phone.",
       "<b>Hold " + btn("L1") + " and press " + btn("R1") + "</b>, then keep holding the bumpers and enter the D-pad sequence.",
-      "Re-enter a weather or filter code to turn it off. Some cheats cancel each other: Attack Force and Unlimited Focus toggle one another off."
-    ]) + warn("Any active cheat <b>disables trophies and saving</b> until you quit. Make a manual save before you start, and reload it afterwards to get trophy eligibility back.") },
+      "Re-enter a code to turn that cheat off. Some cheats conflict: activating Attack Force turns Unlimited Focus off, and vice versa."
+    ]) + warn("Entering any cheat <b>disables trophies and saving</b> for the rest of that session, and anything you do afterwards (including cheat money) is lost when you quit. Make a manual save before you start, then quit and reload it to earn trophies again. Cheats are single-player only.") },
     { id: "player", title: "Player cheats", body: cheats([
-      ["$250,000", "Instantly adds $250,000 (re-enterable)", "Finish the story", "U R D L U L D R"],
+      ["$250,000", "Instantly adds $250,000 (lost when you quit, as saving is off)", "Finish the story", "U R D L U L D R"],
       ["Drunk", "You and your partner get drunk", "Spend $2,500 on alcohol", "U L R U U L R U L R"],
       ["Raise Heat Level", "Raises heat across the map", "Lose a 3-star wanted level 25 times", "L D R D U D U"],
       ["Raise Wanted Level", "Raises your wanted level", "Lose a 3-star wanted level 50 times", "L D R D U R U"],
@@ -72,7 +72,7 @@ chapter({
       ["Cataclysm", "Murky smoke", "Discover Martha's Vamos", "D D U R R U L L R R"],
       ["Videotape", "VHS look", "50 activities with your partner", "D D U R R U L L R D"],
       ["Dark Mirror", "Black, upside-down world", "Earn $500,000 selling vehicles", "D D U R R U L L R L"],
-      ["Migraine", "Blurred and distorted", "Survive 6 minutes at 6 stars", ""],
+      ["Migraine", "Blurred and distorted", "Survive 6 minutes at 6 stars", "D D U R R U L L D U"],
       ["Dollhouse", "Vivid colours, narrow frame", "Spend 8 hours with your partner", "D D U R R U L L D R"],
       ["Bubblegum", "Purple and yellow with sparkle", "All 24 Vice City Flamingos cards", "D D U R R U L L D D"],
       ["Fast Forward", "Motion blur, fast clouds", "Complete 50 meditations", "D D U R R U L L D L"],
@@ -80,6 +80,6 @@ chapter({
       ["Faded Glory", "Colour CRT TV", "Rob 50 stores with your partner", "D D U R R U L L L R"],
       ["Pixel Art", "Pixelated", "Earn $250,000 selling collectibles", "D D U R R U L L L D"],
       ["Hellscape", "Red-orange heat haze", "Steal 100 cop vehicles", "D D U R R U L L L L"]
-    ]) + conflict("The Migraine code was cut off on GTABase and isn't confirmed elsewhere. The last seven filter codes come from a single source.") }
+    ]) + conflict("Migraine was the last code found: GTABase and GTABoom list it, while some guides still show it as TBA. Insider Gaming gives different unlock requirements for four cheats ($250,000: earn $250,000 fencing goods; Unlimited Focus: 100 headshots; Attack Force: 100 melee kills or knockouts; Cycle Weather: reveal the whole map) and lists All Explosive Weapons ending in → instead of ←. GTABase, GameSpot, VICE, Beebom and GTABoom agree with the table above.") }
   ]
 });

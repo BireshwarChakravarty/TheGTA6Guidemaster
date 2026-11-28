@@ -711,3 +711,12 @@ details.cat-fold .tbl-wrap { margin: 0; border-radius: 0; }
 .leaflet-container .leaflet-control-attribution a { color: var(--text-2); }
 .basemap-detail { transition: opacity .4s; }
 .pin { position: relative; }
+.verdict { display: inline-block; padding: 1px 8px; border-radius: 99px; font: 600 10.5px var(--f-mono); text-transform: uppercase; letter-spacing: .04em; background: rgba(255,255,255,.06); color: var(--text-2); }
+.v-confirmed { color: #5be49b; background: rgba(91,228,155,.12); }
+.v-corrected { color: #ffb36b; background: rgba(255,179,107,.12); }
+.v-conflict { color: #7fd6ff; background: rgba(127,214,255,.12); }
+.v-unverifiable { color: #ff7a8a; background: rgba(255,122,138,.12); }
+.v-added { color: #c8a6ff; background: rgba(200,166,255,.12); }
+/* keep Leaflet's own z-indexed panes inside the map so the filter sheet always sits on top */
+.map-canvas { isolation: isolate; z-index: 0; }
+@media (max-width: 860px) { .map-panel { z-index: 30; background: #0e0c14; } .leaflet-container .leaflet-control-attribution { font-size: 9.5px; border-radius: 0 0 0 8px; } }

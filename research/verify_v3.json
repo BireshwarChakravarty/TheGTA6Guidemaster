@@ -1,0 +1,803 @@
+{
+ "agent": "v3",
+ "files": [
+  "src/data/10-vehicles.js",
+  "src/data/11-weapons.js",
+  "src/data/14-secrets.js",
+  "src/data/15-cheats.js",
+  "src/data/17-world.js"
+ ],
+ "checked": 69,
+ "entries": [
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "$250,000: code U R D L U L D R; unlock 'Finish the story'; effect 'Instantly adds $250,000 (lost when you quit, as saving is off)' (re-enterable claim only from one low-quality source; replaced with cash-not-saved note)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ],
+   "after": "Instantly adds $250,000 (lost when you quit, as saving is off)",
+   "before": "Instantly adds $250,000 (re-enterable)"
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Drunk: code U L R U U L R U L R; unlock 'Spend $2,500 on alcohol'; effect 'You and your partner get drunk'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Raise Heat Level: code L D R D U D U; unlock 'Lose a 3-star wanted level 25 times'; effect 'Raises heat across the map'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Raise Wanted Level: code L D R D U R U; unlock 'Lose a 3-star wanted level 50 times'; effect 'Raises your wanted level'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Unlimited Focus: code D U U D U D U D U R; unlock 'Finish the story'; effect 'Focus never drains'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "No Fall Damage: code D U U U U U U U D; unlock 'Survive a 40 ft freefall 20 times'; effect 'Immune to falls'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Parachute: code R U L U R U L U R; unlock '50 skydives or BASE jumps from 300 ft+'; effect 'Adds a parachute'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Body Armor: code D U L U U U U U D D; unlock 'Complete 100 workouts'; effect 'Full armour'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Repair Vehicle: code R D D R D R R D; unlock 'Win 10 races (Gellhorn Raceway, Thrillbilly Mud Club, Boone Speedway)'; effect 'Fully repairs your vehicle'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Unlimited Nitrous: code R D D R D R R L; unlock 'Complete 50 stunt jumps'; effect 'Infinite nitrous and fuel'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Max Ammo: code D U R D L L U U D L; unlock '25 bronze+ shooting-range medals'; effect 'Fills all ammo'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Infinite Ammo: code D U R D L L U D D D; unlock '25 silver+ medals'; effect 'Ammo never runs out'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "No Reload: code D U R D L L U D D U; unlock '25 gold medals'; effect 'Infinite ammo, no reloading'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "All Explosive Weapons: code R U L U R U L U L; unlock 'Throw 100 grenades'; effect 'Every explosive with full ammo'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Incendiary Ammo: code D U R D L D U R D D; unlock 'Burn 100 enemies'; effect 'All rounds ignite'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Exploding Bottles: code D U L L R D D U L; unlock 'Throw 100 Molotovs'; effect 'Bottles explode when damaged'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Explosive Shotgun: code D U R D L D U R D L; unlock 'Hit 100 enemies with explosive damage'; effect 'Mason &amp; Keen Shortstraw with explosive shells'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Hauners H-AT: code R U L U R U L U U; unlock 'Destroy 100 vehicles'; effect 'Adds the H-AT launcher'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Attack Force: code D U L L R D D U D; unlock 'Finish the story'; effect 'Bullets and punches launch targets'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Exploding Balls: code D U L L R D D U R; unlock '20 enemies hit with explosive damage'; effect 'Sports balls explode on impact'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "combat",
+   "claim": "Vehicle Force: code D U L L R D L U D; unlock 'Kill 25 enemies with a vehicle'; effect 'Collisions launch targets'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Interstate Ambulance: code L U R D L R R R; unlock 'Discover it in the Progress menu'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Airboat 09: code L U R D L D U R; unlock '5 Survival challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Bravado Banshee: code L U R D L R U L; unlock 'All Combat challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Tuff BMX: code L U R D L L U R; unlock '5 Fitness challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Maibatsu Boomazoom: code L U R D L L U L; unlock '5 Shopping challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Nagasaki Carbon RS: code L U R D L L U U; unlock 'All Exploration challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "'65 Vapid Dominator: code L U R D L R L R; unlock 'All Fitness challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Progen Emerus: code L U R D L R U R; unlock 'All Vehicle challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Inflatable Flamingo: code L U R D L D U D; unlock 'Destroy 50 cocaine flamingos'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "MTL Pumper: code L U R D L R R U; unlock 'Discover it in the Progress menu'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Vapid Stanier G2 Taxi: code L U R D L R R L; unlock '5 Sports challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Hauners P-996 Lazer: code L U R D L U U D; unlock 'Complete ALL challenges'; effect 'Spawns the jet'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "HVY Bulldozer: code L U R D L R R D; unlock 'Discover it in the Progress menu'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Lapwing Mallard: code L U R D L U U U; unlock '5 Vehicle challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Brimstone Golfer: code L U R D L R U D; unlock 'All Sports challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Hauners Rhino Tank: code L U R D L R L U; unlock 'All Survival challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Maibatsu Sanchez: code L U R D L L R U; unlock '5 Criminal challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Nagasaki Sea Sparrow: code L U R D L U U R; unlock '5 Exploration challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Speeder 700 GT: code L U R D L D U U; unlock '5 Combat challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Truffade Thrax: code L U R D L R U U; unlock 'All Shopping challenges'; effect 'Spawns the fastest car'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "spawns",
+   "claim": "Western Zombie Bobber: code L U R D L L U D; unlock 'All Criminal challenges'; effect 'Spawns it'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "world",
+   "claim": "Move Time Forward: code D R U D R U U; unlock 'Find 10 collectible watches'; effect 'Skips ahead'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "world",
+   "claim": "Pause Time of Day: code D R U D R U L; unlock 'Find 20 collectible watches'; effect 'Freezes the clock'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "world",
+   "claim": "Cycle Weather: code D R U D R U R; unlock 'Finish the story'; effect 'Steps through weather'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Golden Hour: code D D U R R U L L U U; unlock 'Hold hands with your partner for 4 hours'; effect 'Golden tint, widescreen'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Powdered Sugar: code D D U R R U L L U R; unlock 'Scan all space debris with WAiNK'; effect 'White world with sparkles'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Pinhole: code D D U R R U L L U D; unlock 'Clear 25 gang operations with your partner'; effect 'Pinhole-camera look'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Neon Jungle: code D D U R R U L L U L; unlock 'Discover all 16 Girlypop vehicles'; effect 'Neon highlights'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Yesteryear: code D D U R R U L L R U; unlock 'Discover the Ridgway'; effect 'Black-and-white CRT TV'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Cataclysm: code D D U R R U L L R R; unlock 'Discover Martha's Vamos'; effect 'Murky smoke'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Videotape: code D D U R R U L L R D; unlock '50 activities with your partner'; effect 'VHS look'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Dark Mirror: code D D U R R U L L R L; unlock 'Earn $500,000 selling vehicles'; effect 'Black, upside-down world'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Migraine filter code D D U R R U L L D U; unlock survive 6 min at 6 stars",
+   "verdict": "added",
+   "before": "(blank code)",
+   "after": "D D U R R U L L D U",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Dollhouse: code D D U R R U L L D R; unlock 'Spend 8 hours with your partner'; effect 'Vivid colours, narrow frame'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Bubblegum: code D D U R R U L L D D; unlock 'All 24 Vice City Flamingos cards'; effect 'Purple and yellow with sparkle'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Fast Forward: code D D U R R U L L D L; unlock 'Complete 50 meditations'; effect 'Motion blur, fast clouds'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Fisheye: code D D U R R U L L L U; unlock 'Catch 100 fish'; effect 'Fisheye lens'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Faded Glory: code D D U R R U L L L R; unlock 'Rob 50 stores with your partner'; effect 'Colour CRT TV'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Pixel Art: code D D U R R U L L L D; unlock 'Earn $250,000 selling collectibles'; effect 'Pixelated'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Hellscape: code D D U R R U L L L L; unlock 'Steal 100 cop vehicles'; effect 'Red-orange heat haze'",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "how",
+   "claim": "Entry: D-pad Up for phone, hold L1 press R1 (LB/RB on Xbox), enter D-pad sequence while holding; arrows identical on Xbox (straight rename, no psOnly/xbOnly needed)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://beebom.com/gta-6-cheat-codes/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "intro",
+   "claim": "Cheats page appears in Progress menu after finishing story; locked cheats do nothing",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://beebom.com/gta-6-cheat-codes/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "intro",
+   "claim": "Sources line (Red Bull, Gamer Tweak)",
+   "verdict": "corrected",
+   "before": "Codes come from GTABase, cross-checked against Red Bull and Gamer Tweak (18–21 Nov).",
+   "after": "Codes are from GTABase's PS5 and Xbox lists, cross-checked against GTABoom, GameSpot, VICE, Beebom and Insider Gaming (Nov 2026).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "how",
+   "claim": "Attack Force and Unlimited Focus conflict",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "how",
+   "claim": "Re-entering a code turns the cheat off (was: weather/filter only)",
+   "verdict": "corrected",
+   "before": "Re-enter a weather or filter code to turn it off.",
+   "after": "Re-enter a code to turn that cheat off.",
+   "sources": [
+    "https://beebom.com/gta-6-cheat-codes/",
+    "https://www.ofzenandcomputing.com/all-gta-6-cheat-codes-for-ps5-and-xbox/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "how",
+   "claim": "Cheats disable trophies/achievements and saving for the session; progress lost on quit; reload save to restore trophies; story mode only",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/",
+    "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "filters",
+   "claim": "Old note: last seven filter codes single-source",
+   "verdict": "corrected",
+   "before": "The Migraine code was cut off on GTABase and isn't confirmed elsewhere. The last seven filter codes come from a single source.",
+   "after": "Conflict note: Migraine listed by GTABase+GTABoom only; Insider Gaming's differing unlocks for 4 cheats and All Explosive Weapons code",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-xbox-series-xs-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6",
+    "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"
+   ]
+  },
+  {
+   "file": "src/data/15-cheats.js",
+   "section": "player",
+   "claim": "Unlock = finish story for $250,000/Unlimited Focus/Attack Force/Cycle Weather vs Insider Gaming alternative requirements",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
+    "https://beebom.com/gta-6-cheat-codes/",
+    "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  }
+ ]
+}

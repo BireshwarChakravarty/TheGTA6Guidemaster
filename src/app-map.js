@@ -120,6 +120,7 @@
     var crs = L.extend({}, L.CRS.Simple, { transformation: new L.Transformation(0.25, 0, -0.25, 0) });
     var map = leafletMap = L.map("map-canvas", { crs: crs, minZoom: 0, maxZoom: 6, zoomSnap: 1, zoomDelta: 1, wheelPxPerZoomLevel: 90, zoomControl: false, maxBoundsViscosity: 0.8 });
     map.attributionControl.setPrefix(false);
+    if (window.innerWidth < 860) map.attributionControl.setPosition("topright");   // clear of the bottom sheet
     map.attributionControl.addAttribution('Map © <a href="https://map.gtadb.org" target="_blank" rel="noopener">Yanis / gtadb.org</a> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · Pins: GTABase, gtadb.org');
     L.control.zoom({ position: "bottomright" }).addTo(map);
     var bounds = L.latLngBounds([[0, 0], [FH, 1000]]);

@@ -1,0 +1,4 @@
+# tools/build_world.py, tools/geo.py, tools/stitch_map.py, tools/img.py
+numpy>=1.26
+scipy>=1.11
+pillow>=10.0

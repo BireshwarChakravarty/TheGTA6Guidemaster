@@ -177,7 +177,8 @@
 
   /* ---- Claude with page tools ---- */
   function visiblePoi(p) { return !poiLocked(p); }
-  function compactPoi(p) { return { id: p.id, name: p.name, category: (CAT[p.cat] || {}).label || p.cat, area: p.area, region: REGION_NAMES[p.region] || p.region, from_chapter: p.chapter || null, loot: p.loot || "", details: p.details || "", secret: !!p.secret }; }
+  function compactPoi(p) { return { id: p.id, name: p.name, category: (CAT[p.cat] || {}).label || p.cat, area: p.area, region: REGION_NAMES[p.region] || p.region, from_chapter: p.chapter || null, type: p.sub || "", loot: p.loot || "", details: p.details || "", secret: !!p.secret,
+    accuracy: ({ exact: "exact in-game spot", area: "area only (exact spot not documented)", est: "approximate" })[p.acc] || "unplaced", sources: p.srcs || [] }; }
   var GUIDE_TOOLS = [
     { name: "search_guide", description: "Full-text search across every guide chapter, story companion mission and map pin. Returns up to `limit` passages {ref, chapter, section, text, secret}. Only content within the player's Spoiler Shield is returned. Use several focused queries rather than one long one.",
       inputSchema: { type: "object", properties: { query: { type: "string" }, limit: { type: "number" } }, required: ["query"] },
@@ -186,20 +187,26 @@
         toolStatus("Searching the guide for “" + q + "”");
         return search(q).filter(function (h) { return h.d.lvl <= state.progress; }).slice(0, lim).map(function (h) { return { ref: h.d.sid, chapter: h.d.c.title, section: h.d.secTitle, text: h.d.text.slice(0, 600), secret: h.d.secret }; });
       } },
-    { name: "find_places", description: "Look up map pins (robberies, gang hideouts, loot and stashes, legendary weapons, cars, secrets, collectibles, activities, strangers, shops). Optional filters: query text, category (robbery, gang-op, stash, weapon, vehicle, secret, collectible, activity, stranger, landmark, shop), region (vice-city, keys, grassrivers, port-gellhorn, ambrosia, kalaga, leonard). Returns up to 25 pins with id, name, area, loot and details. Cite pins in your answer as [[pin:ID|Name]].",
-      inputSchema: { type: "object", properties: { query: { type: "string" }, category: { type: "string" }, region: { type: "string" } } },
+    { name: "find_places", description: "Look up map pins (10,000+: robberies, gang hideouts, safes, loot boxes and stashes, weapons, vehicles, secrets, collectibles such as cards, meteorites, flamingos, watches and treasure, activities, Strangers, random events, shops, services, real-world inspirations). Optional filters: query text, category (robbery, gang-op, stash, weapon, vehicle, secret, collectible, activity, stranger, event, landmark, shop, service, inspo), type (e.g. Safe, Meteorite, Stunt jump, Unique weapon), region (vice-city, keys, grassrivers, port-gellhorn, ambrosia, kalaga, leonard). Returns up to 25 pins (exact spots first) with id, name, type, area, loot, details, accuracy and sources; the first item's total_matches says how many pins matched in all. Cite pins in your answer as [[pin:ID|Name]].",
+      inputSchema: { type: "object", properties: { query: { type: "string" }, category: { type: "string" }, type: { type: "string" }, region: { type: "string" } } },
       execute: function (inp) {
-        var q = String(inp.query || "").toLowerCase(), cat = String(inp.category || ""), reg = String(inp.region || "");
+        var q = String(inp.query || "").toLowerCase(), cat = String(inp.category || ""), reg = String(inp.region || ""), typ = String(inp.type || "").toLowerCase();
         toolStatus("Checking the map" + (q ? " for “" + q + "”" : "") + (cat ? " · " + cat : ""));
         var words = tokens(q);
-        return (W.pois || []).filter(function (p) {
+        var found = (W.pois || []).filter(function (p) {
           if (!visiblePoi(p)) return false;
           if (cat && p.cat !== cat) return false;
           if (reg && p.region !== reg) return false;
+          if (typ && (p.sub || "").toLowerCase().indexOf(typ) < 0) return false;
           if (!words.length) return true;
-          var hay = tokens(p.name + " " + p.area + " " + p.loot + " " + p.details + " " + ((CAT[p.cat] || {}).label || "")).join(" ");
+          var hay = tokens(p.name + " " + (p.sub || "") + " " + (p.area || "") + " " + (p.loot || "") + " " + (p.details || "") + " " + ((CAT[p.cat] || {}).label || "")).join(" ");
           return words.every(function (w) { return hay.indexOf(w) >= 0; }) || words.some(function (w) { return w.length > 4 && hay.indexOf(w) >= 0; });
-        }).slice(0, 25).map(compactPoi);
+        });
+        var rank = { exact: 0, area: 1, est: 2 };
+        found.sort(function (a, b) { return (rank[a.acc] == null ? 3 : rank[a.acc]) - (rank[b.acc] == null ? 3 : rank[b.acc]); });
+        var out = found.slice(0, 25).map(compactPoi);
+        if (out.length) out[0].total_matches = found.length;
+        return out;
       } },
     { name: "get_mission", description: "Get the full walkthrough of a story or side mission by name (steps, tips, choices, rewards, missable notes, trophy). Only missions within the player's Spoiler Shield are returned.",
       inputSchema: { type: "object", properties: { name: { type: "string" } }, required: ["name"] },
@@ -235,7 +242,7 @@
     var titles = CH.map(function (c) { return c.title; }).concat(["Story Ch 1 companion", "Story Ch 2 companion", "Story Ch 3 companion", "Story Ch 4 companion", "Story Ch 5 companion", "Leonida map"]).join("; ");
     return "You are the Guidemaster, the expert assistant inside an unofficial GTA VI fan guide website. Be accurate, specific and practical, like a top speedrunner and 100% completionist.\n" +
       "The player uses " + (state.console === "xbox" ? "an Xbox Series X|S: always write Xbox buttons (A, B, X, Y, LB, RB, LT, RT, LS, RS, View, Menu, D-pad)." : "a PS5: write PlayStation buttons (✕, ○, □, △, L1, R1, L2, R2, L3, R3, Touchpad, Options, D-pad).") + "\n" +
-      "KNOWLEDGE: Use ONLY what the tools return (the guide). Research before answering: call search_guide with 2-4 focused queries, use find_places for anything about locations, loot, robberies, hideouts, cars, weapons, clothing or secrets, and get_mission for mission questions. If the guide doesn't cover something, say so plainly; never invent locations, payouts, codes or steps.\n" +
+      "KNOWLEDGE: Use ONLY what the tools return (the guide). Research before answering: call search_guide with 2-4 focused queries, use find_places for anything about locations, loot, robberies, hideouts, cars, weapons, clothing or secrets, and get_mission for mission questions. If the guide doesn't cover something, say so plainly; never invent locations, payouts, codes or steps. When a place's accuracy is area only, say the exact spot isn't documented. When the guide says sources disagree, give both versions. Name the source (e.g. GTABase, PowerPyx) for numbers, codes and locations.\n" +
       "SPOILERS: The player is on " + (state.progress >= 6 ? "the end of the story" : "story Chapter " + state.progress + " of 5") + ". Tools only return content they may see. Never speculate about later story events. Wrap any detail from an item marked secret (secret:true or SECRET{...}) in double pipes ||like this|| so the site hides it behind a reveal; keep the place name outside the pipes.\n" +
       "FORMAT: Split the answer by guide chapter. For each relevant chapter (most relevant first, max 4) write a line '## <exact title>' using titles from: " + titles + ". Under each, 2-7 short bullets ('- ') with concrete numbers, buttons, codes and locations; **bold** key items. When you mention a map pin, cite it as [[pin:ID|Name]] (the site turns it into a Show on map button). Start with one plain sentence that directly answers the question, then the chapter sections. No closing summary.";
   }

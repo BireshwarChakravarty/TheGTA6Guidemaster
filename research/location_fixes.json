@@ -1,0 +1,205 @@
+{
+ "areas": {
+  "North Port Gellhorn": {
+   "x": -6426,
+   "y": 4354,
+   "real_name": "Port Gellhorn (north side, Gellhorn Ave)",
+   "evidence": "Descriptive, not a separate district: gtadb labels everything here just 'Port Gellhorn'. GTABase marker wyman-car-002 says 'North Port Gellhorn, Gellhorn Ave' at (-6426, 4354), matching gtadb Port Gellhorn landmark L4066 (-6425, 4354). The Satan party house and Stash House gang-op pins are in the same northern block.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#wyman-car-002",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L4066"
+   ]
+  },
+  "Tanglewood Lane": {
+   "x": -6510,
+   "y": 3761,
+   "real_name": "Tanglewood Ln (trailer park street), Port Gellhorn",
+   "evidence": "GTABase marker wyman-car-001: 'Trailer park on Tanglewood Ln, north of Sarena's Bargain Store' at (-6510, 3761). Sarena's Bargain Store (convenience-store-065) is at (-6539, 3606). This is a street, not a district.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#wyman-car-001",
+    "https://www.gtabase.com/gta-6/map/#convenience-store-065"
+   ]
+  },
+  "Lummox Ruins": {
+   "x": -4074,
+   "y": 7393,
+   "real_name": "Lawton Co. Paper Mill ruins (south Moreau, Lummox County)",
+   "evidence": "Every pin with this area is about the ruined Lawton Co. Paper Mill: WAiNK landmark, the Mario '?' block, and the Water Wheel meditation. GTABase waink-landmark-003 'Lawton Co. Paper Mill' (-4074, 7393). meditation-006 is 'by the old water wheel ... next to the ruins of the Lawton Co. Paper Mill in south Moreau' (-4064, 7410). hidden-package-217 'Weed (ruins)' is at (-4073, 7397).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#waink-landmark-003",
+    "https://www.gtabase.com/gta-6/map/#meditation-006"
+   ]
+  },
+  "Mount Kalaga Summit": {
+   "x": -3401,
+   "y": 6330,
+   "real_name": "Mount Kalaga (summit stone circle), Mount Kalaga National Park",
+   "evidence": "GTABase meditation-010 'Ascent Meditation ... in the stone circle at the summit of Mount Kalaga' (-3401, 6330). gtadb L530 'Mount Kalaga, Lummox County' (-3430, 6371). GTABase race-001 Cycling Trial 'near the summit' (-3290, 6431).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#meditation-010",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L530"
+   ]
+  },
+  "Lummox Hunting Grounds": {
+   "x": -3831,
+   "y": 7867,
+   "real_name": "Moreau Hunting Spot (also Grayson Hunting Spot) in Mount Kalaga National Park, Lummox County",
+   "evidence": "No area of this name exists. The hunting-magazine spots GTABase marks in Lummox County are hunting-007 'Moreau Hunting Spot' (-3831, 7867; black bears, black foxes) and hunting-006 'Grayson Hunting Spot' (-5335, 6371; black bears, wild boars). The coordinates use Moreau. The landmark-008 description says the national park has the hunting, fishing and off-road trails.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#hunting-007",
+    "https://www.gtabase.com/gta-6/map/#hunting-006",
+    "https://www.gtabase.com/gta-6/map/#landmark-008"
+   ]
+  },
+  "North Ravine": {
+   "x": -3320,
+   "y": 9172,
+   "real_name": "Underwater ravine north of the Saint Attaway Islands (Lummox County coast)",
+   "evidence": "Not a named place. The only exact pin in this area is the Shark Knife: GTABase unique-weapon-019 'at the bottom of an underwater ravine north of the Saint Attaway Islands' (-3320, 9172). St. Attaway Island itself: meteorite-027 (-2995, 8413).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#unique-weapon-019",
+    "https://www.gtabase.com/gta-6/map/#meteorite-027"
+   ]
+  },
+  "Big Day Motel": {
+   "x": -2806,
+   "y": 4511,
+   "real_name": "Big Day Motel (off US-35, just north of Ambrosia)",
+   "evidence": "GTABase unique-weapon-007 Stoner K17 MCD 'in room 115 of the Big Day Motel off US-35, just north of Ambrosia' (-2806, 4511). Safe in Room 115 (safe-055) at (-2803, 4512), Room 103 safe (safe-133) at (-2776, 4546).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#unique-weapon-007",
+    "https://www.gtabase.com/gta-6/map/#safe-055"
+   ]
+  },
+  "Flamingo Pinkway": {
+   "x": 1060,
+   "y": 3048,
+   "real_name": "Flamingo Parkway (north of Washington Beach, over Flamingo Island)",
+   "evidence": "No 'Pinkway' anywhere. GTABase has 'Under the Bridge: Flamingo Parkway North' (907, 3253) and 'Flamingo Parkway South' (1214, 2842), plus 'Flamingo Island Boat Ramp' (1126, 3088). The coordinates are the midpoint of the two bridges. Many 'near Flamingo Pinkway' pins actually lie around Waning Sands (x -800..650, y 3700..5000), so the old gazetteer point was misplaced.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#under-the-bridge-062",
+    "https://www.gtabase.com/gta-6/map/#under-the-bridge-074",
+    "https://www.gtabase.com/gta-6/map/#marina-017"
+   ]
+  },
+  "San4San Studio": {
+   "x": -390,
+   "y": 1920,
+   "real_name": "Sound4Sound Studio (Stockyard, Vice City), the San4San gang's studio",
+   "evidence": "GTABase gang-operation-015 'Sound4Sound Studio: San4San use this studio to record tracks and move cocaine' (-389.8, 1920.5); safe-017 (-391, 1908); unique-weapon-005 'Sound4Sound Studio Illegal Operation in Stockyard'.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#gang-operation-015",
+    "https://www.gtabase.com/gta-6/map/#unique-weapon-005"
+   ]
+  },
+  "Peacock Estates": {
+   "x": -1047,
+   "y": -2675,
+   "real_name": "Peacock Estates (gated waterfront estates south of Peacock Bay, Vice City)",
+   "evidence": "GTABase uses the name. standout-vehicle-068 'a luxury residence in Peacock Estates' (-1047, -2675). standout-vehicle-275 'home of the company's founder in Peacock Estates' (-1024, -2679). stunt-jump-117 'Peacock Estate Stunt Jump' (-1318, -2613). gtadb L2466 nearby maps to Arvida Pkwy (real Gables Estates). Peacock Bay (gtadb centroid about (-1170, -1890)) is the separate neighbourhood to the north.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#standout-vehicle-068",
+    "https://www.gtabase.com/gta-6/map/#standout-vehicle-275",
+    "https://www.gtabase.com/gta-6/map/#stunt-jump-117",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L2466"
+   ]
+  },
+  "Washington Island": {
+   "x": 1431,
+   "y": 2197,
+   "real_name": "Washington Island (Vice Beach), the in-game Bay Harbor Islands, home of 'Dexter's Apartment' (Trinity Apartments)",
+   "evidence": "Dexerto quotes DETONATED: Trinity Apartments are 'Located on Washington Island (Vice Beach)'. Other guides say it is near the Vice Beach Top Fun Drones shop, which GTABase places at (1363, 2247). GTABase landmark-040 'Dexter's Appartment' (1431, 2197). gtadb landmarks around it are Bay Harbor Islands addresses (e.g. L1325 Bay Harbor Club at (1424, 2198)). Community name, but consistent.",
+   "sources": [
+    "https://www.dexerto.com/gta/gta-6-players-find-dexters-apartment-serial-killer-kit-and-can-even-steal-his-boat-3429888/",
+    "https://www.gtabase.com/gta-6/map/#landmark-040",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L1325"
+   ]
+  },
+  "Crimsonpalms Condominiums": {
+   "x": 1639,
+   "y": 2518,
+   "real_name": "Crimson Palms (high-rise, Northside Ave, Washington Beach)",
+   "evidence": "GTABase base-jump-004 'Crimson Palms Base Jump' (1638.8, 2518.3). A base jump starts from the building's roof. 'Crimsonpalms Condominiums' is a mangled form of this name. It is in north Washington Beach, about 400 m north-east of Washington Island, not next to Ocean Beach.",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#base-jump-004"
+   ]
+  },
+  "Vespucci Island": {
+   "x": 520,
+   "y": 1250,
+   "real_name": "Vespucci Island (one of the Rialto Islands, Vice-Dale County)",
+   "evidence": "GTABase standout-vehicle-086: 'inside the garage of a house on Vespucci Island, in the Rialto Islands off Vice City' (561, 1281). gang-operation-036 'Criminals: Vespucci Mansion' (497, 1213). gtadb Rialto Islands landmarks cluster here (e.g. L791 (495, 1207), L143 (473, 1277)).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#standout-vehicle-086",
+    "https://www.gtabase.com/gta-6/map/#gang-operation-036",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L791"
+   ]
+  },
+  "Bobcat Blight": {
+   "x": -7240,
+   "y": -1322,
+   "real_name": "Bobcat Bight (Mariana County)",
+   "evidence": "Misspelling. gtadb L3443 'Bobcat Bight, Mariana County' (-7240, -1322). GTABase unique-weapon-021: 'western beach between Bobcat Bight and Bobcat Key'. A weapons pin says 'crashed paratrike ... at Bobcat Bight, on the northern tip of Bobcat Bay'.",
+   "sources": [
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L3443",
+    "https://www.gtabase.com/gta-6/map/#unique-weapon-021"
+   ]
+  },
+  "Tallaloko Resort": {
+   "x": -1930,
+   "y": 7030,
+   "real_name": "Tallaloko Lakeside Resort (rental cabins on the west shore of Lake Tallaloko, Lummox County)",
+   "evidence": "GTABase drone-race-004 is named 'Top Fun Drones - Tallaloko Lakeside Resort'. The vehicle tip 'Pegassi Tempesta: 2nd cabin on the right at Tallaloko resort' matches GTABase vehicle-request-002 Pegassi Tempesta at (-1969, 7041). It sits among named cabins: Angler's Retreat safe-077 (-1953, 7045), Woodland Whisper safe-078 (-1899, 7062), Lake Tallaloko cabin safe-079 (-1918, 6997). gtadb L2490 Lake Tallaloko is at (-1718, 7122).",
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/#drone-race-004",
+    "https://www.gtabase.com/gta-6/map/#vehicle-request-002",
+    "https://www.gtabase.com/gta-6/map/#safe-077",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L2490"
+   ]
+  },
+  "All Grade Scrapyard": {
+   "x": -2958,
+   "y": -3443,
+   "real_name": "Peyton's Scrapyard / Atomic Used Auto Parts (Hamlet, by Boone Speedway)",
+   "evidence": "No 'All Grade' scrapyard in any dataset or guide. The named scrapyard where the old gazetteer put it (Hamlet, next to Boone Speedway) is Peyton's Scrapyard. NerdsChalk: the Hamlet Pay 'n' Spray 'uses the open garage bay at Atomic Used Auto Parts, reached through Peyton's Scrapyard'. GTABase pay-n-spray-005 Hamlet is at (-2958, -3443). A GTABase junkyard (DriveShaft Banshee, 'a junkyard in Hamlet') is at (-2939, -3530), and Boone Speedway (gtadb L1570) at (-3092, -3376). The two pins tagged with this area are actually elsewhere: a Key Lento hotel and a Hamlet heliport.",
+   "sources": [
+    "https://nerdschalk.com/hamlet-pay-n-spray-grand-theft-auto-vi/",
+    "https://www.gtabase.com/gta-6/map/#pay-n-spray-005",
+    "https://www.gtabase.com/gta-6/map/#standout-vehicle-284",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L1570"
+   ]
+  },
+  "VCIA South-East": {
+   "x": -1589,
+   "y": -998,
+   "real_name": "Salton (Vice City), the district on the east/south-east edge of Vice City International Airport",
+   "evidence": "Not an in-game name. gtadb labels the landmarks east and south-east of the airport (GTABase landmark-011 at (-2152, -730)) as 'Salton, Vice City', e.g. L2428 'G. Hanson, Salton' (-1589, -998) and L2157 (-1719, -1036). The two pins tagged 'near VCIA South-East' are actually at Dolos Exotic Car Rental (-795, 871), which gtadb places in Crosstown (L1683 at (-775, 880)).",
+   "sources": [
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L2428",
+    "https://map.gtadb.org/ (research/gtadb_landmarks.json) L1683",
+    "https://www.gtabase.com/gta-6/map/#standout-vehicle-235"
+   ]
+  }
+ },
+ "not_in_game": {
+  "Flamingo Pinkway": "Not a game name. It is a garbled 'Flamingo Parkway', a road with two bridges north of Washington Beach (GTABase under-the-bridge-062 and -074) next to Flamingo Island (marina-017).",
+  "Leonard Farmland": "Not a game name, just a description of the farmland of Leonard County (gtadb 'Leonard County'; landmarks there such as L3240 'August Hill Farm, Leonard County' (-347, 2584) and L3908 'Broken Oak Ranch' (-1761, 5858)). The only pin using it is the Vice City 2002 portal secret, whose 12 LPL substations are spread across Leonida, so it has no single real location. Use 'Leonard County' (gtadb centroid about (-990, 3930)), or leave that pin unplaced.",
+  "All Grade Scrapyard": "Not found in GTABase, gtadb or any guide. The named scrapyard at that spot (Hamlet, by Boone Speedway) is Peyton's Scrapyard / Atomic Used Auto Parts (the Hamlet Pay 'n' Spray). The well-known separate yard is Nova Auto Junkyard (M7 gang op, GTABase gang-operation-009 (-2476, -3409)).",
+  "VCIA South-East": "Not a game name. The district east/south-east of Vice City International Airport is Salton (gtadb). Pins tagged with it were really at Dolos Exotic Car Rental in Crosstown (-795, 871).",
+  "Keys Beach": "Not a game name, and gtadb/GTABase have no beach of that name in the Keys. Its only pin (Gun Nut SMS-01) is in south Key Lento at the Gun Nut House (GTABase unique-weapon-038 (-2772, -6494), next to Wonder Whale (-2936, -6420)). Use 'Key Lento'.",
+  "Bobcat Blight": "Misspelling of Bobcat Bight (gtadb L3443, Mariana County, (-7240, -1322)).",
+  "San4San Studio": "San4San is the gang. The studio is 'Sound4Sound Studio' in Stockyard (GTABase gang-operation-015).",
+  "Crimsonpalms Condominiums": "The building is 'Crimson Palms' (GTABase base-jump-004, Washington Beach). No source says 'Condominiums'.",
+  "Tallaloko Resort": "Full name is 'Tallaloko Lakeside Resort' (GTABase drone-race-004).",
+  "Lummox Ruins": "Not a game name. The ruins are the Lawton Co. Paper Mill (WAiNK landmark) in south Moreau. A different set of ruins in Lummox County is 'Imperial Spanish Ruins' (GTABase waink-curiosity-010 at (-4590, 6198)), but none of the pins refer to it.",
+  "Lummox Hunting Grounds": "Not a game name. Hunting-magazine spots in Lummox County are 'Moreau Hunting Spot' and 'Grayson Hunting Spot' (GTABase hunting-007/006), inside Mount Kalaga National Park.",
+  "North Ravine": "Not a game name. It is the unnamed underwater ravine north of the Saint Attaway Islands (Shark Knife location).",
+  "Mount Kalaga Summit": "Descriptive only. The place is 'Mount Kalaga' (gtadb L530); the summit stone circle is the Ascent meditation spot."
+ },
+ "unresolved": {
+  "Sweetbay Inn": "Not found in GTABase (6,512 markers), gtadb (4,778 landmarks), meowdb's Capri place list, or web search. The only mention is an unverified theclick.gg note quoted in a pin ('also seen outside the Sweetbay Inn, Capri'). Capri does have hotels in GTABase (standout-vehicle-056 'beachfront hotel in Capri' (-7137, 13); standout-vehicle-252 'hotel parking lot in Capri' (-6637, 218)), but neither is named. Treat 'Sweetbay Inn' as unconfirmed and place pins on Capri (GTABase city-town-005 (-7128, 167)).",
+  "Leonard Farmland": "No single location (see not_in_game).",
+  "Keys Beach": "No such place. Use Key Lento (GTABase city-town-006 (-2400, -6030)) or the Gun Nut House (-2772, -6494) for its one pin."
+ },
+ "pins": {}
+}

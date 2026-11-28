@@ -81,10 +81,16 @@ REGIONS = [
 ]
 
 
-from geo import g2f, region_of, geocode, build_warp, FRAME, MARKERS, REGION_LABEL  # noqa: E402
+from geo import g2f, region_of, geocode, build_warp, FRAME, MARKERS, LM, REGION_LABEL  # noqa: E402
 FRAME_H = FRAME["H"]
 GEO_REPORT = []
 _found = geocode(GAZ, GEO_REPORT)
+# verified fixes from the location research pass (research/location_fixes.json)
+_LF_PATH = ROOT / "research" / "location_fixes.json"
+_LF = json.loads(_LF_PATH.read_text()) if _LF_PATH.exists() else {}
+for _a, _v in (_LF.get("areas") or {}).items():
+    if _a in GAZ and isinstance(_v.get("x"), (int, float)) and isinstance(_v.get("y"), (int, float)):
+        _found[_a] = (_v["x"], _v["y"], 1, "verified")
 warp = build_warp([GAZ[k][:2] for k in _found], [_found[k][:2] for k in _found])
 GAME = {k: (_found[k][0], _found[k][1]) if k in _found else warp(GAZ[k][0], GAZ[k][1]) for k in GAZ}
 GAME_ACC = {k: "area" if k in _found else "est" for k in GAZ}
@@ -259,7 +265,7 @@ for m in MARKERS:
             cur["details"] = (cur.get("details") or "") + (" · " if cur.get("details") else "") + "GTABase: " + desc
         cur.setdefault("srcs", []).append("GTABase map"); GB_ID2POI[m["id"]] = cur["id"]
         continue
-    uid = slug(cat + "-" + m["id"] + "-" + name)
+    uid = "gb-" + m["id"]
     fx, fy = g2f(m["x"], m["y"])
     poi = {"id": uid, "cat": cat, "sub": sub, "name": name, "area": "", "region": region_of(m["x"], m["y"]), "x": fx, "y": fy, "acc": "exact",
            "chapter": 0, "spoiler": 0, "secret": m["category"] in GB_SECRET, "loot": "", "details": desc,
@@ -292,8 +298,17 @@ for r in pois:
 pois[:] = [p for p in pois if p["id"] not in _drop]
 print(f"snapped {snapped} researched pins onto exact GTABase spots")
 
+# exact spots confirmed by the location research pass
+_pin_fix = _LF.get("pins") or {}
+fixed_n = 0
+for p in pois:
+    v = _pin_fix.get(p["id"])
+    if v and isinstance(v.get("x"), (int, float)) and isinstance(v.get("y"), (int, float)) and v.get("confidence") in ("high", "medium"):
+        p["x"], p["y"] = g2f(v["x"], v["y"]); p["region"] = region_of(v["x"], v["y"]); p["acc"] = "exact" if v["confidence"] == "high" else "area"
+        p.setdefault("srcs", []).append("Location check: " + str(v.get("matched", ""))[:60]); fixed_n += 1
+if _pin_fix: print(f"location fixes applied to {fixed_n} pins")
+
 # ---------------------------------------------------------------- gtadb.org landmarks: real-world inspirations (CC BY 4.0)
-from geo import LM  # noqa: E402
 lm_n = 0
 for l in LM:
     name = l["addr"].split(",")[0].strip()
@@ -378,9 +393,44 @@ if research.exists():
                     cur["missions"].append(m)
                     for k in mkeys(m["name"]): idx.setdefault(k, m)
 
+# ---------------------------------------------------------------- spoiler gating from text
+# A pin whose text names a story mission (or says "Chapter N") is gated to that chapter, so imported
+# descriptions can't leak later story content. Only distinctive mission names (>= 2 words, >= 9 letters) count.
+_MISSION_CH = {}
+for n_, c_ in missions.items():
+    for m_ in c_["missions"]:
+        for nm in [m_["name"]] + ([m_["aka"]] if m_.get("aka") else []):
+            base_ = re.sub(r"\s*\(.*?\)\s*", " ", nm).strip()
+            if len(base_.split()) >= 2 and len(re.sub(r"[^a-z]", "", base_.lower())) >= 9:
+                _MISSION_CH.setdefault(base_.lower(), int(n_))
+_places = {k.lower() for k in GAME} | {p_.strip().lower() for l_ in LM for p_ in l_["addr"].split(",")[1:]} | {m_["name"].lower() for m_ in MARKERS if m_["category"] in ("city-town", "landmark")}
+for k in list(_MISSION_CH):
+    if k in _places: del _MISSION_CH[k]          # mission titles that are also place names ("Ocean Beach") would gate everything nearby
+_mrx = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(_MISSION_CH, key=len, reverse=True)) + r")\b") if _MISSION_CH else None
+gated_n = 0
+for p in pois:
+    if p["cat"] == "inspo": continue
+    txt = (p["name"] + " " + (p.get("loot") or "") + " " + (p.get("details") or "")).lower()
+    ch_need = 0
+    for mm in re.finditer(r"\bchapter\s+([2-5])\b|\bch\.?\s?([2-5])\b", txt): ch_need = max(ch_need, int(mm.group(1) or mm.group(2)))
+    if _mrx:
+        for mm in _mrx.finditer(txt): ch_need = max(ch_need, _MISSION_CH[mm.group(1)])
+    if ch_need > max(p.get("chapter") or 0, p.get("spoiler") or 0) and ch_need > 1:
+        p["spoiler"] = ch_need; gated_n += 1
+print(f"spoiler-gated {gated_n} pins from mission / chapter mentions")
+
 labels = [{"t": r["name"], "x": r["lx"], "y": r["ly"], "k": "region"} for r in REGIONS]
 labels += [{"t": n, "x": g2f(*GAME[n])[0], "y": g2f(*GAME[n])[1], "k": v[3]} for n, v in GAZ.items() if v[3] in ("town", "poi") and GAME_ACC[n] != "est"]
-world = {"frameH": FRAME_H, "regions": REGIONS, "labels": labels, "pois": pois, "missions": missions}
+def _compact(p):
+    """Drop empty/default fields and repeated source URLs (the popup shows srcs)."""
+    q = {k: v for k, v in p.items() if v not in ("", None, False, 0, []) or k in ("x", "y")}
+    q.pop("source", None)
+    if q.get("cat") == "inspo": q.pop("details", None)
+    return q
+
+
+pois_out = [_compact(p) for p in pois]
+world = {"frameH": FRAME_H, "regions": REGIONS, "labels": labels, "pois": pois_out, "missions": missions}
 out = ROOT / "src" / "data" / "50-world.js"
 out.write_text("/* Generated by tools/build_world.py, do not edit by hand. */\nwindow.GUIDE.world = " + json.dumps(world, ensure_ascii=False, separators=(",", ":")) + ";\n")
 print(f"{len(pois)} pins, {sum(len(m['missions']) for m in missions.values())} companion missions", "| skipped areas:", sorted(set(skipped))[:20])
@@ -590,6 +640,64 @@ print("chapter rewrites:", {k: len(v[1]) for k, v in replace_sections.items()})
 
 TROPHY_TOTAL = max([len(json.loads(f.read_text()).get("trophy_list") or []) for f in research.glob("guide_gapfill_*.json")] + [54])
 
+# ---------------------------------------------------------------- Sources chapter: method, coverage, verification log, every source
+_core = [p for p in pois if p["cat"] != "inspo"]
+_acc = {k: sum(1 for p in _core if p.get("acc") == k) for k in ("exact", "area", "est", "none")}
+_xc = sum(1 for p in _core if len(p.get("srcs") or []) >= 2)
+_ms = [m for c in missions.values() for m in c["missions"]]
+_ms_ok = sum(1 for m in _ms if len(m.get("steps") or []) >= 3)
+_vlogs = [json.loads(f.read_text()) for f in sorted(research.glob("verify_*.json"))]
+secs = []
+body = ("<p>Every fact in this guide comes from a research pass with its sources saved alongside it. Facts are cross-checked "
+        "against at least two independent sources, in this order of authority: Rockstar Games and the platform stores; the comprehensive "
+        "guide sites (GTABase, PowerPyx, Game8, IGN, the GTA wikis, PSNProfiles); established outlets (Eurogamer, Polygon, GameSpot, Kotaku, "
+        "PC Gamer, Digital Foundry and others); and community finds, used only as a second source or clearly labelled.</p>"
+        "<ul><li><b>Sources disagree</b> notes show both versions when reputable sources conflict, rather than picking one.</li>"
+        "<li><b>Not yet documented</b> marks anything nobody has published yet. Nothing is filled in by guesswork.</li>"
+        "<li>Every map pin shows where it comes from and how exact it is.</li></ul>")
+body += tbl(["Coverage", "Count"], [
+    ["Map pins (gameplay layers)", "{:,}".format(len(_core))],
+    ['Pins at an <span class="acc acc-exact">exact spot</span>', "{:,}".format(_acc["exact"])],
+    ['Pins known by <span class="acc acc-area">area only</span>', "{:,}".format(_acc["area"])],
+    ['<span class="acc acc-est">Approximate</span> or unplaced', "{:,}".format(_acc["est"] + _acc["none"])],
+    ['Pins <span class="acc acc-x">cross-checked</span> by two or more sources', "{:,}".format(_xc)],
+    ["Real-world inspiration landmarks (gtadb.org)", "{:,}".format(sum(1 for p in pois if p["cat"] == "inspo"))],
+    ["Story missions with a full walkthrough", "%d of %d" % (_ms_ok, len(_ms))],
+])
+secs.append({"id": "method", "title": "How this guide is researched and checked", "body": body})
+if _vlogs:
+    vb, tot = "", {}
+    for v in _vlogs:
+        for e in v.get("entries", []): tot[e.get("verdict", "?")] = tot.get(e.get("verdict", "?"), 0) + 1
+    vb += "<p>Claim-by-claim checks of the hand-written chapters: " + ", ".join("%d %s" % (n, k) for k, n in sorted(tot.items(), key=lambda kv: -kv[1])) + ".</p>"
+    for v in _vlogs:
+        es = v.get("entries", [])
+        rows = [[E(e.get("section", "")), E(e.get("claim", "")), '<span class="verdict v-%s">%s</span>' % (E(e.get("verdict", "")), E(e.get("verdict", ""))),
+                 " ".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (E(u), E(re.sub(r"^https?://(www\.)?", "", u).split("/")[0])) for u in (e.get("sources") or []) if str(u).startswith("http"))]
+                for e in es]
+        vb += fold(", ".join(re.sub(r"^src/data/\d+-|\.js$", "", f) for f in v.get("files", [])) or v.get("agent", "log"), len(rows), tbl(["Section", "Claim", "Verdict", "Sources"], rows))
+    secs.append({"id": "verification-log", "title": "Verification log", "body": vb})
+_urls = []
+for f in sorted(research.glob("*.json")):
+    if f.name in ("gtabase_markers.json", "gtadb_landmarks.json", "map_frame.json"): continue
+    _urls += re.findall(r"https?://[^\s\"'<>;,)]+", f.read_text())
+_dom = {}
+for u in dict.fromkeys(_urls):
+    d = re.sub(r"^https?://(www\.)?", "", u).split("/")[0]
+    _dom.setdefault(d, []).append(u)
+sb = "<p>%d distinct pages from %d sites were used across the research passes.</p>" % (sum(len(v) for v in _dom.values()), len(_dom))
+for d in sorted(_dom, key=lambda k: -len(_dom[k])):
+    sb += fold(d, len(_dom[d]), "<ul>" + "".join('<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (E(u), E(u.split("://", 1)[-1][:110])) for u in _dom[d]) + "</ul>")
+secs.append({"id": "all-sources", "title": "Every source used", "body": sb})
+secs.append({"id": "credits", "title": "Map credits and licences", "body":
+    "<ul><li>Base map: <b>Yanis GTA VI Community Map</b> by Yanis and the GTA VI mapping community, via "
+    '<a href="https://map.gtadb.org" target="_blank" rel="noopener">gtadb.org</a> ("GTA VI Map Tiles (CC BY 4.0)"), '
+    '<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Changes: cropped, stitched, resized.</li>'
+    '<li>Real-world inspirations: "GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org", gtadb.org and contributors.</li>'
+    '<li>Marker positions and descriptions: <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">GTABase</a> interactive map, credited on every pin.</li>'
+    "<li>Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive. No Rockstar artwork is used.</li></ul>"})
+extra_sections["sources"] = secs
+
 cat_out = ROOT / "src" / "data" / "51-catalog.js"
 cat_out.write_text("/* Generated by tools/build_world.py, do not edit by hand. */\n(function () {\n  var X = " + json.dumps(extra_sections, ensure_ascii=False) +
                    ";\n  var N = " + json.dumps(new_chapters, ensure_ascii=False) +
@@ -601,3 +709,20 @@ cat_out.write_text("/* Generated by tools/build_world.py, do not edit by hand. *
                    "  var at = window.GUIDE.chapters.findIndex(function (c) { return c.id === \"sources\"; });\n"
                    "  N.forEach(function (c) { window.GUIDE.chapters.splice(at < 0 ? window.GUIDE.chapters.length : at, 0, c); at++; });\n})();\n")
 print("catalog:", {k: len(v) for k, v in extra_sections.items()}, "new chapters:", [c["id"] for c in new_chapters])
+
+# ---------------------------------------------------------------- research/AREAS.md (generated reference for researchers)
+_lines = ["# Area names for map pins", "",
+          "Generated by tools/build_world.py. Use one of these exact `area` names in research files and the pin is placed",
+          "at that area (accuracy \"area\"). If you know the exact spot, give in-game coordinates instead: `\"gx\"`/`\"gy\"`",
+          "(metres, x east, y north; the system used by GTABase and gtadb.org). Accuracy here says how the area itself was located:",
+          "exact = a GTABase marker or gtadb landmark with that name; gtadb-area / gtabase-* = median of places in that area;",
+          "verified = fixed by the location research pass; est = estimated, needs a source.", ""]
+for _r in REGION_LABEL:
+    _lines.append("## " + REGION_LABEL[_r])
+    for _k in sorted(GAZ):
+        _gx, _gy = GAME[_k]
+        if region_of(_gx, _gy) != _r: continue
+        _how = _found[_k][3] if _k in _found else "est"
+        _lines.append(f"- {_k} ({round(_gx)}, {round(_gy)}) · {_how}")
+    _lines.append("")
+(ROOT / "research" / "AREAS.md").write_text("\n".join(_lines))
