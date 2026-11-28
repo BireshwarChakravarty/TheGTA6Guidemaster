@@ -7,7 +7,7 @@
   "src/data/15-cheats.js",
   "src/data/17-world.js"
  ],
- "checked": 196,
+ "checked": 249,
  "entries": [
   {
    "file": "src/data/15-cheats.js",
@@ -2237,6 +2237,567 @@
    "sources": [
     "https://www.gtabase.com/weapons/gta-6/",
     "research/weapons.json"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "intro",
+   "claim": "Sources line (GTAside, AOEAH, Mobalytics, MMO Culture)",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ],
+   "before": "Details come from GTAside (updated 27 Nov), AOEAH, Mobalytics, MMO Culture and community finds.",
+   "after": "Checked against GTABase easter-egg pins + Red Bull/Dexterto/gameta/Into Indie Games/Dot Esports"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "UFO abduction: Kelly County east of Port Gellhorn near Starlet Motel, ~2 AM, Ch2+, lose 3 days, The Truth Is Out There",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "https://gameta.gg/gta6/guides/aliens-and-ufo-easter-egg/",
+    "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-secret-ufo-alien-facility-abduction-easter-egg/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Alien storyline keypad 2-3-4-1 / 2314, north-Leonida facility, reward stat boost or meteorite",
+   "verdict": "corrected",
+   "sources": [
+    "https://gameta.gg/gta6/guides/aliens-and-ufo-easter-egg/",
+    "https://intoindiegames.com/walkthroughs/tips-tricks/grand-theft-auto-6-secret-ufo-alien-facility-abduction-easter-egg/",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)"
+   ],
+   "before": "GTAside 2-3-4-1 unconfirmed; AOEAH 2314 north-Leonida facility; UFO destroys three government vehicles; reward stat boost (GTAside) or meteorite (AOEAH)",
+   "after": "Code randomized per save (gameta, Into Indie) vs 2314 (Red Bull, Dexerto); console 4-3-4-3-1; facility south of Hamlet near airstrip; reward permanent health/stamina/Focus boost"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Defeat Satan: north Port Gellhorn garage, metalheads (Beelzebub), van, campfire hold L2, shoot when bar red; rewards Hellspawn Comshot 12, Circles of Hell top, tattoo, max-health boost",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+    "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Satan: 'tell them the music is good'; time window",
+   "verdict": "corrected",
+   "sources": [
+    "https://dotesports.com/gta/guides/gta-6-hell-satan-port-gellhorn",
+    "https://www.gtabase.com/gta-6/strangers/defeat-satan"
+   ],
+   "before": "Talk to two metalheads ... tell them the music is good.",
+   "after": "Chat with them (dialogue option varies by guide); midnight–4 AM, Chapter 2+"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Demon ritual warehouse north of Capri near Tortoise Lake",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "egg card in Supernatural",
+   "after": "moved to Unconfirmed leads"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Killer clown Haymarket Ocean Beach, right-hand elevator full of balloons, no reward",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+    "research/gtabase_markers.json (random-event Killer Clown, Ocean Beach)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Killer clown 'after midnight', left reads Out of Order",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/"
+   ],
+   "before": "after midnight; the left reads Out of Order",
+   "after": "red balloon marks the left elevator; time not required"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Marbelle Hotel safe 955214; 'enter from back, climb stairs'; Crowex watch",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
+   ],
+   "before": "Enter from the back and climb the stairs. The safe code 955214 opens it for a Crowex watch and cash.",
+   "after": "Safe in basement, code paper on roof (955214); contents unconfirmed"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Pet cemetery south of Grayson",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
+   ],
+   "after": "kept, labelled single-guide location (Dexerto lists a Pet Sematary egg)"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "supernatural",
+   "claim": "Ghost Ship (was unconfirmed lead) -> St. Lucia Lighthouse, Cursed Knife",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/weapons.json (GTABase weapon pages)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "cryptids",
+   "claim": "Skunk Ape: flyers -> Kirk; Search for the Skunk Ape (night); Help Kirk Find Mr. Mangrove",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)",
+    "research/weapons.json (GTABase weapon pages)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "cryptids",
+   "claim": "Skunk Ape 'way to hunt it for good' unconfirmed",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Players report a way to hunt it for good after the strand, unconfirmed.",
+   "after": "(removed)"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "cryptids",
+   "claim": "Giant crab: AOEAH password 'Cleves', safe 0072 $1,093, garage 0212, $10,000 stash bag, jet ski",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/weapons.json (GTABase weapon pages)",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ],
+   "before": "password Cleves ... $1,093 ... $10,000 stash bag and a jet ski",
+   "after": "password = last word on the paper; safe 0072; shack 0212; GTABase $8,000 marked bills; amounts vary"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "cryptids",
+   "claim": "Cool Dog jet ski: off Gambit Bay, ~$1,200",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)"
+   ],
+   "before": "digs up about $1,200 (GTAside)",
+   "after": "wallet with $1,218 and sunglasses (Red Bull); GTABase Dog Island north of Zephyr Islands"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "cryptids",
+   "claim": "Talking parrots Keys liquor store",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "egg card",
+   "after": "moved to Unconfirmed leads"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "cryptids",
+   "claim": "Red Hulk: farmer's giant-strawberry quest",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/red-hulk-easter-egg/"
+   ],
+   "before": "A farmer's giant-strawberry quest ... chemicals quest goes wrong",
+   "after": "Kyle McKittrick, McKittrick Farm Frogswater; Pilot Wanted flyer Ch2; Buddy? (Check on Kyle) Ch3; kill $5,000 or hug"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "hunts",
+   "claim": "Hyde Island manhunt; reward cash + Island Poacher FF-50",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/weapons.json (GTABase weapon pages)",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
+   ],
+   "before": "explosive collar ... armoured hunter and his dog; Reward: cash and the Island Poacher, a unique Fairview FF-50",
+   "after": "darted, container, night-vision hunter, $20,000 + Island Poacher FF-50; couch-lady alternative"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "hunts",
+   "claim": "Mile Zero Air Station stunt jump SE entrance, tanks south, jet, Challenging Tank",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/vehicles.json",
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "hunts",
+   "claim": "Mushroom trip: package in container by Lake Tallaloko",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
+   ],
+   "before": "A package in the container starts a hallucinogenic obstacle course.",
+   "after": "Lick the mushroom on the workbench in an orange container near Lake Tallaloko"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Literal Easter egg location (South Vice-Dale / tallest VC tower), cutscene",
+   "verdict": "conflict",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "https://www.ibtimes.co.uk/gta-6-player-discovers-literal-easter-egg-leonida-1833342"
+   ],
+   "before": "South Vice-Dale per AOEAH; GTAside says the tallest tower in Vice City ... lands on a windshield",
+   "after": "GTABase: Radio Mast, Bluegrass; Red Bull: tallest radio tower in Vice-Dale County; throw at full power for cutscene"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Vice City portal: 12 LPL substations spell cheat; Tommy's shirt + motorcycle",
+   "verdict": "confirmed",
+   "sources": [
+    "https://gameriv.com/gta-6-how-to-unlock-the-secret-vice-city-portal/",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+    "https://thegta6news.com/news/gta-6-vice-city-portal-tommy-vercetti-easter-egg",
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Vice City portal details added: LIFE IS PASSING ME BY, start Badger R&D tower Key Lento, finish Reactor 2 Tortoise Head power station 7 PM–6 AM",
+   "verdict": "added",
+   "sources": [
+    "https://gameriv.com/gta-6-how-to-unlock-the-secret-vice-city-portal/",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/tommy-vercetti-easter-egg/",
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Kent Paul's voice appears in portal",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "players say Kent Paul's voice appears",
+   "after": "(removed)"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Penumbra FF Fast & Furious tribute Vespucci Island",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Michael's yacht near Jason's house, Los Santos map, Wind Chimes ringtone, GTA IV memoir",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Memoir title 'Lethal by Design: A Liberty City Memoir'",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ],
+   "before": "the book Lethal by Design: A Liberty City Memoir",
+   "after": "a former Liberty City gangster's memoir (Chapter 1 only, side table by back door)"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Dexter's kill room locations",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)"
+   ],
+   "before": "Washington Island, NE Vice City (GTAside) / Bay Harbor marina (AOEAH)",
+   "after": "Washington Island near Top Fun Drones, Vice Beach (apartment, roof kill kit, Slice of Life boat) + kill-room garage in Key Lento"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Mario & Luigi hats in Lummox ruins; 'red J / green L' hats",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
+   ],
+   "before": "red J hat and a green L hat",
+   "after": "Mario and Luigi hats"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Monument of Leonidan Supremacy, Manifest Canyon; Morse vibration; unsolved",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)",
+    "research/gtadb_landmarks.json"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Monument globe/lightning lead added",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Belville garage: 2021 teaser photo, notes about J and L, meteorite under bed, snakes in trunks",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)",
+    "https://www.dexerto.com/gta/gta-6-screenshot-hidden-in-san-andreas-back-in-2021-was-real-and-the-house-has-a-dark-secret-3429837/"
+   ],
+   "before": "house from the 2021 teaser photo ... notes about J and L ... meteorite under the bed and snakes in car trunks",
+   "after": "San Andreas DE 2021 image house; notes by a man convinced he lives in a video game, number 6 everywhere"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Smaller nods: Jacob's Tavern Western novel, Arthur Morgan hat",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Smaller nods: Austin plates, truck with eye symbol, Floyd & Deborah podcast, Joy System console, SpongeBob bus stop, Purple Hippo bins",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "various",
+   "after": "(removed)"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "Mount Chiliad bar gossip; Fabien LaRouche magazine (was 'Fabian the yoga instructor')",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
+   ],
+   "before": "Fabian the yoga instructor in a magazine",
+   "after": "Body Copy magazine featuring Fabien LaRouche"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "nods",
+   "claim": "#SendBeer sign",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/gtadb_landmarks.json (Mariana Island)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "unconfirmed",
+   "claim": "Love Fist sticker at Starlet Motel (was unconfirmed)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/"
+   ],
+   "before": "Unconfirmed lead",
+   "after": "moved to Smaller nods"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "unconfirmed",
+   "claim": "Invincible passer-by when aiming a sniper at night (was unconfirmed)",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ],
+   "before": "A near-invulnerable passer-by who appears at night when you aim a sniper rifle",
+   "after": "Invincible stalker: watch a passer-by from the Key Lento tower (GTABase pin)"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "unconfirmed",
+   "claim": "Glowing ghost ship offshore from lighthouse (was unconfirmed)",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/weapons.json (GTABase weapon pages)"
+   ],
+   "before": "unconfirmed lead",
+   "after": "full Ghost Ship card"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "stashes",
+   "claim": "Stash table: teddy-bear warehouse $6,000+$12,000, Donnie's radio tower $150, parrot generator",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "table rows",
+   "after": "removed/listed as not yet confirmed"
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "stashes",
+   "claim": "Crashed plane near Hamlet with drugs; shark-attack cocaine",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)",
+    "research/gtabase_markers.json random-event Plane Crash: Cocaine and Map / Cocaine Yacht Shark Attack"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Fountain of Youth (Capri)",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Old Goliath tree carving J+L relationship boost",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Invincible stalker Key Lento tower",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Foggy-road ghost Lummox 3 AM",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Lucia possessed Capri factory",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Bird cult SW Mariana",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Locked-up bear Kelly County",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Piano/keyboard playing VC and GTA IV themes",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Tommy Vercetti gnome / vineyard old man",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Grove Street Hamlet, Bugstar van, Breaking Bad pest front, Scarface scene",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: Exploding beached whale cocaine",
+   "verdict": "added",
+   "sources": [
+    "research/gtabase_markers.json (easter-egg)"
+   ]
+  },
+  {
+   "file": "src/data/14-secrets.js",
+   "section": "more/nods",
+   "claim": "Added: ASS MAN plate Hamlet impound",
+   "verdict": "added",
+   "sources": [
+    "https://www.redbull.com/int-en/gta-6-easter-eggs"
    ]
   }
  ]

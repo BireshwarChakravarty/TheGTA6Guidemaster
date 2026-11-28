@@ -6,7 +6,7 @@
   "src/data/03-controls.js",
   "src/data/04-beginner.js"
  ],
- "checked": 37,
+ "checked": 222,
  "entries": [
   {
    "file": "src/data/01-start.js",
@@ -371,11 +371,13 @@
    "file": "src/data/01-start.js",
    "section": "reception",
    "claim": "Common criticisms: 30 fps cap, Series S, slow middle",
-   "verdict": "unverifiable",
+   "verdict": "corrected",
    "sources": [
-    "https://www.techpowerup.com/355004/gta-6-reportedly-plays-best-on-ps5-pro-xbox-series-s-struggles",
+    "https://kotaku.com/some-players-are-crashing-out-about-gta-6-only-being-30-fps-starfield-got-assaulted-for-being-locked-to-30-fps-2000755892",
     "https://www.tweaktown.com/news/114779/gta-6-drops-to-720p-and-below-30-fps-on-one-console-gamers-advised-to-play-elsewhere/index.html"
-   ]
+   ],
+   "before": "and a slow middle stretch in the story",
+   "after": "removed the slow-middle claim (no source); kept 30 fps and Series S complaints"
   },
   {
    "file": "src/data/01-start.js",
@@ -407,6 +409,2040 @@
     "https://games.gg/news/gta-6-update-1-002-002-patch-notes/",
     "https://www.gamerfuzion.com/gta-6-update-01-002-002-patch-notes-weather-autosave-wanted-level-fix/"
    ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "intro",
+   "claim": "Tabs: Control Scheme, Controller, Gameplay, Display, UI, Camera, Audio, Account",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "intro",
+   "claim": "All options settable at first launch",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6track.com/news/gta-6-accessibility-features-full-list-rockstar",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Motion Blur default 3, range 0-10, recommend 0-1",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://meowdb.com/gta6/best-settings",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Some reviewers prefer more blur at 30fps",
+   "verdict": "added",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Camera Shake Off (default On)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/?p=360656",
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Weapon Sway in Camera Comfort, default On",
+   "verdict": "added",
+   "sources": [
+    "https://allthings.how/?p=360656",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Camera Bob default 10 -> 3-5 or 0",
+   "verdict": "corrected",
+   "sources": [
+    "https://allthings.how/?p=360656",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ],
+   "before": "3\u20135, or 0",
+   "after": "2\u20135, or the lowest setting (Playday lists the slider as 1\u201310; recommendations vary 0\u20135)"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Cinematic Kill Shot / Crash Frequency default 3 -> 0-1",
+   "verdict": "corrected",
+   "sources": [
+    "https://allthings.how/?p=360656",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ],
+   "before": "0\u20131",
+   "after": "the lowest setting (slider reportedly 1\u20135)"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Targeting Partial default",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Aim Assist Strength 4",
+   "verdict": "corrected",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ],
+   "before": "Aim Assist Strength 4",
+   "after": "4 is the default and the top of a 0\u20134 slider"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Shooting Assist, Drive-By Assist, Quick Draw On by default",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Sensitivity default 7, max 14",
+   "verdict": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://allthings.how/?p=360656",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Look acceleration default 7",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://allthings.how/?p=360656"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Movement Speed Walk -> Run",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ],
+   "before": "Walk \u2192 Run",
+   "after": "Run (options Walk/Fast Walk/Jog/Run; default not documented)"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Minimap Always (not Dynamic)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options",
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ],
+   "before": "Always (not Dynamic)",
+   "after": "Dynamic (default) \u2192 On; options On/Dynamic/Off"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Blip and in-world marker sizes Large",
+   "verdict": "confirmed",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Street Names On (default off)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Projectile Arc Always (default off); GPS Voice On (default off)",
+   "verdict": "corrected",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ],
+   "before": "Projectile Arc: Always",
+   "after": "Projectile Arc On (default off); GPS Voice On (default off)"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Audio volumes default 10; Dialogue high",
+   "verdict": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "quick-preset",
+   "claim": "Tinnitus Reduction On (default Off)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "Xbox TV & display options: 4K, 120Hz, ALLM, VRR, 4K, HDR10",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://www.itechguides.com/gta-6-4k-hdr-setup-the-best-ps5-and-xbox-tv-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "Xbox Calibrate HDR for games",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://macmyths.com/best-tv-and-console-settings-for-gta-6-hdr-and-smooth-performance-ps5-and-xbox-series-xs/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "Series X 120Hz+VRR smooths drops (reported)",
+   "verdict": "added",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://en.gamegpu.com/news/igry/xbox-series-x-operezhaet-ps5-po-plavnosti-gta-6-blagodarya-podderzhke-120-gts-vrr"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "Series S lower resolution/more dips",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.ggrecon.com/articles/gta-6-resolution-every-console/",
+    "https://twistedvoxel.com/gta-6-xbox-series-x-vs-series-s-performance/"
+   ],
+   "before": "renders at a lower resolution",
+   "after": "renders at 720p upscaled to 1080p"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "Xbox spatial audio / PS5 3D Audio advice",
+   "verdict": "added",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "PS5 HDR calibration path",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ],
+   "before": "PS5 Settings \u203a Screen and Video \u203a Adjust HDR",
+   "after": "Settings \u203a Screen and Video \u203a Video Output \u203a Adjust HDR"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "PS5 Resolution Automatic, 120Hz Automatic",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "PS5 VRR only works above 48 fps",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ],
+   "before": "PS5 VRR only works above 48 fps, so it does nothing at 30 fps",
+   "after": "VRR/ALLM Automatic; does little for a 30 fps-capped game (48 Hz floor claim removed: not stated by sources)"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "TV Game Mode on, motion smoothing off, HDMI 2.1",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "system-tv",
+   "claim": "OutputLag ALLM-off smoothing vs others",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://www.keengamer.com/articles/features/i-made-gta-6-feel-like-120-fps-with-tv-motion-smoothing-and-its-black-magic/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Effects intensity defaults 5 (max)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Flashbang default Bright, Dark option",
+   "verdict": "corrected",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.gta6track.com/news/gta-6-accessibility-features-full-list-rockstar"
+   ],
+   "before": "Dark/Dim (label varies by guide)",
+   "after": "Dark"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Dismemberment default On",
+   "verdict": "conflict",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Blood & Gore High default, Low/Medium/High",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "High Contrast Shaders: enemies red, allies blue",
+   "verdict": "corrected",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options"
+   ],
+   "before": "enemies red, allies blue",
+   "after": "colours characters by group, with Fill Opacity and player-colour options"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Focus Trail Colorblind Mode, Brightness Reduction default Off",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Safe Zone and HDR calibration on Display tab",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "No FOV/film grain/DOF/CA options",
+   "verdict": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "display",
+   "claim": "Vignette and TAA ghosting can't be turned off",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ],
+   "before": "The vignette and TAA ghosting can't be turned off.",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "camera",
+   "claim": "Full Camera tab list with defaults (On Foot, Vehicles, Comfort, Aircraft, Underwater, Cinematic)",
+   "verdict": "added",
+   "sources": [
+    "https://allthings.how/?p=360656",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "camera",
+   "claim": "Height Low/Medium/High default Medium",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/?p=360656",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "camera",
+   "claim": "No first-person mode; phone first-person",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.tweaktown.com/news/113322/rockstar-confirms-gta-6-will-skip-a-dedicated-first-person-mode-at-launch/index.html",
+    "https://www.videogameschronicle.com/guide/gta-6-first-person-mode-explained-does-gta-6-have-a-first-person-mode/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "camera",
+   "claim": "Hold D-pad to pick three camera distances",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.engadget.com/2321960/gta-6-how-to-switch-camera-views/",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-first-person-mode-explained"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Control schemes Default/Classic/Left-Handed; Classic run X jump Square melee Circle crouch L3",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://wikily.gg/gta-6/controls",
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+   ],
+   "before": "Classic if you want run on \u2715 and crouch on L3",
+   "after": "Classic: run \u2715, jump \u25a1, melee \u25cb, crouch L3; Left-Handed swaps sticks/triggers/bumpers"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Targeting options and Lock-On sub-options",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Aim assist range 0-4 vs 0-5",
+   "verdict": "conflict",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Quick Draw = hold L2 press R2 draws last weapon",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Cover Selection default Camera & Movement; Holster in Vehicle",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Aim Response Curve default Standard, 4 presets",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Inverted controls options",
+   "verdict": "added",
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/best-controller-settings/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.gta6track.com/news/gta-6-accessibility-features-full-list-rockstar"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Deadzones default 4",
+   "verdict": "conflict",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Accessible Combat reduces enemy health and damage taken",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://www.gta6track.com/news/gta-6-accessibility-features-full-list-rockstar"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Sensitivity recommendations disagree",
+   "verdict": "conflict",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Xbox: no adaptive triggers; Vibration & Haptics, View Button option",
+   "verdict": "corrected",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ],
+   "before": "The touchpad map shortcut maps to Touchpad",
+   "after": "Xbox Controller tab has Vibration & Haptics Strength and a View Button option"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Elite paddles map to X (sprint) and Circle",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ],
+   "before": "map paddles to \u2715 (sprint)",
+   "after": "Default-scheme run is L3, crouch/duck \u25cb"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "DualSense: haptics 0-10 default 10, adaptive triggers on, speed limiter, light bar, touch pad button",
+   "verdict": "added",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.dexerto.com/wikis/gta-6/best-controller-settings/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "aim",
+   "claim": "Controller Speaker default On; Cop Scanner default Off",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Combat Movement: Fast Walk or Jog",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ],
+   "before": "Fast Walk, or Jog",
+   "after": "Walk/Fast Walk/Run (no Jog)"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Stand & Sprint default Off",
+   "verdict": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Auto Drive Unrestricted drives recklessly",
+   "verdict": "corrected",
+   "sources": [
+    "https://gametyrant.com/news/how-to-enable-unrestricted-auto-driving-in-gta-6",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://beebom.com/how-to-auto-drive-in-gta-6/"
+   ],
+   "before": "Unrestricted drives recklessly",
+   "after": "Restricted = roads/safe situations only; Unrestricted also off-road"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Vehicle Radio option (moved to Audio; Default/On/Off)",
+   "verdict": "corrected",
+   "sources": [
+    "https://meowdb.com/gta6/best-settings",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/"
+   ],
+   "before": "Gameplay: Vehicle Radio Off",
+   "after": "Audio \u203a Vehicle Radio: Default/On/Off"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "UI text sizes, default Small; 12 languages",
+   "verdict": "added",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Subtitles Off/Mission Only/On, closed captions, speaker names, background",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Color Adjustments Protan/Deutan/Tritan",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Minimap/compass, GPS indicators, street names, units incl. clock",
+   "verdict": "confirmed",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Persistent center dot, threat indicators, damage region highlights, prompt visibility",
+   "verdict": "added",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Audio sliders SFX/UI/Dialogue/Music/Media + Master",
+   "verdict": "corrected",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options"
+   ],
+   "before": "Sliders: SFX, UI, Dialogue, Music, Media",
+   "after": "added Master"
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Mono audio, tinnitus reduction, GPS voice options",
+   "verdict": "confirmed",
+   "sources": [
+    "https://allthings.how/gta-6-accessibility-options/",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Mute Licensed Music for streaming; replaces streamer mode",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-settings-and-options",
+    "https://www.fdaytalk.com/best-gta-6-settings/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Screen Narration and Audio Descriptions, English only",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options",
+    "https://www.gta6track.com/news/gta-6-accessibility-features-full-list-rockstar",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Full Accessibility group (tap assist, hold delay, hold assist, focus input, directional, aiming, interact, loadout, fishing, nitrous, simplified mini games, auto drive, helmet, accessible combat, reduced vehicle damage)",
+   "verdict": "added",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-accessibility-options",
+    "https://allthings.how/gta-6-accessibility-options/"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Fishing Hold least tiring",
+   "verdict": "confirmed",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Auto Equip Helmet",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gta6map.net/wiki/gta-6/guides/gta-6-gameplay-settings",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/02-settings.js",
+   "section": "gameplay-ui-audio",
+   "claim": "Rockstar official accessibility list items",
+   "verdict": "added",
+   "sources": [
+    "https://support.rockstargames.com/articles/5g5CmDTne3WcpK7nsWsMR8/grand-theft-auto-vi-accessibility-features",
+    "https://www.gta6track.com/news/gta-6-accessibility-features-full-list-rockstar"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Three schemes Default/Classic/Left-Handed; Left-Handed swaps sticks/triggers/bumpers",
+   "verdict": "added",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Run L3 (Default) / X (Classic)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Run: click L3 again to sprint",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ],
+   "before": "(click again to sprint)",
+   "after": "removed: no source documents a second click"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Jump X / Square (Classic)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Crouch Circle / L3 (Classic); hold = Rest",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ],
+   "before": "Crouch / duck in car (to hide from cops)",
+   "after": "Crouch (tap) / Rest (hold) on foot; vehicle duck listed separately"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Melee Square / Circle (Classic)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Aim L2 / Shoot R2",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Cover R1",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Weapon wheel L1 hold, tap holster",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Interact Triangle; double-tap exits leaving engine running",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ],
+   "before": "double-tap to exit and leave the engine running",
+   "after": "Exit \u25b3; hold = stop then exit; double-tap = jump out"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Phone D-pad up; hold for WAiNK",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Radio hold Left then L1/R1 to change station",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ],
+   "before": "Hold \u2190, then L1/R1 to change station",
+   "after": "On foot: tap \u2190 radio, hold \u2190 radio menu; in vehicles hold \u2190 vehicle menu (station-switch buttons not documented)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Partner commands hold Right; switch character hold Right + R1",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Objective / quick navigation / cinematic autopilot hold Down",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://gametyrant.com/news/how-to-enable-unrestricted-auto-driving-in-gta-6"
+   ],
+   "before": "Objective / quick navigation / cinematic autopilot: Hold \u2193",
+   "after": "Tap \u2193 objective/minimap; hold \u2193 Quick Navigation (camera options; Options enters cinematic mode)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Map Touchpad (R2/L2 zoom, X sets destination)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
+   ],
+   "before": "(R2/L2 zoom, \u2715 sets a destination)",
+   "after": "Map on Touchpad; in-map zoom/waypoint buttons not documented, removed"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Focus L3+R3",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Look behind R3",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ],
+   "before": "R3",
+   "after": "Hold R3"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Handbrake X",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Auto-drive hold Circle while driving",
+   "verdict": "corrected",
+   "sources": [
+    "https://gametyrant.com/news/how-to-enable-unrestricted-auto-driving-in-gta-6",
+    "https://beebom.com/how-to-auto-drive-in-gta-6/",
+    "https://xboxplay.games/gta-6/gta-6-how-to-auto-drive-use-autopilot-controls-77416"
+   ],
+   "before": "Hold \u25cb while driving",
+   "after": "Hold \u25cb only in cinematic camera with a waypoint; hold \u25cb while driving = headlights/duck"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Inspect surroundings L2+R3, check engine L1, shove vehicle, grab/takedown, whistle",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Aiming controls (scope zoom, shoulder, quick swap, quick throw, pin)",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Weapon wheel: R1 tabs, Square/Triangle consumables",
+   "verdict": "added",
+   "sources": [
+    "https://allthings.how/gta-6-controls/",
+    "https://beebom.com/how-to-heal-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Melee controls incl. Classic swaps",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Vehicle controls (horn/nitrous L3, headlights/duck Circle, R1 drive-by/middle finger, indicators, vehicle menu)",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Aircraft controls",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Bicycle, swimming, parachute controls incl. Classic",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gamerfuzion.com/gta-6-controls-ps5-xbox-default-classic-left-handed/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Xbox View button map/camera option",
+   "verdict": "added",
+   "sources": [
+    "https://playday.one/2026/11/18/all-in-game-options-in-gta-6/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "layout",
+   "claim": "Screenshot/clip Create",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.playstation.com/en-us/support/games/capture-screenshots-video-clips-ps5/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Locate sounds with L3+R3; random events found this way",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://beebom.com/gta-6-focus-mode-ability-explained/"
+   ],
+   "before": "Locate sounds: press L3+R3 to point toward nearby noises",
+   "after": "Focus (L3+R3): slow-mo, noise direction, valuables, enemies, red/yellow hit points, police"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Partner wheel: distraction, take the wheel, Wait In, Follow Me, sell stash for slightly less",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/",
+    "https://www.mmoexp.com/News/gta-6-lets-your-ai-partner-drive-while-you-shoot-jason-and-lucia-s-new-escape-options.html"
+   ],
+   "before": "create a distraction, take the wheel, Wait In, Follow Me, or sell your stash",
+   "after": "switch + partner can drive in chases; full command list 'not yet documented'"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Autopilot hold Down; obeys traffic",
+   "verdict": "corrected",
+   "sources": [
+    "https://gametyrant.com/news/how-to-enable-unrestricted-auto-driving-in-gta-6",
+    "https://beebom.com/how-to-auto-drive-in-gta-6/"
+   ],
+   "before": "hold \u2193 in a car for a cinematic camera that drives you",
+   "after": "waypoint \u2192 hold \u2193 \u2192 Options \u2192 hold \u25cb; obeys traffic lights; R2/L2 speed"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Duck hold Circle in parked car; works on foot behind cover",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+   ],
+   "before": "It works on foot behind cover too.",
+   "after": "Also works if you jump into a parked car on foot"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Slide over bonnets with X",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Item wheel hats/glasses clear Appearance heat",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+    "https://gta.wiki/w/Wanted_Level_in_GTA_VI"
+   ],
+   "before": "Item wheel: take off hats and glasses",
+   "after": "Loadout (hold L1): put on/take off accessories clears Appearance icon"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "hidden-inputs",
+   "claim": "Shoot police tyres; shoot helicopters to back off; shoot gates open",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+    "https://gta.wiki/w/Wanted_Level_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "switching",
+   "claim": "Opening hours lock you to one character",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/how-to-switch-between-jason-and-lucia-in-gta-6/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "switching",
+   "claim": "Guns bought shared; mods/ammo/healing per character",
+   "verdict": "corrected",
+   "sources": [
+    "https://beebom.com/gta-6-weapon-wheel-inventory-explained/",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-weapon-guide/"
+   ],
+   "before": "mods, ammo and healing items are per character",
+   "after": "mods and equipped loadout per character; ammo/healing sharing not documented"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "switching",
+   "claim": "Character-locked strangers: Bret Jason, Andy Lucia, Pilot Pete Jason, Shayna Lucia",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from",
+    "https://www.gtabase.com/gta-6/strangers/deliver-packages-pilot-pete",
+    "https://www.gtabase.com/gta-6/strangers/climbing-the-cellerichain",
+    "https://www.gtabase.com/gta-6/strangers/veteran-hunted",
+    "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "switching",
+   "claim": "Personal vehicle always recoverable via Joey at Coastal Auto Care",
+   "verdict": "corrected",
+   "sources": [
+    "https://gamerblurb.com/articles/gta-6-how-to-get-car-back",
+    "https://www.playnews.gg/guides/se-faire-livrer-un-vehicule-gta-6-comment-l-appeler-et-le-faire-reparer-grace-a-joey",
+    "https://beebom.com/gta-6-just-a-scratch-mission/"
+   ],
+   "before": "can always be recovered by calling Joey",
+   "after": "Joey in Chapter 1 (free); Scooter Bros app from Chapter 2 (fee)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "8 gym memberships exist",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/",
+    "https://gta.wiki/w/Weightlifting"
+   ],
+   "before": "8 gym memberships exist",
+   "after": "one membership covers both; gym count 'not yet documented'"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Skip workouts and lose muscle and max health",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/",
+    "https://www.keengamer.com/articles/guides/gta-6-stamina-guide-how-to-work-out-and-increase-cardio/"
+   ],
+   "before": "Skip workouts and you lose muscle and max health",
+   "after": "must keep training to keep progress; finish full workout"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Fitness app tracks progress",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/",
+    "https://www.powerpyx.com/?p=370488"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Food raises max health, drinks raise stamina/Focus; overeating adds fat",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/",
+    "https://gta.wiki/w/Weightlifting"
+   ],
+   "before": "Food temporarily raises max health. Drinks raise max stamina and Focus.",
+   "after": "Food/drink heal and give temporary stamina/Focus boosts; coffee/tea refill Focus"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Healing items Zombix, EpiPen, Painkillers, Trauma Kit",
+   "verdict": "corrected",
+   "sources": [
+    "https://beebom.com/how-to-heal-in-gta-6/",
+    "https://www.gfinityesports.com/article/gta-6-how-to-heal",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-how-to-heal/"
+   ],
+   "before": "Zombix (less effective if spammed), EpiPen, Painkillers, Trauma Kit",
+   "after": "Zombix, Adrenaline, food/drink, first-aid kits, sleep, regen (Painkillers/Trauma Kit were leak-only)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Focus: Combat Focus, highlights, police tracking",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Fastest Focus training is fishing +10/catch, then basketball",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/"
+   ],
+   "before": "fishing (about +10 per catch), then basketball",
+   "after": "shooting ranges, golf putting, pool, fishing; Rodgers Ranch repeat fastest (GamerFuzion)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "body",
+   "claim": "Showering clears blood and dye-pack stains",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does"
+   ],
+   "before": "clears blood and dye-pack stains",
+   "after": "clears bloodstains (dye-pack claim not confirmed by GTABase); restores Focus"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "money-systems",
+   "claim": "Carry max $20,000",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/",
+    "https://timesaver.gg/tools/gta-6/money"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "money-systems",
+   "claim": "Shops take pocket cash up to $999, rest from BuckMe",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://stack-archive.com/blog/gta-6-money-guide-buckme-family-savings-2026/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "money-systems",
+   "claim": "Wasted/Busted: lose pocket cash, BuckMe fee, unowned weapons, stash bag",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://www.noobfeed.com/articles/gta-6-keep-stolen-guns",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-money-system-explained/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "money-systems",
+   "claim": "Owned weapons recovered from personal vehicle trunk or Ammu-Nation locker",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.noobfeed.com/articles/gta-6-keep-stolen-guns",
+    "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "money-systems",
+   "claim": "Family Savings joint, interest-earning, no withdrawal, matters for ending",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ],
+   "before": "a joint, interest-earning account",
+   "after": "shared, never withdrawn or lost, goals raise checking limit, $2M cap part of best ending (no source mentions interest)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "vehicles-upkeep",
+   "claim": "Fuel gauge, engine condition, gas stations repair, EV charging",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fuel-system-explained-how-vehicle-refuelling-works",
+    "https://gta.wiki/w/Fuel",
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+   ],
+   "before": "Gas stations do light maintenance; auto shops do heavy repairs.",
+   "after": "gas stations refuel and repair (~10 s); check engine at bonnet with L1"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "vehicles-upkeep",
+   "claim": "Register stolen car at Pay 'n' Spray or Scooter Bros app; needs free parking spot",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/",
+    "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+   ],
+   "before": "(Pay 'n' Spray or the Scooter Bros app)",
+   "after": "Moses (Ch2, untracked), Pay 'n' Spray (Ch3, standard), Randy (advanced)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "vehicles-upkeep",
+   "claim": "Key Cloner Chapter 3 via Clonin' Keys",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.theclick.gg/?p=119727",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-get-the-key-cloner/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-clone-keys/"
+   ],
+   "before": "via Clonin' Keys",
+   "after": "via Randy's Clonin' Keys, Makin' Gs (full mission name)"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "vehicles-upkeep",
+   "claim": "Slim Jim / smash window",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+    "https://allthings.how/gta-6-controls/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "vehicles-upkeep",
+   "claim": "WAiNK scan shows alarm and tracker",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-handle-yellow-and-red-trackers-on-stolen-cars/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "vehicles-upkeep",
+   "claim": "Scooter Bros premium 3 free deliveries a day",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.rockstargames.com/VI/gta-plus",
+    "https://www.digitalcitizen.life/gta-6-brings-back-the-scooter-brothers-meme-as-a-vehicle-delivery-service/"
+   ],
+   "before": "Premium membership gives 3 free deliveries a day.",
+   "after": "GTA+ includes Scooter Bros Premium; perks not yet documented; ~$100 per delivery"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "BuckMe; Afternoon Delight pays $10,000",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "RydeMe: tip $5 for faster driver; $100 skip",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+    "https://www.slashgear.com/2322194/gta-6-fast-travel-trick-taxi-100-dollars/",
+    "https://dotesports.com/gta/guides/gta-6-fast-travel"
+   ],
+   "before": "Tip $5 (up to twice) for a faster driver; pay $100 to skip",
+   "after": "tipping removed (no source); hold L2 + \u25b3 to skip for $100; unlocks with BuckMe"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "Paradise Taxi pocket cash, almost anywhere",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+    "https://www.slashgear.com/2322194/gta-6-fast-travel-trick-taxi-100-dollars/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "Answering partner calls affects relationship",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+    "https://allthings.how/gta-6-relationship-system-how-jason-and-lucia-s-bond-works/"
+   ],
+   "before": "Answering your partner's calls affects your relationship",
+   "after": "messages and time together feed the relationship level"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "WAiNK hold Up then hold R1; scan categories; 100% and cheats",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "Vice City Real Estate: 8 garages, after Daily Driver, ~$160,000",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://bloxodes.com/articles/gta-6-can-you-buy-houses",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "Key Cloner installed from phone Settings; doesn't remove tracker",
+   "verdict": "added",
+   "sources": [
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-how-to-get-the-key-cloner/",
+    "https://www.theclick.gg/?p=118463"
+   ]
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "Fitness: miss workout window, drop a level",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/"
+   ],
+   "before": "Miss the workout window too often and you drop a level.",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "WhatUp, News, Snapmatic, Reminders apps",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "WhatUp, News, Snapmatic, Reminders",
+   "after": "replaced with generic Messages row"
+  },
+  {
+   "file": "src/data/03-controls.js",
+   "section": "phone-apps",
+   "claim": "Public transit cheaper than RideMe",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.rockstargames.com/VI/gta-plus"
+   ],
+   "before": "Public transit stops are a cheaper travel option than RideMe.",
+   "after": "replaced: free auto-drive; GTA+ metro benefits"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "intro",
+   "claim": "Sources: Reddit, YouTube, TikTok, GameSpot, Inven, early reviews",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ],
+   "before": "Gathered from Reddit threads, launch-week YouTube and TikTok guides, GameSpot, Inven Global and early-access reviews.",
+   "after": "Gathered from GTABase, PowerPyx, games.gg and other launch guides, plus community threads where labelled."
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "No mission replay; autosave unreliable until 01.002.002",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.bgr.com/2321451/gta-6-removed-popular-feature-replay-missions/",
+    "https://www.vice.com/en/article/gta-6-update-01-002-002-patch-notes/",
+    "https://games.gg/news/gta-6-update-1-002-002-patch-notes/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Carry max $20,000, lose all on Wasted/Busted",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://timesaver.gg/tools/gta-6/money"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Real money Ch3 (fences Tyrone, Yasmani), repeatable vaults Ch4",
+   "verdict": "confirmed",
+   "sources": [
+    "https://gta.wiki/w/Fences",
+    "https://bloxodes.com/wiki/gta-6/bank-jobs",
+    "https://www.gtabase.com/gta-6/missions/thats-where-the-money-is"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Criminal Profile; Irredeemable permanent; locks out best ending",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-criminal-profile-explained-professional-to-psycho",
+    "https://insider-gaming.com/all-criminal-profiles-explained-gta-6/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6s-criminal-profile-system-sounds-pretty-interesting-isnt-a-direct-copy-of-red-deads-honor-system/"
+   ],
+   "before": "Irredeemable is permanent and locks you out of the best ending",
+   "after": "Irredeemable is permanent; profile affects which ending (best-ending lockout not stated by sources); tiers listed"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Answer partner calls; ignoring lowers relationship",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-jason-lucia-relationship-levels-explained-how-to-improve-jason-and-lucias-relationship/",
+    "https://allthings.how/gta-6-relationship-system-how-jason-and-lucia-s-bond-works/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained"
+   ],
+   "before": "Answer Lucia's (or Jason's) calls. Ignoring your partner lowers the relationship meter",
+   "after": "time together, messages, outings, paired jobs raise it; neglect lowers it; four tiers"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Family Savings $2M cap, no withdrawal",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Savings goals raise checking limit, BuckeDry 20% off RydeMe",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+    "https://egamers.io/gta-6-buckme-guide-how-family-savings-checking-limits-and-perks-work/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Suppressors delay police response; enemies flank; ammo scarce",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+   ],
+   "before": "Enemies flank and spread out, and ammo is scarce early. Suppressors delay the police response.",
+   "after": "replaced with sourced point: killing raises response and pushes profile toward Violent"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Train Focus by fishing +10/catch fastest",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://www.gamerfuzion.com/gta-6-stats-how-to-increase-strength-cardio-focus/"
+   ],
+   "before": "About +10 per catch is the fastest gain",
+   "after": "shooting range repeat fastest; fishing/golf/pool also raise Focus"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Cal's fishing challenge trophy",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "Garages unlock Ch2 after Daily Driver",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://bloxodes.com/articles/gta-6-can-you-buy-houses"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "golden-rules",
+   "claim": "L3+R3 locate sounds",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does",
+    "https://wikily.gg/gta-6/controls"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Positive Mental Attitude balcony meditation, Ch1 after Down to Earth",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Donnie's H&L .38 in trunk before destroying car",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/?p=369747",
+    "https://beatcopgame.com/how-to-leave-key-lento-and-destroy-donnies-car-in-gta-6/",
+    "https://www.gtabase.com/gta-6/weapons/donnies-h-l-38"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Donnie's $1,200 stash bag",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.powerpyx.com/?p=369747"
+   ],
+   "before": "Also take the $1,200 stash bag.",
+   "after": "removed (bag is the mission objective; amount unsourced)"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Shirley missions Ch1 only",
+   "verdict": "corrected",
+   "sources": [
+    "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
+    "https://www.gtabase.com/gta-6/missions/get-shirleys-rum",
+    "https://www.shacknews.com/article/151404/how-to-get-the-rum-for-shirley-in-gta-6"
+   ],
+   "before": "Disappear after Chapter 1",
+   "after": "close when you start Tourist Trap"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Shirley's Rum ~$1,300 in white wall vent by yellow generator",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.screenhype.co.uk/where-to-find-the-secret-cash-in-gta-6-get-shirleys-rum-walkthrough/",
+    "https://www.powerpyx.com/?p=369805"
+   ],
+   "before": "about $1,300 hidden in a white wall vent by a yellow generator",
+   "after": "cash in the vent at Three Sheets Liquor (amount/generator unconfirmed)"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Race Against Yago Ch3 time-limited",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/race-against-yago",
+    "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Shayna's This is a Free Call From: Ch4, Lucia, time-limited",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/this-is-a-free-call-from",
+    "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+   ],
+   "before": "Chapter 4",
+   "after": "Chapter 3 (can appear in Chapter 4); spoiler level changed sp(4)->sp(3)"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Jason's house magazines: first 5 of 30",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions"
+   ],
+   "before": "The first 5 of the 30 magazines needed for 100%",
+   "after": "count toward 30 of 34 Magazines, Books & Comics"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "$5,000 in Family Savings before Tourist Trap",
+   "verdict": "added",
+   "sources": [
+    "https://bloxodes.com/articles/gta-6-missable-trophies-and-missions",
+    "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "missables",
+   "claim": "Nothing on 100% list permanently missable",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://egamers.io/gta-6-100-completion-guide-which-collectibles-you-can-skip-and-the-one-trophy-you-might-miss/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "survival",
+   "claim": "Crosshair white/yellow/red; limbs incapacitate",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gfinityesports.com/article/gta-6-combat-preview-details-massive-upgrades-to-weapons-gunplay",
+    "https://www.gfinityesports.com/article/gta-6-extended-look-7-things-you-probably-missed",
+    "https://www.gtabase.com/articles/gta-6/gta-6-focus-ability-explained-how-it-works-what-it-does"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "survival",
+   "claim": "Suppression fire; enemies coordinate",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Tight rooms are death traps because enemies coordinate.",
+   "after": "kept as general advice without the AI claim"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "survival",
+   "claim": "2 concealed handguns, 2 visible long guns; stow in trunk",
+   "verdict": "confirmed",
+   "sources": [
+    "https://gamingbolt.com/gta-6-lets-you-carry-2-concealed-handguns-and-2-long-guns-with-npcs-reacting-accordingly",
+    "https://www.gtabase.com/articles/gta-6/gta-6-adds-realistic-inventory-management-for-weapons"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "survival",
+   "claim": "Zombix and Trauma Kits, per character supply",
+   "verdict": "corrected",
+   "sources": [
+    "https://beebom.com/how-to-heal-in-gta-6/",
+    "https://www.gfinityesports.com/article/gta-6-how-to-heal"
+   ],
+   "before": "Zombix and Trauma Kits, and remember each character has their own supply",
+   "after": "Zombix and Adrenaline; food/drink/sleep; first-aid kits"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "survival",
+   "claim": "Gunslinger: 5 takedowns in one Combat Focus",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-6-trophy-guide-platinum-roadmap-all-55-trophies/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "survival",
+   "claim": "Legendary gold-named weapons kept forever, re-collect at Ammu-Nation",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.noobfeed.com/articles/gta-6-keep-stolen-guns",
+    "https://metaforge.app/gta-6/what-happens-when-you-die-gta-6"
+   ],
+   "before": "Legendary (gold-named) weapons are yours forever",
+   "after": "owned (bought/unique) weapons recoverable from trunk or Ammu-Nation locker; picked-up guns lost"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "travel",
+   "claim": "RydeMe $100 skip, Paradise Taxi, public transit",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/articles/how-to-fast-travel-in-gta-6",
+    "https://www.slashgear.com/2322194/gta-6-fast-travel-trick-taxi-100-dollars/"
+   ],
+   "before": "or public transit",
+   "after": "transit removed (no source); both services $100 skip"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "travel",
+   "claim": "Hold Circle while driving to auto-drive / hold Down cinematic autopilot",
+   "verdict": "corrected",
+   "sources": [
+    "https://gametyrant.com/news/how-to-enable-unrestricted-auto-driving-in-gta-6",
+    "https://beebom.com/how-to-auto-drive-in-gta-6/"
+   ],
+   "before": "Hold \u25cb while driving to auto-drive to the waypoint, or hold \u2193 for the cinematic autopilot",
+   "after": "waypoint \u2192 hold \u2193 \u2192 Options \u2192 hold \u25cb"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "travel",
+   "claim": "Truck for ripping ATMs off walls in Yasmani's ATM jobs",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs",
+    "https://www.powerpyx.com/?p=369794"
+   ],
+   "before": "a truck for ripping ATMs off walls in Yasmani's ATM jobs",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "travel",
+   "claim": "Scooter Bros premium 3 free deliveries",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.rockstargames.com/VI/gta-plus"
+   ],
+   "before": "(Premium: 3 free deliveries a day)",
+   "after": "about $100 per delivery"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "travel",
+   "claim": "Catch Me If You Can at VCIA gates E3/E4",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.powerpyx.com/gta-6-trophy-guide-roadmap/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Drive off a bridge into water to lose cops instantly",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+    "https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/"
+   ],
+   "before": "Lose the cops instantly: drive off a bridge into the water. It's one of the most-shared Reddit tips.",
+   "after": "Verified method (leave red zone, clear heat icons); water tip labelled unconfirmed"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Ambrosia train tunnel; GTABase recommends for Hot Together",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.gtabase.com/gta-6/strangers/the-impaler"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "100% needs 200 base-model vehicles scanned",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/",
+    "https://games.gg/grand-theft-auto-vi/guides/gta-6-complete-checklist/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Scanning unlocks cheat vehicles",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist/"
+   ],
+   "before": "and it unlocks cheat vehicles",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Penumbra FF Paul Walker tribute, villa garage Vespucci Island, early",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.jalopnik.com/2322396/gta-6-grand-theft-auto-paul-walker-fast-and-furious-toyota-supra-turbo-tribute/",
+    "https://games.gg/grand-theft-auto-vi/guides/grand-theft-auto-6-paul-walker-car-location-how-to-get/",
+    "https://insider-gaming.com/paul-walker-gta-6-easter-egg/"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Nixstah TikTok 2.3M views",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Nixstah's TikTok (2.3M views) shows",
+   "after": "attribution removed"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Jason sweating bug after nightclub mission; gym clears it",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.shacknews.com/article/151398/working-out-gta6"
+   ],
+   "before": "If Jason won't stop sweating after the nightclub mission, a full strength workout at a gym clears the bug.",
+   "after": "removed (still covered in Buzz chapter)"
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Cop scanner/street names/motion blur most-repeated tips",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.fdaytalk.com/best-gta-6-settings/",
+    "https://games.gg/grand-theft-auto-vi/guides/best-ps5-settings-for-gta-6/",
+    "https://meowdb.com/gta6/best-settings"
+   ]
+  },
+  {
+   "file": "src/data/04-beginner.js",
+   "section": "community",
+   "claim": "Vertical 9:16 60-75s clips did best on TikTok",
+   "verdict": "unverifiable",
+   "sources": [],
+   "before": "Vertical 9:16 clips of 60\u201375 seconds did best on TikTok at launch.",
+   "after": "removed"
   }
  ]
 }

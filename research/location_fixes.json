@@ -1951,6 +1951,881 @@
    "matched": "GTABase collectible-card-016 \"Nine1Nine card: Braelynn (Deep Red)\"",
    "evidence": "GTABase 'Nine1Nine card: Braelynn (Deep Red)' (-4426, 5360), at Hoffman Observatory (waink-landmark-008 (-4424, 5360)).",
    "confidence": "high"
+  },
+  "stranger-kyle-mckittrick-farm-mckittrick-farm": {
+   "x": -3984.8,
+   "y": 4023.8,
+   "matched": "gtadb L4397 \"McKittrick Farm, Kelly County\"",
+   "evidence": "gtadb L4397 'McKittrick Farm, Kelly County' (-3985, 4024). GTABase standout-vehicle-184 'Lapwing Kyle's Mallard ... at his farm in Frogswater' is 70 m away.",
+   "confidence": "high"
+  },
+  "secret-kyle-s-mutated-strawberries-mckittrick-farm": {
+   "x": -3984.8,
+   "y": 4023.8,
+   "matched": "gtadb L4397 \"McKittrick Farm, Kelly County\"",
+   "evidence": "The pin says eat them at Kyle's farm. gtadb L4397 McKittrick Farm (-3985, 4024).",
+   "confidence": "high"
+  },
+  "secret-red-hulk-strawberry-quest-mckittrick-farm": {
+   "x": -3984.8,
+   "y": 4023.8,
+   "matched": "gtadb L4397 \"McKittrick Farm, Kelly County\"",
+   "evidence": "Kyle's strawberry quest is run from McKittrick Farm (gtadb L4397). Individual task locations vary.",
+   "confidence": "medium"
+  },
+  "stranger-red-hulk-strawberry-quest-kyle-mckittrick-farm": {
+   "x": -3984.8,
+   "y": 4023.8,
+   "matched": "gtadb L4397 \"McKittrick Farm, Kelly County\"",
+   "evidence": "Kyle's strawberry tasks at McKittrick Farm (gtadb L4397). The quest is first picked up from the Starlet Motel flyer.",
+   "confidence": "medium"
+  },
+  "stranger-kyle-s-airstrip-and-mckittrick-farm-mckittrick-farm": {
+   "x": -4037.9,
+   "y": 4064,
+   "matched": "GTABase standout-vehicle-184 \"Lapwing Kyle's Mallard\"",
+   "evidence": "GTABase 'Lapwing Kyle's Mallard: used by Kyle McKittrick for dusting his crops, found at his farm in Frogswater' (-4038, 4064), next to random-event-105 Crop Dusting Job (-4040, 4061). The farm's airstrip is about 1.4 km east of the Starlet Motel, not 'just east'.",
+   "confidence": "medium"
+  },
+  "vehicle-kyle-s-crop-duster-starlet-motel": {
+   "x": -4037.9,
+   "y": 4064,
+   "matched": "GTABase standout-vehicle-184 \"Lapwing Kyle's Mallard\"",
+   "evidence": "GTABase 'Lapwing Kyle's Mallard' crop duster at Kyle's farm (-4038, 4064). A second listing (standout-vehicle-148) is at (-4130, 4085).",
+   "confidence": "medium"
+  },
+  "stranger-papa-audacity-ocean-beach": {
+   "x": 1570,
+   "y": -349,
+   "matched": "GTABase random-event-091 \"Stuntman\"",
+   "evidence": "GTABase random event 'Stuntman' (1570, -349), at the south end of Ocean Beach where the pin says the Papa Audacity / Unknown Stuntman chain starts. weapon-spawn-140 is tied to 'the stuntman mission' nearby.",
+   "confidence": "medium"
+  },
+  "stranger-papa-audacity-ramp-unknown-stuntman-ocean-beach": {
+   "x": 1570,
+   "y": -349,
+   "matched": "GTABase random-event-091 \"Stuntman\"",
+   "evidence": "GTABase 'Stuntman' event (1570, -349), south end of Ocean Beach, as the pin says.",
+   "confidence": "medium"
+  },
+  "collectible-vc-narcos-cap-and-headband-eris-eris-store-exact": {
+   "x": -178.8,
+   "y": 409.3,
+   "matched": "GTABase clothing-024 \"Eris\"",
+   "evidence": "GTABase 'Eris: multi-level Eris complex at the Sahara Arena' (-179, 409). Where the challenge sits inside the store is unconfirmed.",
+   "confidence": "medium"
+  },
+  "collectible-dwnply-sneakers-eris-store-exact-spot-unconfirme": {
+   "x": -178.8,
+   "y": 409.3,
+   "matched": "GTABase clothing-024 \"Eris\"",
+   "evidence": "Inside the Eris store (GTABase clothing-024 (-179, 409)), first floor near the changing rooms per the pin.",
+   "confidence": "medium"
+  },
+  "secret-free-dwnply-sneakers-basketball-trick-downtown-vice-c": {
+   "x": -178.8,
+   "y": 409.3,
+   "matched": "GTABase clothing-024 \"Eris\"",
+   "evidence": "The basketball stand is at the Eris store (GTABase clothing-024 (-179, 409); Jagua Club Lounge bar-067 is 45 m away).",
+   "confidence": "medium"
+  },
+  "shop-eris-store-jagua-club-lounge-downtown-vice-city": {
+   "x": -178.8,
+   "y": 409.3,
+   "matched": "GTABase clothing-024 \"Eris\"",
+   "evidence": "GTABase 'Eris' complex at the Sahara Arena waterfront (-179, 409). 'Jagua Club Lounge' (bar-067) is at (-203, 449).",
+   "confidence": "high"
+  },
+  "collectible-discovered-style-high-bun-and-mymy-clip-lucia-ha": {
+   "x": -7358,
+   "y": 296,
+   "matched": "GTABase card-los-santos-corkers-015 \"Los Santos Corkers card: Franklin Turner (Gold)\"",
+   "evidence": "The pin says it is in the same house as the Franklin Turner Gold card. GTABase 'Franklin Turner (Gold): upstairs, on the table under the flower painting' (-7358, 296), Capri.",
+   "confidence": "medium"
+  },
+  "stash-industrial-storage-building-marabunta-hobo-hamlet": {
+   "x": -2513,
+   "y": -3615,
+   "matched": "GTABase weapon-spawn-006 \"Marabunta Grande Hobo\"",
+   "evidence": "GTABase 'Marabunta Grande Hobo: inside the warehouse behind the pawn shop' (-2513, -3615), SE Hamlet behind Hamlet Pawn (-2548, -3628). Assumed to be the pin's unmarked industrial building.",
+   "confidence": "medium"
+  },
+  "weapon-industrial-storage-building-hobo-shotgun-south-vice-d": {
+   "x": -2513,
+   "y": -3615,
+   "matched": "GTABase weapon-spawn-006 \"Marabunta Grande Hobo\"",
+   "evidence": "Same Hobo-shotgun warehouse: GTABase 'Marabunta Grande Hobo, inside the warehouse behind the pawn shop' (-2513, -3615).",
+   "confidence": "medium"
+  },
+  "weapon-hamlet-south-weapon-caches-hamlet": {
+   "x": -2513,
+   "y": -3615,
+   "matched": "GTABase weapon-spawn-006 \"Marabunta Grande Hobo\"",
+   "evidence": "The Hobo-shotgun case of this pin = GTABase 'Marabunta Grande Hobo' warehouse (-2513, -3615). The Laird snipers part is at the Manatee Motel (weapon-spawn-013 (-3012, -4131)).",
+   "confidence": "medium"
+  },
+  "stranger-kirk-s-skunk-ape-flyer-skeeter-s-bar-hamlet": {
+   "x": -2596.9,
+   "y": -3888.4,
+   "matched": "GTABase bar-012 \"Skeeter's\"",
+   "evidence": "GTABase bar 'Skeeter's' (= gtadb L4719 'Skeeter's, Hamlet').",
+   "confidence": "high"
+  },
+  "collectible-stanley-engines-cap-caleb-s-tractor-encounter-ke": {
+   "x": -3725,
+   "y": 3143,
+   "matched": "GTABase random-event-047 \"Caleb, the Drunk Tractor Driver\"",
+   "evidence": "GTABase 'Caleb, the Drunk Tractor Driver' (-3725, 3143), in Kelly County farmland. Same named farmhand.",
+   "confidence": "high"
+  },
+  "collectible-cocaine-flamingo-cluster-6-belpoint": {
+   "x": -7990,
+   "y": -530,
+   "matched": "GTABase hidden-package-051 \"Cocaine Flamingos (dock)\"",
+   "evidence": "GTABase 'Cocaine Flamingos (dock): 3 cocaine flamingos' (-7990, -530), in the SE Belpoint cluster with hidden-package-120 (lighthouse), -121 (dock) and -182 (flamingo truck), all within 130 m.",
+   "confidence": "medium"
+  },
+  "activity-bret-vogel-s-target-decks-lummox-hunting-grounds": {
+   "x": -2790,
+   "y": 7375,
+   "matched": "GTABase fence-010 \"Killtelligence Provisions\"",
+   "evidence": "GTABase 'Killtelligence Provisions: after the first hunting mission with Bret' (-2790, 7375). unique-weapon-085 Killtelligence SM-69 (Bret's first side mission) is 10 m away. Assumed to be Bret Vogel's base.",
+   "confidence": "medium"
+  },
+  "stranger-bret-vogel-s-hunting-cabin": {
+   "x": -2790,
+   "y": 7375,
+   "matched": "GTABase fence-010 \"Killtelligence Provisions\"",
+   "evidence": "GTABase 'Killtelligence Provisions' (-2790, 7375), Bret's outfitter in Lummox County, tied to Bret's first hunting mission (unique-weapon-085 is next to it).",
+   "confidence": "medium"
+  },
+  "gang-op-kitty-litter-balsero-lab-2-balsero": {
+   "x": -1975.6,
+   "y": 834.3,
+   "matched": "GTABase kitty-litter-lab-008 \"Kitty Litter Lab: North Balsero Lockup\"",
+   "evidence": "GTABase 'Kitty Litter Lab: North Balsero Lockup: keypad code 1999 (the number on the billboard)'. Same code as the pin.",
+   "confidence": "high"
+  },
+  "gang-op-kitty-litter-balsero-lab-3-balsero": {
+   "x": -2644.2,
+   "y": 613.7,
+   "matched": "GTABase kitty-litter-lab-006 \"Kitty Litter Lab: Balsero Trailer\"",
+   "evidence": "GTABase 'Kitty Litter Lab: Balsero Trailer' (green-trim trailer with purple smoke in the trailer park). The only trailer lab in Balsero; the pin's lab #3 is a trailer.",
+   "confidence": "medium"
+  },
+  "gang-op-kitty-litter-central-rockridge-lab-rockridge": {
+   "x": -1220.6,
+   "y": 995.7,
+   "matched": "GTABase kitty-litter-lab-017 \"Kitty Litter Lab: Central Rockridge Lockup\"",
+   "evidence": "GTABase 'Kitty Litter Lab: Central Rockridge Lockup: go round the right of the building, lab behind the brown shutter'. Same lab name.",
+   "confidence": "high"
+  },
+  "gang-op-kitty-litter-crosstown-lab-2-crosstown": {
+   "x": -692.5,
+   "y": 933.2,
+   "matched": "GTABase kitty-litter-lab-016 \"Kitty Litter Lab: Central Crosstown Lockup\"",
+   "evidence": "GTABase 'Central Crosstown Lockup: laundry van in the tattoo parlour's parking lot, brown shutter behind the parlour, with a guard'. Pin: garage behind Cross My Heart Tattoos (tattoo-006, (-740, 940)) with a guard outside.",
+   "confidence": "high"
+  },
+  "gang-op-kitty-litter-crosstown-lab-1-crosstown": {
+   "x": -769.4,
+   "y": 1178.4,
+   "matched": "GTABase kitty-litter-lab-019 \"Kitty Litter Lab: North Crosstown Condo\"",
+   "evidence": "Pin: apartment on the north side. GTABase 'Kitty Litter Lab: North Crosstown Condo' (stairs, white door) is the only apartment-type Crosstown lab except the Crosstown Condo apartment 103 (kitty-litter-lab-002).",
+   "confidence": "medium"
+  },
+  "gang-op-kitty-litter-decor-district-lab-decor-district": {
+   "x": -399.3,
+   "y": 2116.1,
+   "matched": "GTABase kitty-litter-lab-009 \"Kitty Litter Lab: Decor District\"",
+   "evidence": "GTABase 'Kitty Litter Lab: Decor District' (shutter by a parking lot). The only Decor District lab.",
+   "confidence": "high"
+  },
+  "gang-op-kitty-litter-little-cuba-lab-little-cuba": {
+   "x": -1025.8,
+   "y": 137.8,
+   "matched": "GTABase kitty-litter-lab-010 \"Kitty Litter Lab: Little Cuba Condo\"",
+   "evidence": "GTABase 'Kitty Litter Lab: Little Cuba Condo'. The only Little Cuba lab.",
+   "confidence": "high"
+  },
+  "gang-op-kitty-litter-tequesta-lab-tequesta": {
+   "x": -1127.7,
+   "y": -975.1,
+   "matched": "GTABase kitty-litter-lab-013 \"Kitty Litter Lab: Tequesta Condo\"",
+   "evidence": "GTABase 'Kitty Litter Lab: Tequesta Condo' (upper floor via the stairs). The only Tequesta lab.",
+   "confidence": "high"
+  },
+  "gang-op-kitty-litter-vice-dale-lab-vice-dale-search-area-exa": {
+   "x": -1532.3,
+   "y": -678.9,
+   "matched": "GTABase kitty-litter-lab-015 \"Kitty Litter Lab: Vice-Dale Trailer\"",
+   "evidence": "GTABase 'Kitty Litter Lab: Vice-Dale Trailer: climb in through the open window of the trailer'. Matches the pin's 'trailer, climb the east window'.",
+   "confidence": "high"
+  },
+  "activity-jason-s-home-gym-hoop-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "At Jason's House (GTABase safehouse-001).",
+   "confidence": "high"
+  },
+  "activity-arcade-games-joysystem-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "The JoySystem is in Jason's safehouse (GTABase safehouse-001).",
+   "confidence": "high"
+  },
+  "activity-meditation-1-with-lucia-at-jason-s-house-missable-k": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase meditation-002 \"Jason's House Meditation\"",
+   "evidence": "GTABase 'Jason's House Meditation: Chapter 1 only, follow Lucia to the balcony'.",
+   "confidence": "high"
+  },
+  "activity-jason-s-house-meditation-spot-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase meditation-002 \"Jason's House Meditation\"",
+   "evidence": "GTABase 'Jason's House Meditation' (balcony of Jason's house).",
+   "confidence": "high"
+  },
+  "vehicle-70-ganado-jason-s-personal-car-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "Parked at Jason's House (GTABase safehouse-001).",
+   "confidence": "high"
+  },
+  "stash-jason-s-house-stash-and-snake-tank-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "Inside Jason's House (GTABase safehouse-001). hidden-package-124 Jason's Rainy Day Funds is at the same spot.",
+   "confidence": "high"
+  },
+  "vehicle-ultimate-edition-starter-vehicles-dinka-enduro-army-": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "Delivered at Jason's safehouse (GTABase safehouse-001).",
+   "confidence": "high"
+  },
+  "stranger-kenton-s-shop-key-lento": {
+   "x": -2001.3,
+   "y": -5711.6,
+   "matched": "GTABase fence-014 \"Kenton\"",
+   "evidence": "GTABase 'Kenton' marker = gtadb L4394 Island Dreams Boat Charters (-2006, -5710).",
+   "confidence": "high"
+  },
+  "activity-kenton-rees-treasure-diving-7-shipwreck-sets-key-le": {
+   "x": -2005.8,
+   "y": -5709.9,
+   "matched": "gtadb L4394 \"Island Dreams Boat Charters, Key Lento\"",
+   "evidence": "Treasure diving starts at Kenton's shop: gtadb L4394 'Island Dreams Boat Charters, Key Lento' (-2006, -5710), with GTABase fence-014 Kenton next to it.",
+   "confidence": "high"
+  },
+  "activity-kenton-s-dive-sites-island-dreams-shop-key-lento": {
+   "x": -2005.8,
+   "y": -5709.9,
+   "matched": "gtadb L4394 \"Island Dreams Boat Charters, Key Lento\"",
+   "evidence": "gtadb L4394 'Island Dreams Boat Charters, Key Lento' = Kenton's Island Dreams shop.",
+   "confidence": "high"
+  },
+  "stash-kenton-s-dive-sites-key-lento": {
+   "x": -2005.8,
+   "y": -5709.9,
+   "matched": "gtadb L4394 \"Island Dreams Boat Charters, Key Lento\"",
+   "evidence": "The green KR icon is Kenton's shop: gtadb L4394 Island Dreams Boat Charters. The dive sites themselves are pinned individually.",
+   "confidence": "medium"
+  },
+  "stranger-andy-s-house-cellerica-compound-belville": {
+   "x": -1424,
+   "y": 2993,
+   "matched": "GTABase hidden-package-221 \"Cash Box (Andy's bedroom)\"",
+   "evidence": "GTABase 'Cash Box (Andy's bedroom): in the bedroom of Andy's home' (-1424, 2993), Belville. magazine-072 'on the table in Andy's garage' is 25 m away.",
+   "confidence": "medium"
+  },
+  "collectible-cellerica-collectible-magazine-belville": {
+   "x": -1447,
+   "y": 2992,
+   "matched": "GTABase magazine-072 \"Help Me Help You: The Pyramid of Success\"",
+   "evidence": "GTABase 'Help Me Help You: The Pyramid of Success: on the table in Andy's garage, only reachable during the questline' (-1447, 2992). The pin says the magazine is by Andy's garage during the Cellerica chain.",
+   "confidence": "medium"
+  },
+  "collectible-cloud-manifestick-belville": {
+   "x": -1421.9,
+   "y": 3365.6,
+   "matched": "gtadb L3829 \"Cecilia Richardson's Mansion, Belville\"",
+   "evidence": "gtadb L3829 'Cecilia Richardson's Mansion, Belville' (-1422, 3366). The pin says it is in a box in Cecilia's mansion.",
+   "confidence": "high"
+  },
+  "collectible-rx-men-comic-13-24-7-rack-key-lento": {
+   "x": -1984,
+   "y": -5338,
+   "matched": "GTABase magazine-043 \"RX Men\"",
+   "evidence": "GTABase 'RX Men: found in gas station store in magazine rack' (-1984, -5338), at gtadb L341 24/7 Supermarket Key Lento (-1979, -5335).",
+   "confidence": "high"
+  },
+  "collectible-book-swap-fortuna-street-capri": {
+   "x": -6658.6,
+   "y": 54.8,
+   "matched": "GTABase book-swap-004 \"Book Swap 4\"",
+   "evidence": "GTABase 'Book Swap 4' (-6659, 55), the only book swap in Capri. GTABase does not give the street name.",
+   "confidence": "medium"
+  },
+  "collectible-book-swap-mamey-circle-waning-sands": {
+   "x": 70.2,
+   "y": 3690.6,
+   "matched": "GTABase book-swap-002 \"Book Swap 6\"",
+   "evidence": "GTABase 'Book Swap 6' (70, 3691), the only book swap in Waning Sands.",
+   "confidence": "medium"
+  },
+  "collectible-book-swap-reservoir-street-ambrosia": {
+   "x": -2678.5,
+   "y": 4399.7,
+   "matched": "GTABase book-swap-001 \"Book Swap 7\"",
+   "evidence": "GTABase 'Book Swap 7' (-2679, 4400), the only book swap in Ambrosia.",
+   "confidence": "medium"
+  },
+  "activity-meditation-12-13-jutting-cliff-cliff-above-a-mine-t": {
+   "x": -3061,
+   "y": 7147,
+   "matched": "GTABase meditation-007 \"Jutting Cliff Meditation\"",
+   "evidence": "GTABase 'Jutting Cliff Meditation: in Mount Kalaga National Park, on a cliff by a tower overlooking a mine'.",
+   "confidence": "high"
+  },
+  "activity-thrillbilly-mud-club-trials-oval-races-thrillbilly-": {
+   "x": -4035.8,
+   "y": 4702.9,
+   "matched": "GTABase race-018 \"Thrillbilly Mud Club - Big Mud\"",
+   "evidence": "GTABase race 'Thrillbilly Mud Club - Big Mud' (-4036, 4703), at gtadb L512 Thrillbilly Mud Club (-4007, 4756). Each trial or race has its own start.",
+   "confidence": "medium"
+  },
+  "activity-thrillbilly-mud-club-dirt-races-thrillbilly-mud-clu": {
+   "x": -4035.8,
+   "y": 4702.9,
+   "matched": "GTABase race-018 \"Thrillbilly Mud Club - Big Mud\"",
+   "evidence": "GTABase race 'Thrillbilly Mud Club - Big Mud' (-4036, 4703), the club's race start.",
+   "confidence": "medium"
+  },
+  "activity-gellhorn-raceway-dragway-trials-gellhorn-internatio": {
+   "x": -6752,
+   "y": 2298,
+   "matched": "GTABase landmark-004 \"Gellhorn International Raceway\"",
+   "evidence": "GTABase landmark 'Gellhorn International Raceway' (-6752, 2298). The individual trial starts are not separately matched.",
+   "confidence": "medium"
+  },
+  "activity-boone-speedway-trial-boone-speedway": {
+   "x": -3086,
+   "y": -3362,
+   "matched": "GTABase race-051 \"Boone Speedway - Speedway Trial\"",
+   "evidence": "GTABase 'Boone Speedway - Speedway Trial' (-3086, -3362).",
+   "confidence": "high"
+  },
+  "activity-nine1nine-strip-club-downtown-vice-city": {
+   "x": -672.8,
+   "y": 484.5,
+   "matched": "GTABase nightclub-001 \"NINE1NINE\"",
+   "evidence": "GTABase nightclub 'NINE1NINE' (Downtown Vice City).",
+   "confidence": "high"
+  },
+  "activity-delights-cabaret-delights": {
+   "x": -6375,
+   "y": 3580,
+   "matched": "GTABase nightclub-002 \"Delights\"",
+   "evidence": "GTABase 'Delights: a cabaret in Port Gellhorn'.",
+   "confidence": "high"
+  },
+  "activity-cal-s-fishing-challenge-spot-gambit-bay": {
+   "x": -3845,
+   "y": -5813,
+   "matched": "GTABase fishing-029 \"Hotspot - Stoplight Parrotfish\"",
+   "evidence": "Cal's challenge is a stoplight parrotfish. GTABase 'Hotspot - Stoplight Parrotfish' (-3845, -5813) is the Keys hotspot for it. The other one, fishing-005, is far north.",
+   "confidence": "medium"
+  },
+  "gang-op-manatee-motel-tiger-operation-kingfishers-manatee-mo": {
+   "x": -3011.5,
+   "y": -4117.2,
+   "matched": "GTABase gang-operation-003 \"Manatee Motel\"",
+   "evidence": "GTABase 'Manatee Motel: Kingfishers ... illegal exotic animal business'. weapon-spawn-013 says 'kill the tiger' there.",
+   "confidence": "high"
+  },
+  "activity-belpoint-strait-dive-site-belpoint": {
+   "x": -7659,
+   "y": -910,
+   "matched": "GTABase treasure-014 \"Golden Fish (Belpoint Strait)\"",
+   "evidence": "GTABase 'Golden Fish (Belpoint Strait): one of Kenton's treasures in the Belpoint Strait wreck' (-7659, -910). No separate shipwreck marker exists.",
+   "confidence": "medium"
+  },
+  "stranger-tree-effigies-search-area-pelican-valley": {
+   "x": -3810,
+   "y": -3837,
+   "matched": "GTABase random-event-056 \"Skunk Ape Effigy\"",
+   "evidence": "GTABase marks the skunk-ape tree effigies: random-event-055/056/057 and 077, about (-3600..-4010, -3580..-4285). Pinned at the middle one.",
+   "confidence": "medium"
+  },
+  "stranger-kalaga-reservoir-mine-missing-person-kalaga-reservo": {
+   "x": -1997,
+   "y": 6691,
+   "matched": "GTABase random-event-256 \"Mines Encounter\"",
+   "evidence": "GTABase 'Mines Encounter: after connecting the dots between all the bodies in Port Gellhorn' (-1997, 6691), the finale of the missing-persons chain, by a mine in Lummox County.",
+   "confidence": "medium"
+  },
+  "landmark-abandoned-funfair-port-gellhorn": {
+   "x": -6529.9,
+   "y": 3233.7,
+   "matched": "GTABase waink-landmark-014 \"Gellhorn Fun Fair\"",
+   "evidence": "GTABase 'Gellhorn Fun Fair' (abandoned funfair, Port Gellhorn).",
+   "confidence": "high"
+  },
+  "vehicle-montagne-xl-port-gellhorn": {
+   "x": -6443.6,
+   "y": 3283.9,
+   "matched": "GTABase fence-007 \"Moses\"",
+   "evidence": "In the yard behind Moses' garage (GTABase fence-007 Moses, gtadb L348 Watkins Auto Parts).",
+   "confidence": "medium"
+  },
+  "vehicle-moses-sultan-port-gellhorn": {
+   "x": -6432.9,
+   "y": 3276,
+   "matched": "GTABase standout-vehicle-200 \"Emperor Moses' Sultan\"",
+   "evidence": "GTABase 'Emperor Moses' Sultan: gifted by Moses Watkins' (-6433, 3276).",
+   "confidence": "high"
+  },
+  "vehicle-annis-hellion-port-gellhorn": {
+   "x": -6501.1,
+   "y": 2852,
+   "matched": "GTABase vehicle-request-009 \"Annis '95 Hellion (Moses' request)\"",
+   "evidence": "GTABase 'Annis '95 Hellion (Moses' request)' (-6501, 2852), south Port Gellhorn near the Orchard Avenue yard sale (random-event-028 (-6505, 2951)).",
+   "confidence": "high"
+  },
+  "vehicle-bf-bandito": {
+   "x": -3512,
+   "y": 1786,
+   "matched": "GTABase vehicle-request-010 \"BF '77 Bandito (Moses' request)\"",
+   "evidence": "GTABase 'BF '77 Bandito (Moses' request)' (-3512, 1786), at Buckskin Swamp (meditation-001 (-3807, 1637)), SE Kelly County as the pin says.",
+   "confidence": "medium"
+  },
+  "vehicle-schafter-v12-car-service-salton": {
+   "x": -1427.9,
+   "y": -1344.6,
+   "matched": "GTABase gang-operation-026 \"Slator Towing Inc\"",
+   "evidence": "GTABase 'Slator Towing Inc: illegal chop shop operating out of the lot' (-1428, -1345), Salton/Tequesta edge. Assumed to be the Car Service chop shop.",
+   "confidence": "medium"
+  },
+  "weapon-chop-shop-trunk-car-service-salton": {
+   "x": -1427.9,
+   "y": -1344.6,
+   "matched": "GTABase gang-operation-026 \"Slator Towing Inc\"",
+   "evidence": "Same Salton chop shop (GTABase gang-operation-026 Slator Towing Inc chop shop).",
+   "confidence": "medium"
+  },
+  "vehicle-86-rancher-winch-little-cuba": {
+   "x": -1208.3,
+   "y": 85,
+   "matched": "GTABase fence-013 \"Yasmani\"",
+   "evidence": "Parked behind Yasmani's shop (GTABase fence-013 Yasmani, (-1208, 85)).",
+   "confidence": "medium"
+  },
+  "robbery-mall-rats-jewelry-store-billy-ocean-beach": {
+   "x": 1578,
+   "y": 230,
+   "matched": "GTABase smash-n-grab-029 \"Legendary Custom Jewelry\"",
+   "evidence": "Billy's Ocean Beach mall jewelry job = 'Billy's mall jewelry heist (Legendary Custom Jewelry)'. GTABase smash-n-grab-029 Legendary Custom Jewelry (1578, 230).",
+   "confidence": "medium"
+  },
+  "activity-audacity-stunt-vcia-boat-jumps-vice-city-sign-vcia": {
+   "x": -3771,
+   "y": -458,
+   "matched": "GTABase landmark-023 \"Vice City Sign\"",
+   "evidence": "The stunt ends by clearing the VICE CITY sign: GTABase landmark-023 'Vice City Sign' at VCIA (-3771, -458).",
+   "confidence": "medium"
+  },
+  "activity-audacity-stunt-st-vitus-medical-center-vice-city-ex": {
+   "x": 1036.6,
+   "y": 2105.6,
+   "matched": "gtadb L96 \"St. Vitus Medical Center, Vice Beach\"",
+   "evidence": "gtadb L96 'St. Vitus Medical Center, Vice Beach' (1037, 2106). The rooftop stunt is on this building.",
+   "confidence": "medium"
+  },
+  "activity-audacity-stunt-leonida-power-and-light-vice-city-ex": {
+   "x": -2512.9,
+   "y": 1089.7,
+   "matched": "GTABase under-the-bridge-117 \"Under the Bridge: Leonida Power and Light\"",
+   "evidence": "GTABase 'Under the Bridge: Leonida Power and Light' (-2513, 1090) marks the LPL site by the river. The stunt jumps that river.",
+   "confidence": "medium"
+  },
+  "shop-yasmani-s-smoke-shop-fence-little-cuba": {
+   "x": -1208.3,
+   "y": 85,
+   "matched": "GTABase fence-013 \"Yasmani\"",
+   "evidence": "GTABase fence 'Yasmani' (Little Cuba).",
+   "confidence": "high"
+  },
+  "shop-tyrone-s-apartment-fence-la-perle": {
+   "x": -808.1,
+   "y": 1420.4,
+   "matched": "GTABase fence-012 \"Tyrone\"",
+   "evidence": "GTABase fence 'Tyrone' (La Perle).",
+   "confidence": "high"
+  },
+  "shop-leonida-auto-world-randy-s-showroom-balsero": {
+   "x": -2634,
+   "y": 855,
+   "matched": "GTABase fence-009 \"Randy\"",
+   "evidence": "GTABase fence 'Randy' (Chapter 3 onward), Balsero.",
+   "confidence": "high"
+  },
+  "landmark-raul-s-planning-room-stockyard": {
+   "x": -381,
+   "y": 1669,
+   "matched": "GTABase landmark-026 \"Vice Vinyl\"",
+   "evidence": "The pin says the intercom is near Vice Vinyl. GTABase landmark-026 'Vice Vinyl: a record store in Stockyard' (-381, 1669).",
+   "confidence": "medium"
+  },
+  "weapon-gil-s-practice-safe-stockyard": {
+   "x": -381,
+   "y": 1669,
+   "matched": "GTABase landmark-026 \"Vice Vinyl\"",
+   "evidence": "In Raul's planning room near Vice Vinyl (GTABase landmark-026, Stockyard).",
+   "confidence": "medium"
+  },
+  "weapon-stick-bombs-on-karim-s-desk-stockyard": {
+   "x": -381,
+   "y": 1669,
+   "matched": "GTABase landmark-026 \"Vice Vinyl\"",
+   "evidence": "In Raul's planning room near Vice Vinyl (GTABase landmark-026, Stockyard).",
+   "confidence": "medium"
+  },
+  "landmark-big-house-storage-unit-a726-bayside": {
+   "x": -613.2,
+   "y": 714.1,
+   "matched": "gtadb L1540 \"Big House, Crosstown, Vice City\"",
+   "evidence": "gtadb L1540 'Big House, Crosstown, Vice City' (-613, 714), 1000 NE 1st Ave. Big House Storage is just south of the Bayside apartment (safehouse-002 (-473, 1219)).",
+   "confidence": "medium"
+  },
+  "landmark-domestic-timbers-garage-balsero": {
+   "x": -1815.5,
+   "y": 441.9,
+   "matched": "GTABase garage-018 \"Domestic Timbers\"",
+   "evidence": "GTABase 'Domestic Timbers: Randy gives you this garage, together with the Tempesta' (-1816, 442).",
+   "confidence": "high"
+  },
+  "vehicle-raul-s-tempesta-balsero": {
+   "x": -1815.5,
+   "y": 441.9,
+   "matched": "GTABase garage-018 \"Domestic Timbers\"",
+   "evidence": "GTABase garage 'Domestic Timbers ... together with the Tempesta'. The pin says the Tempesta comes with this garage.",
+   "confidence": "high"
+  },
+  "landmark-hathaway-apartments-garage-hathaway-apartments": {
+   "x": 1970.8,
+   "y": 110.5,
+   "matched": "gtadb L54 \"Hathaway Apartments, Shore Dr, Ocean Beach, Vice Beach\"",
+   "evidence": "gtadb L54 'Hathaway Apartments, Shore Dr, Ocean Beach' (1971, 111). The walled garage is at this building.",
+   "confidence": "medium"
+  },
+  "landmark-skeeter-s-bar-hamlet": {
+   "x": -2596.9,
+   "y": -3888.4,
+   "matched": "GTABase bar-012 \"Skeeter's\"",
+   "evidence": "GTABase bar 'Skeeter's' (= gtadb L4719), south of Hamlet.",
+   "confidence": "high"
+  },
+  "landmark-sloppy-molly-s-watson-bay": {
+   "x": -5270.6,
+   "y": -2959.2,
+   "matched": "gtadb L4585 \"Sloppy Molly's, Watson Bay\"",
+   "evidence": "gtadb L4585 'Sloppy Molly's, Watson Bay'.",
+   "confidence": "high"
+  },
+  "landmark-megamundo-hq-downtown-vice-city": {
+   "x": -472,
+   "y": -298,
+   "matched": "GTABase landmark-012 \"Megamundo Building\"",
+   "evidence": "GTABase 'Megamundo Building: home of the Megamundo TV network' (= gtadb L208).",
+   "confidence": "high"
+  },
+  "landmark-ajax-gym-trauma-floor-washington-beach": {
+   "x": 1420,
+   "y": 1766,
+   "matched": "GTABase gym-001 \"Ajax Gym\"",
+   "evidence": "GTABase gym 'Ajax Gym' (SW 4th St) = gtadb L1869.",
+   "confidence": "high"
+  },
+  "collectible-card-hotspot-ajax-gym-oldby-island-washington-be": {
+   "x": 1420,
+   "y": 1766,
+   "matched": "GTABase gym-001 \"Ajax Gym\"",
+   "evidence": "Inside Ajax Gym (GTABase gym-001 / gtadb L1869). The exact board is upstairs.",
+   "confidence": "medium"
+  },
+  "landmark-muscle-beach-gym-ocean-beach": {
+   "x": 2021.7,
+   "y": 388.1,
+   "matched": "gtadb L1015 \"Muscle Sands, Ocean Beach, Vice Beach\"",
+   "evidence": "gtadb L1015 'Muscle Sands, Ocean Beach' (2022, 388), the in-game version of Muscle Beach South Beach. The in-game name differs from the pin.",
+   "confidence": "medium"
+  },
+  "landmark-leaf-links-golf-course-vice-beach": {
+   "x": 734.7,
+   "y": 2320,
+   "matched": "GTABase golf-001 \"Leaf Links Golf Club\"",
+   "evidence": "GTABase 'Leaf Links Golf Club'.",
+   "confidence": "high"
+  },
+  "activity-sundown-airfield-waning-sands": {
+   "x": -817,
+   "y": 4360,
+   "matched": "GTABase public-transport-018 \"Sundown Private Airfield\"",
+   "evidence": "GTABase 'Sundown Private Airfield: an airfield in Sundown, Waning Sands'.",
+   "confidence": "high"
+  },
+  "landmark-pegassi-residences-penthouse-unconfirmed": {
+   "x": -19,
+   "y": -932,
+   "matched": "GTABase safehouse-006 \"Pegassi Residences\"",
+   "evidence": "GTABase 'Pegassi Residences safehouse from Chapter 5' (-19, -932).",
+   "confidence": "high"
+  },
+  "shop-y-hotel-room-701-wardrobe-washington-beach": {
+   "x": 2001,
+   "y": 1584,
+   "matched": "GTABase safehouse-005 \"Y Hotel, Room 701\"",
+   "evidence": "GTABase 'Y Hotel, Room 701' safehouse (2001, 1584).",
+   "confidence": "high"
+  },
+  "vehicle-vapid-stanier-55-vintage-vice-city-pack-shore-court-": {
+   "x": 1964,
+   "y": 862,
+   "matched": "GTABase garage-014 \"Shore Court Garage\"",
+   "evidence": "GTABase 'Shore Court Garage: Pre-Order Bonus' (1964, 862). vehicle-spawn-004 ''55 Stainer (Vintage Vice City Pack)' is nearby at (1976, 626).",
+   "confidence": "high"
+  },
+  "robbery-lombank-large-vault-downtown-downtown-vice-city": {
+   "x": -579,
+   "y": -312,
+   "matched": "GTABase bank-021 \"Lombank - Downtown\"",
+   "evidence": "GTABase 'Lombank - Downtown', Robbery: Vault.",
+   "confidence": "high"
+  },
+  "robbery-fleeca-large-vault-downtown-downtown-vice-city": {
+   "x": -716,
+   "y": -175,
+   "matched": "GTABase bank-022 \"Fleeca - Downtown\"",
+   "evidence": "GTABase 'Fleeca - Downtown', Robbery: Vault.",
+   "confidence": "high"
+  },
+  "robbery-shorefront-large-vault-ocean-beach-ocean-beach": {
+   "x": 1776,
+   "y": 1146.5,
+   "matched": "GTABase bank-025 \"Shorefront - Ocean Beach\"",
+   "evidence": "GTABase 'Shorefront - Ocean Beach' with Robbery: Vault.",
+   "confidence": "high"
+  },
+  "robbery-fleeca-small-bank-key-lento-key-lento": {
+   "x": -2685,
+   "y": -6153,
+   "matched": "GTABase bank-006 \"Fleeca - Key Lento\"",
+   "evidence": "GTABase 'Fleeca - Key Lento' (small bank, teller robbery) = gtadb L3267.",
+   "confidence": "high"
+  },
+  "robbery-shorefront-small-bank-watson-bay-watson-bay": {
+   "x": -5058,
+   "y": -3274,
+   "matched": "GTABase bank-007 \"Shorefront - Watson Bay\"",
+   "evidence": "GTABase 'Shorefront - Watson Bay' (small bank).",
+   "confidence": "high"
+  },
+  "robbery-lombank-small-bank-peacock-bay-peacock-bay-near-peac": {
+   "x": -1313,
+   "y": -1802.1,
+   "matched": "GTABase bank-009 \"Lombank - Peacock Bay\"",
+   "evidence": "GTABase 'Lombank - Peacock Bay' (small bank, teller).",
+   "confidence": "high"
+  },
+  "vehicle-lure-predator-l35p-dexter-boat-washington-island": {
+   "x": 1431,
+   "y": 2203,
+   "matched": "GTABase easter-egg-003 \"Easter Egg: Dexter's Apartment\"",
+   "evidence": "The boat is docked by the Dexter apartment building (GTABase easter-egg-003 (1431, 2203)). Dexerto: the Lure Predator L35P is found nearby. No separate boat marker exists.",
+   "confidence": "medium"
+  },
+  "stranger-yago-s-street-shop-el-rincon-notorio-little-cuba": {
+   "x": -1174.1,
+   "y": 19.3,
+   "matched": "GTABase bar-026 \"El Rincon Notorio Restaurant\"",
+   "evidence": "GTABase 'El Rincon Notorio Restaurant' (-1174, 19), Little Cuba.",
+   "confidence": "high"
+  },
+  "collectible-card-wonder-whale-bench-key-lento": {
+   "x": -2929.9,
+   "y": -6395,
+   "matched": "GTABase hidden-package-013 \"The Legends of Ratface card: Wokester (Blue)\"",
+   "evidence": "GTABase 'The Legends of Ratface card: Wokester (Blue): on a bench on the patio at the side of the shop' (-2930, -6395), on the NE side of The Wonder Whale.",
+   "confidence": "high"
+  },
+  "collectible-card-buckskin-swamp-watchtower-buckskin-swamp-wa": {
+   "x": -3834,
+   "y": 1641,
+   "matched": "GTABase card-legends-of-ratface-004 \"The Legends of Ratface card: The Ratster (Purple)\"",
+   "evidence": "GTABase 'The Ratster (Purple): climb to the top of the watch tower' (-3834, 1641), Buckskin Swamp lookout tower (meditation-001).",
+   "confidence": "high"
+  },
+  "activity-photo-studio-stockyard-tattoo-bar-stockyard": {
+   "x": -379,
+   "y": 1840,
+   "matched": "GTABase tattoo-001 \"Electric Fang Tattoo\"",
+   "evidence": "GTABase 'Electric Fang Tattoo: a tattoo parlor in Stockyard with over 50 signature tattoos' (= gtadb L1482). Matches '50+ tattoos'.",
+   "confidence": "high"
+  },
+  "vehicle-company-cars-picks-status-auto-imports-washington-be": {
+   "x": -536,
+   "y": 1443,
+   "matched": "GTABase random-event-259 \"Car Theft at Status Auto Imports\"",
+   "evidence": "GTABase 'Car Theft at Status Auto Imports' (-536, 1443) = gtadb L702 'Status Auto Resort, Crosstown'. GTABase puts the dealership in Crosstown, not Washington Beach.",
+   "confidence": "medium"
+  },
+  "landmark-tequesta-retreat-giorgio-s-penthouse-tequesta": {
+   "x": -10,
+   "y": -952,
+   "matched": "GTABase magazine-116 \"Book: Orca: A Whole Different Animal\"",
+   "evidence": "GTABase 'Book: Orca: on the table in Giorgio's penthouse (Chapter 5)' (-10, -952), Tequesta Retreat. Grotti Preziosa Cheetah is 'in the parking garage beneath Giorgio's penthouse' (-55, -946).",
+   "confidence": "high"
+  },
+  "vehicle-giorgio-s-garage-cars-tequesta": {
+   "x": -55,
+   "y": -946,
+   "matched": "GTABase standout-vehicle-268 \"Grotti Preziosa Cheetah\"",
+   "evidence": "GTABase 'Grotti Preziosa Cheetah: found in the parking garage beneath Giorgio's penthouse' (-55, -946).",
+   "confidence": "high"
+  },
+  "stranger-pilot-pete-the-last-mile-sundown-private-airfield-l": {
+   "x": -782,
+   "y": 4391,
+   "matched": "GTABase unique-weapon-074 \"Pete's KZ-59\"",
+   "evidence": "GTABase 'Pete's KZ-59: on the table near the safe, in Pete's mission The Last Mile' (-782, 4391), at Sundown Private Airfield (public-transport-018 (-817, 4360)).",
+   "confidence": "high"
+  },
+  "landmark-waink-curiosity-unidentified-animal-pen-uap-watson-": {
+   "x": -4903.2,
+   "y": -2884.7,
+   "matched": "GTABase waink-curiosity-024 \"Unidentified Animal Pen (UAP)\"",
+   "evidence": "Exact name match: GTABase waink-curiosity 'Unidentified Animal Pen (UAP)' (-4903, -2885), Watson Bay.",
+   "confidence": "high"
+  },
+  "landmark-waink-sculpture-princes-robot-bubblegum-statue-wash": {
+   "x": 1991.9,
+   "y": 1562.7,
+   "matched": "GTABase waink-sculpture-009 \"Princess Robot Bubblegum Statue\"",
+   "evidence": "GTABase WAiNK sculpture 'Princess Robot Bubblegum Statue' (1992, 1563). The pin misspells 'Princess'.",
+   "confidence": "high"
+  },
+  "secret-last-of-us-box-game-horde-port-gellhorn": {
+   "x": -6363.9,
+   "y": 3883.7,
+   "matched": "GTABase phone-store-002 \"Game Horde\"",
+   "evidence": "GTABase 'Game Horde: a video game and electronics store in Port Gellhorn' (= gtadb L1107).",
+   "confidence": "high"
+  },
+  "secret-red-dead-book-jacob-s-tavern-jacob-s-tavern-millport-": {
+   "x": -1100.5,
+   "y": 6481.7,
+   "matched": "GTABase bar-004 \"Jacob's Tavern Bar\"",
+   "evidence": "GTABase 'Jacob's Tavern Bar: a bar in Millport' (= gtadb L3398).",
+   "confidence": "high"
+  },
+  "secret-fuente-de-la-eterna-juventud-capri": {
+   "x": -6839,
+   "y": -63,
+   "matched": "GTABase hidden-package-129 \"Fountain of Youth\"",
+   "evidence": "GTABase 'Fountain of Youth: a water fountain under a gazebo, a quick drink fills health, stamina...' (-6839, -63), Capri. Same drink-prompt fountain (Spanish name on the plaque).",
+   "confidence": "high"
+  },
+  "collectible-card-8-sammy-wordsworth-port-gellhorn": {
+   "x": -6481.6,
+   "y": 3618.8,
+   "matched": "GTABase card-vice-city-flamingos-008 \"Vice City Flamingos card: Sammy Woodsworth (Standard)\"",
+   "evidence": "GTABase 'Sammy Woodsworth (Standard): on the shelf in the garage that can be broken into' (-6482, 3619), next to Sarena's Bargain Store (-6539, 3606). Spelling differs.",
+   "confidence": "high"
+  },
+  "collectible-card-hotspot-belville-northern-row-break-ins-bel": {
+   "x": -1493.9,
+   "y": 2984.5,
+   "matched": "GTABase card-legends-of-ratface-010 \"The Legends of Ratface card: Illuminaughty (Purple)\"",
+   "evidence": "GTABase 'Illuminaughty (Purple): on the board near the computers' (-1494, 2985), just west of Andy's house (-1424, 2993). The pin's 'Illuminaughty on the garage board, west of Andy's house'.",
+   "confidence": "medium"
+  },
+  "collectible-card-hotspot-starlet-motel-missable-starlet-mote": {
+   "x": -5355,
+   "y": 3462,
+   "matched": "GTABase safehouse-003 \"Starlet Motel\"",
+   "evidence": "The hotspot is the Starlet Motel (GTABase safehouse-003). Its cards: card-delights-022 Vicki and card-los-santos-corkers-033 Victor Maravilla, both inside.",
+   "confidence": "medium"
+  },
+  "collectible-cocaine-flamingo-la-perle-c-shaped-building-la-p": {
+   "x": -879,
+   "y": 1473,
+   "matched": "GTABase hidden-package-100 \"Cocaine Flamingo: La Perle\"",
+   "evidence": "GTABase 'Cocaine Flamingo: La Perle: hidden in the alley' (-879, 1473), about 90 m NW of Tyrone (fence-012 (-808, 1420)). The pin says NW of Tyrone's apartment.",
+   "confidence": "medium"
+  },
+  "stranger-yago-street-racer-little-cuba": {
+   "x": -1174.1,
+   "y": 19.3,
+   "matched": "GTABase bar-026 \"El Rincon Notorio Restaurant\"",
+   "evidence": "Yago's base is his street shop El Rincon Notorio (GTABase bar-026, (-1174, 19), Little Cuba).",
+   "confidence": "medium"
+  },
+  "gang-op-final-chapter-illegal-operation-ambrosia-ambrosia": {
+   "x": -2766.2,
+   "y": 4062.9,
+   "matched": "GTABase gang-operation-034 \"Final Chapter: Hog Stars Garage\"",
+   "evidence": "GTABase 'Final Chapter: Hog Stars Garage' (-2766, 4063) in Ambrosia, a garage-type Final Chapter op. The pin says 'central garage building'.",
+   "confidence": "medium"
+  },
+  "weapon-balsero-conspiracy-rv-armory-balsero": {
+   "x": -2404,
+   "y": 1184,
+   "matched": "GTABase weapon-spawn-028 \"Conspiracist Type 9 SMG\"",
+   "evidence": "GTABase 'Conspiracist Type 9 SMG: inside the trailer with all the antennas' (-2404, 1184). weapon-spawn-129 'Rocket Launcher (bunker): inside the bunker' is 16 m away. About 100 m SW of Griffin Shooting Range (shooting-range-014 (-2318, 1247)).",
+   "confidence": "high"
+  },
+  "weapon-sm-69-sniper-on-donnie-s-lookout-tower-key-lento": {
+   "x": -2645,
+   "y": -6034.5,
+   "matched": "GTABase waink-landmark-028 \"Badger R&D Tower\"",
+   "evidence": "GTABase fence 'Donnie' (Donnie's trailer) is at (-2681, -6054). The only radio tower beside it is the Badger R&D Tower (waink-landmark-028 (-2645, -6035), 40 m away; parachuting-001 on it).",
+   "confidence": "medium"
+  },
+  "stash-donnie-s-radio-tower-compartment-key-lento": {
+   "x": -2645,
+   "y": -6034.5,
+   "matched": "GTABase waink-landmark-028 \"Badger R&D Tower\"",
+   "evidence": "Same tower beside Donnie's trailer: GTABase Badger R&D Tower (-2645, -6035), 40 m from fence-006 Donnie (-2681, -6054).",
+   "confidence": "medium"
+  },
+  "secret-michael-s-yacht-gta-v-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "Moored outside Jason's Key Lento house (GTABase safehouse-001 (-2354, -5532)). GTABase has no separate boat marker.",
+   "confidence": "medium"
+  },
+  "vehicle-michael-s-yacht-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "Moored at Jason's house (GTABase safehouse-001). The same boat as the 'Michael's yacht' secret.",
+   "confidence": "medium"
+  },
+  "vehicle-michael-s-boat-lookalike-jason-s-yard-key-lento": {
+   "x": -2354,
+   "y": -5532,
+   "matched": "GTABase safehouse-001 \"Jason's House\"",
+   "evidence": "Outside Jason's safehouse (GTABase safehouse-001 (-2354, -5532)).",
+   "confidence": "medium"
   }
  }
 }

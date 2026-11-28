@@ -323,6 +323,54 @@ for p in pois:
         p.setdefault("srcs", []).append("Location check: " + str(v.get("matched", ""))[:60]); fixed_n += 1
 if _pin_fix: print(f"location fixes applied to {fixed_n} pins")
 
+# ---------------------------------------------------------------- "where" labels from the nearest gtadb landmark (in-game address)
+# Exact-spot pins with no area, or whose area came from a location fix, get the neighbourhood of the nearest
+# gtadb landmark within 700 m, so the label comes from in-game addresses rather than guesswork.
+from scipy.spatial import cKDTree as _KD  # noqa: E402
+_lm_xy = [(l["x"], l["y"]) for l in LM]
+_lm_where = []
+for l in LM:
+    parts = [p_.strip() for p_ in l["addr"].split(",")[1:] if p_.strip()]
+    _lm_where.append(", ".join(parts[:2]))
+_kd = _KD(_lm_xy)
+_NEIGH = {l["parts"][1] for l in LM if len(l["parts"]) > 2}
+_f = FRAME
+def _f2g(fx, fy): return _f["X0"] + fx / _f["W"] * (_f["X1"] - _f["X0"]), _f["Y1"] - fy / _f["H"] * (_f["Y1"] - _f["Y0"])
+relabelled = 0
+_fixed_ids = set((_LF.get("pins") or {}).keys())
+for p in pois:
+    if p["cat"] == "inspo" or p.get("x") is None or p.get("acc") != "exact": continue
+    gx, gy = _f2g(p["x"], p["y"])
+    if p.get("area") and p["id"] not in _fixed_ids:
+        k_ = resolve_area(p["area"])
+        if not k_: continue
+        d_, i_ = _kd.query((gx, gy))
+        here = LM[i_]["parts"][1] if len(LM[i_]["parts"]) > 1 else ""
+        kn = re.sub(r"\s+(vice city|vice beach)$", "", k_.lower())
+        clash = kn in _NEIGH and d_ <= 400 and here and here != kn      # address at the spot names another neighbourhood
+        if not clash and math.hypot(GAME[k_][0] - gx, GAME[k_][1] - gy) <= 1500: continue   # stated area agrees with the spot
+    d, i = _kd.query((gx, gy))
+    if d <= 700 and _lm_where[i]:
+        p["area"] = _lm_where[i]; relabelled += 1
+print(f"labelled {relabelled} exact pins from the nearest in-game address")
+# take values: guide research vs GTABase's map card. If they differ, say so instead of silently listing both.
+_take_conf = 0
+for p in pois:
+    d = p.get("details") or ""
+    a_ = re.search(r"Typical take: ([^·.]*\$[\d,]+[^·.]*)", d); b_ = re.search(r"Take value: (\$[\d,]+\s*-\s*\$[\d,]+)", d)
+    if a_ and b_:
+        na_ = re.findall(r"\$([\d,]+)", a_.group(1)); nb_ = re.findall(r"\$([\d,]+)", b_.group(1))
+        if na_[:2] != nb_[:2]:
+            p["details"] = "Sources disagree on the take: guide research says %s; GTABase's map card says %s. " % (a_.group(1).strip(), b_.group(1)) + d
+            _take_conf += 1
+print(f"flagged {_take_conf} take-value conflicts")
+# an exact spot makes "position unconfirmed" caveats stale
+_STALE = re.compile(r"\s*(?:\(|\b)(?:exact\s+)?(?:area|spot|position|town|location)\s+(?:is\s+)?unconfirmed\)?\.?|\s*Location not yet documented by GTABase \(unconfirmed\)\.?", re.I)
+for p in pois:
+    if p.get("acc") == "exact":
+        for k in ("details", "area"):
+            if p.get(k): p[k] = _STALE.sub("", p[k]).strip(" ;·")
+
 # ---------------------------------------------------------------- correct place names that don't exist in the game
 # (verified in research/location_fixes.json against GTABase markers and gtadb landmarks)
 AREA_RENAME = {
@@ -428,6 +476,41 @@ if research.exists():
                 else:
                     cur["missions"].append(m)
                     for k in mkeys(m["name"]): idx.setdefault(k, m)
+
+# ---------------------------------------------------------------- merge duplicates at the same spot
+# Two exact pins of the same category within ~60 m whose names match (one contains the other, or most words
+# overlap) are one place: keep the more detailed entry and fold in the other's text, type and sources.
+def _ntoks(s): return {w for w in re.split(r"[^a-z0-9]+", re.sub(r"\(.*?\)", " ", s.lower())) if len(w) >= 3}
+_bycat = {}
+for p in pois:
+    if p["cat"] != "inspo" and p.get("acc") == "exact" and p.get("x") is not None: _bycat.setdefault(p["cat"], []).append(p)
+_gone = set(); merged_n = 0
+for cat_, L_ in _bycat.items():
+    L_.sort(key=lambda p: p["x"])
+    for i, a in enumerate(L_):
+        if a["id"] in _gone: continue
+        na, ta = norm_name(a["name"]), _ntoks(a["name"])
+        for b in L_[i + 1:]:
+            if b["x"] - a["x"] > 4.5: break                       # ~65 m in frame units
+            if b["id"] in _gone or abs(b["y"] - a["y"]) > 4.5: continue
+            if (a.get("srcs") or []) == ["GTABase map"] and (b.get("srcs") or []) == ["GTABase map"]: continue   # distinct markers
+            if re.findall(r"#\s*\d+", a["name"]) != re.findall(r"#\s*\d+", b["name"]): continue
+            nb, tb = norm_name(b["name"]), _ntoks(b["name"])
+            same = (na and nb and (na in nb or nb in na)) or (ta and tb and len(ta & tb) / min(len(ta), len(tb)) >= .67)
+            if not same: continue
+            keep, drop = (a, b) if len(a.get("details") or "") + len(a.get("loot") or "") >= len(b.get("details") or "") + len(b.get("loot") or "") else (b, a)
+            if drop.get("details") and drop["details"][:40].lower() not in (keep.get("details") or "").lower():
+                keep["details"] = (keep.get("details") or "") + (" · " if keep.get("details") else "") + drop["details"]
+            if drop.get("loot") and not keep.get("loot"): keep["loot"] = drop["loot"]
+            if drop.get("sub") and not keep.get("sub"): keep["sub"] = drop["sub"]
+            keep["srcs"] = list(dict.fromkeys((keep.get("srcs") or []) + (drop.get("srcs") or [])))
+            keep["chapter"] = max(keep.get("chapter") or 0, drop.get("chapter") or 0)
+            keep["spoiler"] = max(keep.get("spoiler") or 0, drop.get("spoiler") or 0)
+            keep["secret"] = bool(keep.get("secret") or drop.get("secret"))
+            _gone.add(drop["id"]); merged_n += 1
+            if drop is a: break
+pois[:] = [p for p in pois if p["id"] not in _gone]
+print(f"merged {merged_n} same-spot duplicates")
 
 # ---------------------------------------------------------------- spoiler gating from text
 # A pin whose text names a story mission (or says "Chapter N") is gated to that chapter, so imported
