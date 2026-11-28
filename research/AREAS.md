@@ -64,7 +64,6 @@ verified = fixed by the location research pass; est = estimated, needs a source.
 - Southside (-1777, -2059) · gtadb-area
 - Starfish Island (744, 467) · gtadb-area
 - Stockyard (-352, 1792) · gtadb-area
-- Sweetbay Inn (-1355, -2892) · est
 - Tequesta (-909, -1034) · gtadb-area
 - VCIA (-1894, -654) · gtabase-name
 - VCIA South-East (-1589, -998) · verified
@@ -91,6 +90,7 @@ verified = fixed by the location research pass; est = estimated, needs a source.
 - Nova Auto Junkyard (-2480, -3407) · gtabase-name
 - Pelican Valley (-3527, -3880) · gtabase-name
 - Sunrise RV Park (-3477, -4493) · exact
+- Sweetbay Inn (-7128, 167) · gtabase-name
 - Tortoise Lake (-6508, 341) · exact
 - Watson Bay (-4900, -3440) · exact
 - Wetman Bay (-4381, -4770) · exact
@@ -99,7 +99,7 @@ verified = fixed by the location research pass; est = estimated, needs a source.
 - Corsair Key (-1254, -4533) · exact
 - Gambit Bay (-2779, -5237) · exact
 - Key Lento (-2400, -6030) · exact
-- Keys Beach (-3004, -6742) · est
+- Keys Beach (-2772, -6494) · verified
 - Mile Zero Air Station (-6956, -6403) · exact
 - Permit Keys (-5774, -6360) · exact
 - Riquezas Keys (-8083, -5419) · exact

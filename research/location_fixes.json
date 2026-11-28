@@ -201,5 +201,237 @@
   "Leonard Farmland": "No single location (see not_in_game).",
   "Keys Beach": "No such place. Use Key Lento (GTABase city-town-006 (-2400, -6030)) or the Gun Nut House (-2772, -6494) for its one pin."
  },
- "pins": {}
+ "pins": {
+  "robbery-fleeca-bank-ocean-beach-vault-ocean-beach": {
+   "x": 1694.4,
+   "y": 51,
+   "matched": "GTABase bank-002 \"Fleeca - Ocean Beach\"",
+   "evidence": "GTABase lists exactly one vault-type Fleeca in Ocean Beach ('Robbery: Vault'); bank-015 is a teller bank.",
+   "confidence": "high"
+  },
+  "robbery-fleeca-bank-tequesta-vault-tequesta": {
+   "x": -937,
+   "y": -1102,
+   "matched": "GTABase bank-020 \"Fleeca - Tequesta\"",
+   "evidence": "Only Fleeca in Tequesta; GTABase 'Robbery: Vault', take $65k-$110k = lowest-paying vault, matching the pin.",
+   "confidence": "high"
+  },
+  "robbery-fleeca-bank-downtown-vault-downtown-vice-city": {
+   "x": -716,
+   "y": -175,
+   "matched": "GTABase bank-022 \"Fleeca - Downtown\"",
+   "evidence": "GTABase 'Fleeca - Downtown', Robbery: Vault.",
+   "confidence": "high"
+  },
+  "robbery-fleeca-bank-vcia-vault-vcia": {
+   "x": -1723,
+   "y": -488,
+   "matched": "GTABase bank-019 \"Fleeca - VCIA\"",
+   "evidence": "GTABase 'Fleeca - VCIA', Robbery: Vault.",
+   "confidence": "high"
+  },
+  "robbery-lombank-downtown-vault-downtown-vice-city": {
+   "x": -579,
+   "y": -312,
+   "matched": "GTABase bank-021 \"Lombank - Downtown\"",
+   "evidence": "GTABase 'Lombank - Downtown', Robbery: Vault, take $135k-$205k (top-paying).",
+   "confidence": "high"
+  },
+  "robbery-lombank-ocean-beach-vault-ocean-beach": {
+   "x": 1661,
+   "y": 32,
+   "matched": "GTABase bank-023 \"Lombank - Ocean Beach\"",
+   "evidence": "Two vault Lombanks in Ocean Beach on GTABase; the pin says 'top-paying', and bank-023 has the top take ($135k-$205k, high security) while bank-024 is $75k-$135k.",
+   "confidence": "medium"
+  },
+  "robbery-shorefront-bank-ocean-beach-vault-ocean-beach": {
+   "x": 1776,
+   "y": 1146.5,
+   "matched": "GTABase bank-025 \"Shorefront - Ocean Beach\"",
+   "evidence": "GTABase 'Shorefront - Ocean Beach' with Robbery: Vault ($95k-$140k, mid-tier); bank-016 is a teller bank.",
+   "confidence": "high"
+  },
+  "stash-brian-s-lockup-fence-key-lento": {
+   "x": -3251,
+   "y": -6554,
+   "matched": "GTABase fence-005 \"Brian's Lockup\"",
+   "evidence": "Same name; GTABase door code 7700 matches the pin; gtadb L4395 Brian's Lockup at the same spot.",
+   "confidence": "high"
+  },
+  "stash-dunk-s-trailer-fence-port-gellhorn": {
+   "x": -6432.6,
+   "y": 3696.4,
+   "matched": "GTABase fence-008 \"Dunk's Trailer\"",
+   "evidence": "Same name; gtadb L3957 Dunk's Trailer agrees.",
+   "confidence": "high"
+  },
+  "stash-moses-at-watkins-auto-parts-fence-port-gellhorn": {
+   "x": -6443.6,
+   "y": 3283.9,
+   "matched": "GTABase fence-007 \"Moses\"",
+   "evidence": "GTABase fence 'Moses' (auto shop, registers vehicles) at the same spot as gtadb L348 Watkins Auto Parts.",
+   "confidence": "high"
+  },
+  "stash-vice-city-pawn-downtown-vice-city": {
+   "x": -663.6,
+   "y": 1169.8,
+   "matched": "GTABase fence-001 \"Vice City Pawn\"",
+   "evidence": "Same name (GTABase fence-001, smash-n-grab-020, gtadb L539). It is in Crosstown, not Downtown.",
+   "confidence": "high"
+  },
+  "stash-prestige-firearms-vice-city-heathen-ocean-beach": {
+   "x": 1684,
+   "y": 1379,
+   "matched": "GTABase ammu-nation-021 \"Prestige Firearms\"",
+   "evidence": "Same shop name, 'Inventory: Expanded'. North of Ocean Beach, as the pin says.",
+   "confidence": "high"
+  },
+  "weapon-swamp-bait-akulus-cruel-huntsman-s-sm-69-pelican-vall": {
+   "x": -3562,
+   "y": -4078,
+   "matched": "GTABase unique-weapon-036 \"Cruel Huntsman's SM-69\"",
+   "evidence": "GTABase: Cruel Huntsman's SM-69 on the boardwalk of the hunter's cabin SW of Hamlet; Swamp Bait Akulus (weapon-spawn-025) is 10 m away.",
+   "confidence": "high"
+  },
+  "weapon-cargo-h-l-38-mercenary-lmg-6-port-vice-city": {
+   "x": 880,
+   "y": -220,
+   "matched": "GTABase unique-weapon-020 \"Mercenary LMG 6\"",
+   "evidence": "GTABase Mercenary LMG 6 in a Scoop container in Port Vice City; Cargo H&L .38 (weapon-spawn-071) is 120 m away in a SCOOP crate.",
+   "confidence": "high"
+  },
+  "weapon-deadringer-1922-pistols-moreau": {
+   "x": -2212,
+   "y": 7969,
+   "matched": "GTABase unique-weapon-077 \"Deadringer 1922\"",
+   "evidence": "GTABase: mobile home on the south bank of the Moreau River, same description; Money Bag 1922 in the same trailer.",
+   "confidence": "high"
+  },
+  "weapon-lyle-s-h-l-38-dirty-drifter-bonanza": {
+   "x": -4010,
+   "y": 8295,
+   "matched": "GTABase unique-weapon-009 \"Lyle's H&L .38\"",
+   "evidence": "GTABase Lyle's H&L .38 'trunk of the car inside the old barn ... in Bonanza'; Dirty Drifter (unique-weapon-010) in the blue car in the mudslide, about 150 m away.",
+   "confidence": "high"
+  },
+  "vehicle-andrew-node-s-modified-thrax-starfish-island": {
+   "x": 825.7,
+   "y": 428.1,
+   "matched": "GTABase standout-vehicle-049 \"Truffade Andrew Node's Thrax\"",
+   "evidence": "GTABase 'Truffade Andrew Node's Thrax ... at his luxury residence on Starfish Island'.",
+   "confidence": "high"
+  },
+  "vehicle-movie-tribute-maibatsu-penumbra-ff-vespucci-island": {
+   "x": 561,
+   "y": 1281,
+   "matched": "GTABase standout-vehicle-086 \"Maibatsu Penumbra FF (Paul Walker tribute)\"",
+   "evidence": "GTABase 'Maibatsu Penumbra FF (Paul Walker tribute)' in a house garage on Vespucci Island.",
+   "confidence": "high"
+  },
+  "secret-defeat-satan-metalhead-party-north-port-gellhorn": {
+   "x": -6337,
+   "y": 4373,
+   "matched": "GTABase easter-egg-005 \"Easter Egg: Satan\"",
+   "evidence": "GTABase 'Easter Egg: Satan': drink with the bikers at midnight, campfire portal, kill Satan.",
+   "confidence": "high"
+  },
+  "secret-killer-clown-elevator-ocean-beach": {
+   "x": 1247,
+   "y": 570,
+   "matched": "GTABase random-event-186 \"Killer Clown (elevator)\"",
+   "evidence": "GTABase 'Killer Clown (elevator)': take the second elevator, a killer clown jumps out. Western edge of Ocean Beach (x 1247).",
+   "confidence": "high"
+  },
+  "secret-hyde-island-manhunt-hyde-island": {
+   "x": -2550,
+   "y": 8459,
+   "matched": "GTABase easter-egg-043 \"Hyde Island Kidnap Challenge\"",
+   "evidence": "GTABase 'Hyde Island Kidnap Challenge': tranquilizer dart on walking onto Hyde Island.",
+   "confidence": "high"
+  },
+  "secret-pet-cemetery-altar-grayson": {
+   "x": -5614.3,
+   "y": 6623.6,
+   "matched": "GTABase waink-curiosity-008 \"Pet Cemetery\"",
+   "evidence": "GTABase WAiNK curiosity 'Pet Cemetery' near Grayson; the pin says to scan the altar with WAiNK.",
+   "confidence": "high"
+  },
+  "secret-monument-of-leonidan-supremacy-manifest-canyon": {
+   "x": -5871.9,
+   "y": 5552,
+   "matched": "GTABase waink-sculpture-004 \"Monument of Leonidan Supremacy\"",
+   "evidence": "Same name in GTABase and gtadb (L3754).",
+   "confidence": "high"
+  },
+  "secret-mario-luigi-hats-lummox-ruins": {
+   "x": -4082,
+   "y": 7391,
+   "matched": "GTABase easter-egg-044 \"Super Mario Block\"",
+   "evidence": "GTABase 'Super Mario Block: break it to unlock Mario and Luigi hats', at the Lawton Co. Paper Mill ruins.",
+   "confidence": "high"
+  },
+  "secret-mushroom-trip-obstacle-course-lake-tallaloko": {
+   "x": -1396,
+   "y": 7056,
+   "matched": "GTABase random-event-312 \"Mushroom Trip (Stamina boost)\"",
+   "evidence": "GTABase 'Mushroom Trip (Stamina boost)': open orange container by Lake Tallaloko, trance and obstacle course.",
+   "confidence": "high"
+  },
+  "secret-skunk-ape-sightings-gullet-marsh": {
+   "x": -4013,
+   "y": -3582,
+   "matched": "GTABase random-event-055 \"Skunk Ape Effigy\"",
+   "evidence": "The Skunk Ape effigies GTABase marks (random-event-055/056/057/077) are the hunt's places. This pins the first; the others are within about 700 m.",
+   "confidence": "medium"
+  },
+  "activity-the-vault-nightclub-ocean-beach": {
+   "x": -769.5,
+   "y": 471.9,
+   "matched": "GTABase nightclub-005 \"The Vault\"",
+   "evidence": "GTABase nightclub 'The Vault' (Downtown Vice City, not Ocean Beach); gtadb L556 agrees; The Vault Radio playlist markers sit next to it.",
+   "confidence": "high"
+  },
+  "activity-the-jack-of-hearts-nightclub-la-perle": {
+   "x": -673,
+   "y": 1210.1,
+   "matched": "GTABase nightclub-003 \"Jack of Hearts\"",
+   "evidence": "GTABase 'Jack of Hearts', Boobie Ike's club (Crosstown); gtadb L172.",
+   "confidence": "high"
+  },
+  "stranger-kenton-treasure-diver-key-lento": {
+   "x": -2001.3,
+   "y": -5711.6,
+   "matched": "GTABase fence-014 \"Kenton\"",
+   "evidence": "GTABase 'Kenton' marker in Key Lento.",
+   "confidence": "high"
+  },
+  "stranger-pilot-pete-wild-hog-airfield": {
+   "x": -7194.9,
+   "y": 3503.4,
+   "matched": "GTABase fence-011 \"Pete\"",
+   "evidence": "GTABase 'Pete' marker at (-7195, 3503), next to Wild Hog Point (gtadb 'Wild Hog Airfield' L at (-7238, 3412)).",
+   "confidence": "medium"
+  },
+  "landmark-mile-zero-air-station-mile-zero-air-station": {
+   "x": -6956.5,
+   "y": -6402.9,
+   "matched": "gtadb L354 \"Mile Zero Air Station, Goose Key\"",
+   "evidence": "gtadb L354 'Mile Zero Air Station, Goose Key' (Naval Air Station Key West).",
+   "confidence": "high"
+  },
+  "landmark-vcia-vice-city-international-vcia": {
+   "x": -2152,
+   "y": -730,
+   "matched": "GTABase landmark-011 \"Vice City International Airport\"",
+   "evidence": "GTABase landmark 'Vice City International Airport'.",
+   "confidence": "high"
+  },
+  "landmark-leonida-penitentiary-hamlet-correctional-hamlet": {
+   "x": -2680,
+   "y": -2949,
+   "matched": "GTABase landmark-006 \"Leonida Penitentiary\"",
+   "evidence": "GTABase landmark 'Leonida Penitentiary'.",
+   "confidence": "high"
+  }
+ }
 }

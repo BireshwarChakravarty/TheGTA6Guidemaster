@@ -91,6 +91,10 @@ _LF = json.loads(_LF_PATH.read_text()) if _LF_PATH.exists() else {}
 for _a, _v in (_LF.get("areas") or {}).items():
     if _a in GAZ and isinstance(_v.get("x"), (int, float)) and isinstance(_v.get("y"), (int, float)):
         _found[_a] = (_v["x"], _v["y"], 1, "verified")
+# no such places in the game: anchor their few pins where the evidence puts them (location_fixes.json "unresolved")
+if _LF:
+    _found.setdefault("Keys Beach", (-2772, -6494, 1, "verified"))     # Gun Nut House, south Key Lento
+    _found.setdefault("Sweetbay Inn", (-7128, 167, 1, "gtabase-name"))  # unconfirmed name; Capri town centre
 warp = build_warp([GAZ[k][:2] for k in _found], [_found[k][:2] for k in _found])
 GAME = {k: (_found[k][0], _found[k][1]) if k in _found else warp(GAZ[k][0], GAZ[k][1]) for k in GAZ}
 GAME_ACC = {k: "area" if k in _found else "est" for k in GAZ}
@@ -105,7 +109,18 @@ def resolve_area(area):
     low = s0.lower(); best = None
     for k in GAME:
         if re.search(r"\b" + re.escape(k.lower()) + r"\b", low) and (best is None or len(k) > len(best)): best = k
-    return best
+    if best: return best
+    # not in the gazetteer: geocode the name itself against GTABase markers and gtadb landmarks (cached)
+    s1 = re.sub(r"\s*[;,].*$", "", s0).strip()
+    if len(s1) >= 4 and s1 not in _GEO_MISS:
+        g = geocode([s1]).get(s1)
+        if g and g[3] in ("exact", "gtadb-area", "gtabase-name"):
+            GAME[s1] = (g[0], g[1]); GAME_ACC[s1] = "area"; return s1
+        _GEO_MISS.add(s1)
+    return None
+
+
+_GEO_MISS = set()
 
 
 def slug(s):
@@ -307,6 +322,27 @@ for p in pois:
         p["x"], p["y"] = g2f(v["x"], v["y"]); p["region"] = region_of(v["x"], v["y"]); p["acc"] = "exact" if v["confidence"] == "high" else "area"
         p.setdefault("srcs", []).append("Location check: " + str(v.get("matched", ""))[:60]); fixed_n += 1
 if _pin_fix: print(f"location fixes applied to {fixed_n} pins")
+
+# ---------------------------------------------------------------- correct place names that don't exist in the game
+# (verified in research/location_fixes.json against GTABase markers and gtadb landmarks)
+AREA_RENAME = {
+    "North Port Gellhorn": "Port Gellhorn", "Tanglewood Lane": "Tanglewood Ln, Port Gellhorn",
+    "Lummox Ruins": "Lawton Co. Paper Mill ruins", "Mount Kalaga Summit": "Mount Kalaga summit",
+    "Lummox Hunting Grounds": "Moreau Hunting Spot", "North Ravine": "Ravine north of the Saint Attaway Islands",
+    "Flamingo Pinkway": "Flamingo Parkway", "San4San Studio": "Sound4Sound Studio", "Crimsonpalms Condominiums": "Crimson Palms",
+    "Bobcat Blight": "Bobcat Bight", "Tallaloko Resort": "Tallaloko Lakeside Resort", "All Grade Scrapyard": "Peyton's Scrapyard, Hamlet",
+    "VCIA South-East": "Salton", "Keys Beach": "Key Lento", "Leonard Farmland": "Leonard County farmland",
+}
+TEXT_FIX = [(re.compile(r"\bSan4San Studio\b"), "Sound4Sound Studio"), (re.compile(r"\bBobcat Blight\b"), "Bobcat Bight"),
+            (re.compile(r"\bCrimsonpalms Condominiums\b"), "Crimson Palms"), (re.compile(r"\bFlamingo Pinkway\b"), "Flamingo Parkway"),
+            (re.compile(r"\bTallaloko Resort\b"), "Tallaloko Lakeside Resort")]
+renamed = 0
+for p in pois:
+    if p.get("area") in AREA_RENAME: p["area"] = AREA_RENAME[p["area"]]; renamed += 1
+    for k in ("name", "loot", "details", "area"):
+        if p.get(k):
+            for rx_, to_ in TEXT_FIX: p[k] = rx_.sub(to_, p[k])
+print(f"renamed {renamed} pin areas to their in-game names")
 
 # ---------------------------------------------------------------- gtadb.org landmarks: real-world inspirations (CC BY 4.0)
 lm_n = 0
