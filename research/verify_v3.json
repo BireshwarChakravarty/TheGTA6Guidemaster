@@ -7,7 +7,7 @@
   "src/data/15-cheats.js",
   "src/data/17-world.js"
  ],
- "checked": 69,
+ "checked": 99,
  "entries": [
   {
    "file": "src/data/15-cheats.js",
@@ -797,6 +797,347 @@
     "https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/",
     "https://beebom.com/gta-6-cheat-codes/",
     "https://www.vice.com/en/article/gta-6-cheat-codes-list/"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "intro",
+   "claim": "No car dealerships / can't buy cars; steal-register-store",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/de/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles",
+    "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/"
+   ],
+   "before": "There are no dealerships in GTA VI.",
+   "after": "You can't buy cars in GTA VI. (Showrooms such as Status Auto Imports exist but don't sell cars.)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Truffade Thrax speed 8.7 (fastest stock car)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Thrax ~124 mph upgraded",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed"
+   ],
+   "before": "about 124 mph upgraded",
+   "after": "(removed; figure is GTA Online's, no tested GTA VI mph)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Thrax free on a trailer at Boone Speedway",
+   "verdict": "corrected",
+   "sources": [
+    "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ],
+   "before": "Free on a trailer at Boone Speedway",
+   "after": "Can spawn on a trailer at Boone Speedway (reload if missing; Key Cloner)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Thrax via Randy's Mansion Thrax (Dalton Island spa) and all-Shopping-challenges cheat",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "research/vehicles.json (GTABase vehicle pages)",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Andrew Node's Thrax 9.2 speed; how to get (No Flusher tags quest, Savile Circle Starfish Island, $70,000 register)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/",
+    "https://prodigygamers.com/2026/11/26/gta-6-free-truffade-thrax-car-guide-secret-quest-all-10-tags/",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ],
+   "before": "Garage of Andrew Node's mansion, southern Starfish Island",
+   "after": "No Flusher tags quest -> garage south of Mariposa Ave tag -> mansion south side of Savile Circle; $70,000 to register"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Progen Emerus 8.3/8.3/8.4; rare spawn upscale VC; Seaspray Emerus in Capri garage",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/",
+    "research/gtabase_markers.json (GTABase map)"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Emerus '9+ upgraded'",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/"
+   ],
+   "before": "(9+ upgraded)",
+   "after": "(removed)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Custom Emeruses (Seaspray/Honeycomb/Black Widow) at 8.9 outrank the stock Thrax",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/"
+   ],
+   "after": "Three custom Emeruses rate 8.9 speed ..."
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Pegassi Vitello 8.2/8.4/8.2 and Key Cloner locations (Flamingo Pinkway villa Waning Sands, NW Capri, Starfish Island)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Dante's Vitello 8.6/8.9/8.6",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://insider-gaming.com/top-20-fastest-cars-in-gta-6-all-locations-how-to-get-them/",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ],
+   "before": "Dante's Vitello (8.6/8.9/8.6) is the best all-rounder.",
+   "after": "Dante's Vitello (8.6 / 8.9, Dante Fresh's Starfish Island mansion) is quicker. (handling stat not sourced)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Piccia Furia 7.8/8.2/7.3; Palladia Lane Peacock Estates / Capri southern peninsula",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Gauntlet Hellfire 7.8/7.8; location 'All Grade Scrapyard'",
+   "verdict": "corrected",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "research/vehicles.json (GTABase vehicle pages)",
+    "research/gtabase_markers.json (GTABase map)"
+   ],
+   "before": "All Grade Scrapyard, SE Hamlet, just east of Boone Speedway",
+   "after": "M7's junkyard on SE edge of Hamlet (Nova Auto Junkyard operation, south side)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Pfister Comet S2 7.7/8.0/7.6; free choice for Jason in Company Cars (Ch4)",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "https://www.powerpyx.com/gta-6-walkthrough/",
+    "research/missions_ch4_5.json"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "fastest",
+   "claim": "Pegassi Tempesta 7.6/7.8; Lake Tallaloko cabin, Eden Grove Mariana Hotels, NE 3rd St tow ~1 PM; VCPD version exists",
+   "verdict": "confirmed",
+   "sources": [
+    "https://beebom.com/gta-6-fastest-cars/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-fastest-cars-ranked-list-by-top-speed",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "special",
+   "claim": "Green Maibatsu Penumbra FF Fast & Furious tribute in Vespucci Island villa garage",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (GTABase map)",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "special",
+   "claim": "Golden supercar under balcony at Crimsonpalms Condominiums; gold saloon after San4San Studio",
+   "verdict": "unverifiable",
+   "sources": [
+    "research/vehicles.json (GTABase vehicle pages)",
+    "research/gtabase_markers.json (GTABase map)"
+   ],
+   "before": "A golden supercar under the balcony at the Crimsonpalms Condominiums... / A gold luxury saloon in the garage after clearing the San4San Studio location.",
+   "after": "Replaced with documented gold cars: Gold Rush Tempesta (Ocean Beach), Gilded Dubsta (Starfish Island), Gold Rope Infernus (Ambrosia), Gold Scarab Windsor (Waning Sands)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "special",
+   "claim": "281 standout vehicles in 25 sets (Alcast)",
+   "verdict": "conflict",
+   "sources": [
+    "https://www.powerpyx.com/",
+    "https://www.gtabase.com/gta-6/vehicles/",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ],
+   "before": "281 Standout Vehicles in 25 sets (Alcast).",
+   "after": "280–281 Standout Vehicles in 25 sets (PowerPyx 280, GTABase 281); don't count toward 100%"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "special",
+   "claim": "Girlypop 16 -> Neon Jungle; Ridgway -> Yesteryear; Martha's Vamos -> Cataclysm",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+    "https://www.gtaboom.com/gta-6-cheats-9nd6"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "special",
+   "claim": "Edition cars list",
+   "verdict": "corrected",
+   "sources": [
+    "research/vehicles.json (GTABase vehicle pages)",
+    "research/gtabase_markers.json (GTABase map)",
+    "https://dotesports.com/gta/guides/gta-6-editions-pre-order-bonuses"
+   ],
+   "before": "Vintage pack '55 Stanier; Ultimate '95 Grotti Cheetah, '67 Dominator Buggy, Ganado Retro, Shitzu Squalo",
+   "after": "Expanded: Shore Court garage; Preziosa Cheetah, Wyman's Dominator Buggy, Typhoon Squalo, Tropical Manchez, Endurance Mamba GT, Dinka Enduro, Crest Kayak, Retro Build kit"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "special",
+   "claim": "Challenging Tank (Rhino at Mile Zero) and Catch Me If You Can (VCIA gates E3/E4) trophies",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "keeping",
+   "claim": "Scan with WAiNK first; Slim Jim/smash older cars; Key Cloner (Ch3) for keyless luxury cars",
+   "verdict": "confirmed",
+   "sources": [
+    "research/vehicles.json (GTABase vehicle pages)",
+    "https://www.gtabase.com/de/articles/gta-6/gta-6-car-stealing-guide-how-to-steal-sell-keep-vehicles"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "keeping",
+   "claim": "Register at Pay 'n' Spray or Scooter Bros app; trackers block mods",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://www.keengamer.com/articles/guides/gta-vi-how-to-register-personal-cars-and-vehicles/",
+    "research/vehicles.json (GTABase vehicle pages)"
+   ],
+   "before": "register it (Pay 'n' Spray or the Scooter Bros app)... Trackers block mods until registered.",
+   "after": "Moses (Ch2, untracked) or Pay 'n' Spray (Ch3, tracked; Advanced after Dale Mamba); Scooter Bros app delivers/recovers; 'trackers block mods' removed as unsourced"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "keeping",
+   "claim": "On the Spot = register 10 vehicles",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "keeping",
+   "claim": "12 garages (4 story + 8 bought, ~$160k, 16 spots + 2 personal)",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-garages-locations-prices",
+    "research/gtabase_markers.json (GTABase map)",
+    "research/guide_gapfill_b.json"
+   ],
+   "before": "There are 12 garages: 4 story-given and 8 bought ... about $160,000 total ... 16 spots plus your 2 personal vehicles.",
+   "after": "8 for sale (~$200k list / ~$160k discounted), Little Boxes; full list of free story/side/edition garages; spot-count claim dropped"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "keeping",
+   "claim": "Sell to Moses (Ch2) / Randy Wish List (Ch3); $500k selling vehicles -> Dark Mirror",
+   "verdict": "confirmed",
+   "sources": [
+    "research/vehicles.json (GTABase vehicle pages)",
+    "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "keeping",
+   "claim": "Bought garages vanish from map bug; fix via real estate app 'view on map' (tip kept, community report)",
+   "verdict": "unverifiable",
+   "sources": []
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "shops",
+   "claim": "Shop counts: mod 14, PnS 19, Ammu-Nation 24, clothing 67, footwear 17, hair 18, tattoo 11",
+   "verdict": "confirmed",
+   "sources": [
+    "research/gtabase_markers.json (GTABase map)",
+    "research/guide_gapfill_b.json"
+   ]
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "shops",
+   "claim": "Electronics 15",
+   "verdict": "corrected",
+   "sources": [
+    "research/gtabase_markers.json (GTABase map)"
+   ],
+   "before": "15",
+   "after": "18 (electronics and phone stores, GTABase map)"
+  },
+  {
+   "file": "src/data/10-vehicles.js",
+   "section": "shops",
+   "claim": "Treat Yo Self $100k shops; Whip It Good 100 vehicles; 100% = 200 of 277 base models",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+    "research/vehicles.json (GTABase vehicle pages)"
    ]
   }
  ]

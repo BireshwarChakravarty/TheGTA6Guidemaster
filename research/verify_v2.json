@@ -1,0 +1,66 @@
+{
+ "agent": "v2",
+ "files": [
+  "src/data/05-story.js",
+  "src/data/09-endings.js"
+ ],
+ "checked": 5,
+ "entries": [
+  {
+   "file": "src/data/05-story.js",
+   "section": "how-it-works",
+   "claim": "Prologue plus five chapters; chapter names Just Like Paradise / Paradise Lost / Tits Ass Drug Money / Vice City, Baby / Top of the World, Ma",
+   "verdict": "added",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/",
+    "https://gta.wiki/wiki/Missions_in_GTA_VI"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "how-it-works",
+   "claim": "Chapter trophy pops after the finale, often at the start of the next chapter",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/achievements",
+    "https://insider-gaming.com/complete-gta-6-trophy-list-how-to-get-all-trophies-achievements/"
+   ],
+   "before": "A trophy pops for finishing each one, sometimes a mission or two after the finale.",
+   "after": "Chapter trophy pops when the next chapter starts"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "how-it-works",
+   "claim": "No mission replay menu",
+   "verdict": "confirmed",
+   "sources": [
+    "https://www.technerdiness.com/gta/gta-6-chapters-missions-list/ (citing PowerPyx)",
+    "https://www.gtabase.com/gta-6/articles/gta-6-endings-explained"
+   ]
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "intro",
+   "claim": "Story length 60-80 hours",
+   "verdict": "unverifiable",
+   "sources": [
+    "https://www.keengamer.com/articles/guides/gta-6-walkthrough-all-chapters-and-story-missions-in-order/ (says 65+ h only)"
+   ],
+   "before": "about 60\u201380 hours",
+   "after": "removed"
+  },
+  {
+   "file": "src/data/05-story.js",
+   "section": "intro",
+   "claim": "Order follows OutputLag and PowerPyx",
+   "verdict": "corrected",
+   "sources": [
+    "https://www.gtabase.com/gta-6/missions/",
+    "https://www.dexerto.com/wikis/gta-6/mission-list/"
+   ],
+   "before": "Mission order follows OutputLag (verified on the launch build) and PowerPyx.",
+   "after": "Order follows GTABase's numbered list, cross-checked with Dexerto, gta.wiki and PowerPyx"
+  }
+ ]
+}
