@@ -157,15 +157,18 @@
       });
     });
     $$("[data-pin]", root).forEach(function (b) { b.onclick = function () { showOnMap(b.dataset.pin); }; });
+    applySpoilers(root, "ai-local");
   }
   function localAnswer(q, hits) {
-    var vis = hits.filter(function (h) { return hitVisible(h.d); });
+    var vis = hits.filter(function (h) { return hitVisible(h.d) || (h.d.secret && h.d.lvl <= state.progress && h.d.c.id === "map"); });
     if (!vis.length) return '<p>No direct match. Try rephrasing, or browse the chapters below.</p>';
     var it = intentOf(q), pins = vis.filter(function (h) { return h.d.c.id === "map"; }).slice(0, it.where ? 6 : 3);
     var top = vis.filter(function (h) { return h.d.c.id !== "map"; }).slice(0, 3);
     var html = "";
     if (pins.length && (it.where || pins[0].score >= (top[0] ? top[0].score * .8 : 0))) {
-      html += "<h3>On the map</h3><ul>" + pins.map(function (h) { var id = h.d.sid.slice(4), p = poiById(id); return "<li><b>" + esc(p ? p.name : h.d.secTitle) + "</b>" + (p ? " · " + esc(p.area || "") + (p.loot ? " · " + esc(p.loot) : "") : "") + ' <button type="button" class="pinchip" data-pin="' + esc(id) + '">Show on map</button></li>'; }).join("") + "</ul>";
+      html += "<h3>On the map</h3><ul>" + pins.map(function (h) { var id = h.d.sid.slice(4), p = poiById(id), body = "<b>" + esc(p ? p.name : h.d.secTitle) + "</b>" + (p && p.loot ? " · " + esc(p.loot) : "");
+        if (h.d.secret && !state.autoSecrets) body = '<span class="spoil" data-kind="secret">' + body + "</span>";
+        return "<li>" + (p ? '<span class="pin-area">' + esc(p.area || "") + "</span> " : "") + body + ' <button type="button" class="pinchip" data-pin="' + esc(id) + '">Show on map</button></li>'; }).join("") + "</ul>";
     }
     if (top.length) html += "<h3>From the guide</h3><ul>" + top.map(function (h) { return '<li><a href="#' + h.d.c.id + '" data-sec="' + h.d.sid + '"><b>' + esc(h.d.secTitle) + "</b></a> · " + esc(h.d.text.length > 220 ? h.d.text.slice(0, 217) + "…" : h.d.text) + "</li>"; }).join("") + "</ul>";
     return html;

@@ -179,4 +179,5 @@
     leafletMap.flyToBounds(L.latLngBounds(toLL(box.x1, box.y2), toLL(box.x2, box.y1)), { duration: reduceMotion ? 0 : 0.8, padding: [30, 30] });
   }
   function showOnMap(id) { pendingFocus = id; go("map"); }
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-gopin]"); if (b) { e.preventDefault(); showOnMap(b.dataset.gopin); } });
 

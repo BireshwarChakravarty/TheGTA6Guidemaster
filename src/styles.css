@@ -675,3 +675,19 @@ ol.steps li::before { content: counter(st); position: absolute; left: -13px; top
 .srcs > summary span { font: 500 12px var(--f-mono); color: var(--text-3); }
 .newchat { display: block; width: 100%; margin-bottom: 18px; min-height: 40px; border-radius: 12px; border: 1px dashed var(--line-2); background: none; color: var(--text); font-weight: 600; cursor: pointer; }
 .newchat:hover { border-color: var(--sun-3); }
+
+/* ---------- Catalog tables (arsenal, stores, style) */
+.lede-sm { color: var(--text-2); font-size: .95rem; max-width: 70ch; margin: 0 0 1rem; }
+.cat-count { display: inline-grid; place-items: center; min-width: 1.8em; height: 1.5em; padding: 0 .45em; margin-left: .4em; border-radius: 99px; font-weight: 600; font-size: .72rem; line-height: 1; background: color-mix(in oklab, var(--sun-3) 24%, transparent); color: var(--text); vertical-align: middle; font-family: var(--f-mono); }
+.cat-note { display: block; margin-top: .25rem; font-size: .78rem; line-height: 1.35; color: var(--text-3); font-weight: 400; max-width: 46ch; }
+table.cat-tbl td:first-child { min-width: 12rem; }
+table.cat-tbl td:nth-child(2) { font-variant-numeric: tabular-nums; }
+table.cat-tbl .pinchip { margin-left: .35rem; vertical-align: middle; }
+details.cat-fold { border: 1px solid var(--line); border-radius: var(--r, 14px); margin: .6rem 0; background: color-mix(in oklab, var(--ink-1) 70%, transparent); overflow: hidden; }
+details.cat-fold > summary { cursor: pointer; padding: .8rem 1rem; list-style: none; display: flex; align-items: center; gap: .4rem; transition: background .25s; }
+details.cat-fold > summary::-webkit-details-marker { display: none; }
+details.cat-fold > summary::after { content: "+"; margin-left: auto; font: 600 1.1rem var(--f-mono); color: var(--text-3); transition: transform .35s var(--e-spring); }
+details.cat-fold[open] > summary::after { transform: rotate(45deg); }
+details.cat-fold > summary:hover { background: color-mix(in oklab, var(--sun-3) 8%, transparent); }
+details.cat-fold .tbl-wrap { margin: 0; border-radius: 0; }
+.pin-area { font: 600 11px var(--f-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--text-3); margin-right: .35rem; }

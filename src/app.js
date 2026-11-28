@@ -477,7 +477,7 @@
         '<section class="block"><div class="block-head reveal"><div><span class="eyebrow">The guide · ' + CH.length + ' chapters</span><h2>Pick a <span class="serif">chapter</span></h2></div><p>Each one is a deep dive. Open the grid from the top bar anytime.</p></div>' +
           '<div class="bento">' + CH.map(function (c, i) {
             var pct = Math.round(chapterDone(c) * 100);
-            return '<a class="card ' + BENTO[i % BENTO.length] + ' reveal" href="#' + c.id + '"><div class="img">' + thumbOrFull(c.id, BENTO[i].indexOf("w6") >= 0) + '</div><span class="num" aria-hidden="true">' + pad2(c.num) + '</span><span class="k">' + esc(c.short) + "</span><h3>" + esc(c.title) + "</h3><p>" + esc(c.kicker) + '</p><div class="meter" aria-label="' + pct + '% done"><i style="width:' + pct + '%"></i></div></a>';
+            return '<a class="card ' + BENTO[i % BENTO.length] + ' reveal" href="#' + c.id + '"><div class="img">' + thumbOrFull(c.id, BENTO[i % BENTO.length].indexOf("w6") >= 0) + '</div><span class="num" aria-hidden="true">' + pad2(c.num) + '</span><span class="k">' + esc(c.short) + "</span><h3>" + esc(c.title) + "</h3><p>" + esc(c.kicker) + '</p><div class="meter" aria-label="' + pct + '% done"><i style="width:' + pct + '%"></i></div></a>';
           }).join("") + "</div></section>" +
         '<section class="block"><div class="block-head reveal"><div><span class="eyebrow">Quick hubs</span><h2>Jump <span class="serif">straight in</span></h2></div></div>' +
           '<div class="hubs">' + [["money", "Money"], ["secrets", "Secrets"], ["cheats", "Cheats"], ["trophies", "Trophies"], ["best-settings", "Settings"]].map(function (h) {
