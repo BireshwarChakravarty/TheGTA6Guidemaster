@@ -6,7 +6,7 @@ chapter({
     { id: "regions", title: "The six regions", body: table(["Region", "Real-world inspiration", "What's there"], [
       ["<b>Vice City</b>", "Miami; Vice Beach is Miami Beach", "Neon downtown, Ocean Beach and Washington Beach on Vice Beach, Little Cuba, La Perle, Balsero, Starfish and Vespucci Islands, Port Vice City and VCIA. Vice-Dale County."],
       ["<b>Leonida Keys</b>", "Florida Keys (Key Lento is Key Largo / Islamorada)", "Island chain to the south: Key Lento (Jason's house), Permit Keys, Mile Zero Air Station on Goose Key. Mariana County."],
-      ["<b>Grassrivers</b>", "Everglades; Hamlet is Homestead", "Swamps, airboats, alligators, Cottonmouth Lake, Pelican Valley, Gullet Marsh, Hamlet. Mariana and Vice-Dale Counties."],
+      ["<b>Grassrivers</b>", "Everglades; Hamlet is Homestead", "Swamps, airboats, alligators, Cottonmouth Lake, Pelican Valley, Gullet Marsh, Wetman Bay. Mariana County, with the farm town of Hamlet on its eastern edge."],
       ["<b>Port Gellhorn</b>", "Panama City on the Gulf Coast", "Run-down beach town: the Starlet Motel, Kingpin Bowling, Brooks Boatworks, Rodgers Ranch range, Gellhorn International Raceway. Kelly County."],
       ["<b>Ambrosia</b>", "Clewiston, Florida's sugar town", "The Allied Crystal refinery, Lake Leonida, the Thrillbilly Mud Club, Ambrosia Raceway Park, Emerald Springs. Kelly County."],
       ["<b>Mount Kalaga National Park</b>", "North Georgia / Blue Ridge mountains", "Trails, rivers, Kalaga Reservoir, Lake Tallaloko, Grayson, Moreau, Millport and the meteorite summit. Lummox County."]
