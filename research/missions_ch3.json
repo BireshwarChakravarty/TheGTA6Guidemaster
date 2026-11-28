@@ -1,0 +1,3415 @@
+{
+ "_sources": "Compiled 27 Nov 2026 mainly from PowerPyx per-mission walkthroughs (chapter 3 index https://www.powerpyx.com/?p=367985), cross-checked with GTABase, gtaviceguides.com, games.gg, bloxodes, timesaver. x/y on POIs are estimates for areas not in AREAS.md (Bayside, Salton, Peacock Bay, Decor District, county-level jewelry/bank spots). 'Dodos Rising' is a brand, not a mission (gta.wiki). 'Pick Up Shayna' is listed by PowerPyx under Chapter 4.",
+ "chapters": [
+  {
+   "chapter": 3,
+   "summary": "Jason and Lucia land in Vice City, set up in a Bayside apartment and start working for Boobie, Dre'Quan and a crew led by Raul - small bank jobs and car thefts lead toward one big score.",
+   "missions": [
+    {
+     "name": "Welcome to Vice City",
+     "type": "main",
+     "character": "Both",
+     "giver": "None (auto-starts after Checking Out); Dre'Quan calls",
+     "start": "vice-city / highway into Vice City, then Jack of Hearts (Crosstown)",
+     "steps": [
+      "Drive into Vice City; Dre'Quan calls and asks you to meet at the Jack of Hearts club in Crosstown",
+      "Park out front and talk to the bouncer at the door",
+      "Walk around to the back entrance, meet Dre'Quan and follow him through the club to the stairs",
+      "Optionally accept Dre'Quan's cash and make it rain on a dancer (hold L2/LT to focus, R1/RB to throw)",
+      "Return to Dre'Quan at the stairs and go up to meet Boobie",
+      "Leave the club and drive to the nearby Bayside apartment",
+      "Park in the covered parking spot (your owned cars appear here this chapter)",
+      "Walk round the front, go up to the 2nd floor and enter the first door (Apartment 201) to finish"
+     ],
+     "tips": [
+      "The door opposite the parking spots is a shortcut into the building on later visits.",
+      "Moses texts after the mission: Pay 'n' Sprays can now be bought and Standard Trackers used to register cars."
+     ],
+     "choices": [
+      "Accept or decline Dre'Quan's money to throw at the dancers (no lasting effect noted)."
+     ],
+     "rewards": "Bayside Apartments - Apartment 201 (Chapter 3 safehouse); Pay 'n' Spray purchasing + Standard Trackers unlocked.",
+     "missable": "",
+     "trophy": "Chapter title trophy (shown censored as 'T**s Ass Drug Money' on PowerPyx; unconfirmed whether this is a trophy or just the chapter name)",
+     "source": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/"
+    },
+    {
+     "name": "Dealer's Choice (Go See Dre'Quan)",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Dre'Quan",
+     "start": "vice-city / Jack of Hearts, Crosstown (recording booth upstairs)",
+     "steps": [
+      "Find Dre'Quan in the recording booth upstairs at the Jack of Hearts",
+      "Drive Dre'Quan's car to the nearby pick-up apartment and follow him to Tyrone on the 2nd floor",
+      "Choose the product from Tyrone: Cut or Pure",
+      "Drive a short way south (near the Jack of Hearts) to the deal and hand the bag to the buyer",
+      "Wait while the buyer tests the product, then collect the backpack of cash",
+      "A man claims the bag is his and attacks regardless - knock him out with melee",
+      "Drive Dre'Quan toward his shop in Southside; a cutscene ends the mission en route"
+     ],
+     "tips": [
+      "You can interrupt Tyrone and Dre'Quan's chat to skip the wait, and ask the buyer to rush the test.",
+      "If you took Cut, the buyers notice; offering it at half price recovers the product and money.",
+      "A non-violent deal gives a Professional criminal-rating bonus when you collect the money.",
+      "Tyrone's greeting in the later 'Tyrone' mission depends on whether you sold Pure or Cut."
+     ],
+     "choices": [
+      "Cut vs Pure product (no effect on story outcome per PowerPyx)."
+     ],
+     "rewards": "PowerPyx header lists $1,500 for selling Pure product but its body says you keep no money either way (source conflict).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/"
+    },
+    {
+     "name": "Dubious Provenance (Visit the Antique Store)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Jason/Lucia (bag in the Bayside apartment closet)",
+     "start": "vice-city / Capri - Evelyn Andrews Antiques",
+     "steps": [
+      "Part 1: Interact with the bag in the Bayside apartment closet, then go to the antique store in Capri (drive or take a RideMe)",
+      "Try the front door; Evelyn won't appraise the statue - accept Halifax's offer and take his watch as collateral",
+      "Optional: explore Capri (objective vanishes if you enter a store or leave town); if you declined Halifax, call him later to hand over the statue",
+      "Part 2: Wait for Evelyn to leave, then get into Evelyn Andrews Antiques - climb the back stairs, drop to the lower roof and go through the window above the air-con unit (or break the door)",
+      "Let Jason in, then search the desk drawer in the north corner for the statue",
+      "Go to the motel next door, ask a resident, and knock on the upper-floor west-side room",
+      "Choose to trust Halifax (required for Part 3)",
+      "Part 3: Evelyn sends you to Maryam's house in north-west Capri; Halifax flees by boat - chase on a Seashark and hold Square/X to board",
+      "Chase him on foot, then on the bike in the yard after he steals a golf cart",
+      "As Lucia, use Focus (L3+R3) to shoot Halifax in the leg after he crashes into her car, walk up to him and phone Jason",
+      "Decide whether to shoot or spare Halifax, then loot his storage container"
+     ],
+     "tips": [
+      "Take a RideMe to reach Capri quickly.",
+      "Sneaking in through the window avoids breaking the door."
+     ],
+     "choices": [
+      "Accept/decline Halifax's appraisal offer",
+      "Break in vs sneak in",
+      "Trust or distrust Halifax (distrust blocks Part 3)",
+      "Shoot or spare Halifax"
+     ],
+     "rewards": "Part 1: Crowex Octane 'Bobby Ambrose' watch (Accessories > Watches at a wardrobe). Part 3: about $2,500 in jewelry and cash from the storage container, plus a '32 Hustler car to keep or sell.",
+     "missable": "Ignoring the optional 'Call Halifax' objective makes it disappear at the end of Chapter 3, locking Parts 2-3 and their cash; not trusting Halifax also blocks Part 3.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    },
+    {
+     "name": "Mami Knows Best (Catch Up With Mia)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Mia Caminos",
+     "start": "vice-city / Peacock Bay (Mia's office), mission goes to Hamlet",
+     "steps": [
+      "Meet Mia in Peacock Bay and drive with her to the marked neighbourhood in Hamlet",
+      "Follow Mia into the house and explore the rooms while she checks the property",
+      "Return to the entrance and help Mia up",
+      "Pick up junk on the front lawn and throw it in the blue dumpster (R2/RT) while Mia takes a call",
+      "Follow Mia to the backyard and help pull the mattress out of the pool (hold L2+R2 / LT+RT, tap X/A)",
+      "When a gator grabs Mia's leg, shoot it quickly",
+      "After the M7 gang members leave, get in the excavator across the street",
+      "Smash the house and the cars in the driveway (R1/RB closes the claw to grab cars) until Mia says it's enough",
+      "Get back in Mia's car and drive to her office in town"
+     ],
+     "tips": [
+      "Have a pistol ready - the gator attack is a quick fail point."
+     ],
+     "choices": [],
+     "rewards": "None listed.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/"
+    },
+    {
+     "name": "Tyrone",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Tyrone",
+     "start": "vice-city / La Perle - Tyrone's apartment",
+     "steps": [
+      "Go to Tyrone's apartment (the one you visited with Dre'Quan) and knock",
+      "Talk to Tyrone: he'll buy whatever Jason picks up on the street - except Kitty Litter, a synthetic of unknown origin",
+      "The woman doing Tyrone's hair points you toward someone who may know the source (leads into Here, Kitty Kitty)"
+     ],
+     "tips": [
+      "Listed as a separate mission on GTABase/gtaviceguides; PowerPyx folds it into Here, Kitty Kitty."
+     ],
+     "choices": [
+      "Tyrone's greeting changes depending on Pure vs Cut in Dealer's Choice."
+     ],
+     "rewards": "Tyrone becomes a fence (best narcotics buyer).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/missions/tyrone"
+    },
+    {
+     "name": "Here, Kitty Kitty (Speak with Tyrone)",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Tyrone",
+     "start": "vice-city / La Perle apartment complex",
+     "steps": [
+      "Go to Charles' apartment in Rockridge",
+      "Find out where Charles is: pay the man in the doorway $20, or break into the empty apartment and read the Aline's Thrift Store receipt in the bedroom (Tyrone then gives the address)",
+      "Go to the homeless camp on La Perle's north-western edge and break open the lower-floor door",
+      "Chase Charles up the stairs on the far side of the building",
+      "Approach Charles at the top-level wall and follow him over",
+      "Search Charles' body at ground level for a bag of Kitty Litter"
+     ],
+     "tips": [
+      "Melee rather than shoot any vagrants who attack during the chase."
+     ],
+     "choices": [
+      "Bribe ($20) vs break in for Charles' whereabouts."
+     ],
+     "rewards": "Tyrone unlocked as a Drop Off - Goods contact; starts the Kitty Litter Labs questline.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/"
+    },
+    {
+     "name": "Kitty Litter Labs (story lab)",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Tyrone / Dook",
+     "start": "vice-city / La Perle trailer park",
+     "steps": [
+      "Take Dook's call and go to the trailer park",
+      "Look for the trailer with pink smoke from the roof and yellow tubes from the windows (two guards outside)",
+      "Destroy the lab by shooting the propane/gas canisters or throwing a Molotov through the doorway",
+      "Escape the police"
+     ],
+     "tips": [
+      "After this, more labs can be found in free roam (see Tyrone's Kitty Litter Labs side activity)."
+     ],
+     "choices": [],
+     "rewards": "$2,000 per lab via BuckMe.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Send Money to Lorena",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Lorena",
+     "start": "Anywhere (no marker; storybook icon on the map)",
+     "steps": [
+      "Wait for Lorena's call after Mami Knows Best",
+      "Open the BuckMe app on your phone",
+      "Send $5,000 to Lorena from your checking account"
+     ],
+     "tips": [
+      "Keep at least $5,000 in checking."
+     ],
+     "choices": [],
+     "rewards": "None (costs $5,000).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/"
+    },
+    {
+     "name": "Send More Money to Lorena",
+     "type": "main",
+     "character": "Both",
+     "giver": "Lorena",
+     "start": "Anywhere (no marker)",
+     "steps": [
+      "A few in-game days after the first payment Lorena messages with pictures of Tommy",
+      "Open BuckMe and send another $5,000"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None (costs $5,000).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/"
+    },
+    {
+     "name": "Encrypted Hard Drive",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Cal / Brian",
+     "start": "vice-city / Bayside apartment",
+     "steps": [
+      "Return home after Dealer's Choice or Dubious Provenance - Cal visits and fails to crack the Tourist Center hard drive",
+      "Cal calls: Brian is slow to respond because he's retired",
+      "Keep playing; about a day later Brian calls, completing this task and unlocking Meet the Heders"
+     ],
+     "tips": [
+      "No map marker - track it via the storybook icon (D-pad Right on the map)."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/"
+    },
+    {
+     "name": "Boobie Time (Talk to Boobie)",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Boobie",
+     "start": "vice-city / Jack of Hearts, Crosstown",
+     "steps": [
+      "Follow Boobie out of the club and take the driver's seat of his car",
+      "Drive a few blocks south and wait while Boobie talks to men in a parking lot",
+      "Drive a short way south-west, honk (L3) and wait while he talks to the man on the stairs",
+      "Drive south to the city centre and stop by the building near the river",
+      "Chase the cash-bag thieves down the river on a Seashark and shoot them (easiest when they circle at the dead end)",
+      "Drive over the bag and press Triangle/Y to grab it, then ride back up river",
+      "Get back in Boobie's car and drive a short way across the river to the smoke shop",
+      "Go inside with Boobie to meet Yasmani"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "Yasmani unlocked as a fence (Little Cuba smoke shop) - pays the most for Jewelry and Marked Bills; unlocks Yasmani's Jewelry Jobs.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/"
+    },
+    {
+     "name": "Meet the Heders (Meet Brian & Lori)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Brian",
+     "start": "vice-city / Bayside apartment (bag of clothes), restaurant then Port Vice City",
+     "steps": [
+      "Interact with the bag of clothes in the apartment bedroom, then drive to the restaurant (Effluvia) on the east side of the city",
+      "Take the elevator up, meet Brian and Lori at the bar, grab a drink for Lucia and follow them to the table",
+      "As Lucia, drive across the bridge to the white van in the parking lot and open its rear doors (disguise change)",
+      "Drive south to the Port Vice City dockyard entrance, wait to be let in and park",
+      "Find the yellow SCOOP containers - the target is on top of the middle stack",
+      "Cut it open with the new Cut-off Tool (hold R2/RT to keep the bar aligned)",
+      "Gang members drive off with the container: take a nearby bike, catch the truck and hold Square/X to jump onto the container",
+      "Get in the car and hold L2/LT until it breaks free and reverses out",
+      "Lose the cops on the highway without wrecking the car",
+      "Deliver it to the lockup in the north-west of the city"
+     ],
+     "tips": [
+      "Order the Surf and Turf Lucia asked for at the bar for a relationship bonus.",
+      "Switch to Lucia with D-pad Right + R1/RB when prompted.",
+      "Cutting the other containers is optional: the first one holds a Magacizo Cigar and $600 in small containers.",
+      "Gang members shoot from the truck during the chase - watch your health."
+     ],
+     "choices": [
+      "Accept or decline Brian's cigar on the railing (effect unknown)."
+     ],
+     "rewards": "Cut-off Tool (both characters) - opens orange SCOOP containers across Leonida; optional $600 + Magacizo Cigar from extra containers.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
+    },
+    {
+     "name": "Car Service (Steal The Car for Raul)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Raul (blocked number)",
+     "start": "vice-city / Salton chop shop (south Vice City)",
+     "steps": [
+      "Go to the marked chop shop in Salton about a day after Meet the Heders",
+      "Climb the white van on the north side and cross the metal rooftop to get in (2 gang members load a van in the middle, 2 guards at the gates)",
+      "Find the Schafter V12 in the centre of the covered area beside a small room and steal it",
+      "Escape before police arrive (lose them if spotted)",
+      "Deliver the car to Leonida Auto World in the far north-west corner of the city"
+     ],
+     "tips": [
+      "A nearby trunk holds Flash Grenades and a silenced Klose K17 pistol - great for stealth.",
+      "Don't shoot the gate guard's dog unless it attacks: harming it costs a significant criminal-rating penalty.",
+      "Shooting gang members brings more to the gates."
+     ],
+     "choices": [],
+     "rewards": "$3,000; Randy unlocked as a Vehicle Drop-off (Standard Tracker cars and Wish List); wanted levels cleared in Port Gellhorn and Key Lento. Loot: Flash Grenades + silenced Klose K17 in the trunk.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/"
+    },
+    {
+     "name": "Top Billing (Watch the Real Dimez)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Dre'Quan",
+     "start": "vice-city / Jack of Hearts, Crosstown",
+     "steps": [
+      "Take the hallway right of the stairs to meet Dre'Quan backstage",
+      "As Lucia, ask the host at the front door - the Real Dimez were thrown out",
+      "Find Bae-Luxe and Roxy arguing in the parking lot; follow Roxy when she drives off",
+      "A train blocks the chase - stop at Peewee's and order food for the group",
+      "Get in Bae-Luxe's car and drive south to the house party near VCIA",
+      "Enter through the back door; open the kitchen door so Jacki's dog runs out and she leaves the front door",
+      "Find Roxy and knock out Kamal with melee when he stands up",
+      "Switch to Jason outside: open the green power box on the corner, select the left side and press R1/RB to cut the power",
+      "Switch back to Lucia and follow Roxy out"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/"
+    },
+    {
+     "name": "First Impressions (Meeting with Raul)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "vice-city / Waxman Island garage (code 2404)",
+     "steps": [
+      "Bring both characters to the Waxman Island garage and enter code 2404 on the wall panel",
+      "Get in the car (you switch to Lucia) and drive to the meet-up on the south side of Ocean Beach where Raul gets in",
+      "As Jason, shoot at pursuing police while Lucia drives; after the crash shoot approaching cops in the legs",
+      "Drive to the Rialto Islands, then as Lucia back out and keep driving, dodging police cars",
+      "Ramp the partially open bridge to lose the cops and drive to the marked parking lot",
+      "Get out quickly and switch to the nearby van",
+      "Drive Raul to the drop-off in Bayside"
+     ],
+     "tips": [
+      "Shoot tyres and engines rather than drivers to keep a Professional/Hardened rating (drivers = Violent).",
+      "Heal from the inventory (hold L1/LB) if Jason's health drops."
+     ],
+     "choices": [
+      "Disable cars vs shoot drivers (affects criminal rating)."
+     ],
+     "rewards": "$3,000.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/"
+    },
+    {
+     "name": "Caught Slipping",
+     "type": "main",
+     "character": "Both",
+     "giver": "Auto-trigger (entering the Bayside apartment)",
+     "start": "vice-city / Bayside apartment",
+     "steps": [
+      "Triggers when entering the apartment after Boobie Time and First Impressions",
+      "As Jason, chase the thief through the neighbouring construction site and shoot his legs (Focus L3 + R3)",
+      "Search the thief's bag",
+      "Switch to Lucia, stop the second thief the same way and search his bag",
+      "Meet up and drive south to Big House Storage",
+      "Follow Jason up the elevator to the storage unit he bought (unit A726)"
+     ],
+     "tips": [
+      "Aim for the legs to stop each thief quickly."
+     ],
+     "choices": [],
+     "rewards": "Storage unit at Big House Storage.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/"
+    },
+    {
+     "name": "Crosstown Traffic (Meet Raul / Meet Karim)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "vice-city / Courtyard Bar, Stockyard (Lucia) or La Perle boatyard (Jason, meet Karim)",
+     "steps": [
+      "As Jason on a bike, follow the boat along the dirt paths by the river",
+      "As Lucia, miss the train and sprint under the tracks to the next station; board the rear metro car",
+      "Walk to the front and intimidate the Guardia Brother (hold L2/LT), pressure him (Square/X) and take his phone (Triangle/Y)",
+      "As Jason, kill the two gang members on the dock, take a bike after the boats, turn right at the bridge and jump onto a boat",
+      "As Lucia, melee the gang members on the train and hit the emergency Stop button at the back before the next station",
+      "Lucia jumps to the boat while Jason drives: fight off Seasharks, boats, Coast Guard and a helicopter until Karim drops containers off a bridge"
+     ],
+     "tips": [
+      "Open the back seats on the boat for two assault rifles and body armor (unlimited ammo in this section).",
+      "Shoot the drivers of chasing boats/Seasharks; shoot the helicopter pilot through the windscreen."
+     ],
+     "choices": [],
+     "rewards": "$3,000 (paid into BuckMe). Loot: 2 assault rifles + body armor in the boat seats.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/"
+    },
+    {
+     "name": "Credit Check (Meet Raul's Crew)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "vice-city / Stockyard - intercom near the Vice Vinyl mod shop (Raul's base)",
+     "steps": [
+      "Use the intercom near Vice Vinyl, then talk to Andrea upstairs in Raul's planning room",
+      "Pick a pair of masks, talk to Karim and grab the Dye Pack Jammer (Stick Bombs are on the desk too)",
+      "Take Felipe's getaway car to Fleeca - Washington Beach, mask up and rob it while Karim cuts the alarm: threaten guards fast and loot the 4 marked drawers",
+      "Drive to Fleeca - Ocean Beach (avoid the search area); tell your partner to wait (hold Right, Square/X) and go in alone",
+      "Snap Gun or break the back door, threaten the teller for the safe code, take the drawer cash, blow the inner door and open the small safe",
+      "Drive to the final Fleeca in south Ocean Beach; park facing the road for a fast escape",
+      "Threaten the extra guards and grab Marked Bills from all 4 drawers; skip the safe as police arrive",
+      "Deal with guards coming out the back, then split up with your partner (hold Right, Triangle/Y) to lose the cops",
+      "Go to the Bayside apartment and answer the door"
+     ],
+     "tips": [
+      "Equip the mask from inventory > Items (top slot) before each bank.",
+      "Shoot a drawn gun out of a guard's hand (Professional) or aim for knees to avoid killing.",
+      "If one character's bag is full, switch to the other for faster looting."
+     ],
+     "choices": [
+      "Choice of two mask sets (cosmetic)."
+     ],
+     "rewards": "$6,000; Dye Pack Jammer (steal Marked Bills); Small Bank Jobs and Payday Loans marked on the map; Stick Bombs on Karim's desk.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/"
+    },
+    {
+     "name": "Clonin' Keys, Makin' Gs (Steal the Zorrusso for Randy)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "vice-city / Hathaway Apartments garage, Ocean Beach",
+     "steps": [
+      "Climb the wall into the Hathaway Apartments parking garage",
+      "Open your phone and install key_cloner_v1.6.9",
+      "Find the Zorrusso on the ground level, east side",
+      "Interact with the door, then use the Key Cloner: when the bar turns pink, hold the right stick in the indicated direction",
+      "Drive to Randy's showroom fast enough to stop the advanced-tracker bar filling (if it fills, police get pinged)",
+      "Drive through the lot into the garage door and follow Randy to the Wish List board"
+     ],
+     "tips": [
+      "Keep speed up; the tracker disables near the showroom.",
+      "Deliver in very good condition for a $10,000 bonus."
+     ],
+     "choices": [],
+     "rewards": "$21,250 + $10,000 condition bonus; Key Cloner (steal high-end cars); can sell Key Cloner cars to Randy; Randy's Wish List unlocked.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+    },
+    {
+     "name": "Ride Or Die (Meet Dre'Quan)",
+     "type": "main",
+     "character": "Jason",
+     "giver": "Dre'Quan",
+     "start": "vice-city / Jack of Hearts, Crosstown (wait on the ledge outside)",
+     "steps": [
+      "Go to the Eris store on the waterfront in Downtown with Dre'Quan",
+      "Find the man by the DJ upstairs with a bag of DWNPLY sneakers and get a pair",
+      "Return to Dre'Quan inside the door and follow him to the VIP lounge (use 'Show Shoes' on the bouncer)",
+      "Approach DWNPLY (left of the upstairs bar) and hand him the shoes",
+      "Hold the button while he signs to lift his car keys",
+      "Run downstairs with Dre'Quan, sound the horn in the lot and find the lit VIP spot on the east side",
+      "Steal DWNPLY's car, lose the gang (leave the red zone) and drive to the Stockyard Speedshop"
+     ],
+     "tips": [
+      "The shoes cost $1,580 and haggling fails - throw a basketball from the stand in the outdoor area at the seller so he drops the bag, then grab it free.",
+      "Swerve to throw off the gang member who jumps on the hood."
+     ],
+     "choices": [
+      "Pay $1,580 for the sneakers or knock them loose with a basketball."
+     ],
+     "rewards": "None listed.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/"
+    },
+    {
+     "name": "Raul's Next Job",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "Anywhere (no marker)",
+     "steps": [
+      "After Credit Check, wait for Raul to get in touch (about a day)",
+      "Completes when Raul calls with Sinfrontera National Bank"
+     ],
+     "tips": [
+      "Sleep or play other missions to pass time."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Sinfrontera National Bank (Scope Out the Bank)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Raul",
+     "start": "vice-city / Sinfrontera National Bank, Tequesta",
+     "steps": [
+      "Climb the main steps and enter the bank",
+      "Follow Jason to a table and lean on it to wait",
+      "Use Focus (L3 + R3) to highlight security features and hold R1/RB on each: cameras above the counter, man in the pink suit behind Jason, two guards by the elevator, security panel between the elevators",
+      "Go upstairs to Raul and Andrea and sit down"
+     ],
+     "tips": [
+      "Raul only calls you up once every feature has been inspected."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Security Expert",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "leonard / Waning Sands",
+     "steps": [
+      "Drive south through the neighbourhood and slowly past the marked house as Jason directs, then park nearby",
+      "Sneak to the house behind Jason; follow the guard in when he leaves through the back door",
+      "Cross the hallway to the bedrooms and open the closed door in the north-east corner",
+      "After the scene, pick Nicole up",
+      "Follow directly behind Jason down the side of the house, open your car trunk and put her in",
+      "Escape the area, then drive to the planning room in Stockyard"
+     ],
+     "tips": [
+      "Stay right behind Jason to avoid being spotted."
+     ],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Heist Planning",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "Anywhere (tracker task)",
+     "steps": [
+      "Complete the prep missions: Sinfrontera National Bank, Security Expert, Company Property, Safe Word, The Missing Link, Hidden Charges",
+      "Auto-completes when The Cartel Heist starts"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Company Property (Meet Brian)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Brian",
+     "start": "grassrivers / Skeeter's bar, south of Hamlet",
+     "steps": [
+      "Talk to Brian at Skeeter's bar and ride in his truck to the airfield south of Hamlet",
+      "When Pete lands, carry the weapons crates to Brian's truck, then one more from the ground",
+      "As Jason, hold off IAA agents; follow Pete into the hangar and fight through the next room",
+      "Follow Pete out the back and down the road, onto a rooftop, then through the trees and across the runway to the other hangar",
+      "Board the plane with Pete, taxi out and take off at full speed",
+      "As Lucia in the back of Brian's truck, defend the cargo with an unlimited-ammo LMG",
+      "Back as Jason, crash-land the damaged plane in the colourful field right of the river"
+     ],
+     "tips": [
+      "Assault rifle and health items are opposite the door inside the first hangar.",
+      "Only reload the LMG when no cars are right behind the truck."
+     ],
+     "choices": [
+      "Performance-based: every cargo box lost to ramming cars means fewer explosives (and less heist time) in Hidden Charges."
+     ],
+     "rewards": "No cash; keeping all cargo = Professional bonus and the maximum 3 charges for Hidden Charges.",
+     "missable": "Cargo boxes lost here cannot be recovered.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-company-property-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Safe Word (Steal the Practice Safe)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Nicole",
+     "start": "vice-city / Raul's compound, Stockyard; target Gil's mansion, Peacock Estates",
+     "steps": [
+      "Drive the large truck to Gil's mansion in Peacock Estates",
+      "Sneak through the front gate, crouch and go round the right side through the archway; blend in when a woman comes out",
+      "Follow Gil's assistant to the backyard; skim the pool, then rub lotion on Sasha (both sticks)",
+      "Fight Rodney when prompted and knock him out",
+      "Enter the mansion through the door you nearly used earlier, go through the double doors and the right-hand doors into Gil's office",
+      "Take the safe remote from the left desk drawer and open the window once Lucia backs up the truck",
+      "Attach the winch and, as Lucia, hold R2/RT to drag the safe out",
+      "Drive west to meet Felipe, swinging the safe into pursuers",
+      "Practise drilling and the cable camera on the safe back at Raul's compound"
+     ],
+     "tips": [
+      "Avoid the cyclists Jason calls out and the cemetery gravestones (Psycho rating).",
+      "Drill: hold the right gauge steady, adjust the left as it rises, don't let the drill light turn red. Cable: left stick moves, right stick looks, don't touch walls.",
+      "Repeat the practice as often as you like - it makes the final heist easier."
+     ],
+     "choices": [
+      "You can stop fighting Rodney early to avoid upsetting Lucia."
+     ],
+     "rewards": "Gil's Kalinga .50 variant pistol (for opening the practice safe) + $1,500 cash inside the safe.",
+     "missable": "The Kalinga .50 is only awarded for successfully opening the practice safe.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: The Missing Link (Meet Andrea)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Andrea",
+     "start": "grassrivers / Sloppy Molly's, Watson Bay",
+     "steps": [
+      "Meet Andrea at Sloppy Molly's and follow her across the street to the warehouse",
+      "Wait for her text, check in at the north door (bouncer in the white suit) and follow her to Monty",
+      "Enter the back room and take Monty's photos (left stick poses, triggers shoot)",
+      "Knock Monty out; defeat the first enemy, then go back to the photo room for Monty's 1992 Pistol",
+      "Shoot your way out (watch the garage in the big chicken room for vehicles) and get in the car once Monty is loaded",
+      "Lose pursuers leaving Hamlet and drive toward Vice City (switches to Jason)",
+      "As Jason, pull Monty from the trunk, march him to the backyard and knock him down",
+      "Use the loader to dip Monty toward the water as Raul questions him - never fully under",
+      "Choose to leave Monty on land or drop him in the pool for the alligator"
+     ],
+     "tips": [
+      "Keep Monty above the water during questioning (Professional bonus)."
+     ],
+     "choices": [
+      "Spare Monty (land) or feed him to the alligator (pool)."
+     ],
+     "rewards": "Monty's 1992 Pistol (unique); Professional bonus for not drowning Monty.",
+     "missable": "The 1992 Pistol is only in the photo room right after the first enemy - easy to miss.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/"
+    },
+    {
+     "name": "Cooties (Shoot the Music Video)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Dre'Quan",
+     "start": "vice-city / Crosstown",
+     "steps": [
+      "Drive the lowrider circuit (hold R2/RT, left stick to shift around the circle)",
+      "When the car stops, pull the guy off Roxy (R2/RT) and fight the man who attacks",
+      "Take a few swings at the car with the bat, then shake (X/A) and spray (R2/RT) the car",
+      "DWNPLY's crew arrives - escape in his car and leave the red zone",
+      "Drive to the studio to drop off the car"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "Bae-Luxe's Bat (variant melee weapon).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist: Hidden Charges (Prepping the Explosives)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Karim",
+     "start": "vice-city / planning room, Stockyard",
+     "steps": [
+      "Talk to Karim and Raul, then get in the explosives van",
+      "Drive downtown and park in the marked alley garage",
+      "East Cell Tower: west building with the helipad, elevator to the roof, cross the walkway and plant the charge",
+      "Switch characters - South Cell Tower: past the pool, elevator up, climb the ladder and plant",
+      "West Cell Tower: take the bag into the north construction building (elevator on the left), round the grey tower, up the ladder and plant on the box",
+      "Escape the police search area (grab a parachute from a rooftop box and jump if needed)"
+     ],
+     "tips": [
+      "Splitting the plants between both characters is faster and raises relationship.",
+      "Construction workers report trespassers almost immediately - move fast.",
+      "Use the character nearest the van for the last charge."
+     ],
+     "choices": [
+      "One or both characters; any planting order."
+     ],
+     "rewards": "More time in The Cartel Heist per charge planted (up to 3, based on Company Property cargo).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/"
+    },
+    {
+     "name": "Bricked Up (Return to the Apartment)",
+     "type": "main",
+     "character": "Both",
+     "giver": "Boobie",
+     "start": "vice-city / Bayside -> Venture Apartments, Rockridge",
+     "steps": [
+      "Drive to Venture Apartments in Rockridge and park OUTSIDE the red area (cars parked out front get impounded)",
+      "Talk to the man by the lobby elevator, go upstairs and knock on the red door with the slot",
+      "Grab the red bag at the end of the table in the first room and Boobie's drugs",
+      "Fight out through the police raid, picking up dropped longarms; clear the dark 3rd floor",
+      "On the 2nd floor follow Raymond into the apartment on his left and help Lucia out of the window",
+      "As Lucia, run to the south lot, take a car and pick Jason up under the window",
+      "Lose the cops and the helicopter, watching for roadblocks",
+      "Meet Boobie in his car outside the Jack of Hearts (stay out of the search area)"
+     ],
+     "tips": [
+      "You start with only pistols - pick up police longarms and use their flashlights on the dark floor."
+     ],
+     "choices": [
+      "Park in the red zone (car impounded) or outside it."
+     ],
+     "rewards": "$3,500 if you grab Boobie's drugs; Professional bonus + extra pay for the red bag.",
+     "missable": "Red bag is only reachable before you leave the first room.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/"
+    },
+    {
+     "name": "South Leonida Real Estate (Meet Mia)",
+     "type": "main",
+     "character": "Lucia",
+     "giver": "Mia",
+     "start": "grassrivers / Hamlet - note on Mia's office door",
+     "steps": [
+      "Read the note on Mia's office door and drive to the house",
+      "Go in to find Mia, then back outside - Mia is taken",
+      "Follow the kidnappers in Mia's car, staying back so the marker stays white (yellow = spotted)",
+      "In the blocked alley, go through the south-side door and talk the gang members down",
+      "Drive their car to the three properties Mia directs you to",
+      "Follow Mia through the final house to the backyard",
+      "Kill the M7 gang in the backyard and out front, then go back in and shoot Viper while he holds Mia hostage"
+     ],
+     "tips": [
+      "You start with only a pistol - grab dropped weapons."
+     ],
+     "choices": [],
+     "rewards": "$2,000 from Mia, paid many in-game days later.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/"
+    },
+    {
+     "name": "The Cartel Heist",
+     "type": "main",
+     "character": "Both",
+     "giver": "Raul",
+     "start": "vice-city / planning room, Stockyard -> Sinfrontera National Bank, Tequesta",
+     "steps": [
+      "Ride downtown with Lucia and Nicole, park and detonate the cell-tower bombs",
+      "Drive to the Sinfrontera National Bank, walk into the lobby and wait for Karim's signal",
+      "Knock out the marked guard, herd every civilian (incl. side rooms) into the centre - stop anyone heading for the door first",
+      "As Lucia, take the elevator with Raul and Nicole, threaten Lex into the vault-floor security room and make the guard open the door",
+      "As Jason, fight La Polilla Negra security from the elevators, then clear the roof and the upper area to secure the backup terminal",
+      "As Lucia, drill the vault (align both spots with the bars, guide the cable camera to the gold hook) and hold the door while Nicole drills",
+      "Loot the vault - bundles first (worth most)",
+      "Hold off police and SWAT in the lobby; grab the smoke grenade launcher from the SWAT truck and smoke the cars out front",
+      "Follow Nicole down through the basement stairs to the delivery bay and take the SWAT vehicle out",
+      "As Lucia on the bus, shoot pursuers and the helicopter with the unlimited grenade launcher; as Jason ram police and jump onto the bus",
+      "Drive the bus along the freeway, staying left when Raul calls it"
+     ],
+     "tips": [
+      "With all 3 cell towers down you get just under 11 minutes before police recover.",
+      "Shoot guns out of hands rather than kill for a Professional rating.",
+      "Use a non-shotgun weapon in the lobby fight for range; Focus (L3+R3) helps hit the helicopter pilot."
+     ],
+     "choices": [
+      "After the ending: hang out or go straight to Chapter 4 ('Ocean Beach')."
+     ],
+     "rewards": "$120,000 (PowerPyx; gtaviceguides saw the vault counter pass $4,000,000 but your share is unconfirmed).",
+     "missable": "",
+     "trophy": "Break the Bank (Bronze)",
+     "source": "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/"
+    },
+    {
+     "name": "Get Your Wheels",
+     "type": "optional",
+     "character": "Both",
+     "giver": "Self",
+     "start": "Anywhere (storybook icon)",
+     "steps": [
+      "Either pay the impound retrieval + delivery fee (about $700-$900) in the Scooter Bros app",
+      "Or register another vehicle at a Pay 'n' Spray (needs a free garage slot)"
+     ],
+     "tips": [
+      "Both characters' cars were impounded after Chapter 2 - you can recover both."
+     ],
+     "choices": [],
+     "rewards": "A personal vehicle for Chapter 3.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/"
+    },
+    {
+     "name": "Join a Street Race (Yago 1)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Yago (Manuel's group chat)",
+     "start": "vice-city / Salton",
+     "steps": [
+      "Go to the race meet in Salton after Manuel adds you to the group chat",
+      "Rent one of three cars ($600-$900)",
+      "Finish the race; Yago introduces himself afterwards"
+     ],
+     "tips": [
+      "The most expensive rental has the best stats."
+     ],
+     "choices": [
+      "Which rental car to use."
+     ],
+     "rewards": "Cash by position - $3,000 for 1st.",
+     "missable": "",
+     "trophy": "Counts toward the Yago chain for Strangers & Freaks (Silver)",
+     "source": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/"
+    },
+    {
+     "name": "Bumper to Bumper (Mentor Yago, Yago 2)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Yago",
+     "start": "vice-city / Yago's street shop, Little Cuba",
+     "steps": [
+      "Drive to the nearby mod shop",
+      "Apply Pro Builds > Full Kits > Custom Street Racing Build",
+      "Apply Performance > Boost > Nitrous Boost (Yago pays)",
+      "Drive to the race crew (same spot as the first race) and follow Yago on foot",
+      "Finish the race and lose the police",
+      "Drive to the meet-up in north Vice City"
+     ],
+     "tips": [
+      "If the quest shows a lock icon, sleep at the apartment (afternoon/evening works)."
+     ],
+     "choices": [],
+     "rewards": "$500 (race itself pays nothing).",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/"
+    },
+    {
+     "name": "Race Against Yago (Yago 3)",
+     "type": "optional",
+     "character": "Jason",
+     "giver": "Yago",
+     "start": "vice-city / Salton",
+     "steps": [
+      "Wait for Yago's message after Bumper to Bumper",
+      "Talk to Santiago at the race meet and choose the second race, 'Freeway Run'",
+      "Rent a car and finish the race"
+     ],
+     "tips": [
+      "Do it as soon as the hourglass icon appears."
+     ],
+     "choices": [
+      "Pick 'Freeway Run'."
+     ],
+     "rewards": "Cash by position - $3,800 for 1st.",
+     "missable": "Limited-time (hourglass) mission - can expire if ignored.",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/"
+    },
+    {
+     "name": "Brother to Brother (Back Up Yago, Yago finale)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Yago",
+     "start": "vice-city / back door of El Rincon Notorio, Little Cuba",
+     "steps": [
+      "Drive to the deal in west Vice City and park next to the race car",
+      "Follow Yago, then Manuel to the deal - Yago shoots the Guardia Brother",
+      "Pick up the bag where the Guardia Brother fell",
+      "Fight back to the car staying near Yago, then follow him in the other car",
+      "Reach Yago's flipped car"
+     ],
+     "tips": [
+      "Loot each enemy weapon type to fill Progress > Weapons."
+     ],
+     "choices": [
+      "Try to save Yago or leave him (same outcome)."
+     ],
+     "rewards": "Yago's car (garage it or sell at a Pay 'n' Spray).",
+     "missable": "",
+     "trophy": "Strangers & Freaks (Silver) progress",
+     "source": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/"
+    },
+    {
+     "name": "Buddy? (Check on Kyle)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Kyle",
+     "start": "ambrosia / McKittrick Farm (Kelly County)",
+     "steps": [
+      "After Kyle's text, go to the police-locked farm",
+      "Ending 1: hide, wait for mutated Kyle to break out and kill the police, then talk to him (optional hug costs some health)",
+      "Ending 2: tell the police 'Kyle's Friend' then 'I'm fine', put on a hazmat suit, enter the barn and kill Kyle before he kills the officers"
+     ],
+     "tips": [
+      "Don't pick up Kyle's corpse in Ending 2 - it crushes you.",
+      "Use binoculars from a distance in Ending 1."
+     ],
+     "choices": [
+      "Let Kyle win vs side with the police."
+     ],
+     "rewards": "Ending 2: $5,000 via BuckMe if you save the police; Ending 1: nothing.",
+     "missable": "",
+     "trophy": "Strangers & Freaks (Silver) progress",
+     "source": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/"
+    },
+    {
+     "name": "Yasmani's Jewelry Jobs",
+     "type": "side",
+     "character": "Both",
+     "giver": "Yasmani",
+     "start": "vice-city / Yasmani's smoke shop, Little Cuba",
+     "steps": [
+      "Casa de Empeno first: buffalo skull chain in the back-office safe (code 1680); destroy footage at the box left of the safe; smash cases for extra",
+      "Deliver the chain to get the Snap Gun early",
+      "Richardson Jewelry: Snap Gun the back door; disarm the panel right of the central-room door, wipe footage under the security screen; diamond ring in the NE-corner safe (code 6815)",
+      "Donovan Banks & Co.: Snap Gun the back door; footage + alarm in the small back office; amethyst necklace in the safe halfway down the long back hallway (code 0104)",
+      "Optionally rob the front-store cases (risks alerting staff)",
+      "Return to Yasmani and sell the items"
+     ],
+     "tips": [
+      "Using the codes instead of explosives keeps your wanted level lower.",
+      "Jewelry is lost if you're busted or wasted before fencing it."
+     ],
+     "choices": [
+      "Order is free; front-case looting is optional."
+     ],
+     "rewards": "$20,000 for the requested items + extra for anything else stolen; Snap Gun; Yasmani pickups from garage drop-offs. GTABase: Casa de Empeno ~$6,300, Richardson $9,000+, Donovan ~$4,700 in take.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/"
+    },
+    {
+     "name": "Yasmani's ATM Jobs",
+     "type": "side",
+     "character": "Both",
+     "giver": "Yasmani",
+     "start": "vice-city / Little Cuba",
+     "steps": [
+      "After Jewelry Jobs + Credit Check, take Yasmani's first (free) tip",
+      "Get a winch vehicle: a tow truck, a truck with a rear-bumper winch mod, or the '86 Rancher behind Yasmani's shop",
+      "Megamart and Xero Gas ATMs: reverse in, hook the winch, rip the ATM out and drag it until the 4 cash trays fall out; unhook",
+      "Casino ATM: stick a bomb on it and detonate",
+      "Break the trays and pick up the Marked Bills",
+      "Sell the Marked Bills to Yasmani"
+     ],
+     "tips": [
+      "All three ATMs are only full for one in-game day - work fast."
+     ],
+     "choices": [],
+     "rewards": "About $30,000-$40,000 for all three.",
+     "missable": "Skippable: the ATM tip can expire without locking anything.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/"
+    },
+    {
+     "name": "Yasmani's Payday Loan Jobs",
+     "type": "side",
+     "character": "Both",
+     "giver": "Yasmani",
+     "start": "vice-city / Little Cuba",
+     "steps": [
+      "Pay Yasmani $1,000 for the tip (after Jewelry Jobs + Credit Check)",
+      "Go to the 2 marked Payday Loan stores (may be randomised)",
+      "Snap Gun the back doors where possible (keypad doors need explosives = instant alarm)",
+      "Open the small safe with a screwdriver and take the Marked Bills",
+      "Sell to Yasmani"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "Typically about $12,000 per safe.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/"
+    },
+    {
+     "name": "Steal the Gold Blammer",
+     "type": "side",
+     "character": "Both",
+     "giver": "Yasmani",
+     "start": "vice-city / Little Cuba -> Rockridge",
+     "steps": [
+      "Ask Yasmani for more tips after a Payday Loan job",
+      "Of the four Rockridge stores he names, go to Vice City Gun & Pawn",
+      "Get past security to the back room and take the necklace from the locked box on the desk",
+      "Sell the Gold Blammer to Yasmani"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "$15,000.",
+     "missable": "May be skipped if you finish 'That's Where the Money Is...' (Ch4) first - no completion impact.",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
+    },
+    {
+     "name": "Randy's Wish List",
+     "type": "side",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "vice-city / Leonida Auto World (Randy's showroom)",
+     "steps": [
+      "Check the Wish List board at Randy's showroom after Clonin' Keys",
+      "Find each listed car (or text Randy for one tip at a time) - see the cars list for spots",
+      "Steal it with the Key Cloner and outrun any advanced tracker",
+      "Deliver it undamaged to Randy's showroom"
+     ],
+     "tips": [
+      "A gas station directly north of the showroom can repair cars before delivery.",
+      "If a car isn't at its spot, save and reload to refresh."
+     ],
+     "choices": [],
+     "rewards": "About $196,555 total for 15 cars (before damage deductions/condition bonuses).",
+     "missable": "",
+     "trophy": "Capitol Offense (Bronze) for stealing the Bravado Banshee; Supply & Demand (Bronze) for the full chain",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Dale Mamba (Steal the Declasse Mamba GT)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "vice-city / Leaf Links, Vice Beach",
+     "steps": [
+      "After about 5 Wish List deliveries, go to Leaf Links and call Randy",
+      "Enter the mansion at the south end of the area",
+      "Take the Mamba GT key from the red tray behind the living-room couch",
+      "Steal the Mamba GT from the driveway",
+      "Deliver it to Leonida Auto World"
+     ],
+     "tips": [
+      "Guards attack if they spot you - grab or melee them for stealth."
+     ],
+     "choices": [
+      "Ignore or knock out the owner in the living room."
+     ],
+     "rewards": "$12,110 + condition bonus; ability to register and sell Advanced Tracker cars.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/"
+    },
+    {
+     "name": "Mansion Thrax (Steal the Truffade Thrax)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "vice-city / Dalton Island Club",
+     "steps": [
+      "Reach Dalton Island by ferry, boat or helicopter and call Randy from the club",
+      "Find the Thrax on the west side of the club near the Spa Splendido arch",
+      "Steal it from the parking lot",
+      "Drive onto the ferry on the north side of the island",
+      "Deliver it to the marked garage across the city"
+     ],
+     "tips": [
+      "Knock out nearby guards first; if spotted, ignore the roadblocks and race for the ferry, then lose the police at the dock."
+     ],
+     "choices": [],
+     "rewards": "$31,510.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+    },
+    {
+     "name": "Delivery Day (Meet Randy)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "leonard / Randy's showroom, Balsero",
+     "steps": [
+      "Get in the Mamba or the Thrax (your partner rides with Randy)",
+      "Hold accelerate to follow Randy",
+      "Switch to the partner and shoot attacking gang vehicles with the auto-equipped SMG",
+      "Randy drives to the port to end the questline"
+     ],
+     "tips": [],
+     "choices": [
+      "Which car you drive."
+     ],
+     "rewards": "$25,000.",
+     "missable": "",
+     "trophy": "Supply & Demand (Bronze)",
+     "source": "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/"
+    },
+    {
+     "name": "Collect the Tempesta",
+     "type": "side",
+     "character": "Both",
+     "giver": "Randy",
+     "start": "leonard / marked garage, Balsero",
+     "steps": [
+      "Go to the marked garage in Balsero after Delivery Day",
+      "Collect Raul's Tempesta"
+     ],
+     "tips": [],
+     "choices": [
+      "Sell (~$27,150 in good condition) or register it ($11,600)."
+     ],
+     "rewards": "Raul's Tempesta + the Domestic Timbers garage (1 space).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/"
+    },
+    {
+     "name": "Tyrone's Kitty Litter Labs",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Tyrone / Dook",
+     "start": "vice-city / various (see robberies list)",
+     "steps": [
+      "Get lab locations from Tyrone or Dook, or find them yourself (pink smoke, yellow tubes, Spin On This vans)",
+      "Inspect clues (papers, receipts, business cards) inside before destroying each lab",
+      "Destroy the lab by shooting gas/propane canisters or using a Molotov",
+      "Escape the police"
+     ],
+     "tips": [
+      "Labs are not missable and can be done after the story.",
+      "Cooks can be questioned for another lab's location before you torch the place."
+     ],
+     "choices": [],
+     "rewards": "$2,000-$2,500 per lab via BuckMe; enough labs + info triggers Spin On This.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Spin On This (Shut Down the Labs)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Tyrone",
+     "start": "kalaga / diner outside Grayson",
+     "steps": [
+      "Gear up (armor + longarm), then meet Tyrone and Dook at the diner and ride to the motel to the east",
+      "Go down the left stairs to the green door and deal with the guard",
+      "Investigate the wooden floor hatch; get the key from Tyrone or loot it from the clerk",
+      "Open the hatch, clear the lower room and plant explosives on the two vats upstairs",
+      "Clear the enemies coming in behind you, then drop into the pipe Tyrone opens and chase Rocky",
+      "Kill Rocky outside (one hit kills - aim for the head) and return to Tyrone"
+     ],
+     "tips": [
+      "Shooting Rocky in the pipe does nothing - just run."
+     ],
+     "choices": [
+      "Stealth vs firefight at the motel."
+     ],
+     "rewards": "$10,000.",
+     "missable": "",
+     "trophy": "Spin On This! (Bronze)",
+     "source": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/"
+    },
+    {
+     "name": "Maritime Dispute (Stop by Kenton's Shop)",
+     "type": "side",
+     "character": "Jason",
+     "giver": "Kenton",
+     "start": "keys / Kenton's shop, Key Lento",
+     "steps": [
+      "Requires 3+ Dive Sites and 'Check in With Kenton'; Kenton returns in Chapter 3",
+      "Go to Gambit Bay, find and board the cargo ship and change into scuba gear",
+      "Use the metal detector to find the plane on the sea floor (down and south into the valley, right under a rock formation) and recover the crates",
+      "Return to and board the ship, get into cargo bay D and rescue Kenton",
+      "Reach the exit and swim to the surface, dealing with two underwater enemies"
+     ],
+     "tips": [
+      "Grab the assault rifle on the left before the stairs.",
+      "Take the speargun from the gang member after the ship explodes."
+     ],
+     "choices": [],
+     "rewards": "No cash listed.",
+     "missable": "",
+     "trophy": "This Was No Boat Accident (Bronze); Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/"
+    },
+    {
+     "name": "Mall Rats (Join Billy on a Job)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Billy",
+     "start": "vice-city / behind the Malibu, Ocean Beach",
+     "steps": [
+      "Follow Billy on the bike and park at the jewelry store",
+      "Rob it: smash the cases and loot the back safe (explosive, or wait for Billy to threaten the code out of staff - 4207 in PowerPyx's run)",
+      "Follow Billy through the police chase without crashing",
+      "Ride the bike into the back of the van"
+     ],
+     "tips": [],
+     "choices": [
+      "Explosive vs waiting for the safe code."
+     ],
+     "rewards": "$12,000.",
+     "missable": "Solo only (partner can't come).",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"
+    },
+    {
+     "name": "Climbing the Cellerichain (Andy, Parts 1-3)",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Andy",
+     "start": "leonard / Andy's house, Belville",
+     "steps": [
+      "Part 1: take the welcome kit (cap + Manifestick) from the kitchen and deliver a package to a Waning Sands backyard table",
+      "Part 2: photograph Andy, then deliver a package to the Cellerica market stall in northern Vice City",
+      "Part 3: take the package from Andy's garage and deliver it to an Ambrosia home's garage"
+     ],
+     "tips": [
+      "A collectible magazine sits by Andy's garage in Part 3.",
+      "Refuse the junkie who wants the package (or hand it over and chase him)."
+     ],
+     "choices": [],
+     "rewards": "Pure Manifestick + Cellerica Cap.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+    },
+    {
+     "name": "Pay the Cellerica Fee",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Andy",
+     "start": "Anywhere (BuckMe)",
+     "steps": [
+      "Open BuckMe and pay Andy the $5,000 initiation fee"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None (refunded at the end of the chain).",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/"
+    },
+    {
+     "name": "Peach! (Join the Cellerica Initiation)",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Andy",
+     "start": "leonard / Belville compound bench",
+     "steps": [
+      "Interact with the bench to summon Andy and follow her to the initiation room",
+      "Change in the box behind the white door off the yoga room and take part in the initiation",
+      "Ride a golf cart to Cecilia's mansion and sit on the lobby sofa for her video call",
+      "Return to Andy"
+     ],
+     "tips": [
+      "Vape when offered and defuse tense moments to impress Cecilia (avoid 'Peaches' = strikes)."
+     ],
+     "choices": [],
+     "rewards": "Cellerica membership; Cloud Manifestick (strongest vape) left in a box by Cecilia.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
+    },
+    {
+     "name": "Read the Label (Retrieve the Cellerica Van)",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Cecilia",
+     "start": "vice-city / northern Vice City",
+     "steps": [
+      "Knock out the two junkies and take the van",
+      "Drive it to the Belville warehouse and park in the yellow spot"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "$1,800 via BuckMe.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/"
+    },
+    {
+     "name": "Puff Puff Pass (Meet at the Warehouse)",
+     "type": "side",
+     "character": "Lucia",
+     "giver": "Cecilia",
+     "start": "leonard / Paper Boys warehouse, Belville",
+     "steps": [
+      "Follow Felix through the warehouse to the upstairs room where Andy is locked up",
+      "Fight off the cultists and escape",
+      "Drive to Cecilia's mansion, take the right lobby door upstairs to the end of the hall and shoot the real Cecilia"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "$10,000 + your $5,000 fee refunded.",
+     "missable": "",
+     "trophy": "Road to Rehabilitation (Bronze)",
+     "source": "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/"
+    },
+    {
+     "name": "The Unknown Stuntman (Papa Audacity 1)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "vice-city / park at the south end of Ocean Beach (poster in Bayside lobby)",
+     "steps": [
+      "Fix the gas canister on the side of the ramp at the end of the track",
+      "Return to Papa Audacity and light the fuse on the bike to launch him",
+      "Talk to the AudaCity engineer and choose 'Give Details'"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/"
+    },
+    {
+     "name": "Trial by Tire (Papa Audacity 2)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "vice-city / La Perle parking garage",
+     "steps": [
+      "Complete the dirt-bike course in the lower garage (avoid the pink box stacks)",
+      "Ride up to the next engineer and hit x50 multiplier on the rooftop jumps in about a minute (big middle jumps first, +x10 each)",
+      "Launch off the corner ramp at full throttle into the water and swim back"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/"
+    },
+    {
+     "name": "Quit Your Job, Sell Your House (Papa Audacity 3)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "vice-city / Peacock Bay Condominiums",
+     "steps": [
+      "Elevator to the roof and steal the helicopter while the pilot is distracted",
+      "Fly to the jump spot over Catalan Key at the right height and skydive after Papa to the stadium",
+      "Chase him through the stands, then pick him up after his fall off the purple awning",
+      "Put him in his truck and drive to the medical centre"
+     ],
+     "tips": [
+      "Jump the bridge to shake the brief police chase."
+     ],
+     "choices": [],
+     "rewards": "AudaCity Sandking truck (keep or sell for 10K+).",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/"
+    },
+    {
+     "name": "AudaCity Stunts (Papa Audacity 4)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "vice-city / Ocean Beach",
+     "steps": [
+      "Do the five jumps: Dalton Island statue, Leonida Power and Light river jump, Ocean Beach parking garage roof, St. Vitus Medical Center rooftops, Mastadon Sand Mill sign onto the highway",
+      "Then the Downtown rooftop parachute stunt and the VCIA boat-jumps + VICE CITY sign"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
+    },
+    {
+     "name": "Catching a Whale (Papa Audacity 5)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "leonard / Sundown Airfield, Waning Sands",
+     "steps": [
+      "Fly around Leaf Links, the harbour, Tequesta Retreat's island, the courthouse and the docked cruise ship",
+      "Fly north along Ocean Beach keeping the plane level for Papa's wing-walk",
+      "Climb so Papa takes over, then parachute onto the yacht in the harbour"
+     ],
+     "tips": [],
+     "choices": [],
+     "rewards": "None.",
+     "missable": "",
+     "trophy": "Strangers & Freaks progress",
+     "source": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/"
+    },
+    {
+     "name": "The Audacity (Papa Audacity finale)",
+     "type": "side",
+     "character": "Both",
+     "giver": "Papa Audacity",
+     "start": "vice-city / Tequesta",
+     "steps": [
+      "Meet the engineers near the back elevator and ride up to the launch party",
+      "Sell your DacityCoin in the app before it crashes",
+      "After the show, ride the bike off the jump into the hotel roof pool (hold boost L3)",
+      "Shoot through the dealer's goons, lose the police and call Papa Audacity"
+     ],
+     "tips": [],
+     "choices": [
+      "Sell DacityCoin early or hold (about $3,000 difference)."
+     ],
+     "rewards": "About $25,000 if you sell DacityCoin before the mission ends.",
+     "missable": "",
+     "trophy": "Strangers & Freaks (Silver) progress",
+     "source": "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/"
+    },
+    {
+     "name": "Dunk's Robbery Tips",
+     "type": "side",
+     "character": "Both",
+     "giver": "Dunk",
+     "start": "port-gellhorn / via phone",
+     "steps": [
+      "Follows Slam Dunk (Ch2): Dunk calls and marks 2 robbery locations on the map",
+      "Rob the marked targets and fence the goods"
+     ],
+     "tips": [
+      "Full walkthrough not yet published (GTABase 'coming soon')."
+     ],
+     "choices": [],
+     "rewards": "Unconfirmed.",
+     "missable": "",
+     "trophy": "",
+     "source": "https://www.gtabase.com/gta-6/strangers/dunks-robbery-tips"
+    }
+   ],
+   "loot": [
+    {
+     "name": "Halifax's storage container",
+     "cat": "stash",
+     "region": "vice-city",
+     "area": "Capri",
+     "chapter": 3,
+     "spoiler": 3,
+     "secret": false,
+     "loot": "~$2,500 in jewelry and cash; '32 Hustler car",
+     "details": "Dubious Provenance Part 3 - only if you trusted Halifax and didn't skip the optional 'Call Halifax' objective.",
+     "source": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    },
+    {
+     "name": "Extra SCOOP containers at the docks",
+     "cat": "stash",
+     "region": "vice-city",
+     "area": "Port Vice City",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Magacizo Cigar + $600 (first container)",
+     "details": "During Meet the Heders, cut open the other yellow SCOOP containers with the Cut-off Tool. Afterwards the tool opens orange SCOOP containers across Leonida.",
+     "source": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
+    },
+    {
+     "name": "Chop shop trunk (Car Service)",
+     "cat": "weapon",
+     "region": "vice-city",
+     "area": "Salton",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Flash Grenades, silenced Klose K17 pistol",
+     "details": "Trunk inside the Salton chop shop during Car Service; the suppressed pistol helps keep the job stealthy.",
+     "source": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "x": 690,
+     "y": 1040
+    },
+    {
+     "name": "Boat seat locker (Crosstown Traffic)",
+     "cat": "weapon",
+     "region": "vice-city",
+     "area": "La Perle",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "2 assault rifles + body armor",
+     "details": "Open the back seats of the hijacked boat in Crosstown Traffic; unlimited ammo during the chase.",
+     "source": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/"
+    },
+    {
+     "name": "Stick Bombs on Karim's desk",
+     "cat": "weapon",
+     "region": "vice-city",
+     "area": "Stockyard",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Stick Bombs, Dye Pack Jammer",
+     "details": "In Raul's planning room during Credit Check - grab the bombs to Karim's right if you have space.",
+     "source": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/"
+    },
+    {
+     "name": "Free DWNPLY sneakers (basketball trick)",
+     "cat": "secret",
+     "region": "vice-city",
+     "area": "Downtown Vice City",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": true,
+     "loot": "Saves $1,580",
+     "details": "Ride or Die: throw a basketball from the stand in the Eris store's outdoor area at the sneaker seller so he drops the bag.",
+     "source": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/"
+    },
+    {
+     "name": "Gil's practice safe",
+     "cat": "weapon",
+     "region": "vice-city",
+     "area": "Stockyard",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Gil's Kalinga .50 pistol + $1,500",
+     "details": "Open the practice safe at Raul's compound after Safe Word (drill + cable minigames). Repeatable practice.",
+     "source": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/"
+    },
+    {
+     "name": "Monty's 1992 Pistol",
+     "cat": "weapon",
+     "region": "grassrivers",
+     "area": "Watson Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": true,
+     "loot": "Unique 1992 Pistol",
+     "details": "The Missing Link: after the first enemy, return to the photo room to grab it before pushing on. Missable.",
+     "source": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/"
+    },
+    {
+     "name": "Boobie's drugs and the red bag",
+     "cat": "stash",
+     "region": "vice-city",
+     "area": "Rockridge",
+     "chapter": 3,
+     "spoiler": 3,
+     "secret": false,
+     "loot": "$3,500 + Professional bonus/extra pay",
+     "details": "Bricked Up at Venture Apartments: grab the drugs and the red bag at the end of the table in the first room before the raid.",
+     "source": "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/"
+    },
+    {
+     "name": "Bae-Luxe's Bat",
+     "cat": "weapon",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Variant bat",
+     "details": "Reward for Cooties.",
+     "source": "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/"
+    },
+    {
+     "name": "Crowex Octane 'Bobby Ambrose' watch",
+     "cat": "collectible",
+     "region": "vice-city",
+     "area": "Capri",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Watch (accessory)",
+     "details": "Given by Halifax as collateral in Dubious Provenance Part 1; equip at a wardrobe.",
+     "source": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    },
+    {
+     "name": "Cellerica collectible magazine",
+     "cat": "collectible",
+     "region": "leonard",
+     "area": "Belville",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Magazine collectible",
+     "details": "By Andy's garage during Climbing the Cellerichain Part 3 (Lucia).",
+     "source": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+    },
+    {
+     "name": "Cloud Manifestick",
+     "cat": "collectible",
+     "region": "leonard",
+     "area": "Belville",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Strongest Cellerica vape stick",
+     "details": "Left in a box in Cecilia's mansion during Peach!; can be given to Andy.",
+     "source": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/"
+    },
+    {
+     "name": "Dr. Bill's body (Slam Dunk carry-over)",
+     "cat": "stash",
+     "region": "port-gellhorn",
+     "area": "Port Gellhorn",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "~$1,000",
+     "details": "Optional loot from Ch2 Slam Dunk; Dunk's robbery tips follow in Ch3.",
+     "source": "https://www.powerpyx.com/?p=369768"
+    }
+   ],
+   "robberies": [
+    {
+     "name": "Casa de Empeno (pawn shop) - Yasmani job",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice City (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Buffalo skull chain + cases; ~$6,300 take (GTABase); free-roam $4,500-$12,000",
+     "details": "Safe code 1680 in the small back office; destroy footage at the box left of the safe. No Snap Gun back door - quickest store, do it first.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Richardson Jewelry & Diamonds - Yasmani job",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice City (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Diamond ring; $9,000+ take; free-roam $4,500-$12,000",
+     "details": "Snap Gun the back door; disarm panel right of central-room door; wipe footage under the security screen; safe in NE corner, code 6815.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Donovan Banks & Co. - Yasmani job",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice City (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Amethyst necklace; ~$4,700 take; free-roam $14,000-$25,000",
+     "details": "Snap Gun the back door; alarm + footage in the small back office; safe halfway down the long back hallway, code 0104.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Mall Rats jewelry store (Billy)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$12,000 mission payout",
+     "details": "Billy's job starting behind the Malibu; safe code 4207 in PowerPyx's run (or blow it).",
+     "source": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/"
+    },
+    {
+     "name": "Plush (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9k-$20k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Icegem Diamonds & Watches (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "All That Glitters (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9k-$20k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Peacock (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9k-$20k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "The Jewelry Place (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$1k-$10k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Crown Jewels (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$1k-$10k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Blanc & Giroux (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k (games.gg: up to $35k)",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Roval Jewelry (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k (games.gg: up to $35k)",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Covgari (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k (games.gg: up to $35k)",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Akoya Jewelers (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Marshal's (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9k-$20k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Rococo Rich (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Legendary Custom Jewelry (jewelry store)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "The Siren's Chest (jewelry store)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Mariana County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$1k-$10k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani. Mariana County (region may be keys).",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 450,
+     "y": 1100
+    },
+    {
+     "name": "Victoria Lee Jeweler (jewelry store)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Mariana County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9k-$20k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani. Mariana County (region may be keys).",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 450,
+     "y": 1100
+    },
+    {
+     "name": "Brilliant Cuts (jewelry store)",
+     "cat": "robbery",
+     "region": "leonard",
+     "area": "Leonard County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9k-$20k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 690,
+     "y": 450
+    },
+    {
+     "name": "Skala (jewelry store)",
+     "cat": "robbery",
+     "region": "leonard",
+     "area": "Leonard County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 690,
+     "y": 450
+    },
+    {
+     "name": "Kowalski (jewelry store)",
+     "cat": "robbery",
+     "region": "leonard",
+     "area": "Leonard County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14k-$25k",
+     "details": "Smash 'n' Grab jewelry store (unlocks with Yasmani's Jewelry Jobs). Smash the cases AND loot the back-room safe to complete it; codes are random in free roam (get from staff/notes). Exact spot unconfirmed - use Map > Robberies > Smash 'n' Grabs. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372655",
+     "x": 690,
+     "y": 450
+    },
+    {
+     "name": "Hamlet Pawn (pawn shop)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Hamlet",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies"
+    },
+    {
+     "name": "Joyeria Empenos (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Ernesto's Pawn (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Pawn City (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$1k-$10k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Fast Cash (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$1k-$10k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Dorado Pawn Shop (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "White Sands Jewelry Pawn (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Down Town Pawn (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$1k-$10k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Vice City Pawn (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Pawn Stash (pawn shop)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 2,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$4.5k-$12k",
+     "details": "Smash 'n' Grab pawn shop (unlocked in Ch2 via Coffee Break). Smash cases + loot back safe.",
+     "source": "https://bloxodes.com/wiki/gta-6/robberies",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Vice City Gun & Pawn (Gold Blammer)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Rockridge",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Gold Blammer necklace -> $15,000 from Yasmani",
+     "details": "Yasmani tip after a Payday Loan job: locked box on the back-room desk.",
+     "source": "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/"
+    },
+    {
+     "name": "Quick Buck - Hamlet (payday loan)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Hamlet",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5,000-$15,000",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372654"
+    },
+    {
+     "name": "Payline Loans 247 (payday loan)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Vice-Dale County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5,000-$15,000",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani. GTABase places 3 payday loans near Hamlet - location unconfirmed.",
+     "source": "https://www.powerpyx.com/?p=372654",
+     "x": 570,
+     "y": 990
+    },
+    {
+     "name": "Payday Loans Store - Southside",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Southside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5,000-$15,000",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372654"
+    },
+    {
+     "name": "Payday Loans Store - Little Cuba",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Little Cuba",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$15,000-$25,000 (best payday loan)",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372654"
+    },
+    {
+     "name": "Payday Loans Store - Rockridge",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Rockridge",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5,000-$15,000",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372654"
+    },
+    {
+     "name": "Quick Buck - La Perle (payday loan)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "La Perle",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5,000-$15,000",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372654"
+    },
+    {
+     "name": "Cash Flow (payday loan)",
+     "cat": "robbery",
+     "region": "port-gellhorn",
+     "area": "Kelly County (near Port Gellhorn per GTABase)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,000-$10,000",
+     "details": "Payday Loans unlock after Credit Check; need the Dye Pack Jammer for Marked Bills. Threaten the teller, take the counter cash, Snap Gun the back door if possible, open the small safe (screwdriver), escape. Fence with Yasmani.",
+     "source": "https://www.powerpyx.com/?p=372654",
+     "x": 230,
+     "y": 260
+    },
+    {
+     "name": "Fleeca - Key Lento (small bank job)",
+     "cat": "robbery",
+     "region": "keys",
+     "area": "Key Lento",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$20k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Shorefront - Watson Bay (small bank job)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Watson Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$20k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Gibson Brothers Bank (small bank job)",
+     "cat": "robbery",
+     "region": "grassrivers",
+     "area": "Mariana County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$10k-$30k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653",
+     "x": 450,
+     "y": 1100
+    },
+    {
+     "name": "Lombank - Peacock Bay (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Peacock Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$20k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653",
+     "x": 680,
+     "y": 1040
+    },
+    {
+     "name": "Fleeca - Peacock Bay (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Peacock Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$20k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653",
+     "x": 680,
+     "y": 1040
+    },
+    {
+     "name": "Shorefront - Downtown (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Downtown Vice City",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$15k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Shorefront - Rockridge (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Rockridge",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$20k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Lombank - Bayside (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$15k-$45k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Fleeca - Washington Beach (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Washington Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$10k-$30k (robbed in Credit Check)",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Lombank - Ocean Beach (small) (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$15k-$45k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Fleeca - Ocean Beach (small) (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$15k (two Ocean Beach Fleecas are hit in Credit Check)",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Shorefront - Ocean Beach (small) (small bank job)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$15k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Druthers State Bank (small bank job)",
+     "cat": "robbery",
+     "region": "leonard",
+     "area": "Leonard County (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$15k-$45k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653",
+     "x": 690,
+     "y": 450
+    },
+    {
+     "name": "Shorefront - Ambrosia (small bank job)",
+     "cat": "robbery",
+     "region": "ambrosia",
+     "area": "Ambrosia",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5k-$15k",
+     "details": "Small bank (unlocks after Credit Check): cash drawer + safe. Bring the Dye Pack Jammer; Snap Gun locked teller doors; keypad back doors need a sticky bomb (instant alarm). Destroy footage where possible.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Fleeca - VCIA (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "VCIA",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$100k-$150k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Fleeca - Tequesta (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Tequesta",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$65k-$110k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Lombank - Downtown (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Downtown Vice City",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$135k-$205k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Fleeca - Downtown (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Downtown Vice City",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$100k-$150k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Lombank - Ocean Beach (vault A) (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$135k-$205k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Fleeca - Ocean Beach (vault) (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$75k-$135k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Lombank - Ocean Beach (vault B) (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$75k-$135k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Shorefront - Ocean Beach (vault) (bank vault)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 4,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$95k-$140k",
+     "details": "Large Bank Vault - unlocks after Chapter 4's 'That's Where the Money Is...'. Tail a security van in to reach the vault; expect an instant 4-star wanted level. Rob 5 vaults for 'Maximum Withdrawal'.",
+     "source": "https://www.powerpyx.com/?p=372653"
+    },
+    {
+     "name": "Megamart ATM (Yasmani tip)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice City (marked by Yasmani)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "~$30k-$40k for all 3 ATMs (Marked Bills)",
+     "details": "Winch it out of the wall and drag until 4 cash trays drop. Only full for one in-game day.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Casino ATM (Yasmani tip)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice City (marked by Yasmani)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Part of ~$30k-$40k",
+     "details": "Sticky bomb it - pops the trays instantly.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Xero Gas ATM (Yasmani tip)",
+     "cat": "robbery",
+     "region": "vice-city",
+     "area": "Vice City (marked by Yasmani)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Part of ~$30k-$40k",
+     "details": "Winch + drag method. Borrow the '86 Rancher (winch) behind Yasmani's shop.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "Kitty Litter Story lab - trailer park",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "La Perle",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,000 via BuckMe",
+     "details": "Trailer with pink smoke/yellow tubes; 2 guards. Shoot gas canisters or Molotov. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Balsero lab #1",
+     "cat": "gang-op",
+     "region": "leonard",
+     "area": "Balsero",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,000 via BuckMe",
+     "details": "Garage on north edge of search area; ~3 hostiles. Read the paper inside the door. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Balsero lab #2",
+     "cat": "gang-op",
+     "region": "leonard",
+     "area": "Balsero",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Middle garage; keypad code 1999 (on a nearby billboard). Read the receipt on back-left counter. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Balsero lab #3",
+     "cat": "gang-op",
+     "region": "leonard",
+     "area": "Balsero",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Second-southernmost trailer; guard + Spin On This van; Snap Gun or break door. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Central Rockridge lab",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Rockridge",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Darker garage in the centre, entered from the west alley. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Crosstown lab #1",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,000 via BuckMe",
+     "details": "2nd-floor apartment on north side, pink containers outside; occupant may ignite the room. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Crosstown lab #2",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Garage behind Cross My Heart Tattoos; guard outside. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Crosstown lab #3",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Garage on east side of central building; question the cook for another lab. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Decor District lab",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Decor District",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Garage in NW-corner building by the highway; cook can be questioned. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+     "x": 705,
+     "y": 830
+    },
+    {
+     "name": "Kitty Litter Little Cuba lab",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Little Cuba",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Long central building; Snap Gun or break door. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Salton lab",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Salton",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,000 via BuckMe",
+     "details": "Climb in an open east-side window; 2 cooks (shooting may start a fire). Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+     "x": 690,
+     "y": 1040
+    },
+    {
+     "name": "Kitty Litter Tequesta lab",
+     "cat": "gang-op",
+     "region": "vice-city",
+     "area": "Tequesta",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Upper floor of eastern C-shaped motel; cook may throw a beaker. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/"
+    },
+    {
+     "name": "Kitty Litter Vice-Dale lab",
+     "cat": "gang-op",
+     "region": "grassrivers",
+     "area": "Vice-Dale (search area; exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$2,500 via BuckMe",
+     "details": "Trailer - climb east window; vagrant inside. Read Rocky Chavez's business card. Tyrone's Kitty Litter questline; 14 labs total (PowerPyx lists 13).",
+     "source": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+     "x": 600,
+     "y": 1065
+    },
+    {
+     "name": "Synthetics lab under the motel (Spin On This)",
+     "cat": "gang-op",
+     "region": "kalaga",
+     "area": "Grayson",
+     "chapter": 3,
+     "spoiler": 3,
+     "secret": false,
+     "loot": "$10,000 mission reward",
+     "details": "Final Kitty Litter mission: diner outside Grayson, then the motel east of it.",
+     "source": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/"
+    }
+   ],
+   "explore": [
+    {
+     "name": "Jack of Hearts",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Boobie's strip club - hub for Dre'Quan/Boobie missions. Back entrance and upstairs recording booth.",
+     "source": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/"
+    },
+    {
+     "name": "Bayside Apartments - Apt 201 (safehouse)",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Wardrobe, covered parking",
+     "details": "Chapter 3 home: covered parking (your cars), 2nd floor first door. Papa Audacity poster in the lobby.",
+     "source": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Yasmani's smoke shop (fence)",
+     "cat": "shop",
+     "region": "vice-city",
+     "area": "Little Cuba",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Best prices for Jewelry and Marked Bills",
+     "details": "Fence unlocked in Boobie Time; tips for ATM, Payday Loan, Gold Blammer and bank jobs. '86 Rancher with winch out back.",
+     "source": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/"
+    },
+    {
+     "name": "Tyrone's apartment (fence)",
+     "cat": "shop",
+     "region": "vice-city",
+     "area": "La Perle",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Best narcotics buyer",
+     "details": "Tyrone buys street product (not Kitty Litter); gives Kitty Litter lab leads.",
+     "source": "https://www.gtabase.com/gta-6/missions/tyrone"
+    },
+    {
+     "name": "Leonida Auto World (Randy's showroom)",
+     "cat": "shop",
+     "region": "leonard",
+     "area": "Balsero",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Car fence / Wish List board",
+     "details": "Randy buys Standard/Key Cloner cars and Wish List cars. Gas station directly north for repairs. Described as far north-west of the city.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Raul's planning room",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Stockyard",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Intercom on the wall near Vice Vinyl mod shop. Heist prep hub; practice safe lives here.",
+     "source": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/"
+    },
+    {
+     "name": "Big House Storage (unit A726)",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 3,
+     "secret": false,
+     "loot": "",
+     "details": "Jason's storage unit from Caught Slipping, south of the apartment.",
+     "source": "https://gtaviceguides.com/missions/chapter-3/",
+     "x": 735,
+     "y": 890
+    },
+    {
+     "name": "Sinfrontera National Bank",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Tequesta",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Target of the Cartel Heist; scope it in Ch3.",
+     "source": "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/"
+    },
+    {
+     "name": "Evelyn Andrews Antiques & the motel",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Capri",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Dubious Provenance; explore Capri's shops (optional objective).",
+     "source": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    },
+    {
+     "name": "Eris store & Jagua Club Lounge",
+     "cat": "shop",
+     "region": "vice-city",
+     "area": "Downtown Vice City",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Waterfront sneaker store/party (Ride or Die). Basketball stand outdoors.",
+     "source": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/"
+    },
+    {
+     "name": "Peewee's restaurant",
+     "cat": "shop",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Food",
+     "details": "Visited in Top Billing (there's also a Peewee's in Belville).",
+     "source": "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/"
+    },
+    {
+     "name": "Yago's street shop / El Rincon Notorio",
+     "cat": "stranger",
+     "region": "vice-city",
+     "area": "Little Cuba",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Yago's questline (Jason): Bumper to Bumper, Brother to Brother.",
+     "source": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/"
+    },
+    {
+     "name": "Salton street-race meet",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Salton",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$3,000-$3,800 for 1st",
+     "details": "Yago's races (Join a Street Race, Race Against Yago - Freeway Run). Rent cars $600-$900.",
+     "source": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+     "x": 690,
+     "y": 1040
+    },
+    {
+     "name": "Papa Audacity ramp (Unknown Stuntman)",
+     "cat": "stranger",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Park at the south end of Ocean Beach; starts the Papa Audacity chain.",
+     "source": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/"
+    },
+    {
+     "name": "Trial by Tire parking garage",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "La Perle",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Dirt-bike course, rooftop x50 multiplier challenge, leap into the water.",
+     "source": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/"
+    },
+    {
+     "name": "Peacock Bay Condominiums helipad",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Peacock Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Helicopter",
+     "details": "Steal the helicopter for Quit Your Job, Sell Your House; skydive over Catalan Key to the stadium.",
+     "source": "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/",
+     "x": 680,
+     "y": 1040
+    },
+    {
+     "name": "AudaCity Stunt: Dalton Island Statue",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Dalton Island",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Ride a dirt bike up the back of the gold statue and jump.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
+    },
+    {
+     "name": "AudaCity Stunt: Leonida Power and Light",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Vice City (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Drive north and jump the river from a dirt ramp.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "AudaCity Stunt: Ocean Beach Parking",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Ocean Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Jump from the garage roof into the alley without touching the walls.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
+    },
+    {
+     "name": "AudaCity Stunt: St. Vitus Medical Center",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Vice City (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Follow the rooftop path and jump heading north.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "AudaCity Stunt: Mastadon Sand Mill",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Vice City (exact spot unconfirmed)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Jump through the hole in the sign onto the highway - be quick before a police report.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+     "x": 740,
+     "y": 920
+    },
+    {
+     "name": "AudaCity Stunt: Downtown rooftop ramp",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "Downtown Vice City",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Parachute off a rooftop ramp and land in the circle/crowd.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
+    },
+    {
+     "name": "AudaCity Stunt: VCIA boat jumps + VICE CITY sign",
+     "cat": "activity",
+     "region": "vice-city",
+     "area": "VCIA",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "West side of VCIA: bike through boat jumps and clear the sign.",
+     "source": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/"
+    },
+    {
+     "name": "Sundown Airfield",
+     "cat": "activity",
+     "region": "leonard",
+     "area": "Waning Sands",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Plane",
+     "details": "Start of Catching a Whale - aerial tour of Leaf Links, harbour, cruise ship and Ocean Beach.",
+     "source": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/"
+    },
+    {
+     "name": "Leaf Links golf course",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Vice Beach",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Golf course; Dale Mamba mansion at the south end.",
+     "source": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/"
+    },
+    {
+     "name": "Dalton Island Club",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Dalton Island",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Exclusive island club (ferry/boat/heli); Spa Splendido arch; Mansion Thrax target.",
+     "source": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+    },
+    {
+     "name": "Kenton's shop",
+     "cat": "stranger",
+     "region": "keys",
+     "area": "Key Lento",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Kenton returns in Ch3 for Maritime Dispute (needs 3 Dive Sites).",
+     "source": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/"
+    },
+    {
+     "name": "Andy's house / Cellerica compound",
+     "cat": "stranger",
+     "region": "leonard",
+     "area": "Belville",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Lucia-only Cellerica chain (Andy, Cecilia).",
+     "source": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/"
+    },
+    {
+     "name": "Courtyard Bar",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Stockyard",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Lucia's start for Crosstown Traffic.",
+     "source": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/"
+    },
+    {
+     "name": "Stockyard Speedshop",
+     "cat": "shop",
+     "region": "vice-city",
+     "area": "Stockyard",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Drop-off for DWNPLY's car in Ride or Die; Vice Vinyl mod shop nearby.",
+     "source": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/"
+    },
+    {
+     "name": "Skeeter's bar",
+     "cat": "landmark",
+     "region": "grassrivers",
+     "area": "Hamlet",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "South of Hamlet; Company Property start. Airfield south of Hamlet nearby.",
+     "source": "https://www.powerpyx.com/gta-6-company-property-walkthrough/"
+    },
+    {
+     "name": "Sloppy Molly's",
+     "cat": "landmark",
+     "region": "grassrivers",
+     "area": "Watson Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Bar where Lucia meets Andrea (The Missing Link); cockfight warehouse across the street.",
+     "source": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/"
+    },
+    {
+     "name": "Mia's real-estate office",
+     "cat": "landmark",
+     "region": "grassrivers",
+     "area": "Hamlet",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "South Leonida Real Estate start (note on the door).",
+     "source": "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/"
+    },
+    {
+     "name": "Domestic Timbers garage",
+     "cat": "landmark",
+     "region": "leonard",
+     "area": "Balsero",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "1 parking space",
+     "details": "Earned from Collect the Tempesta.",
+     "source": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/"
+    },
+    {
+     "name": "Hathaway Apartments garage",
+     "cat": "landmark",
+     "region": "vice-city",
+     "area": "Hathaway Apartments",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "",
+     "details": "Walled garage; Zorrusso theft (climb the wall).",
+     "source": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/"
+    },
+    {
+     "name": "Orange SCOOP containers",
+     "cat": "stash",
+     "region": "vice-city",
+     "area": "Port Vice City",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Random loot",
+     "details": "With the Cut-off Tool (Meet the Heders) you can open orange SCOOP containers across Leonida; exact list unconfirmed.",
+     "source": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/"
+    }
+   ],
+   "cars": [
+    {
+     "name": "Granforma Zorrusso",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Hathaway Apartments",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$21,250 + $10,000 condition bonus",
+     "details": "Wish List #1 - stolen in the main mission Clonin' Keys, Makin' Gs (ground level, east side of the garage).",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Pegassi Vitello",
+     "cat": "vehicle",
+     "region": "leonard",
+     "area": "Waning Sands",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$17,150",
+     "details": "Mansion at the south-eastern tip of Waning Sands - right-side garage near the house. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Pegassi Infernus",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Crosstown",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$15,600",
+     "details": "Police lockup car park: south stairwell door code 5270 (from Randy), climb to the 7th floor, car near the stairwell; drive down the ramps. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Buckingham Windsor Drop",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$7,100",
+     "details": "Car dealership west of Dynamix Fitness - NE corner; drive out through the east wall. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Pegassi Toros",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Southside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$13,250",
+     "details": "Centre of the three hexagonal showrooms in the NE (reload a save if it's missing). Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Pegassi Tempesta",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Vespucci Island",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$16,300",
+     "details": "Rialto Islands: driveway of the house four north of the central road. (theclick.gg reports one via a repossession encounter.) Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Ascot Paragon",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$14,755",
+     "details": "Bayside dealership (west of Dynamix Fitness) - south corner; out through the east wall. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Ocelot Jugular",
+     "cat": "vehicle",
+     "region": "leonard",
+     "area": "Belville",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9,650",
+     "details": "Locked garage beside a house north of Peewees - Belville. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Buckingham Jubilee",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$15,650",
+     "details": "Bayside dealership, usually behind the front desk - drive out the front doors carefully. Another sits at the Piccia Furia house on Vespucci Island. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Grotti Itali RSX",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$16,600",
+     "details": "Bayside dealership, south corner; out through the east wall. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Pfister Growler",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Southside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$12,100",
+     "details": "Inside, north of the three hexagonal showrooms. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Bravado Gauntlet Hellfire",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Capri",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$9,200",
+     "details": "Covered parking of a hotel south-west of Hair by Clair (theclick.gg also reports one at a Hamlet junkyard). Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Piccia Furia",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Vespucci Island",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$20,200",
+     "details": "Rialto Islands: driveway of the house two north of the central road. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Benefactor Dubsta",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Bayside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$5,650",
+     "details": "Two parked left of the Bayside dealership entrance. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "x": 735,
+     "y": 875
+    },
+    {
+     "name": "Bravado Banshee",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Southside",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$3,150",
+     "details": "Centre of the three hexagonal showrooms (theclick.gg: also seen outside the Sweetbay Inn, Capri). Stealing it pops 'Capitol Offense' (Bronze). Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/"
+    },
+    {
+     "name": "Gallivanter Baller ST-D",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Casanova Island (Rialto Islands)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$20,200",
+     "details": "Driveway of the house two north of the central road on Casanova Island. Randy's Wish List (Key Cloner). Deliver undamaged to Leonida Auto World for full pay; damage lowers payout.",
+     "source": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "x": 810,
+     "y": 1025
+    },
+    {
+     "name": "Declasse Mamba GT",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Leaf Links (Vice Beach)",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$12,110 + condition bonus",
+     "details": "Dale Mamba: key in the red tray behind the living-room couch of the mansion at the south end; car in the driveway.",
+     "source": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+     "x": 850,
+     "y": 950
+    },
+    {
+     "name": "Truffade Thrax",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Dalton Island",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "$31,510",
+     "details": "Mansion Thrax: west side of the Dalton Island Club by the Spa Splendido arch; escape via the north ferry.",
+     "source": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+    },
+    {
+     "name": "Raul's Tempesta",
+     "cat": "vehicle",
+     "region": "leonard",
+     "area": "Balsero",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Sell ~$27,150 or register $11,600",
+     "details": "Collect the Tempesta - marked garage in Balsero; comes with the Domestic Timbers garage.",
+     "source": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/"
+    },
+    {
+     "name": "Schafter V12 (Car Service)",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Salton",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Mission car",
+     "details": "Centre of the covered area in the Salton chop shop; delivered to Randy.",
+     "source": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "x": 690,
+     "y": 1040
+    },
+    {
+     "name": "'32 Hustler",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Capri",
+     "chapter": 3,
+     "spoiler": 3,
+     "secret": false,
+     "loot": "Keep or sell",
+     "details": "Reward from Dubious Provenance Part 3.",
+     "source": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/"
+    },
+    {
+     "name": "Yago's race car",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Little Cuba",
+     "chapter": 3,
+     "spoiler": 3,
+     "secret": false,
+     "loot": "Keep or sell at Pay 'n' Spray",
+     "details": "Reward from Brother to Brother.",
+     "source": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/"
+    },
+    {
+     "name": "AudaCity Sandking",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Peacock Bay",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Sells for 10K+",
+     "details": "Papa Audacity's truck from Quit Your Job, Sell Your House - keep for the livery.",
+     "source": "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/",
+     "x": 680,
+     "y": 1040
+    },
+    {
+     "name": "'86 Rancher (winch)",
+     "cat": "vehicle",
+     "region": "vice-city",
+     "area": "Little Cuba",
+     "chapter": 3,
+     "spoiler": 0,
+     "secret": false,
+     "loot": "Free to borrow",
+     "details": "Parked behind Yasmani's shop - ready-made winch truck for ATM jobs.",
+     "source": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/"
+    }
+   ]
+  }
+ ]
+}

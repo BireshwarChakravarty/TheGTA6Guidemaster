@@ -1,0 +1,1810 @@
+{
+  "_sources": "Compiled 27 Nov 2026 mainly from PowerPyx per-mission walkthroughs (powerpyx.com/gta-6-*-walkthrough/), OutputLag mission guides, gamingpromax Chapter 2 guide, Beebom early-money spots, GTA Boom (Manatee Motel), Screenhype (Shirley's Rum stash), bloxodes (collectible cards, robberies). Conflicts are noted inline. Order follows PowerPyx's walkthrough order (some missions unlock in parallel).",
+  "chapters": [
+    {
+      "chapter": 1,
+      "summary": "Just Like Paradise: after a prison-set prologue as Lucia, you play Jason in the Leonida Keys, doing rent collection and smuggling jobs for his landlord Brian while getting the house ready for Lucia's release. Ends with a hard point of no return that costs you the Key Lento house.",
+      "missions": [
+        {
+          "name": "Prologue",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Story (automatic)",
+          "start": "Hamlet Correctional, Hamlet (Grassrivers / Vice-Dale County)",
+          "steps": [
+            "Optional: talk to your cellmates in the cell block.",
+            "Follow the prison guard through the cell block to the counsellor's office.",
+            "Meet counsellor Stefanie, who explains a supervised early-release program; her questions trigger a flashback.",
+            "In the flashback, rob the check-cashing store: aim at the teller, use the Threaten prompt, then grab the cash.",
+            "When a customer grabs you, follow the on-screen prompt to break free.",
+            "Flee the police across the rooftops toward the waterfront.",
+            "Escape by foot, water (swim, jet ski or boat from the docks) or a hotwired car; the arrest is scripted either way.",
+            "Back in the present, Stefanie notes Lucia listed Jason Duval's address as her home; the chapter proper begins."
+          ],
+          "tips": [
+            "Saving is greyed out for the whole Prologue (about 20-30 minutes) - finish it in one sitting.",
+            "Use Retry Checkpoint / Restart Mission from the pause menu if a section goes wrong.",
+            "Don't waste effort trying to stay free: the arrest always happens. Getting caught early is the quickest route."
+          ],
+          "choices": [
+            "Escape route (caught early / by water / by car) only changes a short counsellor scene."
+          ],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://outputlag.com/guides/gta-6-prologue-mission/"
+        },
+        {
+          "name": "Gone Fishing",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Cal",
+          "start": "Mariana County waters (starts right after the Prologue)",
+          "steps": [
+            "After the opening cutscene on Cal's boat, chase Donnie's plane.",
+            "Slow down next to each package dropped in the water so Cal can fish it out, then follow the pink line into the swamp.",
+            "Equip binoculars from the weapon wheel and watch the dock deal: the Kingfishers gang captures Donnie.",
+            "Land at the nearby dock and sneak into the Kingfishers camp on foot, crouching and knocking enemies out from behind.",
+            "Reach the shack at the far end of the camp, get inside past the guard and beat the brute who arrives with melee.",
+            "Untie Donnie, take the Zombix healing item and equip a weapon.",
+            "Optional: enter the white-and-red trailer on the left on the way out to take Donnie's cash.",
+            "Fight or sneak to the seaplane, fly to the pink marker, land on the water and taxi to Brian's Marina.",
+            "Cutscene: meet Brian, Jason's landlord and smuggling boss."
+          ],
+          "tips": [
+            "Zombix is the healing item: carry up to 5, buy more at convenience stores.",
+            "Leg/knee shots and stealth push your Criminal Profile toward Professional; kills push toward Psychopath.",
+            "Start studying animals with binoculars now - 100 of 255 animal studies count toward 100%.",
+            "Afterwards check Jason's mailbox for small cash from Donnie and Brian (reported $20 and $120)."
+          ],
+          "choices": [
+            "Stealth vs. combat (affects Criminal Profile only)."
+          ],
+          "rewards": "Jason's house in Key Lento unlocked as home. In-mission loot: Donnie's cash in the white-and-red trailer (optional), Zombix.",
+          "missable": "Donnie's cash in the trailer can only be grabbed during the escape.",
+          "trophy": "Just Like Paradise (reported by one guide; unconfirmed)",
+          "source": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/"
+        },
+        {
+          "name": "Gear Up (Pick Up Another Gun)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Jason",
+          "start": "Ammu-Nation near Jason's house, Key Lento",
+          "steps": [
+            "Take the car parked outside Jason's house and drive to the gun store (Ammu-Nation / Chuck's Tackle & Shot).",
+            "Look at the clerk (L2 + Triangle) to talk to him.",
+            "Buy a long gun: shotgun or tactical rifle (early on you can usually only afford the shotgun).",
+            "Exit the store - three Kingfishers pull up in a truck and open fire.",
+            "Kill all three to end the mission with a phone call."
+          ],
+          "tips": [
+            "Have your new gun ready the moment you step outside.",
+            "Dying respawns you at home and still completes the mission - no lasting impact."
+          ],
+          "choices": [
+            "Shotgun or tactical rifle."
+          ],
+          "rewards": "The long gun you buy. Loot the three Kingfishers' bodies for ammo/cash.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/"
+        },
+        {
+          "name": "Lab Fees (Collect Brian's Rent)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Brian",
+          "start": "Moonstone Boutique (locked shop with pink marker), Key Lento",
+          "steps": [
+            "Call Brian, then enter the boutique to start.",
+            "Talk to the clerk behind the register - he can't pay the rent.",
+            "Punch him once; he offers acid from the back room instead.",
+            "Open the keypad door in the corner with code 0420 (clerk tells you; also on a notepad in the room).",
+            "Grab the acid from the hidden lab; loot the cash register on the way out.",
+            "Call Brian - he tells you to drop it at his lockup to the south.",
+            "At Brian's Lockup (green map icon) enter door code 7700 and put the acid in the stash."
+          ],
+          "tips": [
+            "Brian's Lockup is a fence: it buys narcotics, jewellery and marked bills. More fences unlock later (green icons).",
+            "Stolen goods go in a bag - you can stash the bag in your car's trunk.",
+            "No bank account yet, so the payment arrives later in Jason's mailbox."
+          ],
+          "choices": [],
+          "rewards": "$600 (mailed to Jason's mailbox later). In-mission loot: boutique cash register (reported ~$12), acid from the lab. Some guides report a smaller immediate payout plus a delayed payment.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/"
+        },
+        {
+          "name": "Just a Scratch (Fix Your Car)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Jason / Joey",
+          "start": "Coastal Auto Care / Pay 'n' Spray near Jason's house, Key Lento",
+          "steps": [
+            "Drive the '70 Ganado to the marker near Jason's house.",
+            "Talk to Joey outside the garage.",
+            "Drive into the garage.",
+            "Select Full Engine restore (free this time).",
+            "Go to Cosmetics > Respray and pick any colour."
+          ],
+          "tips": [
+            "If you wrecked the Ganado, manual save and reload - you respawn at home with the car parked outside.",
+            "Upgrades you buy for the Ganado are lost when the car is replaced later in the story.",
+            "Stolen cars can't be registered as personal vehicles until Chapter 2 (Moses)."
+          ],
+          "choices": [
+            "Respray colour."
+          ],
+          "rewards": "Free engine repair and respray (one time). OutputLag says restoring the stock engine costs $100.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/"
+        },
+        {
+          "name": "Unwanted Attention (Go See Cal)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Cal",
+          "start": "Cal on the beach in north Key Lento",
+          "steps": [
+            "Drive with Cal northwest to the Hamlet impound; he installs the police scanner app on the way.",
+            "Climb the fence, then the containers in the back corner, and drop over the next fence.",
+            "Find the red Imponte Phoenix at the back, hooked to a tow truck; get in the tow truck and press R3 to unhook it.",
+            "Jump into the Phoenix and wait at the gate until it slowly opens - police will spot you.",
+            "Lose the cops: corners, off-road, then a long straight; tap Square to shake off a guard grabbing you.",
+            "Respray the Phoenix at the Pay 'n' Spray in Hamlet.",
+            "Park it in Brian's garage nearby and take the cash in the back room ($150).",
+            "Open the item wheel and change hat and glasses so police no longer recognise you.",
+            "Buy a new outfit at the store next door with the $150."
+          ],
+          "tips": [
+            "Stealth through the impound: knocking out guards alerts a police patrol.",
+            "Police remember your outfit and car - respray, swap vehicles or change headwear to shed recognition.",
+            "Hold Circle while driving to crouch behind the wheel.",
+            "Scan cars with the Waink app: 200 of 277 base models count toward 100%.",
+            "Keep damage low on the Phoenix or the mission can fail."
+          ],
+          "choices": [],
+          "rewards": "Police radio scanner app; $150 cash in Brian's garage (some guides report $350).",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"
+        },
+        {
+          "name": "Pipework (Collect Mandy's Rent)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Brian / Mandy",
+          "start": "Mandy's house, Key Lento",
+          "steps": [
+            "Talk to Mandy outside her house; she won't pay until her kitchen sink is fixed.",
+            "Follow her into the bedroom (listen or interrupt to ask for the plunger).",
+            "Pick up the plunger from the bathroom floor across from the bedroom.",
+            "Interact with the kitchen sink, tap R3 to plunge, then R2 to use the wrench on the pipe.",
+            "Mandy makes a pass and offers a cigar; Jason refuses and she throws the cigar box into the street.",
+            "Pick the cigar up from the street as you leave."
+          ],
+          "tips": [
+            "Requires Gear Up, Lab Fees, Just a Scratch and Unwanted Attention.",
+            "Shirley calls you over on the way here - accept Get Shirley's Rum (missable)."
+          ],
+          "choices": [
+            "Interrupt Mandy or let her talk - same outcome."
+          ],
+          "rewards": "Macizo Cigar (pick it up from the street).",
+          "missable": "The cigar is only obtainable by grabbing it from the street before leaving.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/"
+        },
+        {
+          "name": "Get Shirley's Rum",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Shirley (neighbour)",
+          "start": "Shirley's house next to Jason's, Key Lento",
+          "steps": [
+            "Answer Shirley when she calls out (after the first four Chapter 1 jobs) and agree to fetch rum.",
+            "Go to Three Sheets Liquor, south of Jason's house (marked).",
+            "Look at the clerk and ask for Shirley's rum (it's on her tab).",
+            "Optional: ask about the bird noises - this marks the Exotic Animals Front illegal operation behind the store.",
+            "Optional robbery: go through the door by the clerk, down the corridor into the back room and out the back door; beat the man inside, three more from outside and a red-shirt gunman.",
+            "In the back lot, talk to the red-and-blue parrot in the central cage; it points to the generator.",
+            "Facing the parrot, open the vent in the back-left corner by the yellow generator for the cash, then loot the office and bodies.",
+            "Return the rum to Shirley (re-grab a bottle from the back storage if you dropped it)."
+          ],
+          "tips": [
+            "Fists are enough for the back-lot fight if you rush each enemy.",
+            "Clear the Exotic Animals Front before Tourist Trap for easy early money."
+          ],
+          "choices": [
+            "Ask about the bird noises (unlocks the robbery) or not."
+          ],
+          "rewards": "Focus increase, Professional rating increase. Optional Exotic Animals Front loot: about $1,300 in the generator vent, about $900 in the back-room safe plus valuables, about $100 in the register (Beebom).",
+          "missable": "Chapter 1 only - gone once you start Tourist Trap. Not needed for trophies/100%.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
+        },
+        {
+          "name": "Steal the Scooter",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Shirley",
+          "start": "Shirley's house, Key Lento (about a day after Get Shirley's Rum)",
+          "steps": [
+            "Watch Shirley argue with neighbour Peggy, who uses a mobility scooter; Shirley then asks you to steal it.",
+            "Go to Peggy's house behind Shirley's across the water (swim or take the road round).",
+            "Find the scooter in the driveway beside the stairs.",
+            "Peggy comes out shouting - lie to her or just jump on.",
+            "Ride back along the road; Peggy chases but falls over halfway.",
+            "Drive the scooter in through Shirley's open porch door to finish."
+          ],
+          "tips": [],
+          "choices": [
+            "Lie to Peggy or ignore her."
+          ],
+          "rewards": "None",
+          "missable": "Chapter 1 only - gone once you start Tourist Trap.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/"
+        },
+        {
+          "name": "Hey Arnold! (Meet Brian)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Brian (calls a few minutes after Pipework)",
+          "start": "Pool bar, south Key Lento (Crastenburg Hotel pool bar per OutputLag)",
+          "steps": [
+            "Talk to Brian at the pool bar and get into his car.",
+            "Drive to the nearby liquor store and pick up Cal.",
+            "Follow the pink search area south; take the first road on the left and find Arnold outside a small building.",
+            "The meeting goes wrong - Arnold's men open fire.",
+            "Chase Arnold's car while bikers shoot at you; aim L1 / fire R1 from the car, L3+R3 for slow-motion aiming.",
+            "Stunt jumps over the bridge ramps trigger automatically.",
+            "Chase Arnold on foot to the docks, where he surrenders.",
+            "Decide whether to kill or spare him, then meet Brian at the pool party (you meet Kenton Rees here)."
+          ],
+          "tips": [
+            "Completed stunt jumps stay on the map under the Exploration (magnifier) filter.",
+            "If you kill Arnold, grab his drops (pistol ammo etc.) on the dock before the cutscene."
+          ],
+          "choices": [
+            "Spare Arnold: he swims away for good; logged as Restrained (helps a Professional profile).",
+            "Kill Arnold: logged as Violent; Brian calls Jason 'a cold one'. Story result is identical. (One guide reports cash differences - $20,000 for killing / a $10,000 text for sparing - unconfirmed.)"
+          ],
+          "rewards": "None confirmed. In-mission loot: Arnold's drops if killed.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/"
+        },
+        {
+          "name": "Island Dreams (Work for Kenton)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Kenton Rees",
+          "start": "Kenton's Island Dreams dive shop by the beach, Key Lento",
+          "steps": [
+            "Talk to Kenton; three bachelor-party divers join you.",
+            "Drive the boat to the marked dive spot in the Atlantic.",
+            "Interact with the yellow scuba gear on the back of the boat and jump in.",
+            "Swim through the underwater trench to the shipwreck with the bachelors.",
+            "Equip the Metal Detector (bottom-right of the weapon wheel) and sweep the pink area until the light goes green.",
+            "Open the golden chest icons on the seafloor outside the wreck - find all three treasures.",
+            "Lift the grate to free Dobbs, who is stuck in the ship.",
+            "Equip the Arras Bullhead harpoon (left of the weapon wheel) when the shark appears.",
+            "Shoot the shark twice (or don't) and swim back to the boat."
+          ],
+          "tips": [
+            "Hold R1 near fish to scan them for the 100% checklist.",
+            "Unlocks Kenton's 'Search the Dive Sites' treasure questline (purple chest icons)."
+          ],
+          "choices": [
+            "Save Dobbs from the shark or let it eat him - only the final cutscene dialogue changes."
+          ],
+          "rewards": "$400. In-mission loot: three treasure chests on the wreck.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/"
+        },
+        {
+          "name": "Jason's House Repairs",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Jason (house to-do list)",
+          "start": "Jason's house, Key Lento",
+          "steps": [
+            "Fix Steps: at the front stairs by the plank pile near the mailbox, hold L2+R2 to pull up three worn steps and nail in new planks.",
+            "Fix Leaky Roof: climb the yellow ladder by the front door and nail new shingles over the damaged ones.",
+            "Fix Railing: on the BACK deck beside the weight rack, hold Triangle on the gap and nail in the boards.",
+            "Fix Wall: in the bedroom (front door, then left) lift each drywall panel into place and drill it in.",
+            "Paint Wall: use the paint cans by the dresser - choose Tropical Green, Stormy Blue or Pastel Peach."
+          ],
+          "tips": [
+            "All materials are on site - costs $0.",
+            "Do these before Feng Shui/Coming Home; Lucia notices them in the homecoming cutscene.",
+            "Wall colour can't be changed afterwards.",
+            "Feed Jason's snake in the main-room tank once a day for a small Focus boost."
+          ],
+          "choices": [
+            "Wall paint colour."
+          ],
+          "rewards": "'House repairs complete' message and Lucia relationship boost.",
+          "missable": "Jason's house is lost at the end of Chapter 1. Floorboard stash cash does not carry over - spend or bank it.",
+          "trophy": "",
+          "source": "https://outputlag.com/guides/gta-6-jasons-house-repair/"
+        },
+        {
+          "name": "Feng Shui (Meet Cal)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Cal (text)",
+          "start": "Jason's house, Key Lento",
+          "steps": [
+            "Enter the house, grab a beer from the fridge and sit on the couch with Cal.",
+            "Help Cal move the TV, coffee table, couch and chair before Lucia comes home.",
+            "Play Tenebrae Lux on the console: walk to the locked door on the right and try to climb the hill (it ends on its own).",
+            "Play Street Trash III - it's timed and unwinnable; die or let it run out.",
+            "Overnight cutscene; in the morning Hamlet Correctional calls to say Lucia is being released."
+          ],
+          "tips": [
+            "If the call doesn't come after Island Dreams: buy the long gun, fix the Ganado and do the house repairs, then wait.",
+            "If the console game stalls, pause and choose Exit Game.",
+            "Unlocks Lucia's prep errands (groceries, flowers, necklace, haircut, clothes) and Cal's fishing challenge."
+          ],
+          "choices": [
+            "Re-move the coffee table or accept the first spot - Cal just dithers, same result."
+          ],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/"
+        },
+        {
+          "name": "Pick Up Groceries & Drop Off Groceries",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Lucia",
+          "start": "Marked grocery store, Key Lento",
+          "steps": [
+            "Enter the marked store.",
+            "Pick up any 3 products with pink markers (paid automatically as you take them).",
+            "Leave and put the groceries in your car's trunk.",
+            "Drive to Jason's house.",
+            "Take the groceries out of the trunk and carry them inside for a short cutscene."
+          ],
+          "tips": [
+            "Any 3 items work - grab the closest."
+          ],
+          "choices": [],
+          "rewards": "Lucia relationship boost.",
+          "missable": "Must be done before Coming Home.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/"
+        },
+        {
+          "name": "Buy Flowers",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Lucia",
+          "start": "Flower stand, south Key Lento",
+          "steps": [
+            "Go to the flower stand in south Key Lento.",
+            "Talk to the merchant.",
+            "Buy a Large Bouquet ($10) or Roses ($25) - they're delivered home automatically."
+          ],
+          "tips": [
+            "PowerPyx recommends the Roses."
+          ],
+          "choices": [
+            "Large Bouquet ($10) or Roses ($25)."
+          ],
+          "rewards": "Lucia relationship boost.",
+          "missable": "Must be done before Coming Home.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/"
+        },
+        {
+          "name": "Buy Lucia a Necklace",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Lucia",
+          "start": "The Siren's Chest jewellery store, south Key Lento (next to the barbershop)",
+          "steps": [
+            "Go to The Siren's Chest.",
+            "Talk to the clerk and order the custom gold chain engraved with Tommy's name.",
+            "Pay $475 (PowerPyx's Coming Home page says $425)."
+          ],
+          "tips": [
+            "Short on cash? Rob store registers or clear the Exotic Animals Front.",
+            "Strongly recommended: the necklace is used as collateral at the Starlet Motel in Chapter 2 (Overnight Charges)."
+          ],
+          "choices": [],
+          "rewards": "Lucia relationship boost; necklace becomes motel collateral in Chapter 2.",
+          "missable": "Must be bought before Coming Home.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/"
+        },
+        {
+          "name": "Get The Chop",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Lucia",
+          "start": "Barbershop next to The Siren's Chest, south Key Lento",
+          "steps": [
+            "Go to the barbershop beside the jewellery store.",
+            "Talk to the clerk and pay for any haircut.",
+            "Optionally pick a hair colour and beard style."
+          ],
+          "tips": [
+            "Bought hairstyles aren't saved like clothes - switching back costs money again."
+          ],
+          "choices": [
+            "Hairstyle, colour, beard."
+          ],
+          "rewards": "Lucia relationship boost.",
+          "missable": "Must be done before Coming Home.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/"
+        },
+        {
+          "name": "Get Lucia's Clothes",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Lucia / Andy",
+          "start": "Manatee's Rest bar, north Key Lento",
+          "steps": [
+            "Answer the call from Andy (Unknown Caller) some time after Feng Shui.",
+            "Go to the Manatee's Rest bar in north Key Lento and ask the bartender for Andy.",
+            "Find Andy cleaning tables and follow her to her car.",
+            "Take the bag of clothes and put it in your car's trunk, then close it.",
+            "Keep the bag in the trunk until you pick Lucia up in Coming Home."
+          ],
+          "tips": [
+            "Don't carry the bag into shops or get arrested - you can lose it."
+          ],
+          "choices": [],
+          "rewards": "Lucia relationship boost; Lucia changes clothes at the bar in Coming Home.",
+          "missable": "Must be done before Coming Home.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/"
+        },
+        {
+          "name": "Catch a Bigger Fish (Cal)",
+          "type": "side",
+          "character": "Jason",
+          "giver": "Cal (text after Feng Shui)",
+          "start": "Gambit Bay, Mariana County",
+          "steps": [
+            "Get a boat (fishing boats usually moor at the docks near The Rusty Anchor).",
+            "Drive to the fishing spot in Gambit Bay from Cal's text.",
+            "Open the vehicle menu and choose Anchor.",
+            "Equip the fishing rod (bottom-right of the weapon wheel) with the Small Saltwater Lure.",
+            "Cast, hook and land a stoplight parrotfish over 2 lbs.",
+            "Press X to send the catch to Cal."
+          ],
+          "tips": [
+            "The basic lure is enough."
+          ],
+          "choices": [],
+          "rewards": "Focus increase.",
+          "missable": "May vanish during the story but reportedly returns later.",
+          "trophy": "Baited My Tackle (Bronze)",
+          "source": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"
+        },
+        {
+          "name": "Search the Dive Sites / Check in with Kenton",
+          "type": "side",
+          "character": "Jason",
+          "giver": "Kenton Rees",
+          "start": "Island Dreams shop, Key Lento (after Island Dreams)",
+          "steps": [
+            "Kenton marks dive sites (purple chest icons); take a boat with scuba gear to a site.",
+            "Dive and sweep with the metal detector until every treasure at the site is found (map shows counts).",
+            "Bring treasures back to Kenton to sell.",
+            "After 3 sites, visit Kenton at his shop when he calls (Check in with Kenton) - cutscene with Todd harassing him.",
+            "Kenton then marks 3 more sites; the final 2 unlock after the later mission 'Maritime Dispute'."
+          ],
+          "tips": [
+            "7 sites, 41 treasures: Nuestra Senora De La Etica Laxa (5), Nuestra Senora De La Noche (7), Urca De Cinco Torres (6), Nuestra Senora Lujuriosa (6), Urca De Santa Sierra (6), Bobcat Dive Site (6), Belpoint Strait (5).",
+            "5 of 7 sites are needed for 100%.",
+            "Gold coins sell for about $200 each; one Beebom run of treasure paid $2,600."
+          ],
+          "choices": [],
+          "rewards": "Treasure to sell (coins, pipes, candlesticks, spoons, chests).",
+          "missable": "Kenton disappears after Tourist Trap but returns later - not missable.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+        },
+        {
+          "name": "Search for the Skunk Ape (Kirk)",
+          "type": "side",
+          "character": "Both",
+          "giver": "Kirk (flyer, then phone)",
+          "start": "Read Kirk's flyer (one at Skeeter's bar, Hamlet), call Kirk; marker in the Mariana County swamps (night only)",
+          "steps": [
+            "Go to the marker at night and meet Kirk at his truck.",
+            "Follow Kirk's drone through the woods.",
+            "At the nesting site, exhaust the dialogue, then head deeper into the circular search area.",
+            "Check the feeding site in the centre, then the claw marks on a tree just east of it.",
+            "Chase Mr. Mangrove (you can't catch him).",
+            "Inspect the tree effigy at the woods' edge; a wild boar appears.",
+            "Run back to Kirk's truck; the boar rams you and Kirk saves you."
+          ],
+          "tips": [
+            "Equip the flashlight (bottom-right of the weapon wheel).",
+            "Sleep in bed to skip to night."
+          ],
+          "choices": [],
+          "rewards": "$1,000",
+          "missable": "",
+          "trophy": "Part of the Strangers & Freaks (Silver) questline.",
+          "source": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"
+        },
+        {
+          "name": "Search for Tree Effigies (Kirk)",
+          "type": "side",
+          "character": "Both",
+          "giver": "Kirk (text after Skunk Ape)",
+          "start": "Search area in the Pelican Valley swamps",
+          "steps": [
+            "Wait for Kirk's text after Search for the Skunk Ape.",
+            "Go to the marked search area in Pelican Valley.",
+            "Find and inspect all 3 tree effigies, in any order.",
+            "The quest completes automatically after the third."
+          ],
+          "tips": [
+            "The final part, Help Kirk Find Mr. Mangrove, needs Chapter 2+ and the same character."
+          ],
+          "choices": [],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"
+        },
+        {
+          "name": "Coming Home (Lucia's Release)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Lucia / Hamlet Correctional",
+          "start": "Hamlet Correctional, Hamlet",
+          "steps": [
+            "Optional prep: groceries, flowers, necklace, haircut, Lucia's clothes in the trunk, house repairs.",
+            "Sleep until morning if the release call hasn't come yet.",
+            "At Hamlet Correctional talk to the reception guard, meet Lucia at the gate and walk her to the car.",
+            "Drive to the Rusty Anchor bar north of Key Lento; Lucia changes in the bathroom if you brought the clothes.",
+            "Meet Cal and Donnie; buy two Pindayho beers ($6) and carry them out to Lucia behind the bar.",
+            "Drink the shot on the back bar; optionally help Cal swipe on a dating app or turn down Donnie's cocaine.",
+            "Kat and Mattia arrive; dance with Lucia (left stick toward her) until Andy turns up.",
+            "Find Mattia on the phone behind the bar, bring him a beer, then play pool with him.",
+            "Aviators interrupt: fight them outside (block when their shoulders wind up).",
+            "Run from the police with Lucia to the beach, then go home for the cutscene."
+          ],
+          "tips": [
+            "Doing all prep errands starts the relationship at 3/4 ('Crazy in Love'); keep it up for 'Hot Together' in Chapter 2.",
+            "Turn on all HUD/progress notifications (Settings > UI) to see relationship popups."
+          ],
+          "choices": [
+            "Dating-app and cocaine dialogue options have no effect."
+          ],
+          "rewards": "Lucia moves into Jason's house.",
+          "missable": "Lucia's prep errands (groceries, flowers, necklace, chop, clothes) must be done before this mission.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/"
+        },
+        {
+          "name": "Clean Up After Donnie (Donnie's Drop)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Donnie (call the morning after Coming Home)",
+          "start": "Swamp dock southwest of Hamlet",
+          "steps": [
+            "Talk to the fisherman on the dock.",
+            "Inspect the package on the shore under the roof to his right; he says the gang went downriver.",
+            "Take the boat beside the package south to the marked shack.",
+            "Kill the three Kingfishers there.",
+            "Enter the shack and grab the cocaine.",
+            "Boat to Key Lento and put the bag in the container at Donnie's trailer (green fence icon)."
+          ],
+          "tips": [
+            "Can be done before or after Buck Me; Down to Earth needs both."
+          ],
+          "choices": [],
+          "rewards": "$600 (mailed to Jason's mailbox later). Loot the three Kingfishers' bodies.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/"
+        },
+        {
+          "name": "Buck Me (Set Up Bank Account)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Lucia (call about half a day after Coming Home)",
+          "start": "Fleeca bank, Key Lento",
+          "steps": [
+            "Go inside and talk to the teller, who sends you to the manager.",
+            "Follow the manager from the corner table into his office.",
+            "Your credit is too poor for an account, so he offers the BuckMe fintech app.",
+            "After the cutscene back home, open the purple 'B' BuckMe app on your phone.",
+            "Go to Checking Account > Buck Yourself and move $100 into Family Savings."
+          ],
+          "tips": [
+            "Family Savings can never be withdrawn but can never be lost either.",
+            "Vendors take pocket cash only up to $999; bigger buys go through BuckMe.",
+            "Pocket cash is lost on death/arrest; checking loses only a smaller share.",
+            "Use BuckMe's ATM Finder to deposit cash."
+          ],
+          "choices": [],
+          "rewards": "$100 welcome gift; BuckMe app, ATM deposits and Family Savings.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
+        },
+        {
+          "name": "Down to Earth (Meet Brian)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Brian",
+          "start": "Brian's marina office, Key Lento",
+          "steps": [
+            "Talk to Brian in the marina office and follow him out to Cal at the boat.",
+            "Pressure-wash the boat (L2+R2) until the green grime is gone; Lucia arrives.",
+            "Fly the seaplane with Lucia to the far northwest of Mariana County and land near the boat.",
+            "While Lucia flies, use the stick to hook the drug package out of the water.",
+            "The smugglers want payment you don't have - win the gunfight.",
+            "Fly to three drop points and land on the water; Lucia drops the packages (the third from the air after the coastguard gets suspicious).",
+            "Land at the dock and rush home - Lucia's parole officer is on the way.",
+            "Hide the drugs in the washing machine under the house, then let Lucia talk the officer away.",
+            "Follow Lucia to the terrace and meditate with her (first of 18 meditation spots)."
+          ],
+          "tips": [
+            "Limb shots keep smugglers alive (Professional); kills push Violent."
+          ],
+          "choices": [],
+          "rewards": "Meditation unlocked. Loot the smugglers after the gunfight.",
+          "missable": "Jason's house meditation spot is gone after Chapter 1.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/"
+        },
+        {
+          "name": "Deposit Cash Into BuckMe",
+          "type": "main",
+          "character": "Jason",
+          "giver": "BuckMe app",
+          "start": "Any ATM (one near Jason's house); start via Map > Story (storybook icon)",
+          "steps": [
+            "Open BuckMe and use ATM Finder - Set Destination.",
+            "Go to the ATM near Jason's house.",
+            "Deposit some pocket cash into savings."
+          ],
+          "tips": [
+            "Bank everything before Tourist Trap - pocket cash is lost at the end of Chapter 1."
+          ],
+          "choices": [],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/"
+        },
+        {
+          "name": "Save for the Future",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "BuckMe app",
+          "start": "Anywhere (Map > Story list)",
+          "steps": [
+            "Move cash from checking to Family Savings in the BuckMe app.",
+            "Buckin' Broke: $5,000 saved -> $15,000 checking limit.",
+            "BuckeDry: $10,000 -> $100,000 limit, 20% off RydeMe.",
+            "BuckMe Gold: $100,000 -> $500,000 limit, 20% off garage purchases.",
+            "BuckMe Premium: $500,000 -> $2,000,000 limit, 10% off liveries (given automatically at the start of Chapter 4).",
+            "Optional: Rich as Buck $1,000,000 and $2,000,000 final tier (gain back $200,000 interest)."
+          ],
+          "tips": [
+            "Each next goal unlocks only after more story progress.",
+            "Have at least $5,000 in Family Savings before Recalibration/Tourist Trap."
+          ],
+          "choices": [],
+          "rewards": "Higher checking limits and passive discounts.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
+        },
+        {
+          "name": "Find the Lost Drugs",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Donnie / Brian (call after Down to Earth)",
+          "start": "Four search zones across the Grassrivers swamps (Mariana County)",
+          "steps": [
+            "Recreation Area (southernmost zone): kill 3 guards and shoot down the package in a beach tree; second package at the end of the south docks in the water.",
+            "Burned Houses: package on the south shore in front of the second burned house (from the east).",
+            "Burned Houses: package inside the lone burned house on the north shore.",
+            "Burned Houses: package in the blue kids' pool by the slip-and-slide on the southwest edge.",
+            "Pelican Valley: scare off the alligators and grab the two packages lying close together.",
+            "Thorpe Adventures (north zone): the package is open and empty - enter the shed, kill 2 men and take the Half Brick of Cocaine.",
+            "Drop the bag at Donnie's trailer."
+          ],
+          "tips": [
+            "Packages beep and flash yellow.",
+            "Don't die or lose the bag - you lose the drugs."
+          ],
+          "choices": [],
+          "rewards": "No fixed payout - sell the drugs to Brian or Donnie (fences). Loot: 7 packages + Half Brick of Cocaine.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/"
+        },
+        {
+          "name": "Day Release (Meet Mattia & Kat)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Mattia (call after Down to Earth)",
+          "start": "The Rusty Anchor bar, Key Lento - order a drink from the back bartender",
+          "steps": [
+            "Burim removes Lucia's ankle monitor; get in the speedboat (shaking Mattia's hand is optional).",
+            "Drive the boat behind the bar to Mattia's yacht off the Vice City coast.",
+            "Race Mattia on jet skis over the ramps (result doesn't matter).",
+            "As Lucia, shoot champagne bottles out of the air in slow-motion (hit all three for a bonus line).",
+            "As Lucia, check on Kat and pick any dress.",
+            "Find Mattia in the middle room on the lowest deck (two decks down).",
+            "Keep up with Mattia in a sports car through night-time Vice City, then race to the Huxley Motel.",
+            "Follow Mattia into the Nine1Nine nightclub; as Lucia dance with Jason.",
+            "At the hotel, go through the right door at the end of the hallway; when security is alerted jump from the balcony into the pool.",
+            "You return to Key Lento as Jason."
+          ],
+          "tips": [
+            "Reset the sports car to repair it fully if you crash.",
+            "This is your first taste of Vice City - don't expect to free-roam it yet."
+          ],
+          "choices": [
+            "Lucia goes with Jason after the yacht scene (relationship up) or goes solo.",
+            "Holding hands at the club and hotel can raise the relationship."
+          ],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/"
+        },
+        {
+          "name": "Clock Out",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Lucia (phone call)",
+          "start": "Key Lento Community Center",
+          "steps": [
+            "Accept Lucia's daytime call after Day Release (she finished her shift early).",
+            "Drive (any car, stolen is fine) to the Key Lento Community Center before 4pm.",
+            "Pick her up.",
+            "Drive her home; she gets out and the mission completes."
+          ],
+          "tips": [
+            "Walking makes her complain - bring a car.",
+            "The call may need 'Crazy in Love' (3/4) relationship and doesn't always trigger."
+          ],
+          "choices": [
+            "Accept or decline the call (declining skips it)."
+          ],
+          "rewards": "Lucia relationship boost.",
+          "missable": "Fails if you arrive after 4pm; Chapter 1 only.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
+        },
+        {
+          "name": "Clear Skies (Join Donnie on a Job)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Brian (call) / Donnie",
+          "start": "Seaplane at Southwind, Mariana County (afternoon only)",
+          "steps": [
+            "Meet Donnie at the seaplane; he sends you to Brian at a nearby tiki bar.",
+            "Take off by driving the plane off the road into the water (safer than a road takeoff).",
+            "Fly to the intercept point in the southeast ocean and find Pilot Pete's plane.",
+            "Fly directly above it to mask its radar signature and escort it to the swamp airstrip.",
+            "Fly on to the northwest swamp airstrip and land.",
+            "Meet Donnie and his Devil's Dozen contact on foot; the deal collapses and Final Chapter bikers grab Donnie.",
+            "Kill the bikers from cover, clear the next building up the airstrip and untie Donnie.",
+            "Protect Donnie outside, then hold off the big wave while he boards the seaplane.",
+            "Grab a bike, chase the plane to the meeting point east of Watson Bay and board to finish."
+          ],
+          "tips": [
+            "Scan the bikers' motorcycles with Waink (hold d-pad up).",
+            "If Donnie dies you restart at the checkpoint."
+          ],
+          "choices": [],
+          "rewards": "None. Loot the bikers' bodies.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/"
+        },
+        {
+          "name": "Building a Life",
+          "type": "main",
+          "character": "Both",
+          "giver": "Jason / Lucia",
+          "start": "Jason's house, Key Lento (automatic after Clear Skies)",
+          "steps": [
+            "Interact with the left side of the flat-pack coffee table and help with the screws.",
+            "Jason notices the parts are in the wrong order - unscrew and start over.",
+            "Take the glass top from the box behind Lucia and place it on the table.",
+            "Watch the cutscene."
+          ],
+          "tips": [],
+          "choices": [],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/"
+        },
+        {
+          "name": "Swamped (Meet Brian)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Brian",
+          "start": "Back room of Brian's Marina, Key Lento",
+          "steps": [
+            "Ride with Brian in his truck to the Kingfishers camp in northwest Mariana County.",
+            "Talk to the Kingfisher at the entrance and follow Brian on foot to the pig pen.",
+            "Wait while Brian talks to Doug, then inspect the pen.",
+            "Survive the Kingfishers ambush and follow Brian's green dot.",
+            "Take the helicopter on the left and chase the boat carrying Lori.",
+            "Shoot ground enemies from the helicopter to protect her (she is always moved to another boat).",
+            "Continue by boat, pull alongside Lori's boat and hold jump to board.",
+            "Mash attack in the QTE to finish the fight."
+          ],
+          "tips": [
+            "Requires Day Release, Clear Skies and Building a Life.",
+            "Stay very close when jumping boats or the prompt won't trigger; move fast or the engine gets shot out."
+          ],
+          "choices": [
+            "Back home, tell Lucia about Brian's retirement plans (recommended) or keep quiet."
+          ],
+          "rewards": "None",
+          "missable": "Not telling Lucia loses a relationship boost.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-swamped-walkthrough/"
+        },
+        {
+          "name": "Don Gone (Head to Donnie's Trailer)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Brian",
+          "start": "Donnie's trailer, Key Lento (automatic after Swamped)",
+          "steps": [
+            "Enter the trailer and take the bag on the bed.",
+            "Use Focus (L3+R3) to highlight items and pack them: photo above the bed by the TV, flight schedule on the nightstand under the Patriot Beer sign, clothes on the shelf, Donnie's ID right of the door, map on the fridge.",
+            "Play the message on Donnie's phone.",
+            "Optional: take the 'Do one for Donnie' drugs (lower health, temporary stamina boost).",
+            "Three Aviators from the bar fight show up - fight them or run to the car.",
+            "OPEN THE TRUNK of Donnie's '85 Blista and take the H&L .38 (and stash bag).",
+            "Drive north out of Key Lento.",
+            "Destroy the car: douse it with the gas can from the trunk and ignite, or drive it into the ocean."
+          ],
+          "tips": [
+            "Make a manual save before starting."
+          ],
+          "choices": [
+            "Fight or flee the Aviators; burn or sink the car."
+          ],
+          "rewards": "Donnie's H&L .38 (unique revolver variant) in the trunk; a stash bag reported at $1,200 also in the trunk.",
+          "missable": "Donnie's H&L .38 is lost forever if you destroy the car before opening the trunk.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+        },
+        {
+          "name": "Donnie's Lost Drugs",
+          "type": "optional",
+          "character": "Jason",
+          "giver": "Brian",
+          "start": "Atlantic off the north coast of Key Lento (automatic after Swamped)",
+          "steps": [
+            "Steal a boat on the Key Lento coast (swimming is too slow).",
+            "Drive to the pink search area.",
+            "Dive in the southeast part of the area to find the sunken boat.",
+            "Open the compartment at the back and take the cocaine.",
+            "Deliver it to Brian's Lockup."
+          ],
+          "tips": [],
+          "choices": [],
+          "rewards": "$1,200 for fencing the cocaine to Brian.",
+          "missable": "Chapter 1 only (do it before Recalibration).",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/"
+        },
+        {
+          "name": "Recalibration (Talk to Lucia)",
+          "type": "main",
+          "character": "Jason",
+          "giver": "Lucia",
+          "start": "Jason's house, Key Lento",
+          "steps": [
+            "Buy any 6-pack from the fridge at the marked liquor store.",
+            "Drive to Cal's house and talk to him on the lounger by the water.",
+            "Boat about 2 minutes to the marked fishing spot.",
+            "Fish: cast with L2+R2, rotate the right stick, press R2 on a bite, steer opposite to the fish and reel fast.",
+            "Return to Cal's dock and use the grill to his right.",
+            "Cook all 3 fish evenly until both sides are well done.",
+            "Follow Lucia to the front of Cal's house and drive her home."
+          ],
+          "tips": [
+            "POINT OF NO RETURN AHEAD: make a permanent manual save in a separate slot before Tourist Trap.",
+            "Put at least $5,000 into Family Savings first.",
+            "If Lucia freezes or won't follow, fail and retry the checkpoint."
+          ],
+          "choices": [],
+          "rewards": "None",
+          "missable": "Last free-roam in Chapter 1 before Tourist Trap. Finish Shirley's errands, Clock Out, Donnie's Lost Drugs, illegal operations and spend/bank the house stash first.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/"
+        },
+        {
+          "name": "Tourist Trap (Take Up Mattia's Offer)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Lucia / Mattia",
+          "start": "South beach, far south Key Lento - talk to Lucia picking up trash",
+          "steps": [
+            "Go up the ramp at the Visitor Center and walk the long path to the lockers; take the bag.",
+            "Return to the car - police arrest you in a setup.",
+            "Follow the cops inside; corrupt Captain Mendez arrives and his men open fire.",
+            "Jason slips his cuffs and reaches the bag but is badly wounded.",
+            "Switch to Lucia, shoot the attacker and clear the remaining cops.",
+            "Carry Jason to the docks while firing a pistol one-handed.",
+            "Drive the boat into open water along the pink waypoint and on to Cal's house."
+          ],
+          "tips": [
+            "Cop kills here don't count against your Criminal Profile."
+          ],
+          "choices": [],
+          "rewards": "None",
+          "missable": "POINT OF NO RETURN: you lose the Key Lento house, all pocket cash you carry and every Chapter 1-only errand (Shirley, Clock Out etc.). Kenton, Cal's fishing and Kingfishers hideouts return later.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+        },
+        {
+          "name": "Home Sweet Home",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Lucia",
+          "start": "Jason's house, Key Lento (automatic)",
+          "steps": [
+            "Enter the burning, ransacked house and beat the two robbers.",
+            "Leave the stash - there's no time - and run out the front door before the house explodes.",
+            "A manhunt starts: stay crouched in the dark.",
+            "Head to the main road through the middle of Key Lento.",
+            "Steal a car and drive out of the search area, or keep going on foot avoiding police.",
+            "Near the edge of the search area a cutscene starts Discharge Time."
+          ],
+          "tips": [],
+          "choices": [
+            "Steal a car or escape on foot."
+          ],
+          "rewards": "None",
+          "missable": "Jason's house stash can't be collected - it burns.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough/"
+        },
+        {
+          "name": "Discharge Time",
+          "type": "main",
+          "character": "Both",
+          "giver": "Lucia",
+          "start": "Vice City hospital (automatic)",
+          "steps": [
+            "Go left and upstairs to the second floor (ask the receptionist) and reach room 203.",
+            "Lucia wheels Jason out; as Jason shoot the attackers.",
+            "When Lucia leaves to find a vehicle, take an enemy's shotgun - each shot pushes the wheelchair back.",
+            "After the gas-canister blast knocks Jason down, crawl to the gun; Lucia rams the enemy with an ambulance.",
+            "As Jason in the back of the ambulance, shoot the pursuing police cars.",
+            "Cutscene: you wake in a motel the next day - Chapter 2 begins."
+          ],
+          "tips": [],
+          "choices": [],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "Paradise Lost (Bronze) - for finishing Chapter 1 (PowerPyx says it pops at the start of What's in the Bag?).",
+          "source": "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/"
+        }
+      ],
+      "loot": [
+        {"name": "Brian's Lockup (fence + stash)", "cat": "shop", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Sells narcotics, jewellery and marked bills", "details": "Brian's fence in south Key Lento (green icon). Door code 7700. Payment for fenced goods arrives later in Jason's mailbox.", "source": "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/"},
+        {"name": "Moonstone Boutique hidden lab (code 0420)", "cat": "stash", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": true, "loot": "Acid (fence to Brian), register cash", "details": "Back-room keypad door code 0420 (also on a notepad in the shop). Used in Lab Fees.", "source": "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/"},
+        {"name": "Donnie's Trailer (fence)", "cat": "shop", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Buys drugs; sometimes better offers than Brian", "details": "Green fence icon in Key Lento. Compare offers between Donnie and Brian for cocaine bricks.", "source": "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c"},
+        {"name": "Jason's House stash and snake tank", "cat": "stash", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 1, "secret": false, "loot": "Floorboard cash stash; daily Focus boost from feeding the snake", "details": "Jason's house is destroyed at the end of Chapter 1 and the floorboard stash is lost - spend or bank it before Tourist Trap.", "source": "https://outputlag.com/guides/gta-6-jasons-house-repair/"},
+        {"name": "Industrial storage building (Hobo Shotgun)", "cat": "weapon", "region": "grassrivers", "area": "South Vice-Dale", "chapter": 1, "spoiler": 0, "secret": true, "loot": "Marabunta Grande Hobo Shotgun (weapon case), cash on a table, cash in a yellow toolbox", "details": "South of Hamlet toward the highway; follow the screams. No map icon. Reported as early-game by Beebom.", "source": "https://beebom.com/gta-6-best-money-spots/"},
+        {"name": "Abandoned warehouse firefight scene", "cat": "stash", "region": "grassrivers", "area": "South Vice-Dale", "chapter": 1, "spoiler": 0, "secret": true, "loot": "About $13,000 in cash and product; Leroy Rook collectible card (~$6,000 at a pawn shop); Type 9 SMG, Duke 556, Kalinga 50; marked-bills stash bag; sunglasses in yellow toolbox outside; cocaine in a teddy-bear van behind the shutter", "details": "About three miles south of Hamlet near Jason's area. Check the toolbox outside, bodies and register inside, open the safe and the back shutter. Single source (Beebom).", "source": "https://beebom.com/gta-6-best-money-spots/"},
+        {"name": "Card #32 Juan Carlos Garcia", "cat": "collectible", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Liberty City Swingers)", "details": "In a box in a garage in the middle of Key Lento. Not missable.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #54 Marquise Bernard", "cat": "collectible", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Panic)", "details": "On a barrel directly outside Kenton's Island Dreams shop.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #59 Santiago Lopez", "cat": "collectible", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Panic)", "details": "In the trailer just west of Jason's house (first safehouse).", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #66 Lionel Taber", "cat": "collectible", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Pounders)", "details": "In a party house in the southeast corner of Key Lento.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #79 Drake", "cat": "collectible", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (America's Next Top Hooker)", "details": "On an island east of the Key Lento Pay 'n' Spray, near a tent and deck chair.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #34 Alexander Avain", "cat": "collectible", "region": "grassrivers", "area": "Hamlet", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Liberty City Penetrators)", "details": "Back room of LTD Food Mart - Hamlet.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #53 Xavier Gomez", "cat": "collectible", "region": "grassrivers", "area": "Boone Speedway", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Corkers)", "details": "Inside the car wash office just northeast of Boone Speedway, Hamlet.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #89 Nicole", "cat": "collectible", "region": "grassrivers", "area": "Hamlet", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Delights Dancers)", "details": "Top-right apartment in the middle row of apartments south of Hamlet prison.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #112 Illuminaughty", "cat": "collectible", "region": "grassrivers", "area": "Hamlet", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (The Legends of Ratface)", "details": "On a fridge in the top apartment of the leftmost building south of Hamlet prison.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #62 Laki Maivia", "cat": "collectible", "region": "grassrivers", "area": "Cottonmouth Lake", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Pounders)", "details": "Inside a safe in a trailer on the southwest side of Cottonmouth Lake.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #67 J.D. Wild", "cat": "collectible", "region": "grassrivers", "area": "Manatee Motel", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Backyard Wrestling)", "details": "Directly northeast of the Manatee Motel Kingfishers location.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #55 Nikkander Orlov", "cat": "collectible", "region": "grassrivers", "area": "Watson Bay", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Panic)", "details": "Eastern edge of Watson Bay, on a shelf in a covered area beside a house.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #115 Flamer", "cat": "collectible", "region": "grassrivers", "area": "Watson Bay", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Right Wing: America's Hero)", "details": "Eastern edge of Watson Bay in the campground.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #93 Brianna Blue", "cat": "collectible", "region": "grassrivers", "area": "Gullet Marsh", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Collectible card (Jack of Hearts Dancers)", "details": "Gullet Marsh/Pelican Valley: small island with several buildings on the western edge of the region.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"}
+      ],
+      "robberies": [
+        {"name": "Exotic Animals Front (behind Three Sheets Liquor)", "cat": "gang-op", "region": "keys", "area": "Three Sheets Liquor", "chapter": 1, "spoiler": 0, "secret": false, "loot": "About $1,300 in the generator vent, about $900 back-room safe plus valuables, about $100 register, body loot", "details": "Unlocked by asking about the bird noises during Get Shirley's Rum. Go through the door by the clerk to the back room and yard; several armed men. Talk to the red-and-blue parrot to reveal the vent by the yellow generator (back-left corner facing the parrot).", "source": "https://www.screenhype.co.uk/where-to-find-the-secret-cash-in-gta-6-get-shirleys-rum-walkthrough/"},
+        {"name": "Manatee Motel tiger operation (Kingfishers)", "cat": "gang-op", "region": "grassrivers", "area": "Manatee Motel", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Safe $1,066 (by first-aid supplies), ~$342 in another room, cocaine bricks (~$640-800 fenced), Molotovs, Kingfishers Laird 350 sniper rifle (permanent unlock)", "details": "Available right after Gone Fishing. A tiger is loose in the rooms - shoot it through the doorway; a loose dog can knock you down. Kingfishers arrive by truck and police follow, so grab the Laird 350 case (by the pale chair/blue graffiti) first.", "source": "https://www.gtaboom.com/gta-6-early-money-motel-tiger-attack-614c"},
+        {"name": "Kingfisher Compound (Donnie's robbery)", "cat": "gang-op", "region": "grassrivers", "area": "North Mariana", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Kingfisher W22 small game rifle (weapon crate on desk), illegal products", "details": "Approach by boat, take out the pier guards (headshots for quiet kills), enter the building nearest the water. Exact spot in the swamp unconfirmed; Kingfishers camp is in northwest Mariana County.", "source": "https://beebom.com/gta-6-best-money-spots/"}
+      ],
+      "explore": [
+        {"name": "Kenton's dive sites (Island Dreams shop)", "cat": "activity", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Shipwreck treasure: 41 items across 7 sites, gold coins ~$200 each", "details": "Purple chest icons after Island Dreams. Need a boat with scuba gear and the metal detector. Bobcat Dive Site is off Bobcat Key; Belpoint Strait off Belpoint.", "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"},
+        {"name": "Bobcat Dive Site", "cat": "activity", "region": "keys", "area": "Bobcat Key", "chapter": 1, "spoiler": 0, "secret": false, "loot": "6 treasures", "details": "West along the Mariana County coast; steal a boat with scuba gear at Watson Bay or Capri.", "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"},
+        {"name": "Belpoint Strait dive site", "cat": "activity", "region": "keys", "area": "Belpoint", "chapter": 1, "spoiler": 0, "secret": false, "loot": "5 treasures", "details": "One of the final Kenton sites (unlocked later in the story).", "source": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"},
+        {"name": "Cal's fishing challenge spot", "cat": "activity", "region": "keys", "area": "Gambit Bay", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Baited My Tackle trophy", "details": "Catch a stoplight parrotfish over 2 lbs after Feng Shui.", "source": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/"},
+        {"name": "Kirk's Skunk Ape flyer (Skeeter's bar)", "cat": "stranger", "region": "grassrivers", "area": "Hamlet", "chapter": 1, "spoiler": 0, "secret": false, "loot": "$1,000 for Search for the Skunk Ape", "details": "Read the flyer, call Kirk, go to the Mariana swamps at night.", "source": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/"},
+        {"name": "Tree effigies search area", "cat": "stranger", "region": "grassrivers", "area": "Pelican Valley", "chapter": 1, "spoiler": 0, "secret": true, "loot": "None", "details": "Kirk's second quest: inspect 3 tree effigies in the Pelican Valley swamp.", "source": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/"},
+        {"name": "Jason's house meditation spot", "cat": "activity", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 1, "secret": false, "loot": "1 of 18 meditation spots", "details": "Unlocked with Lucia on the terrace after Down to Earth. Gone after Chapter 1.", "source": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/"},
+        {"name": "Stunt jumps on Maroon Key bridge ramps", "cat": "activity", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Stunt jump completion", "details": "First stunt jumps trigger during Hey Arnold!; completed jumps stay on the map under the Exploration filter.", "source": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/"},
+        {"name": "Broken-down vehicle encounters", "cat": "secret", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": true, "loot": "Duffel bag of illegal product worth about $1,280", "details": "Random roadside event anywhere in Leonida (not fixed to Key Lento): offer help to stopped drivers and check the trunk; fence the bag at Brian's Lockup.", "source": "https://beebom.com/gta-6-best-money-spots/"},
+        {"name": "Plane crash sites", "cat": "secret", "region": "grassrivers", "area": "Big Pine", "chapter": 1, "spoiler": 0, "secret": true, "loot": "About $1,000 in drugs, body loot, flare gun", "details": "Random event, mostly in the Grassrivers (not fixed to Big Pine): follow the smoke, search under the burning wreck. Rivals and police arrive fast.", "source": "https://beebom.com/gta-6-best-money-spots/"}
+      ],
+      "cars": [
+        {"name": "'70 Ganado (Jason's personal car)", "cat": "vehicle", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Personal vehicle", "details": "Parked at Jason's house; repaired for free in Just a Scratch. Lost/replaced at the end of Chapter 1, along with any upgrades.", "source": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/"},
+        {"name": "Imponte Phoenix (red)", "cat": "vehicle", "region": "grassrivers", "area": "Hamlet", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Mission car", "details": "Stolen from the Hamlet impound in Unwanted Attention and delivered to Brian's garage.", "source": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/"},
+        {"name": "Donnie's '85 Blista", "cat": "vehicle", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 1, "secret": false, "loot": "Donnie's H&L .38 and stash bag in the trunk", "details": "Must be destroyed in Don Gone - loot the trunk first.", "source": "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"},
+        {"name": "Dodo seaplane", "cat": "vehicle", "region": "keys", "area": "Key Lento", "chapter": 1, "spoiler": 0, "secret": false, "loot": "Mission aircraft", "details": "Flown in Gone Fishing, Down to Earth and Clear Skies.", "source": "https://outputlag.com/guides/gta-6-down-to-earth-mission/"}
+      ]
+    },
+    {
+      "chapter": 2,
+      "summary": "Paradise Lost: on the run, Jason and Lucia hole up at the Starlet Motel outside Port Gellhorn. Lucia hustles for painkillers and rent while Jason recovers, then the pair team up for robberies to raise $15,000 for a move to Vice City.",
+      "missions": [
+        {
+          "name": "What's in the Bag?",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Lucia",
+          "start": "Your room, Starlet Motel",
+          "steps": [
+            "Examine the small statue of a woman from the bag and flip it over.",
+            "Read the note underneath: 'From my collection. She reminded me of someone.'",
+            "Look at the hard drive - with no computer it can't be used yet."
+          ],
+          "tips": [
+            "Lucia is now playable in the open world; Jason is bedridden for most of the chapter."
+          ],
+          "choices": [],
+          "rewards": "Statue and hard drive (story items).",
+          "missable": "",
+          "trophy": "Paradise Lost (Bronze) (per PowerPyx; other guides tie it to Discharge Time)",
+          "source": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/"
+        },
+        {
+          "name": "Take Care of Jason (Play Nurse)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Jason",
+          "start": "Starlet Motel (no marker; Map > Story)",
+          "steps": [
+            "Check on Jason at the motel at the end of each day.",
+            "Work through the other Chapter 2 missions (Overnight Charges through Daily Driver).",
+            "When the motel marker turns from green to pink, return to advance the story.",
+            "After Breakfast Run a cutscene of Lucia nursing Jason completes it automatically."
+          ],
+          "tips": [],
+          "choices": [],
+          "rewards": "Relationship increase.",
+          "missable": "Not missable.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/"
+        },
+        {
+          "name": "Overnight Charges (See Linda, The Manager)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Linda (motel manager)",
+          "start": "Starlet Motel reception (left of your room)",
+          "steps": [
+            "Leave the room and enter reception.",
+            "Talk to Linda at the desk - she wants the room paid now.",
+            "If Jason bought the necklace in Chapter 1, Lucia hands it over as collateral (automatic even if the prompt times out).",
+            "Inspect the map on the reception wall to reveal Port Gellhorn."
+          ],
+          "tips": [
+            "Grab the missable Vicki collectible card in the reception/office bathroom (on the floor by the toilet)."
+          ],
+          "choices": [],
+          "rewards": "None. Leads to Behind on Payments ($900 to get the necklace back).",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/"
+        },
+        {
+          "name": "Just Moved In",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Lucia / Jason",
+          "start": "Alpha convenience store at the gas station across from the Starlet Motel",
+          "steps": [
+            "Cross the street to the gas station and enter the Alpha convenience store.",
+            "Pick up the 8 marked items: soda, protein bars, fruit, soup, gauze, bandanas, hair clippers, makeup bag.",
+            "Items are paid as you take them - no need for the till.",
+            "Return to the motel room."
+          ],
+          "tips": [
+            "Enable the minimap to see item markers."
+          ],
+          "choices": [],
+          "rewards": "Relationship increase.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/"
+        },
+        {
+          "name": "Ambulance Chaser (Move the Ambulance)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Lucia",
+          "start": "Barn east of the Starlet Motel",
+          "steps": [
+            "Go to the barn east of the motel and climb the stairs behind it - addicts drive off in the ambulance.",
+            "Take the ATV in the barn and chase it, staying close without crashing.",
+            "The ambulance hits a tree further south and stops.",
+            "Grab the red gas can behind it and pour fuel over it (hold R1).",
+            "Ignite the trail (Triangle) - or throw the can in the back and shoot it.",
+            "Leave immediately; the explosion draws police."
+          ],
+          "tips": [
+            "Crashing the ATV is the main way to fail."
+          ],
+          "choices": [],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/"
+        },
+        {
+          "name": "Girls' Trip (Find Painkillers)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Vicki",
+          "start": "Starlet Motel, Room 10",
+          "steps": [
+            "Talk to Zach between your room and reception; he points you to Vicki in Room 10.",
+            "Knock on Room 10 and pay Vicki $50 for pills - they turn out to be Zombix.",
+            "Jason spots the mix-up; go back and confront Vicki, who agrees to find real painkillers.",
+            "Drive Vicki's car to the Delights strip club in Port Gellhorn and meet her boss Frankie Delight.",
+            "Drive to Dunk's trailer (he's out), then the boatyard, where his friends send you to the car wash.",
+            "At the car wash the Kolts are cornering Dunk - choose Defuse twice to avoid a fight.",
+            "Lift the shutter and chase the fleeing Dunk to a farm where he crashes.",
+            "Drive Dunk home while Vicki handles the rangers; he admits he's out and names 'Doctor Bill with the Pill'."
+          ],
+          "tips": [
+            "Defuse x2 earns Professional reputation; provoking/attacking leads to a fight.",
+            "If the objective stalls after Dunk's trailer, phone Dunk or reload a manual save."
+          ],
+          "choices": [
+            "Car wash: Defuse (recommended), Provoke or Attack the Kolts."
+          ],
+          "rewards": "Vicki repays the $50 via BuckMe.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/"
+        },
+        {
+          "name": "Pick Up A Gun",
+          "type": "optional",
+          "character": "Lucia",
+          "giver": "Lucia",
+          "start": "Gellhorn Outfitters (Ammu-Nation), Port Gellhorn",
+          "steps": [
+            "Go to the Port Gellhorn Ammu-Nation.",
+            "Buy a weapon, or take a previously owned one from the green weapon locker."
+          ],
+          "tips": [
+            "Weapon lockers at Ammu-Nation hold any unique weapons you've unlocked (e.g. Laird 350, H&L .38)."
+          ],
+          "choices": [
+            "Buy new or retrieve from locker."
+          ],
+          "rewards": "A gun.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/"
+        },
+        {
+          "name": "Moses (Take A Vehicle to Moses)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Moses",
+          "start": "Moses' garage (Watkins Auto Parts / Mo's Mod Shop), Port Gellhorn",
+          "steps": [
+            "Drive a car into Moses' garage to meet him.",
+            "Follow him to the yard behind with three parked vehicles.",
+            "Hold d-pad up for Waink, then hold R1 to scan each car for a tracker.",
+            "Pick up the Slim Jim beside Moses.",
+            "Slim Jim the Montagne XL: Triangle at the door, tilt the right stick until the bar turns pink.",
+            "Back in the garage Moses offers to register stolen cars.",
+            "If your car is tracked, steal an untracked one on central Port Gellhorn's main road (not too close to the garage).",
+            "Respray it and register it (first registration free)."
+          ],
+          "tips": [
+            "Low-end cars usually have no tracker; mid-tier have standard trackers; supercars advanced trackers (need the Chapter 3 Key Cloner).",
+            "Sell untracked stolen cars to Moses for quick cash (garage closes 1-2 minutes after each sale)."
+          ],
+          "choices": [
+            "Bring a car or steal one."
+          ],
+          "rewards": "Slim Jim, Scooter Bros app (vehicle delivery), free registered personal car for Lucia, ability to sell cars to Moses ($1,000+ each).",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
+        },
+        {
+          "name": "New Look",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Lucia",
+          "start": "Pearl House Hair Salon, Port Gellhorn",
+          "steps": [
+            "Go to the Pearl House Hair Salon.",
+            "Talk to the clerk and buy any hairstyle."
+          ],
+          "tips": [
+            "Short on money? Mug someone or rob a till."
+          ],
+          "choices": [
+            "Hairstyle."
+          ],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-new-look-walkthrough/"
+        },
+        {
+          "name": "How Do I Look?",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Lucia",
+          "start": "Bargain World clothing store, south Port Gellhorn",
+          "steps": [
+            "Go to Bargain World in south Port Gellhorn.",
+            "Buy a new top.",
+            "Buy new pants or shorts."
+          ],
+          "tips": [],
+          "choices": [
+            "Outfit."
+          ],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/"
+        },
+        {
+          "name": "Painkiller Supplier (Dunk Will Be in Touch)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Dunk",
+          "start": "No marker (Map > Story)",
+          "steps": [
+            "Wait for Dunk's first call - it takes a few in-game days.",
+            "Speed it up by doing other missions (Pick Up A Gun, Moses, New Look, How Do I Look?, Ambulance Chaser).",
+            "After the first call the quest renames to 'Dunk Will Be in Touch'.",
+            "The second call starts Slam Dunk."
+          ],
+          "tips": [],
+          "choices": [],
+          "rewards": "None",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/"
+        },
+        {
+          "name": "Behind on Payments",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Linda",
+          "start": "Starlet Motel reception",
+          "steps": [
+            "Raise $900 (missions, selling cars to Moses, mugging, register robberies).",
+            "Talk to Linda at reception and pay for the room."
+          ],
+          "tips": [
+            "This $900 is separate from the later $15,000 Vice City goal."
+          ],
+          "choices": [],
+          "rewards": "Room paid; necklace returned if you left it as collateral.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/"
+        },
+        {
+          "name": "Slam Dunk (Find Painkillers)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Dunk",
+          "start": "Dunk's trailer, Port Gellhorn",
+          "steps": [
+            "Follow Dunk to a spot behind a dumpster to wait for Dr. Bill.",
+            "Enter the convenience store to meet Bill; Dunk forces him into the car at gunpoint.",
+            "Drive to the docks where the Kolts wait and follow the guard's car slowly through the gate.",
+            "The Kolts get suspicious - reverse out of the compound and lose them.",
+            "Bill calls his dealer and runs; chase him down (he ends up in the trunk).",
+            "Drive to the airstrip southwest of Port Gellhorn; the Kolts shoot Bill and turn on you.",
+            "Kill every Kolt, including those inside the buildings; heal with Zombix.",
+            "Find Dunk in the central building with the pills, then drive back to his trailer."
+          ],
+          "tips": [
+            "Toughest fight of the chapter - stay in cover and bring 5 Zombix and armour."
+          ],
+          "choices": [],
+          "rewards": "Painkillers for Jason; Dunk unlocked as a fence; $1,700 via BuckMe next day; two robbery targets marked after his next call. In-mission loot: about $1,000 on Bill's body.",
+          "missable": "Bill's body cash can only be looted during the airstrip fight.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/"
+        },
+        {
+          "name": "Daily Driver (Steal the Crawler for Moses)",
+          "type": "main",
+          "character": "Lucia",
+          "giver": "Moses (text with photo)",
+          "start": "Old Trader's Union building, Port Gellhorn",
+          "steps": [
+            "Find the white '82 Canis Crawler parked by the old Trader's Union building.",
+            "Deal with the nearby enemies or ignore them and drive off.",
+            "Deliver the Crawler to Moses' garage nearby, keeping damage low."
+          ],
+          "tips": [],
+          "choices": [
+            "Fight or flee."
+          ],
+          "rewards": "$1,250 + $500 for good condition. Moses then gives you the Port Gellhorn Garage and unlocks the Vice City Real Estate app; unlocks Steal Vehicles for Moses.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"
+        },
+        {
+          "name": "Collect Chemicals for Kyle",
+          "type": "side",
+          "character": "Both",
+          "giver": "Kyle McKittrick (text a day after McKittrick Farm)",
+          "start": "Final Chapter compound, Leonard County (marked)",
+          "steps": [
+            "Talk to the woman at the compound gate to get in.",
+            "Drive to the far end to the white van guarded by Final Chapter members.",
+            "Inspect the chemicals - they want $5,000.",
+            "Pay, or refuse and kill them quickly.",
+            "If the gate stays shut, step out so it opens and block it with another vehicle.",
+            "Drive the van to Kyle's farm barn (2-star wanted + gang chase if stolen).",
+            "Kyle reveals mutated strawberries and offers you one."
+          ],
+          "tips": [
+            "Stealing is easy - paying $5,000 is wasteful."
+          ],
+          "choices": [
+            "Pay $5,000 or steal the van; accept or decline the strawberry."
+          ],
+          "rewards": "$1,000; mutated strawberries at Kyle's farm (temporary boost to all stats).",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/"
+        },
+        {
+          "name": "Check Out McKittrick Farm (Kyle)",
+          "type": "side",
+          "character": "Both",
+          "giver": "Kyle (flyer outside Starlet Motel reception)",
+          "start": "Airstrip just east of the Starlet Motel",
+          "steps": [
+            "Read Kyle's flyer outside motel reception.",
+            "Go to the airstrip east of the motel; Kyle lands his crop duster.",
+            "Talk to Kyle (he hurt his hand) and accept.",
+            "Take off down the airstrip.",
+            "Equip Spray Chemicals (hold L1, left side) and hold R1 over the marked fields as Kyle drives to them.",
+            "Land and park where you found the plane, then talk to Kyle."
+          ],
+          "tips": [],
+          "choices": [],
+          "rewards": "$400; Kyle added to contacts.",
+          "missable": "",
+          "trophy": "Part of Strangers & Freaks.",
+          "source": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"
+        },
+        {
+          "name": "Breakfast Run (Check on Jason)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Jason / Lucia",
+          "start": "Starlet Motel (Jason calls about half a day after Slam Dunk)",
+          "steps": [
+            "Drive to Hank's Waffles with a recovered Jason.",
+            "As Lucia, rob both registers while Jason covers the room from a booth.",
+            "Take the Declasse '72 Tulip getaway car.",
+            "Rob a liquor store (Lucia) - clerk hands over the till.",
+            "Rob the Hamlet thrift store (Jason) - walk the clerk to the till.",
+            "Rob a convenience store and a store with a glass booth (Lucia; kick the booth door).",
+            "Rob the store with a shotgun clerk (Jason; stay low behind shelves) and the last liquor store in Ambrosia.",
+            "Lose the 2-star wanted level on small off-road tracks; cutscene back at the motel."
+          ],
+          "tips": [
+            "Each robbery has a 1-minute timer - plenty of time."
+          ],
+          "choices": [],
+          "rewards": "Robbery cash (reported $82-$2,214 across the spree); Jason playable again; Jason and Lucia each get a personal vehicle.",
+          "missable": "",
+          "trophy": "Trust (Bronze)",
+          "source": "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/"
+        },
+        {
+          "name": "Coffee Break",
+          "type": "main",
+          "character": "Both",
+          "giver": "Jason / Lucia",
+          "start": "Starlet Motel kitchen (south corner of the motel)",
+          "steps": [
+            "Walk with Lucia to the motel kitchen; Wyman mentions the Mud Club dirt races.",
+            "Buy Lucia a $2 coffee from the machine - planning cutscene.",
+            "Return to your vehicle.",
+            "Hold d-pad right to interact with your partner (switch tutorial)."
+          ],
+          "tips": [
+            "Grab the missable Victor Maravilla card from the kitchen fridge while you're here."
+          ],
+          "choices": [
+            "Pick the first outing: Thrillbillies, Hit Avery Pawn, Hit Kingpin Bowling or Impounded Vehicle (all must be done eventually)."
+          ],
+          "rewards": "Free character switching (R1) and partner commands; four jobs marked on the map.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
+        },
+        {
+          "name": "Thrillbillies (Check Out the Mud Club)",
+          "type": "side",
+          "character": "Both",
+          "giver": "Billy (via Wyman)",
+          "start": "Thrillbilly Mud Club",
+          "steps": [
+            "Buy new outfits for Lucia and Jason in the souvenir shop at the entrance.",
+            "Cutscene: meet Billy, Ricky, Brittney and Wyman.",
+            "Rent a Manchez (cheaper) or Sanchez (faster) at Roostere's Rentals.",
+            "Ride to the race start and talk to the organiser.",
+            "Race 13 other riders - you only need to avoid finishing last.",
+            "Billy says he'll call with more work."
+          ],
+          "tips": [
+            "Don't ram riders or cars - you get thrown off."
+          ],
+          "choices": [
+            "Manchez or Sanchez rental (Sanchez recommended)."
+          ],
+          "rewards": "Up to $2,500 for 1st, $625 for 3rd, less lower down.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"
+        },
+        {
+          "name": "Twist Wrist, Smash, Grab (Join Billy on a Job)",
+          "type": "side",
+          "character": "Both",
+          "giver": "Billy",
+          "start": "Bench in Port Gellhorn (marked a few hours after Thrillbillies)",
+          "steps": [
+            "Sit on the marked bench; Billy arrives.",
+            "Get on the Highwayman Sanchez he gives you and follow him.",
+            "The crew joins - chase the armoured truck until it crashes into a tree (don't shoot it).",
+            "Plant the explosive charge on the rear door and detonate it.",
+            "Knock out the guard who stumbles aside, or leave him.",
+            "Grab the bag behind the truck and follow Billy up the mountain to the crew."
+          ],
+          "tips": [
+            "Keep the Highwayman Sanchez: park it in the Port Gellhorn garage or register it with Moses.",
+            "Billy's later quests (Mall Rats, The Impaler, Hometown Heroes) continue in Chapter 3."
+          ],
+          "choices": [
+            "Knock out the guard or ignore him."
+          ],
+          "rewards": "$2,000; Highwayman Sanchez dirt bike.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/"
+        },
+        {
+          "name": "Hit Avery Pawn",
+          "type": "optional",
+          "character": "Both",
+          "giver": "Lucia",
+          "start": "Avery Pawn shop, Port Gellhorn",
+          "steps": [
+            "Pre-park a fast sports bike nearby for the getaway.",
+            "Draw a gun and threaten the staff.",
+            "Smash the display cases for jewellery (triggers 2 stars).",
+            "Threatened staff may reveal the back safe code (PowerPyx's was 6499; may be randomised).",
+            "Break the back door and empty the safe.",
+            "Lose the cops - weave through traffic or go off-road.",
+            "Fence the bag at Dunk's trailer."
+          ],
+          "tips": [
+            "Loot the safe or the robbery may not count as done.",
+            "Leave before police arrive for a safer but smaller haul."
+          ],
+          "choices": [
+            "Quick grab vs. full clear including the safe."
+          ],
+          "rewards": "Jewellery and safe cash; reported $1,000-$10,000 depending on haul.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/"
+        },
+        {
+          "name": "Hit Kingpin Bowling",
+          "type": "optional",
+          "character": "Both",
+          "giver": "Lucia",
+          "start": "Kingpin Bowling (Kolt & Associates), Port Gellhorn",
+          "steps": [
+            "Prep: buy sticky bombs and armour at Ammu-Nation and 5 Zombix at a store.",
+            "Optional: call your partner in (hold d-pad right + Triangle).",
+            "Shoot your way into the compound - many Kolts inside.",
+            "Take the Luxury Watch (Crowex Octane Orca) in the southeast room.",
+            "Take the Gutterball Moreland 850 shotgun off the pool table in the northeast corner.",
+            "Blow the safe in the small northeast office with a sticky bomb.",
+            "Escape the 2-star wanted level in a vehicle."
+          ],
+          "tips": [
+            "Trophy pops a short while after you drive away with all three valuables."
+          ],
+          "choices": [],
+          "rewards": "Gutterball Moreland 850 (collectible shotgun), Luxury Watch (style collectible), safe cash; reported totals vary ($2,500 + $2,340 stash bag in one run; bloxodes lists $15,100-$25,600).",
+          "missable": "Not missable - the alley respawns in Chapter 3.",
+          "trophy": "Let's Go Bowling (Bronze)",
+          "source": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/"
+        },
+        {
+          "name": "Impounded Vehicle",
+          "type": "optional",
+          "character": "Both",
+          "giver": "Lucia",
+          "start": "Police impound near the Port Gellhorn police station (green car icon)",
+          "steps": [
+            "Lucia's car is impounded automatically after Breakfast Run.",
+            "Drive/climb into the impound - two cops spot you (2 stars).",
+            "Get in Lucia's car fast and lose the police."
+          ],
+          "tips": [
+            "Personal cars used in crimes and left in a search area get impounded; stolen cars don't.",
+            "Later, Scooter Bros can retrieve impounded cars for a fee (free daily credits with the $12,500 premium)."
+          ],
+          "choices": [],
+          "rewards": "Lucia's personal car back.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/"
+        },
+        {
+          "name": "Veteran Hunted (Meet Bret)",
+          "type": "side",
+          "character": "Jason",
+          "giver": "Bret Vogel (text to Jason)",
+          "start": "Far north Lummox County (marked)",
+          "steps": [
+            "Go alone as Jason and get in Bret's truck; he gives you the Killtelligence SM-69 hunting rifle.",
+            "Drive to the marked woods and get out.",
+            "Use Focus (L3+R3) to show the white scent trail; follow it until it turns yellow.",
+            "Study the deer with binoculars or the scope (hold R1).",
+            "Shoot it once in the heart or head for a pristine carcass.",
+            "Pick up the carcass and load it into Bret's truck bed.",
+            "Drive back to the cabin and carry the deer into the processing area."
+          ],
+          "tips": [
+            "Unique weapons can be re-equipped from any Ammu-Nation locker."
+          ],
+          "choices": [],
+          "rewards": "$500 via BuckMe; Killtelligence SM-69 unique rifle; unlocks Bret's Target Decks (15 hunts).",
+          "missable": "Won't start if Lucia is with you.",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/"
+        },
+        {
+          "name": "Steal Vehicles for Moses / Collect Moses' Gift",
+          "type": "side",
+          "character": "Both",
+          "giver": "Moses",
+          "start": "Moses' garage, Port Gellhorn (after Daily Driver)",
+          "steps": [
+            "Declasse Yosemite 1500 ($1,850): being towed from a driveway in southwest Port Gellhorn - knock out the tow driver, lower it off the hook.",
+            "Karin Futo ($1,500): garage at the west end of a building on the south edge of Draper Island (enter by the north door; button opens the garage).",
+            "Annis Hellion ($1,400): driveway on Orchard Avenue, south Port Gellhorn (calm the barking dog).",
+            "BF Bandito ($3,350): silver car among off-roaders at Buckskin Swamp, southeast Kelly County - one seat, owners give chase.",
+            "Declasse Vamos ($4,200): coded shed east of a house northeast of Grayson - code 2727 on signs in the main trailer.",
+            "Western Nightblade ($6,310): orange bike on the lower floor of the central garage at the Final Chapter illegal operation in Ambrosia.",
+            "After the last delivery, open the small garage beside Moses' shop to collect his gift."
+          ],
+          "tips": [
+            "Moses reveals each car only after the previous delivery.",
+            "Bring armour and a long gun for the Nightblade."
+          ],
+          "choices": [],
+          "rewards": "$18,610 base plus condition bonuses; Moses' Sultan (unique street racer).",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"
+        },
+        {
+          "name": "Gellhorn's Missing Tourists / Missing Person (Alvan)",
+          "type": "side",
+          "character": "Both",
+          "giver": "Missing Persons poster / Alvan West tip line",
+          "start": "Any Missing Persons poster (Starlet Motel office; outside 247 - Port Gellhorn south of Delights)",
+          "steps": [
+            "Break into the long building just north of Moses' shop; in the left locker room inspect the three photos (exit/re-enter via the northeast hole in the wall).",
+            "Tree photo: sunken car in the C-shaped pond between the airstrip and Port Gellhorn - find the body, report it.",
+            "Junkyard photo: unmarked junkyard east of the Port Gellhorn Pay 'n' Spray - body in the pink car's trunk.",
+            "Trailer park photo: abandoned trailer park by the water tower west of Hank's Waffles - body under the floorboards.",
+            "Return to the trophy room ALONE to start Missing Person.",
+            "Go to the mine at Kalaga Reservoir as the other character and free your partner from the coffin.",
+            "Go deeper, follow Alvan's voice after his two attacks and shoot him, then help your partner out."
+          ],
+          "tips": [
+            "If both characters arrive together, they stop the kidnapping and the quest ends immediately - go solo for the full mission."
+          ],
+          "choices": [],
+          "rewards": "Relationship increase.",
+          "missable": "",
+          "trophy": "Counts toward Strangers & Freaks (Silver).",
+          "source": "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/"
+        },
+        {
+          "name": "Help Kirk Find Mr. Mangrove",
+          "type": "side",
+          "character": "Both",
+          "giver": "Kirk (text, Chapter 2+)",
+          "start": "Cottonmouth Lake, night only",
+          "steps": [
+            "Board Kirk's helicopter and take the tranquilizer rifle.",
+            "Follow the spotlight until Mr. Mangrove flees to an abandoned shack.",
+            "Land, enter the shack on the right and pick up his body - the spores knock you out.",
+            "As a frog, eat flies at the dead boar outside, under the dock lantern and at the boar carcass below the docks.",
+            "As a fly, head east to the helicopter and overhear who Mr. Mangrove really is.",
+            "Choose: shoot Mr. Mangrove, shoot Kirk, or don't shoot."
+          ],
+          "tips": [
+            "Must be the same character who did the earlier Kirk quests."
+          ],
+          "choices": [
+            "Shoot Mr. Mangrove: Kirk pays $10,000 (then the helicopter crashes).",
+            "Shoot Kirk or don't shoot: no reward."
+          ],
+          "rewards": "Mister Mangrove Laird 350 tranquilizer rifle (any outcome); $10,000 if you shoot Mr. Mangrove.",
+          "missable": "",
+          "trophy": "Counts toward Strangers & Freaks (Silver).",
+          "source": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"
+        },
+        {
+          "name": "Prepare for Vice City",
+          "type": "main",
+          "character": "Both",
+          "giver": "Lucia",
+          "start": "Starlet Motel coffee room",
+          "steps": [
+            "Raise at least $15,000 between you.",
+            "Best sources: Afternoon Delight ($10,000), Thrillbillies (up to $2,500), Twist Wrist ($2,000), Slam Dunk ($1,700), pawn/bowling hits, Moses car thefts.",
+            "Clear the other pending story missions.",
+            "Your motel room gets marked - go there to start Checking Out."
+          ],
+          "tips": [
+            "Bank money in BuckMe to protect it."
+          ],
+          "choices": [],
+          "rewards": "Unlocks Checking Out.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/"
+        },
+        {
+          "name": "Afternoon Delight (Rob Vicki's Boss)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Vicki (group call)",
+          "start": "Delights strip club, Port Gellhorn",
+          "steps": [
+            "Arrive alone; your partner is called in. Lucia walks in (ladies' night).",
+            "As Jason, climb the fence behind the club when the two bouncers walk off and enter the male dancers' dressing room.",
+            "Mario asks Jason to dance - choose Help or Don't Help.",
+            "Briefly play Lucia walking from the bar to the stage.",
+            "Open the safe in the manager's office (via the kitchen) with code 2008.",
+            "Shoot your way out once security is alerted.",
+            "Lose the pursuing bikers.",
+            "Help route: buy Jason clothes, then hand Vicki the bag. Don't Help route: cutscene at the docks."
+          ],
+          "tips": [
+            "Don't Help is faster and skips the dance and clothes objective; same payout."
+          ],
+          "choices": [
+            "Help: Jason strips with Mario and Lucky, Lucia gets caught at the safe and Jason rescues her; fewer biker reinforcements.",
+            "Don't Help: dancers quit, Jason shoots the ceiling, both rob the safe; more aggressive chase."
+          ],
+          "rewards": "$10,000 from Vicki via BuckMe the next day. Safe code 2008.",
+          "missable": "",
+          "trophy": "",
+          "source": "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+        },
+        {
+          "name": "Checking Out (Move to Vice City)",
+          "type": "main",
+          "character": "Both",
+          "giver": "Lucia & Jason",
+          "start": "Your room, Starlet Motel - interact with the bathroom door",
+          "steps": [
+            "After the cutscene grab the shotgun from the bed and kill the corrupt cops.",
+            "Head to the cafeteria beside the motel where Lucia is.",
+            "As Lucia, keep shooting the attackers.",
+            "Follow Jason to the road and shoot the biker riding at Lucia; take his bike.",
+            "Ride after Jason's car (pink dot) without crashing.",
+            "At the prompt, pull alongside and press Square to jump into Jason's car.",
+            "As Lucia, shoot the police cars' tyres while Jason drives.",
+            "Cutscene, then you drive into Vice City - Chapter 3 begins."
+          ],
+          "tips": [
+            "Bug: dying on the bike can make Jason vanish and leave a permanent search - restart the mission."
+          ],
+          "choices": [],
+          "rewards": "None",
+          "missable": "Ends Chapter 2 and removes the Starlet Motel as home. Grab the missable Vicki and Victor Maravilla cards first.",
+          "trophy": "One guide reports a trophy here ('T**s Ass Drug Money') - unconfirmed.",
+          "source": "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/"
+        }
+      ],
+      "loot": [
+        {"name": "Card #82 Vicki (MISSABLE)", "cat": "collectible", "region": "port-gellhorn", "area": "Starlet Motel", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Delights Dancers)", "details": "In the bathroom of the Starlet Motel office, on the floor by the toilet. Inaccessible after Chapter 2.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #48 Victor Maravilla (MISSABLE)", "cat": "collectible", "region": "port-gellhorn", "area": "Starlet Motel", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Corkers)", "details": "On the fridge in the Starlet Motel kitchen. Inaccessible after Chapter 2.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #83 Harley", "cat": "collectible", "region": "port-gellhorn", "area": "Delights", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Delights Dancers)", "details": "Inside Delights, on the seat of a small booth on the east wall.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #8 Sammy Wordsworth", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Vice City Flamingos)", "details": "In the garage behind Sarena's Bargain Store, Port Gellhorn.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Cards #18 Reggie Pierce and #97 Lexi Campbell (drive-in theatre)", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "2 collectible cards", "details": "Drive-in theatre north of the Port Gellhorn Pay 'n' Spray: Reggie Pierce on the roof, Lexi Campbell in the storage room.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #104 Chrissie", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Nine1Nine Dancers)", "details": "In an abandoned trailer east of Port Gellhorn's Pay 'n' Spray.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #118 Right Wing vs Left Wing", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card", "details": "In the bumper car at the abandoned funfair in Port Gellhorn.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #119 Side Effect", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Ed Comics Universe)", "details": "Northwest of Dunk's Trailer among the other trailers.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #125 General Surgeon", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Ed Comics Universe)", "details": "In a trailer behind the Dirt Merchants mod shop.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #124 Funny Bones", "cat": "collectible", "region": "port-gellhorn", "area": "North Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Ed Comics Universe)", "details": "At the top of the water tower north of Port Gellhorn.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #96 Kelly", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Jack of Hearts Dancers)", "details": "In a trailer on the coast south of the Kolt & Associates Stash House.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #63 Bingo Johnson", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Los Santos Pounders)", "details": "In a trailer southeast of La Cascara Motel, Port Gellhorn.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #84 Amber", "cat": "collectible", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Delights Dancers)", "details": "South edge of Draper Island, north side of a building near the road guard posts (same building area as Moses' Karin Futo). Draper Island position relative to Port Gellhorn unconfirmed.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Card #103 Braelynn (Hoffman Observatory)", "cat": "collectible", "region": "port-gellhorn", "x": 220, "y": 60, "chapter": 2, "spoiler": 0, "secret": false, "loot": "Collectible card (Nine1Nine Dancers)", "details": "Inside the Hoffman Observatory on the west peak of North Kelly County (coordinates approximate).", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Kyle's mutated strawberries", "cat": "secret", "region": "ambrosia", "area": "McKittrick Farm", "chapter": 2, "spoiler": 0, "secret": true, "loot": "Temporary boost to all stats, no downside", "details": "Unlocked after Collect Chemicals for Kyle; eat them at Kyle's farm.", "source": "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/"}
+      ],
+      "robberies": [
+        {"name": "Kingpin Bowling (Kolt & Associates)", "cat": "gang-op", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Crowex Octane Orca luxury watch (SE room), Gutterball Moreland 850 shotgun (NE pool table), office safe (NE, needs sticky bomb); bloxodes lists $15,100-$25,600", "details": "Optional mission after Coffee Break. High security, many Kolts; 2 stars on exit. All three valuables = Let's Go Bowling trophy. Respawns in Chapter 3.", "source": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/"},
+        {"name": "Avery Pawn", "cat": "robbery", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Display-case jewellery + back-room safe (code from threatened staff; 6499 in one run); $1,000-$10,000", "details": "Optional mission after Coffee Break. Smashing cases or doors gives 2 stars. Fence at Dunk's trailer.", "source": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/"},
+        {"name": "Buck's Jewelry & Pawn", "cat": "robbery", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Display cases + back-room safe; $1,000-$10,000; card #37 Demario Richardson on a back-room shelf", "details": "Unlocks after Coffee Break. Somewhere in Kelly County - exact town unconfirmed (pinned to Port Gellhorn). Loot the safe or it may not count.", "source": "https://bloxodes.com/wiki/gta-6/robberies"},
+        {"name": "Florence & Co.", "cat": "robbery", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Display cases + back-room safe; $4,500-$12,000", "details": "Unlocks after Coffee Break. Kelly County - exact location unconfirmed (pinned to Port Gellhorn).", "source": "https://bloxodes.com/wiki/gta-6/robberies"},
+        {"name": "Hamlet Pawn", "cat": "robbery", "region": "grassrivers", "area": "Hamlet", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Display cases + back-room safe; $4,500-$12,000", "details": "Listed as unlocking after Coffee Break. Loot the safe or it may not count.", "source": "https://bloxodes.com/wiki/gta-6/robberies"},
+        {"name": "Timeless Peculiars", "cat": "robbery", "region": "grassrivers", "area": "North Mariana", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Display cases + back-room safe; $4,500-$12,000", "details": "Listed as unlocking after Coffee Break; Mariana County, exact spot unconfirmed.", "source": "https://bloxodes.com/wiki/gta-6/robberies"},
+        {"name": "Final Chapter illegal operation (Ambrosia)", "cat": "gang-op", "region": "ambrosia", "area": "Ambrosia", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Western Nightblade bike ($6,310 from Moses), drugs", "details": "Central garage building; enter via the green container on the north side. Heavy resistance if spotted - bring armour and a long gun.", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"}
+      ],
+      "explore": [
+        {"name": "Starlet Motel (Chapter 2 home)", "cat": "landmark", "region": "port-gellhorn", "area": "Starlet Motel", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Wall map in the office reveals the area; 2 missable cards; coffee machine", "details": "Home base for Chapter 2; lost when you start Checking Out. Kyle's flyer and a Missing Persons poster are here.", "source": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/"},
+        {"name": "Thrillbilly Mud Club dirt races", "cat": "activity", "region": "port-gellhorn", "area": "Thrillbilly Mud Club", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Race winnings up to $2,500", "details": "Souvenir shop outfits, Roostere's Rentals bikes; Billy's questline starts here.", "source": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/"},
+        {"name": "Kyle's airstrip and McKittrick Farm", "cat": "stranger", "region": "ambrosia", "area": "McKittrick Farm", "chapter": 2, "spoiler": 0, "secret": false, "loot": "$400 + $1,000, strawberries", "details": "Crop-dusting job starts at the airstrip just east of the Starlet Motel; the farm barn is the van drop-off.", "source": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"},
+        {"name": "Missing Tourists trophy room", "cat": "stranger", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": true, "loot": "Clue photos", "details": "Long building just north of Moses' shop; break the shutter, locker room on the left. Bodies: C-shaped pond, junkyard east of Pay 'n' Spray, trailer park west of Hank's Waffles.", "source": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/"},
+        {"name": "Kalaga Reservoir mine (Missing Person)", "cat": "stranger", "region": "kalaga", "area": "Kalaga Reservoir", "chapter": 2, "spoiler": 0, "secret": true, "loot": "None", "details": "Finale of Alvan's questline; go to the start solo.", "source": "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/"},
+        {"name": "Mr. Mangrove hunt", "cat": "stranger", "region": "grassrivers", "area": "Cottonmouth Lake", "chapter": 2, "spoiler": 0, "secret": true, "loot": "Mister Mangrove Laird 350, possible $10,000", "details": "Night only, Chapter 2+, same character as earlier Kirk quests.", "source": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/"},
+        {"name": "Bret Vogel's hunting cabin", "cat": "stranger", "region": "kalaga", "x": 460, "y": 60, "chapter": 2, "spoiler": 0, "secret": false, "loot": "Killtelligence SM-69; Target Deck payouts ($885-$7,250 each, Wartham W-22, Shrewsberry SMS-01, Killtelligence clothing)", "details": "Far north Lummox County (coordinates approximate). Jason only, solo. 15 target decks; carcasses must be Good/Pristine; rain despawns animals.", "source": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/"},
+        {"name": "Abandoned funfair", "cat": "landmark", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Card #118 in the bumper car", "details": "Derelict fairground in Port Gellhorn worth a look.", "source": "https://bloxodes.com/wiki/gta-6/collectible-cards"},
+        {"name": "Dunk's Trailer (fence)", "cat": "shop", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Fences jewellery, narcotics, marked bills", "details": "Dunk becomes a fence after Slam Dunk.", "source": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/"},
+        {"name": "Port Gellhorn Garage", "cat": "shop", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Vehicle storage", "details": "Given by Moses after Daily Driver; also unlocks the Vice City Real Estate app.", "source": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"}
+      ],
+      "cars": [
+        {"name": "Montagne XL", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Slim Jim tutorial car", "details": "In the yard behind Moses' garage during the Moses mission.", "source": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"},
+        {"name": "'82 Canis Crawler (white)", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "$1,250 + $500 bonus", "details": "By the old Trader's Union building; delivered to Moses in Daily Driver.", "source": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"},
+        {"name": "Declasse '72 Tulip", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Getaway car", "details": "Taken after Hank's Waffles in Breakfast Run.", "source": "https://outputlag.com/guides/gta-6-breakfast-run-mission/"},
+        {"name": "Highwayman Sanchez", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Keepable dirt bike", "details": "Given by Billy in Twist Wrist, Smash, Grab; store it in a garage or register it with Moses.", "source": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/"},
+        {"name": "Declasse Yosemite 1500", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "$1,850 from Moses", "details": "Being towed from a driveway in southwest Port Gellhorn.", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"},
+        {"name": "Karin Futo", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "$1,500 from Moses", "details": "Garage at the west end of a building on the south edge of Draper Island (exact island position unconfirmed).", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"},
+        {"name": "Annis Hellion", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "$1,400 from Moses", "details": "Driveway of the central house on Orchard Avenue, south Port Gellhorn.", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"},
+        {"name": "BF Bandito", "cat": "vehicle", "region": "port-gellhorn", "x": 330, "y": 330, "chapter": 2, "spoiler": 0, "secret": false, "loot": "$3,350 from Moses", "details": "Silver one-seater among off-roaders at Buckskin Swamp, southeastern Kelly County (coordinates approximate).", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"},
+        {"name": "Declasse Vamos", "cat": "vehicle", "region": "kalaga", "area": "Grayson", "chapter": 2, "spoiler": 0, "secret": true, "loot": "$4,200 from Moses", "details": "Coded shed east of a house northeast of Grayson; code 2727 on signs in the main trailer.", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"},
+        {"name": "Western Nightblade", "cat": "vehicle", "region": "ambrosia", "area": "Ambrosia", "chapter": 2, "spoiler": 0, "secret": false, "loot": "$6,310 from Moses", "details": "Orange bike, lower floor of the central garage at the Final Chapter illegal operation.", "source": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/"},
+        {"name": "Moses' Sultan", "cat": "vehicle", "region": "port-gellhorn", "area": "Port Gellhorn", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Unique street racer (free)", "details": "Gift in the small garage beside Moses' shop after all six thefts; sell or register it.", "source": "https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/"},
+        {"name": "Kyle's crop duster", "cat": "vehicle", "region": "port-gellhorn", "area": "Starlet Motel", "chapter": 2, "spoiler": 0, "secret": false, "loot": "Mission plane", "details": "At the airstrip just east of the Starlet Motel during Check Out McKittrick Farm.", "source": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/"}
+      ]
+    }
+  ]
+}
