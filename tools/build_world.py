@@ -291,6 +291,7 @@ for m in MARKERS:
 # (same category, within ~2.3 km, >= 2 distinctive words shared covering >= 75% of the research name)
 _STOP = set("the and with near from into north south east west island key keys lake beach city county store shop safe stash loot house gang operation illegal unique vehicle weapon car mission".split())
 def _tok(s): return {w for w in re.split(r"[^a-z0-9']+", re.sub(r"\(.*?\)", " ", s.lower())) if len(w) >= 4 and w not in _STOP}
+MERGE_ALIAS = {}   # dropped pin id -> pin that now holds that place (keeps saved "Found" ticks working)
 _gbs = [p for p in pois if p.get("_gb")]
 _drop = set(); snapped = 0
 for r in pois:
@@ -305,7 +306,7 @@ for r in pois:
         hit = len(tr & _tok(g["name"] + " " + g.get("sub", "")))
         if hit >= 2 and hit / len(tr) >= .75 and (best is None or (hit, -d) > best[0]): best = ((hit, -d), g)
     if best:
-        g = best[1]; _drop.add(g["id"]); snapped += 1
+        g = best[1]; _drop.add(g["id"]); snapped += 1; MERGE_ALIAS[g["id"]] = r["id"]
         r.update(x=g["x"], y=g["y"], region=g["region"], acc="exact"); r.setdefault("sub", g.get("sub", ""))
         if g["details"] and g["details"].lower()[:40] not in (r["details"] or "").lower():
             r["details"] = (r["details"] or "") + (" · " if r["details"] else "") + "GTABase: " + g["details"]
@@ -507,7 +508,7 @@ for cat_, L_ in _bycat.items():
             keep["chapter"] = max(keep.get("chapter") or 0, drop.get("chapter") or 0)
             keep["spoiler"] = max(keep.get("spoiler") or 0, drop.get("spoiler") or 0)
             keep["secret"] = bool(keep.get("secret") or drop.get("secret"))
-            _gone.add(drop["id"]); merged_n += 1
+            _gone.add(drop["id"]); merged_n += 1; MERGE_ALIAS[drop["id"]] = keep["id"]
             if drop is a: break
 pois[:] = [p for p in pois if p["id"] not in _gone]
 print(f"merged {merged_n} same-spot duplicates")
@@ -792,7 +793,8 @@ if _vlogs:
     for v in _vlogs:
         es = v.get("entries", [])
         rows = [[E(e.get("section", "")), E(e.get("claim", "")), '<span class="verdict v-%s">%s</span>' % (E(e.get("verdict", "")), E(e.get("verdict", ""))),
-                 " ".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (E(u), E(re.sub(r"^https?://(www\.)?", "", u).split("/")[0])) for u in (e.get("sources") or []) if str(u).startswith("http"))]
+                 " ".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (E(u), E(re.sub(r"^https?://(www\.)?", "", u).split("/")[0])) for u in (e.get("sources") or []) if str(u).startswith("http"))
+                 or ('<span class="na">None found</span>' if e.get("verdict") == "unverifiable" else '<span class="na">Earlier research files</span>')]
                 for e in es]
         vb += fold(", ".join(re.sub(r"^src/data/\d+-|\.js$", "", f) for f in v.get("files", [])) or v.get("agent", "log"), len(rows), tbl(["Section", "Claim", "Verdict", "Sources"], rows))
     secs.append({"id": "verification-log", "title": "Verification log", "body": vb})
@@ -817,10 +819,49 @@ secs.append({"id": "credits", "title": "Map credits and licences", "body":
     "<li>Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive. No Rockstar artwork is used.</li></ul>"})
 extra_sections["sources"] = secs
 
+# ---------------------------------------------------------------- saved-progress key aliases
+# Saved ticks are keyed by mission / trophy name and pin id. When a name or id changes (renames, merges), the old
+# key is mapped to the new one so earlier progress keeps showing. research/key_aliases.json holds aliases from
+# earlier published versions; merges made by this build are added here.
+_ids = {p["id"] for p in pois}
+KEY_ALIASES = {}
+_ka_path = research / "key_aliases.json"
+if _ka_path.exists(): KEY_ALIASES.update(json.loads(_ka_path.read_text()))
+KEY_ALIASES.update({"poi:" + a: "poi:" + b for a, b in MERGE_ALIAS.items()})
+# v9 named GTABase pins "<cat>-<marker id>-<name>"; point every such id at the pin holding that marker now
+for m_ in MARKERS:
+    cs_ = GB_CATS.get(m_["category"])
+    if not cs_ or m_["id"] not in GB_ID2POI: continue
+    old_id = slug(cs_[0] + "-" + m_["id"] + "-" + (m_["name"].strip() or cs_[1]))
+    if old_id not in _ids: KEY_ALIASES.setdefault("poi:" + old_id, "poi:" + GB_ID2POI[m_["id"]])
+for n_, c_ in missions.items():                     # companion keys used research names before the alias-aware merge
+    for m_ in c_["missions"]:
+        if m_.get("aka"):
+            sl = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower())
+            KEY_ALIASES["mission:sec-story-chapter-%s:%s" % (n_, sl(m_["aka"]))] = "mission:sec-story-chapter-%s:%s" % (n_, sl(m_["name"]))
+def _resolve(k, depth=0):
+    t = KEY_ALIASES.get(k)
+    return k if t is None or depth > 8 else _resolve(t, depth + 1)
+KEY_ALIASES = {k: _resolve(k) for k in KEY_ALIASES}
+KEY_ALIASES = {k: v for k, v in KEY_ALIASES.items() if k != v and (not v.startswith("poi:") or v[4:] in _ids)}
+# the app derives "<cat>-<marker id>-<name>" -> "gb-<marker id>" itself (gbAlias in app.js); only list the exceptions
+_OURCATS = sorted({c for c, _ in GB_CATS.values()}, key=len, reverse=True)
+def _gb_rule(k):
+    if not k.startswith("poi:"): return None
+    x = k[4:]
+    for c in _OURCATS:
+        if x.startswith(c + "-"):
+            mm = re.match(r"((?:[a-z]+-)*?[a-z]+-\d{3})(?:-|$)", x[len(c) + 1:])
+            return ("poi:gb-" + mm.group(1)) if mm else None
+    return None
+KEY_ALIASES = {k: v for k, v in KEY_ALIASES.items() if _gb_rule(k) != v}
+print(f"saved-progress aliases: {len(KEY_ALIASES)}")
+
 cat_out = ROOT / "src" / "data" / "51-catalog.js"
 cat_out.write_text("/* Generated by tools/build_world.py, do not edit by hand. */\n(function () {\n  var X = " + json.dumps(extra_sections, ensure_ascii=False) +
                    ";\n  var N = " + json.dumps(new_chapters, ensure_ascii=False) +
                    ";\n  var R = " + json.dumps(replace_sections, ensure_ascii=False) +
+                   ";\n  window.GUIDE.keyAliases = " + json.dumps(KEY_ALIASES, ensure_ascii=False, separators=(",", ":")) +
                    ";\n  window.GUIDE.trophyTotal = " + str(TROPHY_TOTAL) +
                    ";\n  window.GUIDE.chapters.forEach(function (c) {\n"
                    "    if (R[c.id]) { var keep = R[c.id][0]; c.sections = R[c.id][1].concat(c.sections.filter(function (s) { return keep.indexOf(s.id) >= 0; })); }\n"

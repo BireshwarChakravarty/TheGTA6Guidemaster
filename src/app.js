@@ -45,6 +45,17 @@
   var session = { mode: "guest", name: "Guest", id: null, avatar: null };
   var store = null;
   function clone(o) { return JSON.parse(JSON.stringify(o)); }
+  // v9 pin ids were "<category>-<GTABase marker id>-<name>"; they now live at "gb-<marker id>"
+  var GB_CATS_JS = ["collectible", "mission-start", "landmark", "activity", "stranger", "service", "robbery", "gang-op", "vehicle", "weapon", "secret", "event", "stash", "shop"];
+  function gbAlias(k) {
+    if (k.indexOf("poi:") !== 0) return null;
+    var x = k.slice(4);
+    for (var i = 0; i < GB_CATS_JS.length; i++) {
+      var c = GB_CATS_JS[i] + "-";
+      if (x.indexOf(c) === 0) { var m = /^((?:[a-z]+-)*?[a-z]+-\d{3})(?:-|$)/.exec(x.slice(c.length)); return m ? "poi:gb-" + m[1] : null; }
+    }
+    return null;
+  }
   function normalize(s) {
     var o = clone(DEFAULTS);
     if (s && typeof s === "object") {
@@ -52,42 +63,149 @@
       o.autoSecrets = !!s.autoSecrets;
       if (s.console === "ps5" || s.console === "xbox") o.console = s.console;
       if (s.checks && typeof s.checks === "object") Object.keys(s.checks).forEach(function (k) { if (s.checks[k] === true) o.checks[String(k).slice(0, 120)] = true; });
+      // carry ticks over to renamed / merged items (old keys are kept too, so nothing is ever dropped)
+      var KA = (window.GUIDE && window.GUIDE.keyAliases) || {};
+      Object.keys(o.checks).forEach(function (k) { var t = KA[k] || gbAlias(k); if (t) o.checks[t] = true; });
       if (s.read && typeof s.read === "object") Object.keys(s.read).forEach(function (k) { if (byId[k]) o.read[k] = true; });
       if (Array.isArray(s.asked)) o.asked = s.asked.filter(function (a) { return a && typeof a.q === "string"; }).slice(0, 20).map(function (a) { return { q: a.q.slice(0, 300), t: Number(a.t) || 0 }; });
     }
     return o;
   }
 
+  /* ------------------------------------------------------------------ Progress storage (never loses progress)
+     - Account progress is only written after it has been read successfully; until then edits stay in this browser
+       and are merged in when the account answers.
+     - A save that would drop more than half of what's saved is held back unless the player chose Reset or Restore.
+     - Offline edits newer than the account copy are merged (union), not discarded.
+     - Daily snapshots: in the account (last 14) and in this browser (last 7), plus one right before a reset. */
+  function richness(s) {
+    s = s || {};
+    return Object.keys(s.checks || {}).length + Object.keys(s.read || {}).length + (s.asked || []).length + Math.max(0, (Number(s.progress) || 1) - 1);
+  }
+  function unionState(a, b) {
+    var o = normalize(a), n = normalize(b);
+    o.progress = Math.max(o.progress, n.progress);
+    Object.keys(n.checks).forEach(function (k) { o.checks[k] = true; });
+    Object.keys(n.read).forEach(function (k) { o.read[k] = true; });
+    var seen = {}; o.asked = o.asked.concat(n.asked).filter(function (q) { if (seen[q.q]) return false; seen[q.q] = 1; return true; })
+      .sort(function (x, y) { return (y.t || 0) - (x.t || 0); }).slice(0, 20);
+    if (n.console) o.console = n.console;
+    o.autoSecrets = n.autoSecrets;
+    return o;
+  }
+  var allowShrink = false;            // set by Reset / Restore so a deliberate smaller save goes through
+  function today() { return new Date().toISOString().slice(0, 10); }
+  function localSnapshot(key, s, tag) {
+    if (!richness(s)) return;
+    var all = lsGet("gm:bak:" + key) || [];
+    var id = today() + (tag ? "-" + tag : "");
+    all = all.filter(function (b) { return b.id !== id; });
+    all.unshift({ id: id, at: Date.now(), n: richness(s), json: JSON.stringify(s) });
+    lsSet("gm:bak:" + key, all.slice(0, 8));
+  }
+  function localSnapshots(key) {
+    return (lsGet("gm:bak:" + key) || []).map(function (b) { return { id: b.id, at: b.at, n: b.n, where: "This browser", get: function () { return Promise.resolve(safeParse(b.json)); } }; });
+  }
+
   function LocalStore(key) {
+    var lastN = 0;
     return {
-      kind: "local",
-      load: function () { return Promise.resolve(normalize(lsGet(key))); },
-      save: function (s) { lsSet(key, s); return Promise.resolve(); }
+      kind: "local", key: key,
+      load: function () { var s = normalize(lsGet(key)); lastN = richness(s); return Promise.resolve(s); },
+      save: function (s) {
+        if (!allowShrink && lastN >= 6 && richness(s) < lastN / 2) { localSnapshot(key, normalize(lsGet(key)), "auto"); }
+        lsSet(key, s); lastN = richness(s); allowShrink = false;
+        localSnapshot(key, s);
+        return Promise.resolve();
+      },
+      backups: function () { return Promise.resolve(localSnapshots(key)); },
+      snapshotNow: function (s, tag) { localSnapshot(key, s, tag); return Promise.resolve(); }
     };
   }
+
   function AccountStore(db, uid) {
-    var ref = db.doc("data/users/" + uid + "/guide-state");
-    var cacheKey = "gm:acct:" + uid, failed = false;
+    var base = "data/users/" + uid, ref = db.doc(base + "/guide-state");
+    var cacheKey = "gm:acct:" + uid, failed = false, confirmed = false, remoteN = 0, warned = false, backedUp = "";
+    function readCache() { var c = lsGet(cacheKey); if (!c) return null; return c.state && c.at ? c : { state: c, at: 0 }; }
+    function writeCache(s) { lsSet(cacheKey, { state: s, at: Date.now() }); }
+    function fetchRemote() {
+      return ref.get().then(function (snap) {
+        var d = snap && snap.exists ? snap.data() : null;
+        return { state: d && typeof d.json === "string" ? safeParse(d.json) : null, at: d && d.updatedAt ? Date.parse(d.updatedAt) || 0 : 0 };
+      });
+    }
+    function reconcile(remote) {
+      var cache = readCache(), s;
+      if (!remote.state) s = cache ? cache.state : null;                      // nothing in the account yet
+      else if (cache && cache.at > remote.at && richness(cache.state)) s = unionState(remote.state, cache.state);   // offline edits: keep both
+      else s = remote.state;
+      confirmed = true; remoteN = richness(remote.state);
+      return normalize(s);
+    }
+    var retries = 0;
+    function retryLater() {
+      if (retries++ > 20) return;
+      setTimeout(function () {
+        fetchRemote().then(function (r) {
+          var merged = unionState(reconcile(r), state);                         // never drop what was done while offline
+          if (typeof onStoreRecovered === "function") onStoreRecovered(merged);
+        }, retryLater);
+      }, 8000);
+    }
+    function dailyBackup(s) {
+      var d = today();
+      if (backedUp === d || !richness(s)) return;
+      backedUp = d;
+      db.doc(base + "/backup-" + d).set({ json: JSON.stringify(s), n: richness(s), at: new Date().toISOString() }).then(function () {
+        return db.collection(base).get();
+      }).then(function (qs) {
+        var olds = (qs.docs || []).filter(function (x) { return /^backup-\d{4}-\d{2}-\d{2}$/.test(x.id); }).map(function (x) { return x.id; }).sort().reverse().slice(14);
+        olds.forEach(function (id) { db.doc(base + "/" + id).delete().catch(function () {}); });
+      }).catch(function () {});
+    }
     return {
-      kind: "account",
+      kind: "account", key: cacheKey,
       load: function () {
-        var cached = lsGet(cacheKey);
+        var cached = readCache();
         return new Promise(function (resolve) {
           var done = false;
-          var timer = setTimeout(function () { if (!done) { done = true; resolve(normalize(cached)); } }, 10000);
-          ref.get().then(function (snap) {
-            if (done) return; done = true; clearTimeout(timer);
-            var d = snap && snap.exists ? snap.data() : null;
-            var raw = d && typeof d.json === "string" ? safeParse(d.json) : null;
-            resolve(normalize(raw || cached));
-          }, function () { if (!done) { done = true; clearTimeout(timer); resolve(normalize(cached)); } });
+          var timer = setTimeout(function () { if (!done) { done = true; retryLater(); resolve(normalize(cached && cached.state)); } }, 10000);
+          fetchRemote().then(function (r) {
+            if (done) { return; } done = true; clearTimeout(timer); resolve(reconcile(r));
+          }, function () { if (!done) { done = true; clearTimeout(timer); retryLater(); resolve(normalize(cached && cached.state)); } });
         });
       },
       save: function (s) {
-        lsSet(cacheKey, s);
-        return ref.set({ json: JSON.stringify(s), updatedAt: new Date().toISOString() }).catch(function (e) {
+        writeCache(s);
+        localSnapshot(cacheKey, s);
+        if (!confirmed) {
+          if (!warned) { warned = true; toast("Still reaching your account. Your changes are kept in this browser and will sync when it connects."); }
+          return Promise.resolve();
+        }
+        var n = richness(s);
+        if (!allowShrink && remoteN >= 6 && n < remoteN / 2) {
+          toast("That would erase most of your saved progress, so it wasn't synced. Use Reset in the menu if you meant to start over.");
+          return Promise.resolve();
+        }
+        allowShrink = false;
+        return ref.set({ json: JSON.stringify(s), updatedAt: new Date().toISOString() }).then(function () { remoteN = n; dailyBackup(s); }, function () {
           if (!failed) { failed = true; toast("Couldn't sync to your account, so progress is saved in this browser instead."); }
         });
+      },
+      backups: function () {
+        var local = localSnapshots(cacheKey);
+        return db.collection(base).get().then(function (qs) {
+          var remote = (qs.docs || []).filter(function (x) { return /^backup-/.test(x.id); }).map(function (x) {
+            var d = x.data() || {};
+            return { id: x.id.slice(7), at: Date.parse(d.at) || 0, n: d.n || 0, where: "Your account", get: function () { return Promise.resolve(safeParse(d.json)); } };
+          });
+          return remote.concat(local);
+        }, function () { return local; });
+      },
+      snapshotNow: function (s, tag) {
+        localSnapshot(cacheKey, s, tag);
+        if (!richness(s)) return Promise.resolve();
+        return db.doc(base + "/backup-" + today() + "-" + tag).set({ json: JSON.stringify(s), n: richness(s), at: new Date().toISOString() }).catch(function () {});
       }
     };
   }
@@ -363,6 +481,66 @@
   }
   function pad2(n) { return String(n).padStart(2, "0"); }
 
+  /* ---- Backups: restore, export, import ---- */
+  function applyRestored(s, label) {
+    var restored = normalize(s);
+    if (store && store.snapshotNow) store.snapshotNow(clone(state), "before-restore");
+    allowShrink = true; state = restored; persist();
+    var sel = $("#shield-sel"); if (sel) sel.value = String(state.progress);
+    setConsole(state.console || pickedConsole); route(false);
+    toast("Restored " + label + ". Your progress from just before is kept as a backup too.");
+  }
+  function openRestore() {
+    var dlg = document.createElement("div"); dlg.className = "restore-pop"; dlg.setAttribute("role", "dialog"); dlg.setAttribute("aria-label", "Restore a backup");
+    dlg.innerHTML = '<div class="restore-card"><h3>Restore a backup</h3><p class="map-note">Backups are taken once a day while you play, and before any reset or restore.</p><div class="restore-list"><p class="map-note">Loading backups…</p></div><button class="btn btn-sm" id="restore-close">Close</button></div>';
+    document.body.appendChild(dlg);
+    var close = function () { dlg.remove(); };
+    $("#restore-close", dlg).onclick = close; dlg.addEventListener("click", function (e) { if (e.target === dlg) close(); });
+    (store && store.backups ? store.backups() : Promise.resolve([])).then(function (list) {
+      var box = $(".restore-list", dlg);
+      list.sort(function (a, b) { return (b.at || 0) - (a.at || 0); });
+      if (!list.length) { box.innerHTML = '<p class="map-note">No backups yet. One is saved automatically the first time you tick something each day.</p>'; return; }
+      box.innerHTML = "";
+      list.slice(0, 30).forEach(function (b) {
+        var row = document.createElement("div"); row.className = "restore-row";
+        var when = b.at ? new Date(b.at).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }) : b.id;
+        var info = document.createElement("span"); info.textContent = when + " · " + b.n + " items · " + b.where + (/before-/.test(b.id) ? " · " + b.id.replace(/^.*?(before-\w+)$/, "$1").replace("-", " ") : "");
+        var btn = document.createElement("button"); btn.type = "button"; btn.className = "btn btn-sm"; btn.textContent = "Restore";
+        var armed = false;
+        btn.onclick = function () {
+          if (!armed) { armed = true; btn.textContent = "Tap again to restore"; return; }
+          b.get().then(function (s) { if (!s) { toast("That backup couldn't be read."); return; } close(); applyRestored(s, "the backup from " + when); });
+        };
+        row.appendChild(info); row.appendChild(btn); box.appendChild(row);
+      });
+    });
+  }
+  function exportBackup() {
+    var data = JSON.stringify({ app: "gta6-guidemaster", version: 1, exported: new Date().toISOString(), player: session.name, state: state }, null, 1);
+    var name = "guidemaster-backup-" + new Date().toISOString().slice(0, 10) + ".json";
+    useCap("downloads").then(function (dl) {
+      if (dl) return dl.save({ filename: name, data: data }).then(function () { toast("Backup saved."); }, function (e) { if (!e || e.code !== "declined") toast("Couldn't save the file here. Try the guide in a browser on a computer."); });
+      var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([data], { type: "application/json" })); a.download = name;
+      document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500); toast("Backup saved.");
+    });
+  }
+  function importBackup(file) {
+    var r = new FileReader();
+    r.onload = function () {
+      var o = safeParse(r.result);
+      var s = o && o.app === "gta6-guidemaster" && o.state ? o.state : null;
+      if (!s) { toast("That file isn't a Guidemaster backup."); return; }
+      applyRestored(s, "your backup file");
+    };
+    r.readAsText(file);
+  }
+  function onStoreRecovered(merged) {
+    state = merged; persist();
+    var sel = $("#shield-sel"); if (sel) sel.value = String(state.progress);
+    if (typeof route === "function") route(false);
+    toast("Connected to your account. Your progress is synced.");
+  }
+
   function toggleUserMenu() { if ($("#user-menu")) closeUserMenu(); else openUserMenu(); }
   function closeUserMenu() { var m = $("#user-menu"); if (m) { m.remove(); $("#av-btn").setAttribute("aria-expanded", "false"); } }
   function openUserMenu() {
@@ -372,6 +550,8 @@
       '<div class="row"><span>Console</span><span class="seg mini' + (state.console === "xbox" ? " right" : "") + '"><span class="knob" aria-hidden="true"></span><button type="button" data-c="ps5" aria-selected="' + (state.console !== "xbox") + '">PS5</button><button type="button" data-c="xbox" aria-selected="' + (state.console === "xbox") + '">Xbox</button></span></div>' +
       '<label class="row" for="opt-secrets">Auto-reveal secrets &amp; Easter eggs <span class="tick"><input type="checkbox" id="opt-secrets"' + (state.autoSecrets ? " checked" : "") + '><span class="tick-box">' + TICK_SVG + "</span></span></label>" +
       '<div class="row"><span>Trophies tracked</span><b class="eyebrow" style="color:var(--text)">' + countChecks("trophy:") + " / " + (G.trophyTotal || 54) + "</b></div>" +
+      '<div class="row bk-row"><button class="btn btn-sm" id="opt-restore">Restore an earlier backup</button></div>' +
+      '<div class="row bk-row"><button class="btn btn-sm" id="opt-export">Download a backup file</button><label class="btn btn-sm" for="opt-import">Restore from a file</label><input type="file" id="opt-import" accept=".json,application/json" hidden></div>' +
       '<button class="btn btn-sm" id="opt-reset">Reset my progress</button>' +
       '<button class="btn btn-sm" id="opt-out">' + (session.mode === "account" ? "Use a local profile instead" : "Sign out") + "</button>";
     $(".who", m).textContent = session.name;
@@ -382,8 +562,15 @@
     var armed = false;
     $("#opt-reset", m).onclick = function () {
       if (!armed) { armed = true; this.textContent = "Tap again to erase checklists and history"; return; }
-      state = clone(DEFAULTS); persist(); closeUserMenu(); $("#shield-sel").value = "1"; route(false); toast("Progress reset.");
+      var before = clone(state);
+      (store && store.snapshotNow ? store.snapshotNow(before, "before-reset") : Promise.resolve()).then(function () {
+        allowShrink = true; state = clone(DEFAULTS); persist(); closeUserMenu(); $("#shield-sel").value = "1"; route(false);
+        toast("Progress reset. A backup from just before is in “Restore an earlier backup”.");
+      });
     };
+    $("#opt-restore", m).onclick = function () { closeUserMenu(); openRestore(); };
+    $("#opt-export", m).onclick = function () { exportBackup(); };
+    $("#opt-import", m).onchange = function () { var f = this.files && this.files[0]; if (f) importBackup(f); closeUserMenu(); };
     $("#opt-out", m).onclick = function () { lsDel("gm:session"); location.hash = "#home"; location.reload(); };
     setTimeout(function () { document.addEventListener("click", outside); }, 0);
     function outside(e) { if (!e.target.closest("#user-menu") && !e.target.closest("#av-btn")) { closeUserMenu(); document.removeEventListener("click", outside); } }

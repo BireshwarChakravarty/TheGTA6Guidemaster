@@ -52,6 +52,24 @@ chapter({
       ]) + conflict("Dismemberment: allthings.how lists it as On by default, Playday as Off. Check your menu.") +
       "<p>There is no resolution, frame-rate, FOV, film grain, depth-of-field or chromatic aberration option on any console.</p>"
     },
+    { id: "hdr", title: "HDR calibration, step by step", body:
+      "<p>Do these in order: TV first, then the console, then the game. Each step depends on the one before it.</p>" +
+      ol([
+        "<b>TV:</b> Game Mode on, motion smoothing off, HGiG on if your TV has it (it lets the console and game control tone mapping). Use an HDMI 2.1 port if you have one, and leave the TV's own brightness / black level at its default.",
+        psIn("<b>PS5:</b> Settings › Screen and Video › Video Output › HDR: On When Supported, then <b>Adjust HDR</b> (three screens: raise each until the symbol just disappears).") +
+        xbIn("<b>Xbox:</b> Settings › General › TV &amp; display options › Video modes: tick Allow HDR10, then <b>Calibrate HDR for games</b>. Leave Dolby Vision for gaming off unless your TV is calibrated for it."),
+        "<b>In game</b> (Pause › Settings › Display › HDR Calibration): set <b>Paper White</b> first, because it changes how bright everything is, including the real peak.",
+        "Then set <b>Max Brightness</b> to your TV's real peak: roughly 800–1,000 nits on LG C-series OLEDs, 1,500+ on bright mini-LED sets. Going far above your TV's peak clips the sun, neon and headlights into flat white.",
+        "Finally <b>Brightness</b>: raise it until the logo on the calibration screen is barely visible."
+      ]) +
+      table(["Setting", "Starting point", "Adjust if…"], [
+        ["Paper White", "40–50 in a dark room, about 50 or a little higher in a bright room", "Night scenes look grey or washed out → lower it"],
+        ["Max Brightness", "Your TV's measured peak (check RTINGS for your model)", "The sky at sunset is a flat white blob → lower it"],
+        ["Brightness", "Logo barely visible", "Shadows are crushed → raise it a step"]
+      ]) +
+      conflict("Paper White values differ a lot between guides: Power Up Gaming and leonidagameguide suggest 40–50 for a dark room, PixelNitro 25, GameBoost about 35, and others quote 120–200 nits. One test found Paper White 30 roughly halved real peak output. Treat the table as a starting point and judge by eye; the step order and \"match your TV's peak\" rule are what every source agrees on.") +
+      tip("Quick test: look at a sunset over Vice Beach and a night street in Little Cuba. If both keep detail (glowing sky, readable dark corners), you're done.")
+    },
     { id: "camera", title: "Camera tab", body:
       table(["Group", "Setting (default)", "Recommended"], [
         ["On Foot", "Height (Medium; Low / Medium / High), Horizontal and Vertical Follow Speed (10)", "Medium or High. Leave follow speed at 10."],

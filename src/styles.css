@@ -720,3 +720,14 @@ details.cat-fold .tbl-wrap { margin: 0; border-radius: 0; }
 /* keep Leaflet's own z-indexed panes inside the map so the filter sheet always sits on top */
 .map-canvas { isolation: isolate; z-index: 0; }
 @media (max-width: 860px) { .map-panel { z-index: 30; background: #0e0c14; } .leaflet-container .leaflet-control-attribution { font-size: 9.5px; border-radius: 0 0 0 8px; } }
+/* ---------- Backups */
+.menu-pop .bk-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.menu-pop .bk-row .btn { flex: 1 1 auto; }
+.restore-pop { position: fixed; inset: 0; z-index: 200; display: grid; place-items: center; padding: 16px; background: rgba(4,3,8,.7); backdrop-filter: blur(6px); }
+.restore-card { width: min(560px, 100%); max-height: 80vh; overflow: auto; padding: 22px; border-radius: 18px; border: 1px solid var(--line-2); background: #0e0c14; box-shadow: 0 30px 80px -20px rgba(0,0,0,.8); }
+.restore-card h3 { margin: 0 0 6px; font-family: var(--f-display); }
+.restore-list { margin: 12px 0 16px; display: grid; gap: 8px; }
+.restore-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; font-size: 13.5px; color: var(--text-2); }
+/* blank table cells read as "no value", not missing content */
+main td:empty::after { content: "—"; color: var(--text-3); }
+.na { color: var(--text-3); font-style: italic; }

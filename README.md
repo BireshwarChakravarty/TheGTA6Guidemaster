@@ -25,6 +25,16 @@ collectibles and 100%, activities, secrets and Easter eggs, cheats, all 55 troph
 - **Progress per login.** Missions, trophies, found pins, chapters read and shield level are saved per user
   (Claude account on the hosted page; local name-and-passcode profiles elsewhere).
 
+## Progress is never wiped
+- Account progress is written only after it has been read successfully. On a slow connection, edits stay in the browser and
+  merge in when the account answers; offline edits newer than the account copy are merged, not discarded.
+- A save that would drop more than half of what's saved is held back unless the player chose Reset or Restore.
+- Daily backups in the account (last 14) and in the browser (last 7), plus one right before any reset or restore.
+  User menu: *Restore an earlier backup*, *Download a backup file*, *Restore from a file*.
+- Saved ticks survive renames and merges: `research/key_aliases.json` (aliases from earlier published versions) plus
+  merges recorded by `tools/build_world.py` map old mission, trophy and pin keys to the current ones. Pin ids must stay
+  stable; when one has to change, add the old id to the aliases.
+
 ## How the content is built and checked
 Every fact comes from research passes saved in `research/` (see `research/README.md`), each with source URLs. Claims are
 cross-checked against at least two independent sources (`research/VERIFY_BRIEF.md`); where reputable sources disagree the guide
