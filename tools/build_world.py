@@ -173,7 +173,7 @@ def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, 
                 x, y, r, acc = place(area, cur["id"], xy, game)
                 if x is not None: cur.update(x=x, y=y, region=r, acc=acc, area=area or cur["area"])
             if sub and not cur.get("sub"): cur["sub"] = sub
-        return
+        return cur
     seen.add(pid)
     x, y, region, acc = place(area, pid, xy, game)
     poi = {"id": pid, "cat": cat, "name": name, "area": area, "region": region, "x": x, "y": y, "acc": acc, **({"sub": sub} if sub else {}),
@@ -181,10 +181,12 @@ def add(cat, name, area, chapter, loot="", details="", secret=False, spoiler=0, 
            "loot": loot, "details": details, **({"link": link} if link else {}), **({"source": source} if source else {})}
     byname[key] = poi
     pois.append(poi)
+    return poi
 
 
 LINKS = {"weapon": "weapons", "secret": "secrets", "vehicle": "vehicles", "robbery": "money", "gang-op": "money", "stash": "money", "activity": "activities", "stranger": "strangers", "collectible": "collectibles"}
 research = ROOT / "research"
+_MK = {m["id"]: m for m in MARKERS}          # GTABase marker id -> marker (exact positions for researched entries)
 _crime = research / "crime_loot.json"
 _has_ops = _crime.exists() and json.loads(_crime.read_text()).get("gang_ops")
 for row in POIS:
@@ -200,7 +202,7 @@ research = ROOT / "research"
 skipped = []
 if research.exists():
     for f in sorted(research.glob("*.json")):
-        if f.name in ("gtabase_markers.json", "gtadb_landmarks.json", "map_frame.json") or f.name.startswith("guide_gapfill"): continue
+        if f.name in ("gtabase_markers.json", "gtadb_landmarks.json", "map_frame.json", "key_aliases.json", "location_fixes.json", "mysteries_encounters.json") or f.name.startswith(("guide_gapfill", "verify_")): continue
         data = json.loads(f.read_text())
         if not isinstance(data, dict): continue
         buckets = []
@@ -214,6 +216,7 @@ if research.exists():
             area = p.get("area", "") or ""
             game = None
             if isinstance(p.get("gtabase_xy"), list) and len(p["gtabase_xy"]) == 2: game = tuple(p["gtabase_xy"])
+            elif p.get("gtabase_id") and p["gtabase_id"] in _MK: game = (_MK[p["gtabase_id"]]["x"], _MK[p["gtabase_id"]]["y"])
             elif isinstance(p.get("gx"), (int, float)) and isinstance(p.get("gy"), (int, float)): game = (p["gx"], p["gy"])
             xy = (p["x"], p["y"], p.get("region", "")) if isinstance(p.get("x"), (int, float)) and isinstance(p.get("y"), (int, float)) else (None, None, p.get("region", ""))
             if not game and not resolve_area(area) and xy[0] is None: skipped.append(area + " (listed, no pin)")
@@ -222,8 +225,9 @@ if research.exists():
                 if p.get(k): extra.append(label + ": " + str(p[k]))
             details = p.get("details", "") or ""
             if extra: details = (" · ".join(extra) + (". " + details if details else ""))
-            add(p.get("cat", "landmark"), p.get("name", "?"), area, p.get("chapter", 0), p.get("loot", ""), details,
-                p.get("secret", False), p.get("spoiler", 0), LINKS.get(p.get("cat", ""), ""), p.get("source", ""), xy, game)
+            r_ = add(p.get("cat", "landmark"), p.get("name", "?"), area, p.get("chapter", 0), p.get("loot", ""), details,
+                     p.get("secret", False), p.get("spoiler", 0), LINKS.get(p.get("cat", ""), ""), p.get("source", "") or " ; ".join(p.get("sources") or []), xy, game, p.get("sub", ""))
+            if r_ is not None and p.get("gtabase_id"): r_["_gbid"] = p["gtabase_id"]
 
 # ---------------------------------------------------------------- GTABase map markers (exact in-game positions)
 # category -> (our category, label for the sub-type filter)
@@ -258,6 +262,7 @@ GB_CATS = {
 }
 GB_SECRET = {"easter-egg", "treasure", "underwater"}
 GB_URL = "https://www.gtabase.com/gta-6/map/"
+_BYGB = {p["_gbid"]: p for p in pois if p.get("_gbid")}   # researched entries that name their GTABase marker
 gb_new = gb_upgraded = 0
 GB_ID2POI = {}
 for m in MARKERS:
@@ -268,7 +273,7 @@ for m in MARKERS:
     desc = re.sub(r"\s+", " ", (m.get("description") or "").replace("; ", ". ")).strip()
     name = m["name"].strip() or sub
     key = cat + ":" + norm_name(name)
-    cur = byname.get(key)
+    cur = _BYGB.get(m["id"]) or byname.get(key)
     if cur is not None and cur.get("_gb"): cur = None      # never merge two distinct GTABase markers that share a name
     if cur is None and cat == "gang-op":
         cur = next((p for p in pois if p["cat"] == "gang-op" and not p.get("_gb") and norm_name(p["name"]).startswith(norm_name(name)[:10])), None)
@@ -417,7 +422,7 @@ for p in pois:
         s.append(d)
     if not s: s = ["Guide research"]
     p["srcs"] = list(dict.fromkeys(s))
-    p.pop("_gb", None)
+    p.pop("_gb", None); p.pop("_gbid", None)
 print(f"GTABase: {gb_new} new pins, {gb_upgraded} researched pins moved to exact spots · gtadb landmarks: {lm_n}")
 
 # regions and labels from the real positions
@@ -818,6 +823,101 @@ secs.append({"id": "credits", "title": "Map credits and licences", "body":
     '<li>Marker positions and descriptions: <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">GTABase</a> interactive map, credited on every pin.</li>'
     "<li>Unofficial fan project, not affiliated with Rockstar Games or Take-Two Interactive. No Rockstar artwork is used.</li></ul>"})
 extra_sections["sources"] = secs
+
+# ---------------------------------------------------------------- Legendary Finds chapter (research/legendary_*.json, mysteries_encounters.json)
+_ids_now = {p["id"] for p in pois}
+def _pin_for_gb(gbid):
+    pid = GB_ID2POI.get(gbid or "")
+    seen_ = 0
+    while pid and pid not in _ids_now and pid in MERGE_ALIAS and seen_ < 8: pid = MERGE_ALIAS[pid]; seen_ += 1
+    return pid if pid in _ids_now else None
+def _map_btn(entry, cat):
+    pid = _pin_for_gb(entry.get("gtabase_id")) or next((_pin_for_gb(g) for g in (entry.get("gtabase_ids") or []) if _pin_for_gb(g)), None)
+    if pid: return ' <button type="button" class="pinchip" data-gopin="%s">Map</button>' % pid
+    return pin_btn(cat, entry.get("name", ""))
+def _srcs(entry):
+    us = [u for u in (entry.get("sources") or []) if str(u).startswith("http")]
+    return " ".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (E(u), E(re.sub(r"^https?://(www\.)?", "", u).split("/")[0])) for u in us[:4]) or '<span class="na">Earlier research files</span>'
+def _gate_cell(entry, html):
+    return gated(max(int(entry.get("chapter") or 0), int(entry.get("spoiler") or 0)), html, bool(entry.get("secret")))
+
+leg_secs = []
+_lv, _lm, _me = research / "legendary_vehicles.json", research / "legendary_misc.json", research / "mysteries_encounters.json"
+if _lv.exists():
+    LV = json.loads(_lv.read_text())
+    TYPES = [("car", "Legendary cars"), ("bike", "Legendary bikes"), ("van-truck", "Legendary vans & trucks"), ("boat", "Legendary boats"),
+             ("aircraft", "Legendary aircraft"), ("military", "Military & special vehicles")]
+    for tkey, title in TYPES:
+        rows = [["<b>%s</b>%s<small class=\"cat-note\">%s</small>" % (E(v["name"]), _map_btn(v, "vehicle"), rich(v.get("why_legendary", ""))),
+                 _gate_cell(v, E(v.get("area", "")) + (" · " + rich(v.get("how") or v.get("details") or "") if (v.get("how") or v.get("details")) else "")),
+                 rich(v.get("stats") or v.get("loot") or ""), _srcs(v)]
+                for v in LV.get("vehicles", []) if (v.get("type") or "").lower() == tkey]
+        if rows:
+            leg_secs.append({"id": "lg-" + tkey, "title": "%s (%d)" % (title, len(rows)),
+                             "body": '<p class="lede-sm">One-off and best-in-class finds, where they are and how to get them. Locations past your story chapter stay hidden; Easter-egg finds are click-to-reveal.</p>' +
+                                     tbl(["Vehicle", "Where & how", "Stats", "Sources"], rows)})
+    if LV.get("rankings"):
+        body = ""
+        for rk in LV["rankings"]:
+            rows = [[E(r.get("rank", "")), "<b>%s</b>" % E(r.get("name", "")), rich(r.get("why", "")), _srcs({"sources": [r.get("source")] if r.get("source") else []})] for r in rk.get("rows", [])]
+            body += fold(rk.get("title") or rk.get("type", "Ranking"), len(rows), tbl(["#", "Vehicle", "Why", "Source"], rows))
+        leg_secs.append({"id": "lg-vehicle-rankings", "title": "Best vehicles, ranked", "body": body})
+if _lm.exists():
+    LM_ = json.loads(_lm.read_text())
+    if LM_.get("weapon_rankings"):
+        body = '<p class="lede-sm">The legendary weapon worth chasing in each class. Every location is in the Weapons chapter and on the map.</p>'
+        for rk in LM_["weapon_rankings"]:
+            rows = [[E(r.get("rank", "")), "<b>%s</b>%s" % (E(r.get("name", "")), pin_btn("weapon", r.get("name", ""))), rich(r.get("why", "")), _gate_cell(r, rich(r.get("where", ""))), _srcs({"sources": [r.get("source")] if r.get("source") else []})] for r in rk.get("rows", [])]
+            body += fold((rk.get("class") or "Class").title(), len(rows), tbl(["#", "Weapon", "Why", "Where", "Source"], rows))
+        leg_secs.append({"id": "lg-guns", "title": "Legendary guns: the best in each class", "body": body})
+    if LM_.get("missable_weapons"):
+        rows = [["<b>%s</b>" % E(w.get("name", "")), rich(w.get("why", "")), rich(w.get("before", ""))] for w in LM_["missable_weapons"]]
+        leg_secs.append({"id": "lg-missable-guns", "title": "Missable legendary weapons", "body": '<p class="note note-warn"><b>Watch out</b> Grab these before the point listed, or they are gone for good.</p>' + tbl(["Weapon", "Why it's missable", "Get it before"], rows)})
+    if LM_.get("animals"):
+        rows = [["<b>%s</b>%s" % (E(a.get("name", "")), _map_btn(a, "activity")), _gate_cell(a, E(a.get("area", ""))), rich(a.get("when", "")), rich(a.get("how", "")), rich(a.get("reward", ""))] for a in LM_["animals"]]
+        leg_secs.append({"id": "lg-animals", "title": "Legendary animals & hunting (%d)" % len(rows), "body": tbl(["Animal", "Where", "When", "How", "Reward"], rows)})
+    if LM_.get("hidden_places"):
+        rows = [["<b>%s</b>%s" % (E(h.get("name", "")), _map_btn(h, "secret")), _gate_cell(h, E(h.get("area", "")) + " · " + rich(h.get("how_in", ""))), _gate_cell(h, rich(h.get("inside") or h.get("loot") or "")), _srcs(h)] for h in LM_["hidden_places"]]
+        leg_secs.append({"id": "lg-hidden", "title": "Hidden interiors, bunkers & secret rooms (%d)" % len(rows), "body": '<p class="lede-sm">Click a row to reveal it; these are discoveries.</p>' + tbl(["Place", "Where & how to get in", "What's inside", "Sources"], rows)})
+if _me.exists():
+    ME = json.loads(_me.read_text())
+    if ME.get("mysteries"):
+        body = '<p class="lede-sm">Every documented mystery as a step-by-step trail. Names and steps are click-to-reveal so you can still discover them yourself.</p>'
+        for mys in sorted(ME["mysteries"], key=lambda x: (x.get("category", ""), x.get("name", ""))):
+            inner = ('<p>%s</p>' % rich(mys.get("summary", ""))) + (('<p><b>Conditions:</b> %s</p>' % rich(mys["conditions"])) if mys.get("conditions") else "") + \
+                    (("<ol>" + "".join("<li>%s</li>" % rich(x) for x in mys.get("steps") or []) + "</ol>") if mys.get("steps") else "") + \
+                    (('<p><b>Codes:</b> %s</p>' % rich(mys["codes"])) if mys.get("codes") else "") + \
+                    (('<p class="pop-loot"><b>Reward</b> %s</p>' % rich(mys["reward"])) if mys.get("reward") else "") + \
+                    (('<p><b>Trophy:</b> %s</p>' % rich(mys["trophy"])) if mys.get("trophy") else "") + \
+                    (('<p class="note note-warn"><b>Missable</b> %s</p>' % rich(mys["missable"])) if mys.get("missable") else "") + \
+                    '<p class="pop-src">%s · %s%s</p>' % (E(mys.get("area", "")), _srcs(mys), _map_btn(mys, "secret"))
+            ch_ = int(mys.get("chapter") or 0)
+            inner = gated(ch_, inner, True, block=True) if True else inner
+            title_ = '%s · <span class="spoil" data-kind="secret">%s</span>' % (E((mys.get("category") or "Mystery").title()), E(mys.get("name", "")))
+            body += '<details class="cat-fold"><summary><b>%s</b> <span class="cat-count">%d</span></summary>%s</details>' % (title_, len(mys.get("steps") or []), inner)
+        leg_secs.append({"id": "lg-mysteries", "title": "Mysteries, step by step (%d)" % len(ME["mysteries"]), "body": body})
+    if ME.get("encounters"):
+        enc = ME["encounters"]
+        uniq = [e for e in enc if e.get("unique_reward")]
+        def _enc_rows(L):
+            return [["<b>%s</b>%s%s" % (E(e.get("name", "")), _map_btn(e, "event"), ('<small class="cat-note">%d spawn points</small>' % e["spawn_points"]) if e.get("spawn_points") else ""),
+                     _gate_cell(e, rich(e.get("what_happens", ""))), _gate_cell(e, rich(e.get("best_choice", ""))), _gate_cell(e, rich(e.get("reward", ""))),
+                     rich(e.get("conditions", "") or ("Repeats" if e.get("repeats") else ""))] for e in L]
+        if uniq:
+            leg_secs.append({"id": "lg-encounters-unique", "title": "Encounters with unique rewards (%d)" % len(uniq),
+                             "body": '<p class="lede-sm">Random encounters that give something you can\'t get anywhere else: weapons, outfits, vehicles, contacts. Worth hunting.</p>' + tbl(["Encounter", "What happens", "Best choice", "Reward", "When"], _enc_rows(uniq))})
+        cats = {}
+        for e in enc: cats.setdefault((e.get("category") or "Other").strip().title(), []).append(e)
+        body = '<p class="lede-sm">Every random encounter type, grouped. The map\'s "Random events" layer shows every spawn point.</p>'
+        for c_ in sorted(cats):
+            body += fold(c_, len(cats[c_]), tbl(["Encounter", "What happens", "Best choice", "Reward", "When"], _enc_rows(sorted(cats[c_], key=lambda x: x.get("name", "")))))
+        leg_secs.append({"id": "lg-encounters", "title": "Every random encounter (%d types)" % len(enc), "body": body})
+if leg_secs:
+    new_chapters.append({"id": "legendary", "num": 21, "title": "Legendary Finds", "short": "Legendary",
+                         "kicker": "One-off cars, bikes, vans, boats and aircraft, the best guns, every mystery and encounter",
+                         "intro": "The rare, the one-of-a-kind and the strange: legendary vehicles by type with exact locations, the best legendary gun in every class, legendary animals, hidden interiors, every mystery as a step-by-step trail and a full catalog of random encounters. Every find links to its pin on the map.",
+                         "sections": leg_secs})
+print("legendary sections:", [s_["id"] for s_ in leg_secs])
 
 # ---------------------------------------------------------------- saved-progress key aliases
 # Saved ticks are keyed by mission / trophy name and pin id. When a name or id changes (renames, merges), the old
