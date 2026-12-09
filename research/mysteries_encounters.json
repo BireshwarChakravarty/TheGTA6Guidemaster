@@ -2330,6 +2330,58 @@
    ]
   },
   {
+   "name": "Store Hostage Rescue",
+   "category": "gang violence",
+   "spawn_points": 1,
+   "gtabase_ids": [
+    "random-event-082"
+   ],
+   "what_happens": "A blood trail from an open car trunk leads into a Hamlet store where M7 are torturing the manager.",
+   "best_choice": "Clear the M7 and free the manager.",
+   "reward": "Unique shotgun in the room (gta.wiki / GTABase submissions).",
+   "repeats": "Not yet documented",
+   "conditions": "Hamlet.",
+   "chapter": null,
+   "unique_reward": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
+   ],
+   "notes": "Single source family.",
+   "coords": [
+    [
+     -2524,
+     -3619
+    ]
+   ]
+  },
+  {
+   "name": "Stuntman",
+   "category": "challenge/bet",
+   "spawn_points": 1,
+   "gtabase_ids": [
+    "random-event-091"
+   ],
+   "what_happens": "Papa Audacity's 'Unknown Stuntman' poster (Bayside Apartment lobby) starts the AudaCity strand: fix the ramp at the south end of Ocean Beach, then dirt-bike trials, a stadium skydive and a rooftop-pool jump.",
+   "best_choice": "Keep the same character all chain; sell your DacityCoin at the top of the final ramp before jumping.",
+   "reward": "About $25,000 (DacityCoin sold in time) + AudaCity Sandking.",
+   "repeats": "No (strand).",
+   "conditions": "Chapter 3, Ocean Beach.",
+   "chapter": 3,
+   "unique_reward": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
+    "https://www.gtabase.com/gta-6/strangers/the-audacity",
+    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+   ],
+   "coords": [
+    [
+     1570,
+     -349
+    ]
+   ]
+  },
+  {
    "name": "Tow Truck Scuffle",
    "category": "robbery/hijack",
    "spawn_points": 1,
@@ -2902,7 +2954,7 @@
   },
   {
    "name": "Getaway Crash with Stash Bag",
-   "category": "drugs/smuggling",
+   "category": "robbery/hijack",
    "spawn_points": 7,
    "gtabase_ids": [
     "random-event-071",
@@ -2924,8 +2976,8 @@
    ],
    "what_happens": "A car crash with a bag you can steal. / Gangsters roll their car over and are then killed by the police. Pick up the loot bag afterwards. / Thieves crash their car and run, leaving a bag and a weapon behind. / Gang members crash their car and run from the police, leaving a stash bag and a unique gun. / A car flips in front of you and a stash bag falls out of the boot: about $1,800. / A car crashes while fleeing; the dealers run off and leave a stash bag (and weapons). / There's a couple running away after a heist, but they end up in a car crash. They have quite a stash on them.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: A car crash with a bag you can steal. Pick up the loot bag afterwards. Thieves crash their car and run, leaving a bag and a weapon behind. Gang members crash their car and run from the police, leaving a stash bag and a unique gun. A car flips in front of you and a stash bag falls out of the boot: about $1,800. A car crashes while fleeing; the dealers run off and leave a stash bag (and weapons). They have quite a stash on them.",
+   "repeats": "7 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -3116,9 +3168,9 @@
    ],
    "what_happens": "A Mother and Daughter will be robbing the liquor store late at night; you can take their filled van off them and get about $1.5K from the back of the van. Van also has extra storage spots / A man on drugs holds up his friend at the convenience store. / A woman holds up the store. Let her leave, then follow her to take the loot and her car. / A woman robs the store: you can help with the cash register. / Two suspects rob the station and run off. / A woman pulls up to the service station at night robbing the place. If you do nothing she will attack you. If you killed the robber the cashier will leave and you’ll be able to steal the register yourself ! / A woman robs the liquor store and shoots the worker.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "reward": "Per GTABase player submissions: A Mother and Daughter will be robbing the liquor store late at night; you can take their filled van off them and get about $1.5K from the back of the van. A man on drugs holds up his friend at the convenience store. Let her leave, then follow her to take the loot and her car. A woman robs the store: you can help with the cash register. If you killed the robber the cashier will leave and you’ll be able to steal the register yourself !",
+   "repeats": "7 GTABase spawn points; whether it recurs after completion is not documented",
+   "conditions": "Per GTABase descriptions: at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -3236,9 +3288,9 @@
    ],
    "what_happens": "A man shows you a cigarette trick if you give him a cigarette. / Give a cigarette to the man with long brown hair and sunglasses and he tries a trick. Seen at night at the outdoor bar. / A man asks you for a cigarette. / Give a man a cigarette and he does a trick with it. / An NPC asks you for a cigarette behind the Hamilton Private Health Clinic, next to the ladder to the roof.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "reward": "None documented",
+   "repeats": "6 GTABase spawn points; whether it recurs after completion is not documented",
+   "conditions": "Per GTABase descriptions: at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -3353,7 +3405,7 @@
    "what_happens": "A junkie asks you to help her steal a car. / A clumsy woman needs your help stealing a car. / Help a woman break into a locked car and steal it. / A homeless woman tries to steal a car: help her or refuse. / A vagrant woman is trying (and failing) to steal a car. You can help her or step in. / Gas Station Struggle: An aspiring car thief at the pumps is having trouble sealing the deal and needs a hand. Decide whether to step in and assist with the heist or leave her stranded. The title is \"Gas Station Struggle.\"",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "6 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -3509,8 +3561,8 @@
    ],
    "what_happens": "When you leave the gym, a thief tries to start your car. / People try to steal your car when you park it. / Go into the toilet and come out to find a man going through your trunk, he then takes your stash bag. / A person tries to steal the loot bags from the trunk of your car",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: Go into the toilet and come out to find a man going through your trunk, he then takes your stash bag. A person tries to steal the loot bags from the trunk of your car",
+   "repeats": "5 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -3559,8 +3611,8 @@
    ],
    "what_happens": "Cops have seized $1,200 of product. Kill them to take the bag and sell it at Dunks. / Two corrupt cops beat a drug dealer and steal his cocaine, which opens a possible robbery. / Corrupt cops confiscate drugs from a dealer. / The cops pull a man over, find a bag of cocaine and start interrogating him. / Police confiscating a bag of drugs.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: Cops have seized $1,200 of product. Kill them to take the bag and sell it at Dunks. Two corrupt cops beat a drug dealer and steal his cocaine, which opens a possible robbery. Corrupt cops confiscate drugs from a dealer. The cops pull a man over, find a bag of cocaine and start interrogating him. Police confiscating a bag of drugs.",
+   "repeats": "5 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -3610,9 +3662,9 @@
    ],
    "what_happens": "The cops pull a man over and take an envelope full of his cash. / A man is pinned against the wall by a cop while another searches his car. Talk to him to learn about a robbery opportunity. / A police officer tries to frame a civilian: step in to stop it. / Police bust a stranger at a traffic stop: you can intervene. / Cops pull over a man with alleged drugs in his car (around 8 pm).",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "reward": "Per GTABase player submissions: The cops pull a man over and take an envelope full of his cash. Talk to him to learn about a robbery opportunity. Cops pull over a man with alleged drugs in his car (around 8 pm).",
+   "repeats": "5 GTABase spawn points; whether it recurs after completion is not documented",
+   "conditions": "Per GTABase descriptions: 8 pm",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -3817,7 +3869,7 @@
    "what_happens": "Two cops beat a man; take out your phone to film them and they tackle and arrest you. / Two cops arrest a woman, who asks for someone to record it. / The police search a suspect in the alley; he asks you to film it and accuses the cops. / A woman being arrested asks you to film it.",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "5 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -4006,9 +4058,9 @@
    ],
    "what_happens": "The police arrest a man carrying drugs and put him in the police car. Steal the car and let him go once you lose the heat. / Police arrest a man for drugs \"for personal use\". / Drug Bust, encountered at 1am, 3600k worth of drugs, free car too worth 3.3k / Police arrest a San4San member.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "reward": "Per GTABase player submissions: The police arrest a man carrying drugs and put him in the police car. Police arrest a man for drugs \"for personal use\". Drug Bust, encountered at 1am, 3600k worth of drugs, free car too worth 3.3k",
+   "repeats": "4 GTABase spawn points; whether it recurs after completion is not documented",
+   "conditions": "Per GTABase descriptions: 1am",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -4142,8 +4194,8 @@
    ],
    "what_happens": "Drunkark going around asking for money / A drunk man stumbles outside the Rusty Anchor asking for cash. Give him money for a ride home, or watch him water the plants and drive off drunk in his boat. / A homeless woman asks for money: give or refuse. / A man asks for $50; depending on your answer he leaves peacefully.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: Drunkark going around asking for money A drunk man stumbles outside the Rusty Anchor asking for cash. Give him money for a ride home, or watch him water the plants and drive off drunk in his boat. A homeless woman asks for money: give or refuse. A man asks for $50; depending on your answer he leaves peacefully.",
+   "repeats": "4 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -4233,8 +4285,8 @@
    ],
    "what_happens": "A man is mugged in his car in this alley; there is a small stash in his trunk. / Two gang members try to rob you. / Two men try to rob you. / Two women try to mug you.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: A man is mugged in his car in this alley; there is a small stash in his trunk.",
+   "repeats": "4 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -4417,9 +4469,9 @@
    ],
    "what_happens": "In the final chapter, Jimmy Figg can be robbed here. / At night, a plane lands and trades with the local gang. / A seaplane lands and Final Chapter MC bikers collect a stash bag. / A plane lands near the highway and the deal goes wrong: a shootout, with money to take.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "reward": "Per GTABase player submissions: A seaplane lands and Final Chapter MC bikers collect a stash bag. A plane lands near the highway and the deal goes wrong: a shootout, with money to take.",
+   "repeats": "4 GTABase spawn points; whether it recurs after completion is not documented",
+   "conditions": "Per GTABase descriptions: final chapter, at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -4462,8 +4514,8 @@
    ],
    "what_happens": "Three or four police cars and a riot squad raid the building. Inside the raided apartment, $3,500 is hidden in the vent. / Let it play out, then search the garage for a lockbox with $500+ inside. / The riot squad pulls a huge door off and raids the lab. / The police find a lab and everything blows up.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: Inside the raided apartment, $3,500 is hidden in the vent. Let it play out, then search the garage for a lockbox with $500+ inside.",
+   "repeats": "4 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -4646,7 +4698,7 @@
    "what_happens": "Someone challenges you to a street race on the highway. / A gold car with nitro challenges you to a race. / A truck challenges you to a race; it unlocks more races. / A green car messing around on the road challenges you to a race.",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "4 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -4687,8 +4739,8 @@
    ],
    "what_happens": "A man in a floral shirt pulls a gun as you start a deposit and demands all your cash. Hand it over, or refuse and he tries to kill you. / After you take money out of the ATM, a woman asks you for $500. / A woman sees you using the ATM and tries to talk you into giving her $500. Refuse and she pulls a gun.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: A man in a floral shirt pulls a gun as you start a deposit and demands all your cash. After you take money out of the ATM, a woman asks you for $500. A woman sees you using the ATM and tries to talk you into giving her $500.",
+   "repeats": "3 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -4751,7 +4803,7 @@
   },
   {
    "name": "Burning Car with Loot Chest",
-   "category": "comedy/flavour",
+   "category": "drugs/smuggling",
    "spawn_points": 3,
    "gtabase_ids": [
     "random-event-099",
@@ -4763,15 +4815,16 @@
     "Burning Car",
     "Burning Car Collision"
    ],
-   "what_happens": "Two cars have collided and one is burning. The black pickup has a large chest in its bed with cocaine, cash and a Zhang Wu Type 9. / A car about to burst into flames and a truck next to it; the black trunk in the truck bed holds a half-brick of cocaine and a weapon. / A burning car next to a pickup truck with a box on the back.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "A crashed car is about to burn next to a pickup with a chest in the bed.",
+   "best_choice": "Grab the chest before the fire spreads.",
+   "reward": "Cocaine (half or whole brick), cash and a weapon (Zhang Wu Type 9 in one spot).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Kelly County and the Keys highways.",
    "chapter": null,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -4965,7 +5018,7 @@
    "what_happens": "A gang initiation: a victim lies on the ground and is being beaten. / A victim lies on the ground being beaten. Talk to the victim to learn about the M7 location: Nova Auto Junkyard. / The M7 beat up one of their own.",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "3 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -5045,7 +5098,7 @@
    "what_happens": "Off the left side of the highway, a patch of trees is on fire. / A man on fire, with flames all around.",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "3 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -5343,7 +5396,7 @@
    "what_happens": "A drunk woman is arrested by cops. / A drunk woman tries to charm the police officers so they don't arrest her.",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "2 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -5441,7 +5494,7 @@
    "what_happens": "If you have done the robbery with donnie you might get this event where kingfisher ambush you on the highway while blocking the road and shooting at you / On the highway towards the airport, three Kingfisher trucks start chasing you: it ends in a shootout on the bridge.",
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "repeats": "2 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -5508,9 +5561,9 @@
    ],
    "what_happens": "After completing the chapter 2 mission \"Slam Dunk\" and gain the ability to raid their drug operations you'll be able to unlock this random encounter as they try to retaliate via an ambush. They will run the car off the road and try to kill you. / The Kolts attack you as you leave the pawn shop.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "reward": "Per GTABase player submissions: After completing the chapter 2 mission \"Slam Dunk\" and gain the ability to raid their drug operations you'll be able to unlock this random encounter as they try to retaliate via an ambush.",
+   "repeats": "2 GTABase spawn points; whether it recurs after completion is not documented",
+   "conditions": "Per GTABase descriptions: chapter 2",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -5575,8 +5628,8 @@
    ],
    "what_happens": "Across from the gun shop, a little to the side: a woman pretends to be a statue. Give her money or steal her jar; she asks you to warn her if the police show up. / Tip the golden statue performer: she warns you about the police, then two officers turn up and chase her away.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: Give her money or steal her jar; she asks you to warn her if the police show up.",
+   "repeats": "2 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -5604,8 +5657,8 @@
    ],
    "what_happens": "A dog starts barking on the coast: follow it to a stash with a watch, then it follows you for a while. / A barking dog with a wallet in its mouth leads you to a valuable item (a watch or sunglasses).",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
+   "reward": "Per GTABase player submissions: A dog starts barking on the coast: follow it to a stash with a watch, then it follows you for a while. A barking dog with a wallet in its mouth leads you to a valuable item (a watch or sunglasses).",
+   "repeats": "2 GTABase spawn points; whether it recurs after completion is not documented",
    "conditions": "Not yet documented",
    "chapter": null,
    "unique_reward": false,
@@ -5632,7 +5685,7 @@
    ],
    "what_happens": "A couple near the motel's reception entrance, dreaming about their future.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -5656,7 +5709,7 @@
    ],
    "what_happens": "An ATM is being stolen; the thieves flee and you keep the marked bills.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: An ATM is being stolen; the thieves flee and you keep the marked bills.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -5682,7 +5735,7 @@
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -5704,7 +5757,7 @@
    ],
    "what_happens": "A crowd watches ATVs jump one of the stunt jumps, and you are invited to take part: a guy challenges you to jump over the concession building for $500.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: A crowd watches ATVs jump one of the stunt jumps, and you are invited to take part: a guy challenges you to jump over the concession building for $500.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -5800,7 +5853,7 @@
    ],
    "what_happens": "A man is furious at his car and stands on top of it.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6046,15 +6099,16 @@
    "gtabase_ids": [
     "random-event-516"
    ],
-   "what_happens": "A girl with a broken-down car.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "A woman with a broken-down car refuses help.",
+   "best_choice": "Check her trunk.",
+   "reward": "Stash bag with about $1,600 in the trunk (gta.wiki).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Key Lento / Ambrosia.",
    "chapter": null,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -6070,15 +6124,16 @@
    "gtabase_ids": [
     "random-event-213"
    ],
-   "what_happens": "An old-school Liberty City mobster with a broken-down '85 Albany Emperor. A member found cash and a Wortham W-10 in the trunk.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "An old-school Liberty City mobster with a broken-down '85 Albany Emperor.",
+   "best_choice": "Check the trunk.",
+   "reward": "Cash and a Wortham W-10 in the trunk (GTABase member).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
-   "chapter": null,
+   "conditions": "Key Lento.",
+   "chapter": 1,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -6096,7 +6151,7 @@
    ],
    "what_happens": "Homeless people smoke weed out of the historic cannon.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6113,14 +6168,14 @@
   },
   {
    "name": "Car Broke Down",
-   "category": "comedy/flavour",
+   "category": "stranded/needs help",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-416"
    ],
    "what_happens": "This guy's car broke down. You can offer him a ride. There's a plot twist though...",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6144,7 +6199,7 @@
    ],
    "what_happens": "Two men fight because one hit the other's car.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6216,7 +6271,7 @@
    ],
    "what_happens": "Bring him a bag of cocaine.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Bring him a bag of cocaine.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6240,7 +6295,7 @@
    ],
    "what_happens": "Zach is poking a dead animal with a tree branch; call him out and see what happens.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6257,14 +6312,14 @@
   },
   {
    "name": "Criminal Transport",
-   "category": "comedy/flavour",
+   "category": "police",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-356"
    ],
    "what_happens": "A police car carrying a criminal.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6288,7 +6343,7 @@
    ],
    "what_happens": "A cyclist wants an apology for being hit: apologize or antagonize him.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6310,11 +6365,11 @@
    "gtabase_ids": [
     "random-event-364"
    ],
-   "what_happens": "A woman stopped for DUI: save her from the cops and get money from her father later.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "A woman is stopped for DUI.",
+   "best_choice": "Get her away from the cops.",
+   "reward": "Money from her father later (amount not documented).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Vice City.",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -6329,14 +6384,14 @@
   },
   {
    "name": "Deal Gone Wrong",
-   "category": "comedy/flavour",
+   "category": "drugs/smuggling",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-345"
    ],
    "what_happens": "A deal that turns into a bloodbath.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6360,7 +6415,7 @@
    ],
    "what_happens": "A farmer driving his tractor in circles.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6384,7 +6439,7 @@
    ],
    "what_happens": "In Huck's Pump N Go you're recognised as one of the couple that robs stores all around Leonida.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6456,9 +6511,9 @@
    ],
    "what_happens": "Multiple Cars and a fanboat parked around a stash bag and some gas cans at night. Flares are scattered around. Multiple weapons available and roughly $1.8k in drugs plus some cash.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Multiple Cars and a fanboat parked around a stash bag and some gas cans at night. Multiple weapons available and roughly $1.8k in drugs plus some cash.",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -6497,14 +6552,14 @@
   },
   {
    "name": "Drunk Driver Pulled Over",
-   "category": "comedy/flavour",
+   "category": "police",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-306"
    ],
    "what_happens": "Cops have pulled over a drunk driver; walk up and ask if they have it handled.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6528,7 +6583,7 @@
    ],
    "what_happens": "The police take a drunk man away: you can take his car for free.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: The police take a drunk man away: you can take his car for free.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6552,9 +6607,9 @@
    ],
    "what_happens": "During Chapter 2, a dumpster diver at the motel where Jason and Lucia are staying.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: chapter 2",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -6569,14 +6624,14 @@
   },
   {
    "name": "Escaped Prisoners",
-   "category": "comedy/flavour",
+   "category": "police",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-040"
    ],
    "what_happens": "Not yet documented",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6600,7 +6655,7 @@
    ],
    "what_happens": "In front of the house, on the sea side.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6770,9 +6825,9 @@
    ],
    "what_happens": "Only at night: two gangs meet to trade goods. Ambush them and take the loot (around $1,500).",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Ambush them and take the loot (around $1,500).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: only at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -6818,7 +6873,7 @@
    ],
    "what_happens": "Two dudes on garage",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6866,7 +6921,7 @@
    ],
    "what_happens": "PTT Youngin$ enter a grocery store and wreck it before getting kicked out.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: PTT Youngin$ enter a grocery store and wreck it before getting kicked out.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6914,7 +6969,7 @@
    ],
    "what_happens": "Two drug dealers high in a hotel room: loot them for about $900 and take their stash to sell.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Two drug dealers high in a hotel room: loot them for about $900 and take their stash to sell.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6967,7 +7022,7 @@
    ],
    "what_happens": "At the top of the antenna, an influencer girl takes photos.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -6984,14 +7039,14 @@
   },
   {
    "name": "Influencing Gone Fatal",
-   "category": "comedy/flavour",
+   "category": "gang violence",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-158"
    ],
    "what_happens": "Two rednecks film Jason or Lucia making fun of you; when you confront them they pull out their guns.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7045,7 +7100,7 @@
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: final chapter",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -7067,7 +7122,7 @@
    ],
    "what_happens": "Four men on bikes rob the store. Follow them to a nearby alley to take their loot.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Follow them to a nearby alley to take their loot.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7187,15 +7242,16 @@
    "gtabase_ids": [
     "random-event-172"
    ],
-   "what_happens": "Camo Kingfisher pickup rolls up to harass and threaten random man in parking lot. Their mad that he blew them off and didnt show up, they say. After they leave I question the man who got harassed and he reveals a Kingfisher Robbery opportunity on an island 1.69m north of Ammu-Nation parking lot. A member found it in the Rusty Anchor parking lot.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
-   "chapter": null,
+   "what_happens": "A camo Kingfisher pickup harasses a man in the Rusty Anchor car park.",
+   "best_choice": "Question the man afterwards.",
+   "reward": "Kingfisher robbery opportunity on an island north of Ammu-Nation.",
+   "repeats": "No.",
+   "conditions": "Key Lento.",
+   "chapter": 1,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -7213,7 +7269,7 @@
    ],
    "what_happens": "There is loot in her trunk.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: There is loot in her trunk.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7237,7 +7293,7 @@
    ],
    "what_happens": "A woman with a damaged car refuses help and gets aggressive. There is a stash in the trunk.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: There is a stash in the trunk.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7261,7 +7317,7 @@
    ],
    "what_happens": "A woman on the loudspeaker tells you to leave the tower. Let her finish, then answer the call.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7285,7 +7341,7 @@
    ],
    "what_happens": "Linda, the motel receptionist, tries to get a restaurant coupon accepted, is refused and blows up at the staff.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7309,9 +7365,9 @@
    ],
    "what_happens": "At night, Linda pounds on the door to give Chester and Shanese a final warning about their loud music.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -7333,9 +7389,9 @@
    ],
    "what_happens": "Over $1k and alcohol in the back of the van, around 9-10 pm.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Over $1k and alcohol in the back of the van, around 9-10 pm.",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: 10 pm",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -7357,7 +7413,7 @@
    ],
    "what_happens": "Some men hand over a bag full of stolen goods.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Some men hand over a bag full of stolen goods.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7379,12 +7435,12 @@
    "gtabase_ids": [
     "random-event-511"
    ],
-   "what_happens": "A local asks Jason for a cigarette and warns him about La Marabunta (M7), their distinctive tattoos, and territorial graffiti. The local also recommends visiting Osmin at the New Crop Market near the speedway. This encounter occurred around 6 PM during Chapter 1, after completing “Unwanted Attention,” while carrying a bag of drugs. These may be specific triggering conditions, but this remains unconfirmed.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "A local asks Jason for a cigarette and warns him about La Marabunta (M7) and their graffiti, and recommends Osmin at the New Crop Market.",
+   "best_choice": "Give him a cigarette and listen.",
+   "reward": "Info on the M7 (and the Nova Auto Junkyard location via the initiation victim).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
-   "chapter": null,
+   "conditions": "About 6 PM, Chapter 1 after Unwanted Attention, carrying drugs (unconfirmed trigger).",
+   "chapter": 1,
    "unique_reward": false,
    "sources": [
     "https://www.gtabase.com/gta-6/map/?feature=random-event"
@@ -7422,20 +7478,21 @@
   },
   {
    "name": "Man Tied Up in a Barn",
-   "category": "comedy/flavour",
+   "category": "gang violence",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-128"
    ],
-   "what_happens": "A man yells for help, guarded by two thugs. After you save him, there is a shotgun in the back of their truck.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "A man yells for help, guarded by two thugs.",
+   "best_choice": "Kill the thugs and free him.",
+   "reward": "Shotgun in the thugs' truck; gta.wiki says freeing a tied-up man in Ambrosia gives a Focus boost (or rob a $1,200 safe).",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Ambrosia.",
    "chapter": null,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -7554,7 +7611,7 @@
    ],
    "what_happens": "A man mistakes you for someone else and asks you for $2,000.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: A man mistakes you for someone else and asks you for $2,000.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7578,7 +7635,7 @@
    ],
    "what_happens": "A mechanic fixing his car for the mudslide race asks you to sit in the driver's seat and rev the engine a few times until it is fixed.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7649,15 +7706,16 @@
    "gtabase_ids": [
     "random-event-376"
    ],
-   "what_happens": "An older man by a trailer asks for a cigarette; give him one and he tells you about a San4San studio.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "An old man by a trailer asks for a cigarette.",
+   "best_choice": "Give him one (be friendly).",
+   "reward": "Tip-off to a San4San studio/hideout robbery (gta.wiki 'Cigarette Tip-Off').",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
-   "chapter": null,
+   "conditions": "Vice City.",
+   "chapter": 3,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -7673,15 +7731,16 @@
    "gtabase_ids": [
     "random-event-493"
    ],
-   "what_happens": "Stand here for a few minutes and a man offers you $100 to leave.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "what_happens": "Loiter a few minutes and a man (or an elderly man in Waning Sands) offers you money to leave.",
+   "best_choice": "Take the money, or beat him for a random amount.",
+   "reward": "$100-$200.",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Capri / Waning Sands.",
    "chapter": null,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
    "coords": [
     [
@@ -7701,7 +7760,7 @@
    "best_choice": "Not yet documented",
    "reward": "Not yet documented",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "Per GTABase descriptions: at night",
    "chapter": null,
    "unique_reward": false,
    "sources": [
@@ -7723,7 +7782,7 @@
    ],
    "what_happens": "Inside Cash Flow Loans on Gellhorn Avenue, Port Gellhorn: a bald man rages at the ATM and cracks its screen.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Inside Cash Flow Loans on Gellhorn Avenue, Port Gellhorn: a bald man rages at the ATM and cracks its screen.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7747,7 +7806,7 @@
    ],
    "what_happens": "A crazy guy rants about maximum productivity from inside his house, hiding by the window.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7771,7 +7830,7 @@
    ],
    "what_happens": "Zach peeks through a window at a couple.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7819,7 +7878,7 @@
    ],
    "what_happens": "Police are arresting Kolt Associates and trying to get to the safe. Empty it before they do.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Police are arresting Kolt Associates and trying to get to the safe.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -7884,14 +7943,14 @@
   },
   {
    "name": "Roadside Rollover",
-   "category": "comedy/flavour",
+   "category": "stranded/needs help",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-413"
    ],
    "what_happens": "A flipped vehicle was spotted along the shoulder of the road, with paramedics attending to the driver at the scene.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8016,7 +8075,7 @@
    ],
    "what_happens": "Two men and one woman are heard inside a shed. Rush in and sit down in the chair for a surprise.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8155,30 +8214,6 @@
    ]
   },
   {
-   "name": "Store Hostage Rescue",
-   "category": "stranded/needs help",
-   "spawn_points": 1,
-   "gtabase_ids": [
-    "random-event-082"
-   ],
-   "what_happens": "A vehicle with an open trunk and a trail of blood leading into the building, where M7 are beating and torturing the manager.",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
-   "chapter": null,
-   "unique_reward": false,
-   "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
-   ],
-   "coords": [
-    [
-     -2524,
-     -3619
-    ]
-   ]
-  },
-  {
    "name": "Stranded Race Driver",
    "category": "challenge/bet",
    "spawn_points": 1,
@@ -8199,30 +8234,6 @@
     [
      -5335,
      2565
-    ]
-   ]
-  },
-  {
-   "name": "Stuntman",
-   "category": "challenge/bet",
-   "spawn_points": 1,
-   "gtabase_ids": [
-    "random-event-091"
-   ],
-   "what_happens": "Not yet documented",
-   "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
-   "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
-   "chapter": null,
-   "unique_reward": false,
-   "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
-   ],
-   "coords": [
-    [
-     1570,
-     -349
     ]
    ]
   },
@@ -8314,7 +8325,7 @@
    ],
    "what_happens": "Near the entrance to a mineshaft, a tourist from San Fierro runs away, scared of being attacked.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8362,7 +8373,7 @@
    ],
    "what_happens": "Wyman talks with the plumber about the toilets.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8410,7 +8421,7 @@
    ],
    "what_happens": "The woman from the GTA 6 trailer, found on Mattia's yacht.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8434,7 +8445,7 @@
    ],
    "what_happens": "A party might happen here. You can join but some random guys might start a fight with you for no reason.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8482,7 +8493,7 @@
    ],
    "what_happens": "Two men fight, jump into a pickup and drive off.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8555,7 +8566,7 @@
    ],
    "what_happens": "By the fire pit, a vagrant chases you down with information you can pay for.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8579,7 +8590,7 @@
    ],
    "what_happens": "Two men are loading a van, probably with goods stolen from the store. You can take it: about $1,200 cash in the bag.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: You can take it: about $1,200 cash in the bag.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8603,7 +8614,7 @@
    ],
    "what_happens": "Overhear Vicki complaining to her mom about how creepy her boss Frankie acts around her; Lucia talks with her about him.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8644,21 +8655,23 @@
   },
   {
    "name": "Wanted Posters (side mission)",
-   "category": "cryptid/supernatural",
+   "category": "other",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-177"
    ],
-   "what_happens": "Two wanted posters next to the front entrance of the Xero Food Mart. Examine them to unlock a side mission.",
-   "best_choice": "Not yet documented",
+   "what_happens": "Two wanted posters by the Xero Food Mart entrance; examining them unlocks a side mission.",
+   "best_choice": "Examine both.",
    "reward": "Not yet documented",
    "repeats": "Not yet documented",
-   "conditions": "Not yet documented",
+   "conditions": "South Kelly County.",
    "chapter": null,
    "unique_reward": false,
    "sources": [
-    "https://www.gtabase.com/gta-6/map/?feature=random-event"
+    "https://www.gtabase.com/gta-6/map/?feature=random-event",
+    "https://gta.wiki/w/Random_Events_in_GTA_VI"
    ],
+   "notes": "Which side mission is not documented.",
    "coords": [
     [
      -5310,
@@ -8699,7 +8712,7 @@
    ],
    "what_happens": "A woman in cuffs runs from the cops and they don't chase her. Take her sports car.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "Per GTABase player submissions: Take her sports car.",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8740,14 +8753,14 @@
   },
   {
    "name": "Wrecked Car",
-   "category": "comedy/flavour",
+   "category": "stranded/needs help",
    "spawn_points": 1,
    "gtabase_ids": [
     "random-event-502"
    ],
    "what_happens": "A road accident, with scavengers.",
    "best_choice": "Not yet documented",
-   "reward": "Not yet documented",
+   "reward": "None documented",
    "repeats": "Not yet documented",
    "conditions": "Not yet documented",
    "chapter": null,
@@ -8965,7 +8978,9 @@
   "https://www.gtabase.com/gta-6/strangers/search-for-the-skunk-ape",
   "https://www.gtabase.com/gta-6/strangers/search-for-tree-effigies",
   "https://www.gtabase.com/gta-6/strangers/sisters-of-the-sea",
+  "https://www.gtabase.com/gta-6/strangers/the-audacity",
   "https://www.gtabase.com/gta-6/strangers/the-final-flush",
+  "https://www.gtabase.com/gta-6/strangers/the-unknown-stuntman",
   "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
   "https://www.gtaboss.gg/gta-6/guides/gta-6-no-flusher-tags",
   "https://www.keengamer.com/articles/guides/gta-6-all-missing-persons-locations-and-serial-killer-walkthrough/",
