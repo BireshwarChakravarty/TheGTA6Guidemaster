@@ -507,21 +507,22 @@
    "type": "car",
    "subtype": "super",
    "why_legendary": "VCPD interceptor Tempesta on show at a recruitment drive (Law & Order set).",
-   "area": "Vice Beach (VCPD recruitment drive)",
+   "area": "Vice Museum of Art plaza, Oldby Island (Washington Beach / Vice Beach)",
    "gtabase_id": "standout-vehicle-042",
    "how": "1) Go to the VCPD recruitment drive in Vice Beach (GTABase pin standout-vehicle-042). 2) Advanced security: Key Cloner (Chapter 3); expect police heat. 3) It cannot be registered: scan it with WAiNK for the Law & Order set and joyride.",
-   "stats": "Stock speed 7.6/10, accel 7.8/10 (GTABase)",
+   "stats": "Speed 7.6/10, accel 7.8/10, handling 6.9/10; road 748 / off-road 284 (gtaboss.gg)",
    "chapter": 3,
    "spoiler": 0,
    "secret": false,
    "missable": "",
    "loot": "Speed 7.6/10, accel 7.8/10; cannot be registered",
-   "details": "Go to the VCPD recruitment drive in Vice Beach (GTABase pin standout-vehicle-042); Advanced security: Key Cloner (Chapter 3); expect police heat; It cannot be registered: scan it with WAiNK for the Law & Order set and joyride.",
+   "details": "Go to the VCPD recruitment drive in Vice Beach (GTABase pin standout-vehicle-042); Advanced security: Key Cloner (Chapter 3); expect police heat; It cannot be registered: scan it with WAiNK for the Law & Order set and joyride. gtaboss.gg: on the plaza outside the Vice Museum of Art, Oldby Island (southern Washington Beach), among the VCPD recruitment tents; guarded by officers, alarmed, Advanced tracker, instant wanted level. Sources disagree: GTABase says it cannot be registered; gtaboss.gg lists $38,750 to register ($16,300 sell).",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/valiant-tempesta",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-pegassi-valiant-tempesta"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Progen Emerus (rare base spawn)",
@@ -958,18 +959,19 @@
    "area": "near Vice Beach",
    "gtabase_id": "vehicle-spawn-143",
    "how": "1) Go to near Vice Beach: In a SCOOP container next to the baseball field. 2) Modern security: may need the Key Cloner (Chapter 3); scan with WAiNK first to check locks, alarm and tracker. 3) To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job).",
-   "stats": "Stock speed 7.6/10, accel 7.5/10 (GTABase/WAiNK); based on Mercedes-Benz C Class (W205)",
+   "stats": "Speed 7.6/10, accel 7.5/10, handling 4.5/10; road 639 (gtaboss.gg); register $12,150",
    "chapter": 3,
    "spoiler": 0,
    "secret": false,
    "missable": "",
    "loot": "Speed 7.6/10, accel 7.5/10",
-   "details": "Go to near Vice Beach: In a SCOOP container next to the baseball field; Modern security: may need the Key Cloner (Chapter 3); scan with WAiNK first to check locks, alarm and tracker; To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job).",
+   "details": "Go to near Vice Beach: In a SCOOP container next to the baseball field; Modern security: may need the Key Cloner (Chapter 3); scan with WAiNK first to check locks, alarm and tracker; To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job). gtaboss.gg: padlocked SCOOP container by the baseball field, north side of Ocean Beach's park; Cut-Off Tool (Chapter 3, Meet the Heders); register $12,150.",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/lagoon-schafter",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-benefactor-lagoon-schafter"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Declasse Twinstripe Vigero",
@@ -1119,21 +1121,22 @@
    "type": "car",
    "subtype": "muscle",
    "why_legendary": "Gift from elderly vigilante Sal for helping in his war on the Kolts.",
-   "area": "near Rodgers Ranch",
+   "area": "Sal's home garage, Port Gellhorn",
    "gtabase_id": "standout-vehicle-203",
    "how": "1) Help Sal in his war against Kolt & Associates (Port Gellhorn area); he gifts you his custom '65 Chino. 2) Modern security per GTABase.",
-   "stats": "Stock speed 6.0/10, accel 6.6/10 (GTABase/WAiNK); based on 1965 Lincoln Continental, 1965 Chrysler Imperial, 1970s Ford Thunderbird(s)",
+   "stats": "Speed 6.0/10, accel 6.6/10, handling 3.8/10; road 544 / off-road 208 (gtaboss.gg); register $5,300",
    "chapter": 0,
    "spoiler": 0,
    "secret": false,
    "missable": "",
    "loot": "Speed 6.0/10, accel 6.6/10",
-   "details": "Help Sal in his war against Kolt & Associates (Port Gellhorn area); he gifts you his custom '65 Chino; Modern security per GTABase.",
+   "details": "Help Sal in his war against Kolt & Associates (Port Gellhorn area); he gifts you his custom '65 Chino; Modern security per GTABase. gtaboss.gg: help the wounded vigilante Sal fight Kolt & Associates (optional stranger mission 'One for the Road'/'Sal's Revenge' at Kingpin Bowling), then drive him home; he opens his Port Gellhorn home garage and gives you the car (may depend on a dialogue choice). No break-in needed. Register $5,300.",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/sals-chino",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-dundreary-sal-s-chino"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Imponte Blazin' Phoenix",
@@ -1141,21 +1144,22 @@
    "type": "car",
    "subtype": "muscle",
    "why_legendary": "The weed dealer's '77 Phoenix from Chapter 1, returned as a reward.",
-   "area": "near Belpoint",
+   "area": "Coastal Auto Care, SW Key Lento (GTABase pin: near Belpoint)",
    "gtabase_id": "standout-vehicle-287",
    "how": "1) Finish all of Cal's fishing missions. 2) The Phoenix (first seen in the Chapter 1 mission Unwanted Attention) appears near Belpoint.",
-   "stats": "Stock speed 5.0/10, accel 5.5/10 (GTABase/WAiNK); based on Chevy Camaro, Pontiac Firebird (2nd generation)",
+   "stats": "Speed 5.0/10, accel 5.5/10, handling 3.4/10 (gtaboss.gg); register $3,550, sells $8,350",
    "chapter": 1,
    "spoiler": 1,
    "secret": false,
    "missable": "",
    "loot": "Speed 5.0/10, accel 5.5/10",
-   "details": "Finish all of Cal's fishing missions; The Phoenix (first seen in the Chapter 1 mission Unwanted Attention) appears near Belpoint.",
+   "details": "Finish all of Cal's fishing missions; The Phoenix (first seen in the Chapter 1 mission Unwanted Attention) appears near Belpoint. gtaboss.gg: as Jason finish Cal's 'Catch a Bigger Fish' chain (from Chapter 1 after Feng Shui; ends with a cobia over 21 lb 1 oz off Ocean Beach on a Large Saltwater Lure), then 'Talk to Joey' at Coastal Auto Care, SW Key Lento (pedestrian door right of the green gates); the car is in the yard and Cal texts you the Scuttlebutt Drive Garage. Sources disagree on the pin: GTABase near Belpoint vs gtaboss.gg Key Lento.",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-imponte-blazin-phoenix"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Sirius Axanthic Transgressor",
@@ -1499,12 +1503,14 @@
    "secret": false,
    "missable": "",
    "loot": "Speed 6.0/10, accel 6.9/10",
-   "details": "Go to Waning Sands: Buckingham Windsor Drop specially modded with gold accents. Discovered at a large property in Waning Sands; Advanced security: you need the Key Cloner app (unlocked in Chapter 3, Clonin' Keys, Makin' Gs); To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job).",
+   "details": "Go to Waning Sands: Buckingham Windsor Drop specially modded with gold accents. Discovered at a large property in Waning Sands; Advanced security: you need the Key Cloner app (unlocked in Chapter 3, Clonin' Keys, Makin' Gs); To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job). gtaboss.gg: behind a shut garage door on a large Waning Sands property; Advanced lock (Key Cloner); register $31,650, sells $15,100.",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/gold-scarab-windsor",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-gold-scarab-windsor",
+    "https://www.keengamer.com/articles/guides/gta-6-all-golden-car-locations-and-how-to-get-them/"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Ascot Queen Bee Paragon",
@@ -1521,12 +1527,13 @@
    "secret": false,
    "missable": "",
    "loot": "Speed 6.2/10, accel 7.2/10",
-   "details": "Go to Waning Sands: Ascot Paragon with a striking rose gold finish. Discovered outside a huge property in Waning Sands; Advanced security: you need the Key Cloner app (unlocked in Chapter 3, Clonin' Keys, Makin' Gs); To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job).",
+   "details": "Go to Waning Sands: Ascot Paragon with a striking rose gold finish. Discovered outside a huge property in Waning Sands; Advanced security: you need the Key Cloner app (unlocked in Chapter 3, Clonin' Keys, Makin' Gs); To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job). gtaboss.gg: guaranteed spawn just past the front fence of a gated mansion in southern Waning Sands; hop the fence and clone the key; register $31,400.",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/queen-bee-paragon",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-ascot-queen-bee-paragon"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Maibatsu Glamor Caddy",
@@ -2879,17 +2886,18 @@
    "gtabase_id": "standout-vehicle-197",
    "how": "1) Go to Cellerica: Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant. 2) Scan it with WAiNK (logs it in Progress > Vehicles > Standout and shows lock/alarm/tracker), then break in. 3) To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job).",
    "stats": "based on Learjet 45",
-   "chapter": 0,
-   "spoiler": 0,
+   "chapter": 3,
+   "spoiler": 3,
    "secret": false,
    "missable": "",
    "loot": "Stats not yet documented",
-   "details": "Go to Cellerica: Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant; Scan it with WAiNK (logs it in Progress > Vehicles > Standout and shows lock/alarm/tracker), then break in; To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job).",
+   "details": "Go to Cellerica: Buckingham Shamal owned by Cecilia, leader of the Cellerica organization. Tasteful and elegant; Scan it with WAiNK (logs it in Progress > Vehicles > Standout and shows lock/alarm/tracker), then break in; To keep it: lose any heat, then register it (Moses in Port Gellhorn from Chapter 2 for tracker-free cars; any Pay 'n' Spray from Chapter 3; Advanced-tracker cars only after Randy's Dale Mamba job). gtaboss.gg: appears beside the private airstrip in Cellerica (Belville) only after Lucia's Chapter 3 Cellerica strangers chain for Andy ending with 'Puff Puff Pass'; no wanted level when you fly it; respawns if lost; cannot be registered.",
    "sources": [
     "https://www.gtabase.com/gta-6/vehicles/cellerica-shamal",
-    "https://www.gtabase.com/gta-6/map/"
+    "https://www.gtabase.com/gta-6/map/",
+    "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-cellerica-shamal"
    ],
-   "confidence": "single source (GTABase data/map only)"
+   "confidence": "2+ independent sources"
   },
   {
    "name": "Lapwing Booty Bang Nimbus",
@@ -3356,7 +3364,7 @@
    "subtype": "APC",
    "why_legendary": "Armoured personnel carrier at the military base.",
    "area": "Mile Zero Air Station",
-   "gtabase_id": "vehicle-spawn-044",
+   "gtabase_id": "",
    "how": "1) Inside Mile Zero Air Station (Beebom lists it among the base's vehicles); exact parking spot not yet documented.",
    "stats": "Not yet documented",
    "chapter": 1,
@@ -3366,10 +3374,9 @@
    "loot": "Not yet documented",
    "details": "Inside Mile Zero Air Station (Beebom lists it among the base's vehicles); exact parking spot not yet documented.",
    "sources": [
-    "https://www.gtabase.com/gta-6/map/",
     "https://beebom.com/gta-6-military-base-location/"
    ],
-   "confidence": "2+ independent sources"
+   "confidence": "single source"
   }
  ],
  "rankings": [
@@ -3906,14 +3913,15 @@
   "Scope: 'legendary' = one-off standouts with custom liveries, named-owner cars, gold cars, tribute/Easter-egg vehicles, collection/quest rewards, edition exclusives, military hardware, best-in-class picks and rare fixed spawns. Ordinary Randy/Moses targets are only mentioned where they matter.",
   "Primary data: local research/vehicles.json and research/gtabase_markers.json (GTABase map + vehicle pages, Nov 2026). gtabase_id is the GTABase map marker id matched by exact coordinates. GTABase itself returned HTTP 403 to live fetches, so GTABase facts come from the local snapshot.",
   "Stats are the in-game WAiNK stat bars (0-10). Stock values from GTABase; fully upgraded values from gtaboss.gg. Once fully upgraded, standouts generally equal their base model (e.g. base Thrax and Andrew Node's Thrax both max at 9.3; every Emerus maxes at 9.1), so a custom standout mainly matters for stock speed, looks and collection progress. Only one measured top speed is published: Thrax 123.75 mph (199.16 km/h) maxed, per Beebom.",
-  "Chapter: 3 = needs the Key Cloner (Advanced security) or the Cut-Off Tool (SCOOP containers), both Chapter 3. 0 = open world from the start (Starfish Island/Rialto areas may need the map to open up). spoiler is set only for story-reward vehicles.",
+  "Chapter: 3 = needs the Key Cloner (Advanced security; Chapter 3 mission Clonin' Keys, Makin' Gs) or the Cut-Off Tool for SCOOP containers (Chapter 3 mission Meet the Heders, per gtaboss.gg). 0 = open world from the start (Starfish Island/Rialto areas may need the map to open up). spoiler is set only for story-reward vehicles.",
   "Keeping vehicles: register untracked cars with Moses (Chapter 2) or any Pay 'n' Spray (Chapter 3); Advanced-tracker cars only after Randy's Dale Mamba job. Many boats, the police Tempesta, Dibnah yachts and military vehicles cannot be registered. Unregistered cars are lost if destroyed; standouts respawn at their spot after a while.",
   "Collection rewards tied to vehicles (GamerGuides): all 16 Girlypop vehicles -> Neon Jungle filter; discovering the Ridgway -> Yesteryear; discovering Martha's Vamos -> Cataclysm; $500,000 from selling vehicles -> Dark Mirror; stealing 100 cop vehicles -> Hellscape.",
   "Vehicle spawn cheats (GamerGuides, 21 total; existing guide says cheats work after the story): Truffade Thrax = all Shopping challenges; Progen Emerus = all Vehicle challenges; Hauners P-996 Lazer = ALL challenges; Hauners Rhino = all Survival challenges; Speeder 700 GT = 5 Combat challenges; Nagasaki Carbon RS = all Exploration challenges; Brimstone Golfer = all Sports challenges; Western Zombie Bobber = all Criminal challenges; Bravado Banshee = all Combat challenges; Sea Sparrow = 5 Exploration challenges; Lapwing Mallard = 5 Vehicle challenges.",
   "Stunt totals (PowerPyx, matches GTABase marker counts): 130 stunt jumps + 202 under the bridge + 40 knife flight + 25 base jumps = 397; Cunning Stunts needs 250, 100% needs 300. Rewards: Berserker Sanchez (stunt jumps; gtaboss.gg says all 130, claimed at Sundown Private Airfield, Waning Sands), Black Dragon Maverick (under the bridge), Black Dragon Mallard (knife flight). How many under-bridge/knife-flight stunts the aircraft need is not yet documented.",
-  "Sources disagree: Andrew Node's Thrax garage code (855413 vs 8554013; read the note in-game). Royal Ruby, Purple Drank and Black Widow Emerus security (GTABase: Advanced/Key Cloner; MeowDB/Gamebrief: unlocked/no tracker). Vice Vinyl Coquette (Stockyard vs southern Vespucci Island). Big Cat Furia (Starfish Island vs an island south of Salton Memorial Island). Vanessa's Growler lockup (Rockridge vs next to Auntie's Place, La Perle). Scarface Manana (Ocean Beach crime scene vs Waxman Island SE dock). LCC Monarch Avarus (Lake Leonida biker bar vs behind The Thirsty Wolf, north Belville). Freddie's compound (GTABase label near Wild Hog Airfield vs VGC: north shore of Lake Leonida). Bourbon Windsor security (GTABase Advanced vs KeenGamer no tracker). 1010 garage (Salton north of Slator Towing per Beebom vs 'Tequesta South West' per xboxplay).",
+  "Sources disagree: Andrew Node's Thrax garage code (855413 vs 8554013; read the note in-game). Royal Ruby, Purple Drank and Black Widow Emerus security (GTABase: Advanced/Key Cloner; MeowDB/Gamebrief: unlocked/no tracker). Vice Vinyl Coquette (Stockyard vs southern Vespucci Island). Big Cat Furia (Starfish Island vs an island south of Salton Memorial Island). Vanessa's Growler lockup (Rockridge vs next to Auntie's Place, La Perle). Scarface Manana (Ocean Beach crime scene vs Waxman Island SE dock). LCC Monarch Avarus (Lake Leonida biker bar vs behind The Thirsty Wolf, north Belville). Freddie's compound (GTABase label near Wild Hog Airfield vs VGC: north shore of Lake Leonida). Bourbon Windsor security (GTABase Advanced vs KeenGamer no tracker). 1010 garage (Salton north of Slator Towing per Beebom vs 'Tequesta South West' per xboxplay). Pegassi Valiant Tempesta registration (GTABase: cannot be registered; gtaboss.gg: $38,750). Imponte Blazin' Phoenix pickup (GTABase pin near Belpoint; gtaboss.gg: Coastal Auto Care, SW Key Lento). Big Cat Furia, Royal Ruby Emerus and other GTABase 'Security' labels can differ from what players report; always scan with WAiNK first.",
   "Not yet documented: locations of Übermacht Burning Cypher, Übermacht Dogfight FCR, Karin Monster Futo, Karin Bret's Rebel, Calder Ambergris Torlan, Buckingham Lacewing Maverick (libertycity.net hints Crosstown), Maibatsu Independence Boomazoom, Bravado Bullion Gauntlet, Dundreary Beast Chino, BF Muckspreader Bandito, Western Sandblasted Cliffhanger, Maibatsu Highwayman/AudaCity Sanchez, Dinka Flipside Enduro, Bravado Interdimensional Youga, Dinka Ahol Blista. KD's SFB 1000 (Chapter 4, Dre'Quan's Gift) and Avalanche Supervolito (Neo Paloma roof, Tequesta) have a single source each. No GTA VI speed figures exist for boats, planes, helicopters or military vehicles; those rankings lean on GTA V file data and are labelled as such.",
-  "Missable: Grotti Cheetah 1010 (read the @1010 Snapmatic post before Chapter 4), Invetero Raul's Coquette Classic (scan in Chapter 3 before the final heist), Vanessa's Growler (reportedly before leaving the Bayside apartment in Chapter 4, single source), Freddie's Dubsta (choose Stay, not Leave)."
+  "Missable: Grotti Cheetah 1010 (read the @1010 Snapmatic post before Chapter 4), Invetero Raul's Coquette Classic (scan in Chapter 3 before the final heist), Vanessa's Growler (reportedly before leaving the Bayside apartment in Chapter 4, single source), Freddie's Dubsta (choose Stay, not Leave).",
+  "confidence field: '2+ independent sources' = GTABase plus at least one other site agree on the vehicle and spot; 'single source (GTABase data/map only)' = only the local GTABase snapshot documents it (treat details as unconfirmed)."
  ],
  "_sources": [
   "https://alcasthq.com/gta-6-kds-sfb-1000/",
@@ -4093,17 +4101,24 @@
   "https://www.gtaboss.gg/gta-6/fastest-suvs",
   "https://www.gtaboss.gg/gta-6/fastest-trucks",
   "https://www.gtaboss.gg/gta-6/fastest-vans",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-ascot-queen-bee-paragon",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-benefactor-lagoon-schafter",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-bf-sludge-wraith-injection",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-atlantic-volatus",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-black-dragon-maverick",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-cellerica-shamal",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-diamond-jubilee",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-dragonfly-volatus",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-gold-scarab-windsor",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-buckingham-love-fist-shamal",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-calder-dot-matrix-dibnah",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-declasse-martha-s-vamos",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-del-perro-midsummer-erode",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-dundreary-sal-s-chino",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-imponte-blazin-phoenix",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-karin-busted-cheater-rebel",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-lapwing-black-dragon-mallard",
+  "https://www.gtaboss.gg/gta-6/map/standout-vehicles-pegassi-valiant-tempesta",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-shitzu-shining-sea-squalo",
   "https://www.gtaboss.gg/gta-6/map/standout-vehicles-western-malibu-zombie-bobber",
   "https://www.gtaboss.gg/gta-6/vehicles/aircraft",
