@@ -850,7 +850,8 @@ if _lv.exists():
     TYPES = [("car", "Legendary cars"), ("bike", "Legendary bikes"), ("van-truck", "Legendary vans & trucks"), ("boat", "Legendary boats"),
              ("aircraft", "Legendary aircraft"), ("military", "Military & special vehicles")]
     for tkey, title in TYPES:
-        rows = [["<b>%s</b>%s<small class=\"cat-note\">%s</small>" % (E(v["name"]), _map_btn(v, "vehicle"), rich(v.get("why_legendary", ""))),
+        rows = [["<b>%s</b>%s<small class=\"cat-note\">%s%s</small>" % (E(v["name"]), _map_btn(v, "vehicle"), rich(v.get("why_legendary", "")),
+                  " · <b>Single source:</b> not yet confirmed by a second guide" if str(v.get("confidence", "")).startswith("single") else ""),
                  _gate_cell(v, E(v.get("area", "")) + (" · " + rich(v.get("how") or v.get("details") or "") if (v.get("how") or v.get("details")) else "")),
                  rich(v.get("stats") or v.get("loot") or ""), _srcs(v)]
                 for v in LV.get("vehicles", []) if (v.get("type") or "").lower() == tkey]
