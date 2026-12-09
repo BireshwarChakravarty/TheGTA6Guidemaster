@@ -836,7 +836,9 @@ def _map_btn(entry, cat):
     if pid: return ' <button type="button" class="pinchip" data-gopin="%s">Map</button>' % pid
     return pin_btn(cat, entry.get("name", ""))
 def _srcs(entry):
-    us = [u for u in (entry.get("sources") or []) if str(u).startswith("http")]
+    raw = entry.get("sources") or []
+    if isinstance(raw, str): raw = [raw]
+    us = [u.strip() for r_ in raw for u in str(r_).split(";") if u.strip().startswith("http")]
     return " ".join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (E(u), E(re.sub(r"^https?://(www\.)?", "", u).split("/")[0])) for u in us[:4]) or '<span class="na">Earlier research files</span>'
 def _gate_cell(entry, html):
     return gated(max(int(entry.get("chapter") or 0), int(entry.get("spoiler") or 0)), html, bool(entry.get("secret")))
@@ -877,8 +879,11 @@ if _lm.exists():
         rows = [["<b>%s</b>%s" % (E(a.get("name", "")), _map_btn(a, "activity")), _gate_cell(a, E(a.get("area", ""))), rich(a.get("when", "")), rich(a.get("how", "")), rich(a.get("reward", ""))] for a in LM_["animals"]]
         leg_secs.append({"id": "lg-animals", "title": "Legendary animals & hunting (%d)" % len(rows), "body": tbl(["Animal", "Where", "When", "How", "Reward"], rows)})
     if LM_.get("hidden_places"):
-        rows = [["<b>%s</b>%s" % (E(h.get("name", "")), _map_btn(h, "secret")), _gate_cell(h, E(h.get("area", "")) + " · " + rich(h.get("how_in", ""))), _gate_cell(h, rich(h.get("inside") or h.get("loot") or "")), _srcs(h)] for h in LM_["hidden_places"]]
+        rows = [["<b>%s</b>%s%s" % (E(h.get("name", "")), _map_btn(h, "secret"), '<small class="cat-note">Single source: not yet confirmed by a second guide</small>' if h.get("single_source") else ""),
+                 _gate_cell(h, E(h.get("area", "")) + " · " + rich(h.get("how_in", ""))), _gate_cell(h, rich(h.get("inside") or h.get("loot") or "")), _srcs(h)] for h in LM_["hidden_places"]]
         leg_secs.append({"id": "lg-hidden", "title": "Hidden interiors, bunkers & secret rooms (%d)" % len(rows), "body": '<p class="lede-sm">Click a row to reveal it; these are discoveries.</p>' + tbl(["Place", "Where & how to get in", "What's inside", "Sources"], rows)})
+    if LM_.get("notes"):
+        leg_secs.append({"id": "lg-notes", "title": "Hunting decks and other notes", "body": "<ul>" + "".join("<li>%s</li>" % rich(n) for n in LM_["notes"] if not note(n)) + "</ul>" + "".join(note(n) for n in LM_["notes"] if note(n))})
 if _me.exists():
     ME = json.loads(_me.read_text())
     if ME.get("mysteries"):

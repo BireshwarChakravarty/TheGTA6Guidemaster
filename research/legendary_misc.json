@@ -1,0 +1,1473 @@
+{
+ "missing_weapons": [],
+ "weapon_rankings": [
+  {
+   "class": "pistol",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Gil's Kalinga .50",
+     "why": "DMG 7.0 / ACC 4.3 / HDL 7.9 / RNG 5.0 (sum 24.2), 7-round mag; Beebom's top pistol pick. Chapter 3 mission reward (missable).",
+     "where": "Safe Word (Ch3): open the practice safe at Raul's",
+     "source": "https://beebom.com/gta-6-best-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 2,
+     "name": "Black Eagle Import Kalinga",
+     "why": "Same .50 damage (7.0) with HDL 7.6 (sum 23.8); free and available from Chapter 1.",
+     "where": "Safe in the keypad office at the front of the Black Eagle warehouse, Balsero (safe code on the office PC login screen)",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    },
+    {
+     "rank": 3,
+     "name": "Convict Kalinga .50",
+     "why": "DMG 7.0 / HDL 7.4 (sum 23.6); free world pickup.",
+     "where": "Escaped Prisoners barn (Kelly County, near Emerald Springs): end of the collapsed tunnel by the dead prisoner",
+     "source": "research/weapons.json (GTABase) ; https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "rank": 4,
+     "name": "The Silver 1922",
+     "why": "Best 1922 (sum 23.3) and cheap at $2,210; 8-round mag.",
+     "where": "Big Shots, Hamlet",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    },
+    {
+     "rank": 5,
+     "name": "Assassin Nipper .38",
+     "why": "Weak (DMG 2.8) but the only suppressed free sidearm early; pick for stealth only.",
+     "where": "Hatch in the derelict spy boat, SE Permit Keys",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    }
+   ]
+  },
+  {
+   "class": "revolver",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Kingfishers Akulus",
+     "why": "Highest-stat handgun in the game: DMG 7.0 / ACC 5.3 / HDL 7.2 / RNG 6.4 (sum 25.9).",
+     "where": "Clear the Sunrise RV Park Illegal Operation, north of Cottonmouth Lake (open case in an RV)",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "rank": 2,
+     "name": "Swamp Bait Akulus",
+     "why": "Same DMG 7.0 / RNG 6.4, slightly lower accuracy (4.2); free in Chapter 1 with no fight.",
+     "where": "Ruined hunter's cabin, Gullet Marsh / Pelican Valley swamp, SW of Hamlet",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 3,
+     "name": "Morgan Revolver (Ultimate Edition)",
+     "why": "DMG 5.7 / ACC 5.4 / RNG 6.0 (sum 24.9). Ultimate Edition only; GTABase/gtaboss do not count it among the 130 uniques.",
+     "where": "Any Ammu-Nation weapon locker (UE)",
+     "source": "research/weapons.json (GTABase stats) ; https://www.gtaboss.gg/gta-6/weapons/unique-weapons"
+    },
+    {
+     "rank": 4,
+     "name": "Honky Tonk Mustang .357",
+     "why": "DMG 5.7 / RNG 5.9 (sum 23.8); buyable.",
+     "where": "Phil's Ammu-Nation, Southside ($3,780)",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    }
+   ]
+  },
+  {
+   "class": "SMG",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Midlife Crisis VF5",
+     "why": "Best VF5 variant on stats: ACC 5.3 / HDL 6.0 / RNG 4.5 with a 40-round mag (sum 20.0). Beebom ranks the VF5 the best SMG base.",
+     "where": "Weapon case in the back of a passenger van near Manifest Canyon, Kelly County (Roonby: airstrip smuggling operation)",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "rank": 2,
+     "name": "Crabshack VF5",
+     "why": "Same sum 20.0 (HDL 7.1), 30 rounds; free from Chapter 1.",
+     "where": "Pelican Valley research-outpost boathouse (keypad 0212)",
+     "source": "https://beatcopgame.com/?p=76949 ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 3,
+     "name": "Guardia Brothers VF5",
+     "why": "Most accurate SMG (ACC 6.7) with 40 rounds.",
+     "where": "Clear Casa Guardia Illegal Operation, Little Cuba",
+     "source": "research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 4,
+     "name": "Pocketblast DSG",
+     "why": "Balanced DSG (sum 19.7).",
+     "where": "Griffin Shooting Range shop ($2,840 per meowdb)",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    }
+   ]
+  },
+  {
+   "class": "shotgun",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Nitepower AZ1200",
+     "why": "Best all-round shotgun on stats: DMG 7.4 / ACC 5.1 / HDL 5.8 (sum 20.4), 5-shell semi-auto.",
+     "where": "Black Eagle, Balsero ($4,830)",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    },
+    {
+     "rank": 2,
+     "name": "Hostile Super400",
+     "why": "Best range of any shotgun (3.3), 7 shells (sum 20.3).",
+     "where": "Clear Mill Station Radar Base Illegal Operation, Grassrivers",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "rank": 3,
+     "name": "Marabunta Grande Hobo",
+     "why": "Max shotgun damage 8.0 with good handling 6.4 (sum 20.0); free in Chapter 1.",
+     "where": "Weapon case in an industrial storage building south of Hamlet",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "rank": 4,
+     "name": "Unpacked Comshot 12",
+     "why": "DMG 7.7, 7-round mag: the early close-quarters favourite.",
+     "where": "Upstairs bathroom behind the door, NW Key Lento house",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ]
+  },
+  {
+   "class": "assault rifle",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Kolt & Associates 556",
+     "why": "Joint-best AR sum (23.8): ACC 7.5 / HDL 5.2 / RNG 6.1, 30 rounds; free from an Illegal Operation.",
+     "where": "Stash House Illegal Operation, North Port Gellhorn",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "rank": 2,
+     "name": "Cold War 556",
+     "why": "ACC 7.5 and best AR range 7.3 (sum 23.8), but low handling 4.0.",
+     "where": "Second Russo bunker, Big Pine (keypad 085355)",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    },
+    {
+     "rank": 3,
+     "name": "Vice City Heathen / Kingpin Heathen",
+     "why": "Heathens: ACC 7.4 / 6.9 (sum 23.7 / 23.6), 20-round mag. Kingpin is free, Vice City costs $5,150.",
+     "where": "Kingpin: Vespucci Island mansion op; Vice City: Prestige Firearms, Ocean Beach",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    },
+    {
+     "rank": 4,
+     "name": "Cockroach Xtreme 556",
+     "why": "Integrated suppressor + 40-round mag; free early pickup.",
+     "where": "Sunrise Motel courtyard garage, Tequesta (behind toilet-paper stack)",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    }
+   ]
+  },
+  {
+   "class": "tactical rifle",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Black Eagle Import M306 TMR",
+     "why": "ACC 9.5 / RNG 7.5 / DMG 6.2 (sum 27.3), 20 rounds: FandomWire's #1 free legendary.",
+     "where": "Black Eagle warehouse back room, Balsero (forklift the cargo boxes)",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 2,
+     "name": "Shack Attack W-14",
+     "why": "30-round mag, HDL 5.5 (sum 25.3).",
+     "where": "Richardson Hunting Supplies, Big Pine ($2,940 per meowdb)",
+     "source": "research/weapons.json (GTABase stats) ; https://meowdb.com/gta6/unique-weapons"
+    },
+    {
+     "rank": 3,
+     "name": "Copperheads W-14",
+     "why": "ACC 7.9 (sum 25.2); needs the Ch3 container-cutting tool.",
+     "where": "Yellow sporting-goods container at Millport harbour (needs the Ch3 container-cutting tool)",
+     "source": "research/weapons.json (GTABase stats)"
+    }
+   ]
+  },
+  {
+   "class": "LMG",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Francisco's LMG 6",
+     "why": "ACC 3.9 vs 3.6; 100 rounds. Only 2 unique LMGs exist. Missable (VCIA Takedown).",
+     "where": "Ground during the final VCIA Takedown shootout (Ch4)",
+     "source": "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 2,
+     "name": "Mercenary LMG 6",
+     "why": "DMG 6.8 / RNG 6.5, 100 rounds; not missable.",
+     "where": "Yellow Scoop container, Port Vice City (needs the Ch3 cutting tool)",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ]
+  },
+  {
+   "class": "sniper",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Fincredible Laird 350",
+     "why": "Dexerto's #1 weapon overall by stat sum (28.2/40): ACC 9.2 / RNG 9.4; only $2,000.",
+     "where": "Guns Aplenty!, Watson Bay",
+     "source": "https://www.dexerto.com/wikis/gta-6/best-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 2,
+     "name": "Mister Mangrove Laird 350",
+     "why": "Same sum 28.2 with better handling (3.8); free from Kirk's quest.",
+     "where": "Help Kirk Find Mr. Mangrove (night), Cottonmouth Lake",
+     "source": "research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 3,
+     "name": "Internal Affairs FF-SR",
+     "why": "Dexerto #2 overall (28.0): DMG 8.0 / ACC 9.3 / RNG 8.7, 10-round mag.",
+     "where": "Skyscraper helipad, Washington Beach",
+     "source": "https://www.dexerto.com/wikis/gta-6/best-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 4,
+     "name": "Island Poacher FF-50",
+     "why": "Highest sniper damage (8.5), sum 27.4; also pays $20,000 with the Hyde Island manhunt.",
+     "where": "Hyde Island manhunt, Lummox County",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-best-weapons/"
+    },
+    {
+     "rank": 5,
+     "name": "Cruel Huntsman's SM-69",
+     "why": "ACC 9.2 / RNG 9.2 (sum 27.5), free in Chapter 1; ideal for hunting.",
+     "where": "Hunter's cabin deck, Pelican Valley swamp",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    }
+   ]
+  },
+  {
+   "class": "launcher",
+   "rows": [
+    {
+     "rank": 0,
+     "name": "No unique launcher exists",
+     "why": "GTABase/gtaboss filter shows 0 unique launchers; PowerPyx names none. Best free launchers are standard: Hauners H-AT (DMG 9.6, bunker under the Balsero conspiracy trailer with the Conspiracist Type 9) and Deever Tech GLR40 (free in the Sunrise Motel area, Tequesta, or Grassrivers).",
+     "where": "-",
+     "source": "https://www.gtaboss.gg/gta-6/weapons/unique-weapons ; https://www.powerpyx.com/?p=379995 ; https://beebom.com/gta-6-best-weapons/"
+    }
+   ]
+  },
+  {
+   "class": "melee",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Cursed Knife",
+     "why": "No stats are shown for melee (Beebom). Rank by prestige/availability: Cursed Knife is the ghost-ship reward. Sources disagree on any melee damage difference: Not yet documented.",
+     "where": "Seabed below the Ghost Ship east of St. Lucia Lighthouse (10 PM-4 AM)",
+     "source": "https://beebom.com/gta-6-best-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 2,
+     "name": "Soldier's Combat Knife",
+     "why": "Combat Knife variant; easiest early knife.",
+     "where": "By a sunken tank, beach between Bobcat Key and Bobcat Blight",
+     "source": "https://beebom.com/gta-6-legendary-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 3,
+     "name": "Buntosaurus Bat",
+     "why": "Bat variant, free.",
+     "where": "Dino Golf batting cages, Kelly County",
+     "source": "https://beebom.com/gta-6-legendary-weapons/ ; research/weapons.json (GTABase stats)"
+    }
+   ]
+  },
+  {
+   "class": "throwable",
+   "rows": [
+    {
+     "rank": 0,
+     "name": "No unique throwable exists",
+     "why": "PowerPyx's 130 variants and gtaboss/meowdb list no explosive/throwable variants.",
+     "where": "-",
+     "source": "https://www.powerpyx.com/?p=379995 ; https://meowdb.com/gta6/unique-weapons"
+    }
+   ]
+  },
+  {
+   "class": "get these first",
+   "rows": [
+    {
+     "rank": 1,
+     "name": "Cruel Huntsman's SM-69 + Swamp Bait Akulus",
+     "why": "Same Pelican Valley cabin, Chapter 1, no fight: top-tier sniper (sum 27.5) and DMG 7.0 revolver. Covers hunting too.",
+     "where": "Hunter's cabin, Gullet Marsh / Pelican Valley",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 2,
+     "name": "Black Eagle Import M306 TMR (+ Black Eagle Import Kalinga)",
+     "why": "Most accurate long gun in the game (ACC 9.5) plus a .50 pistol, same warehouse.",
+     "where": "Black Eagle warehouse, Balsero (Lucia)",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 3,
+     "name": "Gun Nut SMS-01",
+     "why": "Free 10-round sniper (ACC 9.4) in Key Lento; same house has free H-AT and LMG 6.",
+     "where": "Gun Nut House kitchen counter, Key Lento",
+     "source": "https://beebom.com/gta-6-legendary-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 4,
+     "name": "Cockroach Xtreme 556",
+     "why": "Suppressed 40-round AR for free.",
+     "where": "Sunrise Motel garage, Tequesta",
+     "source": "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 5,
+     "name": "Fincredible Laird 350",
+     "why": "Best stat total in the game for $2,000.",
+     "where": "Guns Aplenty!, Watson Bay",
+     "source": "https://www.dexerto.com/wikis/gta-6/best-weapons/ ; research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 6,
+     "name": "Kingfishers Akulus",
+     "why": "Best handgun stat sum (25.9).",
+     "where": "Sunrise RV Park Illegal Operation",
+     "source": "research/weapons.json (GTABase stats)"
+    },
+    {
+     "rank": 7,
+     "name": "Marabunta Grande Hobo / Unpacked Comshot 12",
+     "why": "Chapter 1 shotguns with 8.0 / 7.7 damage.",
+     "where": "South Hamlet storage building / Key Lento bathroom",
+     "source": "research/weapons.json (GTABase stats) ; https://beebom.com/gta-6-legendary-weapons/"
+    }
+   ]
+  }
+ ],
+ "missable_weapons": [
+  {
+   "name": "Donnie's H&L .38",
+   "why": "Only in the trunk of Donnie's car during Don Gone, before the car is destroyed; no mission replay.",
+   "before": "End of Don Gone (Chapter 1)",
+   "sources": [
+    "https://beebom.com/gta-6-legendary-weapons/",
+    "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/"
+   ]
+  },
+  {
+   "name": "Monty's 1922",
+   "why": "Picked up in the photo room during The Missing Link.",
+   "before": "Cartel Heist (Chapter 3 point of no return)",
+   "sources": [
+    "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+    "https://roonby.com/2026/11/30/all-120-legendary-weapon-locations-in-gta-6-complete-guide/amp/"
+   ]
+  },
+  {
+   "name": "Gil's Kalinga .50",
+   "why": "Requires finishing all three stages of the optional Safe Word safecracking.",
+   "before": "Cartel Heist (Chapter 3)",
+   "sources": [
+    "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+    "https://beebom.com/gta-6-best-weapons/"
+   ]
+  },
+  {
+   "name": "Pete's KZ-59",
+   "why": "On the table by the safe in Pete's hangar during The Last Mile: Passing the Torch.",
+   "before": "End of Passing the Torch (Chapter 4); exact cutoff not documented",
+   "sources": [
+    "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+    "research/weapons.json"
+   ]
+  },
+  {
+   "name": "Francisco's LMG 6",
+   "why": "Lies on the ground only during the final VCIA Takedown shootout.",
+   "before": "Entering the getaway van in VCIA Takedown (Chapter 4)",
+   "sources": [
+    "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+    "https://roonby.com/2026/11/30/all-120-legendary-weapon-locations-in-gta-6-complete-guide/amp/"
+   ]
+  },
+  {
+   "name": "CPD Moreland 850",
+   "why": "Secret Capri mission By Invitation Only: after breaking out of the corrupt-cop cells, it lies only in the open trunk of the police car to the right of the holding building; leave without it and it's gone.",
+   "before": "Leaving the Capri holding area in By Invitation Only (any chapter; triggered by getting arrested in Capri)",
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri/",
+    "https://www.magicgameworld.com/gta-6-capri-cops-guide-start-by-invitation-only-and-get-the-cpd-moreland-850/"
+   ]
+  },
+  {
+   "name": "Furry DW-9",
+   "why": "No Paws Clause random event: choose the gun over the $12,500 cash; picking the cash forfeits it. Whether the event re-spawns is Not yet documented.",
+   "before": "Choosing the reward in No Paws Clause (Ch3+)",
+   "sources": [
+    "research/weapons.json",
+    "https://roonby.com/2026/11/30/all-120-legendary-weapon-locations-in-gta-6-complete-guide/amp/"
+   ]
+  },
+  {
+   "name": "Raul's CQB 556",
+   "why": "Mission reward (Raul's chase mission, Ch3). Missable status Not yet documented.",
+   "before": "Not yet documented",
+   "sources": [
+    "https://roonby.com/2026/11/30/all-120-legendary-weapon-locations-in-gta-6-complete-guide/amp/"
+   ]
+  }
+ ],
+ "animals": [
+  {
+   "name": "Unique Crocodile (Snapmatic Alligator)",
+   "cat": "activity",
+   "area": "Wetman Bay",
+   "gtabase_id": "hunting-013",
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Clue names Wetman Bay and Cottonmouth Lake.",
+   "how": "Swamp island between Wetman Bay and Cottonmouth Lake (south of Hamlet); approach by boat and scan the mangrove shoreline with Focus (L3+R3). All-black croc with fangs through its snout. SM-69 headshot from range. Too heavy to carry: photograph the carcass and send it to Bret.",
+   "reward": "$16,250-$28,250 (Pristine top); highest-paying unique. Counts for Legendary Hunter; can be your Fair Game trophy kill.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.theclick.gg/gta-6-unique-crocodile-location/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "legendary_hunter": true,
+   "conflict": "GTABase member note says ~$30,000; PowerPyx/KeenGamer/TheClick give $28,250 max.",
+   "gx": -3920,
+   "gy": -4848,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Unique Swamp Alligator",
+   "cat": "activity",
+   "area": "Pelican Valley",
+   "gtabase_id": null,
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Clue: 'deep inside Buckskin Swamp'.",
+   "how": "Shallow mudbanks near the sunken shack in central Buckskin Swamp; start at Swamp Meditation Point and search the six large islands to the south (airboat helps). Covered in swamp weeds; can ambush from the water. Mediator/SM-69 shot just behind the eyes. Photograph for pickup.",
+   "reward": "$7,900-$13,750. Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://gamesfuze.com/locations/every-legendary-animal-location-in-gta-6/"
+   ],
+   "legendary_hunter": true,
+   "gx": -4100,
+   "gy": 900,
+   "accuracy": "est",
+   "coord_note": "Buckskin Swamp (gtadb Buckskin landmarks)",
+   "area_note": "Buckskin Swamp is not in AREAS.md; gx/gy given (estimated)."
+  },
+  {
+   "name": "Unique Black Bear",
+   "cat": "activity",
+   "area": "Hamlet",
+   "gtabase_id": "hunting-012",
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Clue: a massive bear the authorities can't control, sighted south of Hamlet.",
+   "how": "Rocky tree line south of Hamlet where the concrete road turns to grass; it roams the area. GTABase pins a bear with a rope round its neck and a tranq dart in its back here. Scoped heavy rifle headshot from distance (it charges). Photograph for pickup.",
+   "reward": "$6,800-$12,000. Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "legendary_hunter": true,
+   "gx": -2925,
+   "gy": -3687,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Unique Wild Boar",
+   "cat": "activity",
+   "area": "Wild Hog Airfield",
+   "gtabase_id": null,
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Clue: roams near the old radar station on Wild Hog Point.",
+   "how": "Muddy brush just south of the old radar dish on Wild Hog Point, west of Port Gellhorn (on the hill above the airfield, never on the beach). Zebra stripes, mane, big tusks; charges if spooked. SM-69/Mediator from mid-range. Photograph or haul it to Bret.",
+   "reward": "$10,500-$18,250. Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://gamesfuze.com/locations/every-legendary-animal-location-in-gta-6/"
+   ],
+   "legendary_hunter": true
+  },
+  {
+   "name": "Unique Buck",
+   "cat": "activity",
+   "area": "Grayson",
+   "gtabase_id": "hunting-008",
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Bret's first unique-animal text.",
+   "how": "Wooded clearing past the coastal cliffs north-east of Grayson, where the land juts out near the river mouth. Flees when startled: approach slowly, scoped Mediator/SM-69. Load into a vehicle and drive it to Bret's shop (Killtelligence Provisions). GTABase pins a 'Legendary Deer' at this spot.",
+   "reward": "$6,400-$11,250. Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "legendary_hunter": true,
+   "gx": -4772,
+   "gy": 7452,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Unique Panther (Target Deck 13)",
+   "cat": "activity",
+   "area": "Belpoint",
+   "gtabase_id": null,
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Unlocked as Target Deck 13.",
+   "how": "Belpoint Island west of Capri (boat or helicopter): along the main road down the middle, the grindset retreat edge (south) and the lone shack (north). Purple-tinted and hostile. SM-69 headshot from range, then send Bret a photo.",
+   "reward": "$8,600-$15,000 (deck pays ~$15,000). Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://thedroidguy.com/gta-6-brets-target-decks-1303885"
+   ],
+   "legendary_hunter": true,
+   "gx": -7928,
+   "gy": -499,
+   "accuracy": "est",
+   "coord_note": "Belpoint (gtadb area)"
+  },
+  {
+   "name": "Unique Coyote (Target Deck 14)",
+   "cat": "activity",
+   "area": "Belville",
+   "gtabase_id": null,
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Deck 14; Bret calls after the panther is collected.",
+   "how": "Farmland north of Belville: the water strip/ditch east of the field, north of the airstrip. Tracking only shows 'Coyote' until you pick it up. Mediator with scope. Carry it to Bret's shop yourself.",
+   "reward": "$9,500-$16,750. Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://thedroidguy.com/gta-6-brets-target-decks-1303885"
+   ],
+   "legendary_hunter": true
+  },
+  {
+   "name": "Unique White Fox (Target Deck 15)",
+   "cat": "activity",
+   "area": "Emerald Springs",
+   "gtabase_id": null,
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Deck 15; Bret calls after the coyote.",
+   "how": "Small ponds around Howe Dairy, north Emerald Springs (west edge, north of Emerald River; field between the highway and the amusement park). Mediator with scope. Deliver to Bret's shop.",
+   "reward": "$10,500-$18,250 plus Bret's Rebel (Karin Rebel off-roader, registerable). Counts for Legendary Hunter.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://thedroidguy.com/gta-6-brets-target-decks-1303885"
+   ],
+   "legendary_hunter": true
+  },
+  {
+   "name": "Golf Course Alligator (Leaf Links)",
+   "cat": "activity",
+   "area": "Vice Beach",
+   "gtabase_id": null,
+   "when": "Chapter 2+: as Jason, finish Veteran Hunted (after Coffee Break); each unique only spawns after Bret's clue text/deck arrives. All uniques despawn in rain. Clue: pale reptile near the 4th hole at Leaf Links. Go early morning.",
+   "how": "Pond by the 4th green on Leaf Links island, NE of Vice City; large white gator wandering between the two paths NE of the lake. Suppressed Mediator headshot before security sees a drawn weapon; photograph and leave before police arrive.",
+   "reward": "$14,250-$25,000. Sources disagree: TheClick says it is NOT one of the 8 Legendary Hunter records; VGC counts it among 9 Snapmatic uniques.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+    "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+    "https://www.theclick.gg/gta-6-legendary-hunter-challenge/",
+    "https://gamesfuze.com/locations/every-legendary-animal-location-in-gta-6/"
+   ],
+   "legendary_hunter": false,
+   "gx": 650,
+   "gy": 2500,
+   "accuracy": "est",
+   "coord_note": "Leaf Links golf club lake (gtadb L1322/L533)",
+   "area_note": "Leaf Links island belongs to Vice Beach per gtadb."
+  },
+  {
+   "name": "Karkinos (Giant Mutant Crab)",
+   "cat": "activity",
+   "area": "Wetman Bay",
+   "gtabase_id": "hunting-018",
+   "when": "After the Crab Lab puzzle at the abandoned Pelican Valley research outpost (Chapter 1+); no clue text from Bret.",
+   "how": "Power the outpost, use password CLEAVES on the computer, then leave: the crab attacks (push it off with the prompt). It then lives on an island in Wetman Bay, north of Key Lento / west of Cottonmouth Lake. Rifle at its weak spot; photograph for Bret.",
+   "reward": "GTABase member: $20,250 for a perfect shot; Mobalytics: 'over $20,000' Pristine. Not part of Legendary Hunter.",
+   "chapter": 1,
+   "sources": [
+    "https://gamesfuze.com/locations/every-legendary-animal-location-in-gta-6/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-giant-crab-easter-egg"
+   ],
+   "secret": true,
+   "gx": -4454,
+   "gy": -4567,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Gang Panther (Beaded Leonida Panther)",
+   "cat": "activity",
+   "area": "Hyde Island",
+   "gtabase_id": null,
+   "when": "Secret unique, separate from Bret's list; unlock conditions Not yet documented.",
+   "how": "Largest of the Frampton Islands, NE of Lummox County: south-east grasslands. Very aggressive: keep a Shrewsbury sniper out and Focus ready. Must be delivered in a vehicle: drive a snorkel truck (or upgraded Riata / Bret's Rebel) through the water from The Steel Drop biker bar, or RydeMe to Bret and summon the car via Scooter Bros. Island centre also has a yellow container (angle grinder) with narcotics.",
+   "reward": "Bret pays 'good money'; exact amount Not yet documented.",
+   "chapter": 2,
+   "sources": [
+    "https://videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal",
+    "https://gamesfuze.com/locations/every-legendary-animal-location-in-gta-6/"
+   ],
+   "secret": true,
+   "area_note": "Frampton Islands are not in AREAS.md; nearest listed area used.",
+   "gx": -1900,
+   "gy": 8240,
+   "accuracy": "est",
+   "coord_note": "Frampton Islands (gtadb L1855/L2940)"
+  },
+  {
+   "name": "Mutated American Crocodile ('Chernobyl Croc')",
+   "cat": "activity",
+   "area": "Cottonmouth Lake",
+   "gtabase_id": "hunting-021",
+   "when": "Any time (wildlife entry, not a Bret target).",
+   "how": "South-east Cottonmouth Lake swamp (radioactive dumping site): a croc with a small extra hand/appendage. GTABase also pins mutated crocs at hunting-017 (Pelican Valley) and hunting-011 (T.H. Power Station cooling basin, with a mutated herring gull hunting-020).",
+   "reward": "Discovery entry; no special payout documented.",
+   "chapter": 1,
+   "sources": [
+    "https://www.dexerto.com/wikis/gta-6/animals/other-animals/mutated-american-crocodile/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "secret": true,
+   "extra_gtabase_ids": [
+    "hunting-011",
+    "hunting-017",
+    "hunting-020"
+   ],
+   "gx": -3279,
+   "gy": -5072,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Tiger in a Cage",
+   "cat": "activity",
+   "area": "Southside",
+   "gtabase_id": "hunting-015",
+   "when": "Not yet documented.",
+   "how": "GTABase member pin: shoot the caged tiger in the head and text Bret to collect it. Single source (GTABase community note); Dexerto separately lists 'Loose Pet Tiger' and 'Tiger in the Van' encounters (Kingfishers hideout, Hamlet).",
+   "reward": "Not yet documented.",
+   "chapter": null,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/"
+   ],
+   "secret": true,
+   "unconfirmed": true,
+   "gx": -278,
+   "gy": -2579,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Albino American Alligator",
+   "cat": "activity",
+   "area": "Big Pine",
+   "gtabase_id": "hunting-014",
+   "when": "Rare colour variant; needed for Bret's Deck 10 (Chapter 2+, Jason).",
+   "how": "Floats just under the water in wetlands around Hamlet / Big Pine; SM-69.",
+   "reward": "Sale value up to $3,650; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "rare_variant": true,
+   "extra_gtabase_ids": [
+    "hunting-010",
+    "hunting-016"
+   ],
+   "gx": -5136,
+   "gy": -1933,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Albino Spectacled Caiman",
+   "cat": "activity",
+   "area": "Pelican Valley",
+   "gtabase_id": null,
+   "when": "Rare colour variant; needed for Bret's Deck 12 (Chapter 2+, Jason).",
+   "how": "Along swamp water edges; SM-69 or Mediator.",
+   "reward": "Sale value up to $2,250; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "rare_variant": true
+  },
+  {
+   "name": "Soot-Spotted Cottontail Rabbit",
+   "cat": "activity",
+   "area": "Gullet Marsh",
+   "gtabase_id": "hunting-009",
+   "when": "Rare colour variant; needed for Bret's Deck 12 (Chapter 2+, Jason).",
+   "how": "Hard to find: drive between Gullet Marsh and Pelican River (NW of Hamlet); W-22. Sources disagree: GTABase pins one far west (hunting-009, -8486/4787).",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "rare_variant": true,
+   "gx": -8486,
+   "gy": 4787,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Northern Albino Raccoon",
+   "cat": "activity",
+   "area": "Emerald Springs",
+   "gtabase_id": "hunting-019",
+   "when": "Rare colour variant; needed for Bret's Deck 7 (night only) (Chapter 2+, Jason).",
+   "how": "Night, heavy trees; KeenGamer: Saputka River NW of Walker Farm; W-22.",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "rare_variant": true,
+   "gx": -5091,
+   "gy": 3882,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Golden Fox",
+   "cat": "activity",
+   "area": "Ambrosia",
+   "gtabase_id": null,
+   "when": "Rare colour variant; needed for Bret's Deck 4 (Chapter 2+, Jason).",
+   "how": "Rare, in fields/woodland (central-west and southern Kelly County); W-22.",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "rare_variant": true
+  },
+  {
+   "name": "Leonida Black Panther",
+   "cat": "activity",
+   "area": "Port Gellhorn",
+   "gtabase_id": "hunting-005",
+   "when": "Rare colour variant; needed for Bret's Deck 5 (Chapter 2+, Jason).",
+   "how": "Densest woods in Bret's north Kelly County area (GTABase Gellhorn hunting spot); SM-69 from range.",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "rare_variant": true,
+   "gx": -5720,
+   "gy": 1628,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Leonida Black Bobcat",
+   "cat": "activity",
+   "area": "Bobcat Key",
+   "gtabase_id": "hunting-004",
+   "when": "Rare colour variant; needed for Bret's Deck 9 (Chapter 2+, Jason).",
+   "how": "One per wooded area; central Bobcat Key north of the circular road; Mediator.",
+   "reward": "Sale value up to $2,050; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=hunting"
+   ],
+   "rare_variant": true,
+   "gx": -6206,
+   "gy": -2155,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Piebald Whitetail Buck",
+   "cat": "activity",
+   "area": "Hamlet",
+   "gtabase_id": null,
+   "when": "Rare colour variant; needed for Bret's Deck 11 (Chapter 2+, Jason).",
+   "how": "Among whitetail groups near the waterfront/sandy tracks of Bret's Hamlet area; SM-69.",
+   "reward": "Sale value up to $2,250; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "rare_variant": true
+  },
+  {
+   "name": "Northern Silver Coyote",
+   "cat": "activity",
+   "area": "Watson Bay",
+   "gtabase_id": null,
+   "when": "Rare colour variant; needed for Bret's Deck 12 (Chapter 2+, Jason).",
+   "how": "Marshland between Watson Bay and Hamlet; Mediator.",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "rare_variant": true
+  },
+  {
+   "name": "Mosaic Mottled Duck",
+   "cat": "activity",
+   "area": "Watson Bay",
+   "gtabase_id": null,
+   "when": "Rare colour variant; needed for Bret's Deck 10 (Chapter 2+, Jason).",
+   "how": "Check duck flocks in Grassrivers wetlands / Kelly County ponds; W-22.",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "rare_variant": true
+  },
+  {
+   "name": "Super Red Iguana / Blue Axanthic Iguana",
+   "cat": "activity",
+   "area": "Hamlet",
+   "gtabase_id": null,
+   "when": "Rare colour variant; needed for Bret's Decks 11 / 9 (Chapter 2+, Jason).",
+   "how": "Red or blue iguana among green ones near water and grassy banks; W-22.",
+   "reward": "Sale value Not yet documented; deck cash on completion.",
+   "chapter": 2,
+   "sources": [
+    "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+    "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/"
+   ],
+   "rare_variant": true
+  },
+  {
+   "name": "Hunting magazine spot: Pelican Valley",
+   "cat": "activity",
+   "area": "Pelican Valley",
+   "gtabase_id": "hunting-001",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A hunting magazine said this is a good place to find American alligators and black foxes.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -3307,
+   "gy": -5047,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Hunting magazine spot: Grassrivers",
+   "cat": "activity",
+   "area": "North Mariana",
+   "gtabase_id": "hunting-002",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A hunting magazine said this is a good place to find Leonida panthers.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -4191,
+   "gy": -2657,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Hunting magazine spot: Big Pine",
+   "cat": "activity",
+   "area": "Big Pine",
+   "gtabase_id": "hunting-003",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A hunting magazine said this is a good place to find black bears.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -5007,
+   "gy": -1760,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Hunting magazine spot: Bobcat Key",
+   "cat": "activity",
+   "area": "Bobcat Key",
+   "gtabase_id": "hunting-004",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A hunting magazine said this is a good place to find Leonida bobcats.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -6206,
+   "gy": -2155,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Hunting magazine spot: Gellhorn",
+   "cat": "activity",
+   "area": "Port Gellhorn",
+   "gtabase_id": "hunting-005",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A hunting magazine marks this as a good spot for wild boars, wild white turkeys, Leonida panthers and black foxes. Recommended weapon: Shrewsbury SM-69 rifle.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -5720,
+   "gy": 1628,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Hunting magazine spot: Grayson",
+   "cat": "activity",
+   "area": "Grayson",
+   "gtabase_id": "hunting-006",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A good place to find black bears and wild boars.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -5335,
+   "gy": 6371,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Hunting magazine spot: Moreau",
+   "cat": "activity",
+   "area": "Moreau",
+   "gtabase_id": "hunting-007",
+   "when": "Revealed by reading a hunting magazine (collectible).",
+   "how": "A good place to find black bears and black foxes.",
+   "reward": "Map hotspot; carcass sales.",
+   "chapter": 1,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=hunting",
+    "https://www.powerpyx.com/gta-6-all-hunting-animals"
+   ],
+   "magazine_spot": true,
+   "gx": -3831,
+   "gy": 7867,
+   "accuracy": "exact"
+  }
+ ],
+ "hidden_places": [
+  {
+   "name": "Domestobot's storeroom (Levelheaded Co.)",
+   "cat": "secret",
+   "area": "Balsero",
+   "gtabase_id": "easter-egg-026",
+   "how_in": "Salton, on the north edge of the elevated highway near the Salton Ammu-Nation. Walk under the highway into the back lot, use the grey metal door right of the upright pallet, then the white double doors by the No Smoking sign. Alt route: hop the fence, climb the red bin to the roof, drop into the courtyard and breach the right-hand door.",
+   "inside": "Domestobot, the 1980s household robot from Vice City Stories, next to a big red toolbox. Shooting him does nothing.",
+   "loot": "Hold L2 and press R1 while locked on to make him open his chest: Crowex Submerge watch (luxury-watch collectible), narcotics and marked bills (fence), about $3,000 in total.",
+   "chapter": 0,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27",
+    "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687",
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -1733,
+   "gy": 339,
+   "accuracy": "exact",
+   "area_note": "Salton district (Vice City); nearest AREAS.md area is Balsero.",
+   "conflict": "Sources disagree on whether the Ammu-Nation is just north or just south of the building."
+  },
+  {
+   "name": "Frampton Island bunker (code 3612)",
+   "cat": "secret",
+   "area": "Hyde Island",
+   "gtabase_id": "easter-egg-064",
+   "how_in": "Far north-east of Lummox County, on the north side of Frampton Island near Partridge Bay. Enter 3612 on the keypad of the hidden metal door (community brute-forced; no in-game hint found). Bring a flashlight.",
+   "inside": "Dark stairs down to an underground water-testing facility / sewer pipe with a hanging corpse, horror music and a 'creepy' line from your character. Fans tie it to the President's-bunker conspiracy chain.",
+   "loot": "None (no money, weapons or documents). Same island: a yellow container in the centre (angle grinder) holds narcotics, and the secret Gang Panther hunts the south-east grasslands.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://xboxplay.games/gta-6/gta-6-frampton-island-bunker-code-location-loot-77589",
+    "https://gamingpromax.com/gta-6-frampton-island-bunker-code/",
+    "https://www.u7buy.com/blog/gta-6-bunker-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -1799,
+   "gy": 8522,
+   "accuracy": "exact",
+   "area_note": "Frampton Islands are not in AREAS.md; nearest listed area used."
+  },
+  {
+   "name": "Cloned Bodies Bunker (after The Final Flush)",
+   "cat": "secret",
+   "area": "Hyde Island",
+   "gtabase_id": "easter-egg-068",
+   "how_in": "Finish Dr. Merle's secret chain The Final Flush (No Flushers QR posters). A sealed bunker near the tip of the eastern island off Lummox County opens up; don't land on Hyde Island itself.",
+   "inside": "Bodies of Jason and/or Lucia (GTABase), or Dr. Merle, whoever you put in the chamber and an unknown bald man (TheGamer via ReadDork). Fan theory: the leads are clones. Sources disagree on whose bodies they are.",
+   "loot": "No loot documented.",
+   "chapter": 1,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://readdork.com/features/how-do-you-complete-final-flush-mission",
+    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -1906,
+   "gy": 8384,
+   "accuracy": "exact",
+   "spoiler_note": "Reveals the outcome of a secret chain; mask with secret()/ssec()."
+  },
+  {
+   "name": "Robot doll warehouse (Vice Noveltease)",
+   "cat": "secret",
+   "area": "Stockyard",
+   "gtabase_id": "easter-egg-008",
+   "how_in": "Decor District next to Stockyard (NE 17th St), under the Vice Noveltease sign near the giant pink pistol statue, across the lot from where Yago's first mentor mission ends. Night only, Jason only (Lucia waits outside): duck under the half-open garage door with the pink-glowing windows. It shuts behind you.",
+   "inside": "Glitching sex-robot dolls that collapse, then attack; one pins Jason down and you fight free. Exit only through the back door (one last attack).",
+   "loot": "Collectible card 'Chastity' (America's Next Top Hooker set) on the workbench and a Zombix in the wall first-aid kit.",
+   "chapter": 3,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.noobfeed.com/articles/gta-6-robot-doll-easter-egg",
+    "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/",
+    "https://kotaku.com/beware-the-warehouse-filled-with-creepy-sex-bots-in-gta-6-2000758848",
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -200,
+   "gy": 2031,
+   "accuracy": "exact",
+   "chapter_note": "Opens after Yago's first mentor mission (Chapter 3 per the missions data: Yago is a Ch3 stranger)."
+  },
+  {
+   "name": "Capri holding cells (By Invitation Only)",
+   "cat": "secret",
+   "area": "Capri",
+   "gtabase_id": null,
+   "how_in": "Secret mission: get yourself arrested by the Capri police (central plaza by the gold living statue). No map icon.",
+   "inside": "Corrupt-cop holding cells with other captives. Break out, kill the corrupt officers and shoot open the cell doors to free the captives (Criminal Profile boost).",
+   "loot": "Your confiscated gear plus the unique CPD Moreland 850 in the open trunk of the police car to the right as you leave the holding building. Missable: it only exists in that trunk.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri/",
+    "https://www.magicgameworld.com/gta-6-capri-cops-guide-start-by-invitation-only-and-get-the-cpd-moreland-850/",
+    "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida"
+   ]
+  },
+  {
+   "name": "Key Lento adult-film studio / hidden garage room",
+   "cat": "secret",
+   "area": "Key Lento",
+   "gtabase_id": "hidden-package-093",
+   "how_in": "Residential Key Lento, a short walk from Jason's stilt house: go through the garage of the house (GTABase pin). Chapter 1. Search fast: the husband comes home and throws you out.",
+   "inside": "A hidden sex room / amateur adult-film set. A second studio appears during the Chapter 3 story mission Safe Word.",
+   "loot": "No loot documented.",
+   "chapter": 1,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.playnews.gg/guides/studio-de-tournage-de-contenu-adulte-gta-6-ou-le-trouver-a-key-lento",
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -2240,
+   "gy": -5394,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Porn-studio basement and sex-toy shed (Ambrosia)",
+   "cat": "secret",
+   "area": "Ambrosia",
+   "gtabase_id": "hidden-package-105",
+   "how_in": "Basement door at the side of a house in rural Ambrosia; a small shed nearby (easter-egg-052) is full of sex toys.",
+   "inside": "Basement film set; shed of toys.",
+   "loot": "No loot documented.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg",
+    "https://libertycity.net/map/gta6/4794-porn-studio-basement.html"
+   ],
+   "gx": -3768,
+   "gy": 4214,
+   "accuracy": "exact",
+   "extra_gtabase_ids": [
+    "easter-egg-052"
+   ],
+   "single_source": true,
+   "note": "GTABase pin + a fan map mirror; treat as single-source."
+  },
+  {
+   "name": "Benson Real Estate office (satanic room + Zombie Deer tattoo)",
+   "cat": "secret",
+   "area": "Grayson",
+   "gtabase_id": "easter-egg-070",
+   "how_in": "Abandoned real-estate office in Grayson, Lummox County (by the church with the ghost cat).",
+   "inside": "A satanic room; a ledger you can read; a Zombie Deer tattoo design to scan with WAiNK (waink-curiosity-047) that unlocks the tattoo at parlours.",
+   "loot": "Zombie Deer tattoo; WAiNK Curiosity.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg",
+    "https://xboxplay.games/gta-6/gta-6-grayson-ghost-cat-pet-cemetery-easter-egg-guide-77713"
+   ],
+   "gx": -5702,
+   "gy": 6793,
+   "accuracy": "exact",
+   "extra_gtabase_ids": [
+    "waink-curiosity-047"
+   ]
+  },
+  {
+   "name": "Mineshaft of carcasses (Moreau)",
+   "cat": "secret",
+   "area": "Moreau",
+   "gtabase_id": "easter-egg-012",
+   "how_in": "Old mineshaft near the Moreau fire-watchtower (easter-egg-011, creepy radio audio at night). Climb down to the broken ladder.",
+   "inside": "Piles of animal carcasses and blood-soaked fruit; part of the Kalaga watchtower mystery.",
+   "loot": "No loot documented.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -3931,
+   "gy": 7881,
+   "accuracy": "exact",
+   "single_source": true
+  },
+  {
+   "name": "Hidden party cave",
+   "cat": "secret",
+   "area": "Mount Kalaga Summit",
+   "gtabase_id": "easter-egg-092",
+   "how_in": "Crouch under a gap in the rocks on the south-east slopes of Mount Kalaga.",
+   "inside": "A hidden cave set up for a party.",
+   "loot": "Not yet documented.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -3555,
+   "gy": 6567,
+   "accuracy": "exact",
+   "single_source": true
+  },
+  {
+   "name": "Abandoned semi-submersible (narco sub)",
+   "cat": "secret",
+   "area": "Wetman Bay",
+   "gtabase_id": "easter-egg-017",
+   "how_in": "Beached/abandoned semi-submersible in Wetman Bay, south-west of Sunrise RV Park; open the hatch.",
+   "inside": "A corpse and drugs inside the hatch.",
+   "loot": "Narcotics (fence value Not yet documented).",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -3951,
+   "gy": -4600,
+   "accuracy": "exact",
+   "single_source": true
+  },
+  {
+   "name": "Flamingo garage lounge",
+   "cat": "secret",
+   "area": "Key Lento",
+   "gtabase_id": "easter-egg-018",
+   "how_in": "Break into the garage of a Key Lento house (south-east of the marina).",
+   "inside": "A chill-out hangout with lawn flamingos hanging from the ceiling.",
+   "loot": "No loot documented.",
+   "chapter": 1,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -1998,
+   "gy": -5532,
+   "accuracy": "exact",
+   "single_source": true
+  },
+  {
+   "name": "Gary's not the only one (locked shed)",
+   "cat": "secret",
+   "area": "Key Lento",
+   "gtabase_id": "easter-egg-020",
+   "how_in": "Come during the Sale Yard random event (after the story mission Island's Dream) and open the locked garage/shed door.",
+   "inside": "A second adult alligator wearing a hat, a nod to Ms. Sharleen's pet gator Gary.",
+   "loot": "No loot.",
+   "chapter": 1,
+   "spoiler": 1,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/"
+   ],
+   "gx": -2235,
+   "gy": -5560,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Exploding beached whale",
+   "cat": "secret",
+   "area": "Capri",
+   "gtabase_id": "hidden-package-091",
+   "how_in": "Walk up to the beached whale on the Gulf coast north of Capri/Tortoise Lake.",
+   "inside": "It explodes and scatters its contents.",
+   "loot": "Cocaine bricks, a gun and a wheelchair.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg",
+    "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/"
+   ],
+   "gx": -7198,
+   "gy": 1433,
+   "accuracy": "exact"
+  },
+  {
+   "name": "Furry mansion hideout",
+   "cat": "secret",
+   "area": "Vespucci Island",
+   "gtabase_id": "easter-egg-094",
+   "how_in": "Mansion on the Vice-Dale islands (GTABase pin).",
+   "inside": "'A safe place for the furries' – likely tied to Chase from the No Paws Clause event (Furry DW-9). Link unconfirmed.",
+   "loot": "Not yet documented.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": 766,
+   "gy": 1383,
+   "accuracy": "exact",
+   "single_source": true
+  },
+  {
+   "name": "Lickable-frog shack",
+   "cat": "secret",
+   "area": "Emerald Springs",
+   "gtabase_id": "hidden-package-107",
+   "how_in": "A hidden building in the scrub north of Buckskin (GTABase pin).",
+   "inside": "Drugs on the porch and a frog in a plastic bin you can lick (trip effect).",
+   "loot": "Drugs on the porch.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": -3724,
+   "gy": 1353,
+   "accuracy": "exact",
+   "single_source": true,
+   "area_note": "Pin is between Buckskin and Emerald Springs; gx/gy are exact."
+  },
+  {
+   "name": "Dante's basement (out-of-bounds glitch)",
+   "cat": "secret",
+   "area": "Starfish Island",
+   "gtabase_id": "easter-egg-046",
+   "how_in": "Glitch: park parallel to the front door, climb on the roof, drop into the gap, crouch and take out the phone to phase inside; take the elevator to the basement.",
+   "inside": "A story-only basement interior.",
+   "loot": "Not yet documented.",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg"
+   ],
+   "gx": 591,
+   "gy": 390,
+   "accuracy": "exact",
+   "single_source": true,
+   "glitch": true,
+   "note": "Clip/glitch; may be patched. Story-related location: keep masked."
+  },
+  {
+   "name": "Messages in a Bottle (Yordanis Castillo Perez story, 6)",
+   "cat": "secret",
+   "area": "Key Lento",
+   "gtabase_id": "message-bottle-001",
+   "how_in": "Six bottles on the islets west and north-west of Key Lento / Shoeless Keys (curved island N of Gambit Bay; wedge-shaped sandbar; rocky islet north of the mangrove island; hook-shaped mangrove island; beside a wrecked blue boat; south end of the long thin island).",
+   "inside": "Each note continues the story of Yordanis Castillo Perez, trapped in Yaniel's sunken boat between Vice City and Cuba.",
+   "loot": "No cash/weapon reward: a 'Messages in Bottles Complete' notification only. No hidden wreck found yet.",
+   "chapter": 1,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+    "https://gameshorizon.com/guides/gta-6-all-6-messages-in-a-bottle-locations/",
+    "https://www.gtabase.com/gta-6/map/?feature=message-bottle"
+   ],
+   "gx": -3746,
+   "gy": -5866,
+   "accuracy": "exact",
+   "extra_gtabase_ids": [
+    "message-bottle-002",
+    "message-bottle-003",
+    "message-bottle-004",
+    "message-bottle-005",
+    "message-bottle-006"
+   ],
+   "conflict": "A French guide puts bottle 1 on an alligator island in Gambit Bay; English guides disagree on bottle 5 (pedal boat vs blue boat)."
+  },
+  {
+   "name": "Ancient Bracelet under the Burg sea base",
+   "cat": "secret",
+   "area": "Waning Sands",
+   "gtabase_id": "treasure-009",
+   "how_in": "Dive under Burg Facility 2 (the first undersea lab, east coast off north Leonard/Lummox, easter-egg-015). Metal detector likely needed.",
+   "inside": "A gold 'Ancient Bracelet' pinned under the sea base.",
+   "loot": "Ancient Bracelet (value Not yet documented).",
+   "chapter": null,
+   "spoiler": 0,
+   "secret": true,
+   "sources": [
+    "https://www.gtabase.com/gta-6/map/?feature=easter-egg",
+    "https://www.gtabase.com/gta-6/map/?feature=treasure"
+   ],
+   "gx": 907,
+   "gy": 5556,
+   "accuracy": "exact",
+   "single_source": true,
+   "conflict": "An 'Ancient Bracelet' is also one of Kenton's Belpoint Strait treasures (treasure-011); this pin may be a duplicate/mislabel.",
+   "area_note": "Offshore east coast (Burg Facility 2 area); nearest AREAS.md area is Waning Sands – use gx/gy."
+  }
+ ],
+ "notes": [
+  "Animals: Fair Game (Bronze) = hunt any one unique animal for Bret. Legendary Hunter challenge = all 8 uniques (Crocodile, Swamp Alligator, Black Bear, Wild Boar, Buck, Panther, Coyote, White Fox). PowerPyx says Snapmatic uniques aren't needed for 100% (Bret's 15 Target Decks are).",
+  "Animals: Wildlife database has 255 entries (games.gg); 100% needs 100 studied animals (binoculars/photo). PowerPyx lists 61 huntable species.",
+  "Animals: Target Deck cash per PowerPyx/TheDroidGuy: 1 $885 + W-22, 2 $2,350, 3 $920, 4 $3,100 + Killtelligence clothes, 5 $7,250, 6 $1,100, 7 $3,755, 8 $3,500, 9 $5,100 + SMS-01 + shirt, 10 $5,600, 11 $4,000, 12 $6,900, 13 $15,000, 14 $16,750, 15 $18,250 + Bret's Rebel. Boars/bears/crocs/gators are photographed for Bret; smaller animals are carried in.",
+  "Weapons completeness: research/weapons.json matches the full 130-name unique list on gtaboss.gg (GTABase data mirror; GTABase itself returns 403 to fetches) name for name. Nothing is missing. Its two extras are 'Morgan Revolver (Hawk & Little Morgan)', which gtaboss/meowdb don't list as a unique (it's a base revolver given as an Ultimate Edition bonus), and the duplicate rows for Gun Nut SMS-01 and Hunter's Laird 350 (two map pins each). PowerPyx also counts 130 variants.",
+  "Weapons: there are no unique launchers or throwables. gtaboss shows 0 unique launchers; PowerPyx and meowdb name no explosive variants. There are only 2 unique LMGs (Francisco's and Mercenary LMG 6) and 9 unique melee weapons. Roonby lists the Deever Tech GLR40 as a legendary, but every other source treats it as a standard weapon (a $15,500 Expanded-store buy, or a free spawn in Tequesta or Grassrivers).",
+  "Weapons, unresolved alias: AltChar and Beebom list a 'Hunter's Sniper Rifle' as a reward in southern Lummox County. It isn't on the 130 list and is probably the Killtelligence SM-69 (Bret's first job) or the Twin's Laird 350. Not yet documented as a separate weapon.",
+  "Weapons, store cases still undocumented: Hamlet Traders and Pawn & Gun Crosstown display cases. gta.wiki's Hamlet Traders page is blank and no guide names a unique for either store.",
+  "Weapons, price fills for weapons.json: Pocketblast DSG $2,840 (meowdb); Shack Attack W-14 $2,940 (meowdb); Nightmare KZ-59 $2,630, unlocked after gold on every Rodgers Ranch course (meowdb and Roonby); Basher Gorse 425 $1,790 (Roonby only). Sources disagree: Moneymaker W-10 is $1,557 (weapons.json) vs $1,730 (meowdb); Backdoor Hobo is $2,502 (weapons.json) vs $2,780 (meowdb and Roonby); The Silver 1922 card has been seen discounted to $1,989 from $2,210.",
+  "Weapon rankings use the sum of DMG+ACC+HDL+RNG (Dexerto's method; stats are GTABase values from weapons.json). Melee weapons have no visible stats, so the melee ranking goes by availability only.",
+  "Hidden places: anything already covered by explore_map.json, crime_loot.json, guide_gapfill_a/b.json or 14-secrets.js was left out (UFO/alien, Satan, Marbelle, Russo bunkers, Freddie Gibbs bunker, Kalaga tower bunker, Burg labs, Kenton's 8 wrecks, underwater discoveries, Final Flush, Dexter, Selkie Hole, etc.). Entries flagged single_source rest on a GTABase member pin alone and need a second source before going into the guide as fact.",
+  "Ghostbusters car (Declasse Ghosts Exposed Parkland, Halloween house at Fortuna St / Viola St, Capri; Spooked Out livery) was not added here because it's vehicle content (see legendary_vehicles.json)."
+ ],
+ "_sources": [
+  "https://beatcopgame.com/?p=76949",
+  "https://beebom.com/gta-6-best-weapons/",
+  "https://beebom.com/gta-6-legendary-weapons/",
+  "https://fandomwire.com/best-legendary-weapons-gta-6-you-can-get-for-free/",
+  "https://fandomwire.com/gta-6-all-missables-checklist-every-chapter/",
+  "https://gamesfuze.com/locations/every-legendary-animal-location-in-gta-6/",
+  "https://gameshorizon.com/guides/gta-6-all-6-messages-in-a-bottle-locations/",
+  "https://gamingpromax.com/gta-6-frampton-island-bunker-code/",
+  "https://gta.wiki/w/Hamlet_Traders",
+  "https://itemlevel.net/gta-6-all-6-messages-in-bottles-locations-in-the-shoeless-keys-sunken-boat-mystery/",
+  "https://kotaku.com/beware-the-warehouse-filled-with-creepy-sex-bots-in-gta-6-2000758848",
+  "https://libertycity.net/map/gta6/4794-porn-studio-basement.html",
+  "https://meowdb.com/gta6/unique-weapons",
+  "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-giant-crab-easter-egg",
+  "https://readdork.com/features/how-do-you-complete-final-flush-mission",
+  "https://roonby.com/2026/11/30/all-120-legendary-weapon-locations-in-gta-6-complete-guide/amp/",
+  "https://thedroidguy.com/gta-6-brets-target-decks-1303885",
+  "https://theloadout.com/gta-6-easter-eggs-23-secrets-players-have-found-in-leonida",
+  "https://videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal",
+  "https://www.altchar.com/guides/grand-theft-auto-6-all-unique-weapons-and-their-locations-aFx9t7u4EV7n",
+  "https://www.dexerto.com/wikis/gta-6/animals/other-animals/mutated-american-crocodile/",
+  "https://www.dexerto.com/wikis/gta-6/best-weapons/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/robot-doll-warehouse/",
+  "https://www.dexerto.com/wikis/gta-6/npc-encounters/animal-encounters/",
+  "https://www.gtabase.com/gta-6/map/?feature=easter-egg",
+  "https://www.gtabase.com/gta-6/map/?feature=hunting",
+  "https://www.gtabase.com/gta-6/map/?feature=message-bottle",
+  "https://www.gtabase.com/gta-6/map/?feature=treasure",
+  "https://www.gtaboom.com/how-to-find-domestobot-in-gta-6-and-open-his-secret-loot-da27",
+  "https://www.gtaboss.gg/gta-6/weapons/unique-weapons",
+  "https://www.keengamer.com/articles/guides/gta-6-hunting-guide-all-61-hunting-animals-and-locations/",
+  "https://www.magicgameworld.com/gta-6-capri-cops-guide-start-by-invitation-only-and-get-the-cpd-moreland-850/",
+  "https://www.noobfeed.com/articles/gta-6-robot-doll-easter-egg",
+  "https://www.playnews.gg/guides/studio-de-tournage-de-contenu-adulte-gta-6-ou-le-trouver-a-key-lento",
+  "https://www.powerpyx.com/?p=379995",
+  "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations/",
+  "https://www.powerpyx.com/gta-6-all-hunting-animals",
+  "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+  "https://www.theclick.gg/gta-6-legendary-hunter-challenge/",
+  "https://www.theclick.gg/gta-6-unique-crocodile-location/",
+  "https://www.u7buy.com/blog/gta-6-bunker-locations/",
+  "https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
+  "https://www.videogameschronicle.com/guide/gta-6-secret-mission-in-capri/",
+  "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687",
+  "https://xboxplay.games/gta-6/gta-6-frampton-island-bunker-code-location-loot-77589",
+  "https://xboxplay.games/gta-6/gta-6-grayson-ghost-cat-pet-cemetery-easter-egg-guide-77713",
+  "research/weapons.json",
+  "research/gtabase_markers.json",
+  "research/gtadb_landmarks.json (CC BY 4.0)"
+ ]
+}
